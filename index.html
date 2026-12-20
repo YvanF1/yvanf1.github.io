@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr-FR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10142b">
+  <meta name="description" content="Choisissez vos numéros de loto grâce aux stats et aux modèles de génération.">
+  <title>LotoExpert: Générateur &amp; Stats</title>
+  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="store-copy.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-copy="skip">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="LotoExpert">
+        <img src="assets/logo.webp" width="36" height="36" alt="">
+        <span>LotoExpert</span>
+      </a>
+      <nav class="site-nav">
+        <a href="#screens" data-copy="screens">Captures</a>
+        <a href="#about" data-copy="about">À propos</a>
+      </nav>
+      <label class="language">
+        <span class="globe" aria-hidden="true"></span>
+        <span class="visually-hidden" data-copy="language">Langue</span>
+        <select id="language" disabled>
+          <option value="cs-CZ" lang="cs">Čeština</option>
+          <option value="da-DK" lang="da">Dansk</option>
+          <option value="de-DE" lang="de">Deutsch</option>
+          <option value="en-GB" lang="en">English</option>
+          <option value="es-ES" lang="es">Español</option>
+          <option value="fr-FR" lang="fr" selected>Français</option>
+          <option value="hu-HU" lang="hu">Magyar</option>
+          <option value="is-IS" lang="is">Íslenska</option>
+          <option value="it-IT" lang="it">Italiano</option>
+          <option value="no-NO" lang="no">Norsk</option>
+          <option value="pl-PL" lang="pl">Polski</option>
+          <option value="pt-PT" lang="pt">Português</option>
+          <option value="sv-SE" lang="sv">Svenska</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="headline">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <img class="hero-logo" src="assets/logo.webp" width="88" height="88" alt="">
+          <h1 id="headline">LotoExpert<span id="subtitle">Générateur &amp; Stats</span></h1>
+          <p id="summary">Choisissez vos numéros de loto grâce aux stats et aux modèles de génération.</p>
+          <div class="store-links">
+            <a class="store-link primary" href="https://play.google.com/store/apps/details?id=com.yvanf.lotoexpert">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="https://apps.microsoft.com/detail/9N9H5VJGSHB5">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
+        </div>
+        <div class="device-stage">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="desktop-preview">
+            <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img id="hero-desktop" src="assets/fr/desktop.webp" width="1280" height="720" alt="LotoExpert — Windows" fetchpriority="high">
+          </div>
+          <div class="phone-preview">
+            <img id="hero-phone" src="assets/fr/home.webp" width="504" height="1120" alt="LotoExpert — Android" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="screens" aria-labelledby="screens-heading">
+      <div class="wrap">
+        <div class="screens-header">
+          <h2 id="screens-heading" data-copy="screensTitle">Captures d’écran</h2>
+          <div class="platform-switch" role="group" aria-labelledby="screens-heading">
+            <button type="button" data-platform="android" aria-pressed="false" aria-controls="screens-grid" disabled>Android</button>
+            <button type="button" data-platform="windows" aria-pressed="false" aria-controls="screens-grid" disabled>Windows</button>
+          </div>
+        </div>
+        <div id="screens-grid" class="screens-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <div class="wrap about-inner">
+        <h2 id="about-heading" data-copy="aboutTitle">À propos de LotoExpert</h2>
+        <div id="description" class="description">
+          <p>Quels numéros jouer ? LotoExpert vous aide à composer vos grilles à partir de vos propres critères. Explorez les statistiques des tirages, choisissez un modèle de génération et créez des combinaisons adaptées au jeu qui vous intéresse.</p>
+          <p>COMPOSEZ VOS GRILLES À VOTRE FAÇON</p>
+          <p>• En forme, Moins tirés et En retard : explorez les numéros selon leur fréquence de sortie ou le temps écoulé depuis leur dernière apparition.<br>• Paires &amp; Affinités : composez des grilles en vous appuyant sur les paires de numéros observées ensemble dans les tirages passés.<br>• Smart Filter et Dispersion : choisissez des critères de composition ou privilégiez des numéros répartis sur la grille.<br>• Système réduit : partez d’une sélection de numéros et répartissez-les sur plusieurs grilles, en jouant une partie des combinaisons possibles.<br>• Aléatoire et Saisie libre : laissez l’application choisir les numéros ou composez votre grille vous-même.</p>
+          <p>EXPLOREZ LES TIRAGES EN GRAPHIQUES</p>
+          <p>Visualisez la fréquence de sortie de chaque numéro, les paires les plus souvent tirées et les écarts entre deux apparitions. La carte de chaleur et la vue chronologique permettent d’explorer l’historique sous différents angles. D’autres graphiques montrent la répartition entre nombres pairs et impairs, la somme des numéros et leur dispersion.</p>
+          <p>RETROUVEZ VOS LOTERIES</p>
+          <p>• Jeux européens : EuroMillions, Eurojackpot et EuroDreams<br>• Suisse : Swiss Loto<br>• France : Loto<br>• Belgique : Lotto<br>• Allemagne : Lotto 6 aus 49<br>• Autriche : Lotto 6 aus 45<br>• Italie : SuperEnalotto<br>• Espagne : La Primitiva<br>• Portugal : Totoloto<br>(D&#x27;autres loteries et tirages viendront s&#x27;ajouter au fil des prochaines mises à jour.)</p>
+          <p>CONSULTEZ LES RÉSULTATS ET VÉRIFIEZ VOS TICKETS</p>
+          <p>Retrouvez les derniers résultats et l’historique de vos jeux. Enregistrez vos tickets pour comparer vos grilles aux numéros tirés, voir les correspondances et suivre les gains associés.</p>
+          <p>LotoExpert est une application indépendante. Les statistiques décrivent les tirages passés et les modèles vous aident à choisir vos combinaisons. Chaque tirage reste aléatoire. L’achat des tickets et le versement des gains se font auprès des opérateurs de loterie.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="LotoExpert"><img src="assets/logo.webp" width="34" height="34" alt=""><span>LotoExpert</span></a>
+      <nav class="footer-links">
+        <a href="mailto:LotoExpert.contact@gmail.com" data-copy="support">Assistance</a>
+        <a href="privacy.html" data-legal="privacy" data-copy="privacy">Confidentialité</a>
+        <a href="terms.html" data-legal="terms" data-copy="terms">Conditions d’utilisation</a>
+      </nav>
+    </div>
+  </footer>
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-header">
+      <h2 id="lightbox-title"></h2>
+      <form method="dialog"><button type="submit" data-copy="close">Fermer</button></form>
+    </div>
+    <img id="lightbox-image" alt="">
+  </dialog>
+</body>
+</html>
+
