@@ -61,6 +61,7 @@ const lightbox = document.querySelector('#lightbox');
 const lightboxTitle = document.querySelector('#lightbox-title');
 const lightboxImage = document.querySelector('#lightbox-image');
 const storageKey = 'lotoexpert-site-language';
+const rootPrefix = document.documentElement.dataset.root ?? '';
 
 function supportedLocale(language) {
   if (Object.hasOwn(interfaceCopy, language)) return language;
@@ -69,9 +70,12 @@ function supportedLocale(language) {
   return Object.keys(interfaceCopy).find(locale => locale.split('-')[0] === normalized);
 }
 
+const pageLocale = supportedLocale(document.documentElement.dataset.pageLocale);
+
 function initialLocale() {
   const requested = supportedLocale(new URLSearchParams(location.search).get('lang'));
   if (requested) return requested;
+  if (pageLocale) return pageLocale;
   try {
     const saved = supportedLocale(localStorage.getItem(storageKey));
     if (saved) return saved;
@@ -135,7 +139,7 @@ function updateGallery(locale) {
     image.loading = 'lazy';
     image.decoding = 'async';
     image.alt = copy[label];
-    image.src = 'assets/' + locale.split('-')[0] + '/' + file + '.webp';
+    image.src = rootPrefix + 'assets/' + locale.split('-')[0] + '/' + file + '.webp';
     const zoom = document.createElement('span');
     zoom.className = 'zoom';
     zoom.setAttribute('aria-hidden', 'true');
@@ -150,7 +154,7 @@ function updateGallery(locale) {
 function updateLocale(locale) {
   const listing = lotoExpertStoreCopy[locale];
   const copy = Object.fromEntries(labels.map((key, index) => [key, interfaceCopy[locale][index]]));
-  const assetPath = `assets/${locale.split('-')[0]}/`;
+  const assetPath = `${rootPrefix}assets/${locale.split('-')[0]}/`;
   document.documentElement.lang = locale;
   document.title = listing.name;
   descriptionMeta.content = listing.short;
@@ -167,24 +171,27 @@ function updateLocale(locale) {
   phone.src = assetPath + 'home.webp';
   for (const link of document.querySelectorAll('[data-legal]')) {
     const directory = locale === 'fr-FR' ? '' : 'legal/' + locale + '/';
-    link.href = directory + link.dataset.legal + '.html';
+    link.href = rootPrefix + directory + link.dataset.legal + '.html';
   }
   updateGallery(locale);
 }
 
 languageSelect.addEventListener('change', () => {
   const locale = languageSelect.value;
-  updateLocale(locale);
   try {
     localStorage.setItem(storageKey, locale);
   } catch {
     // The selection still works for the current page.
   }
   if (location.protocol !== 'file:') {
-    const url = new URL(location.href);
-    url.searchParams.set('lang', locale);
-    history.replaceState(null, '', url);
+    const targetPath = locale === 'fr-FR' ? (rootPrefix || './') : rootPrefix + locale.split('-')[0] + '/';
+    const targetUrl = new URL(targetPath, location.href);
+    if (targetUrl.pathname !== location.pathname || location.search) {
+      location.assign(targetUrl.href);
+      return;
+    }
   }
+  updateLocale(locale);
 });
 
 for (const button of platformButtons) {
