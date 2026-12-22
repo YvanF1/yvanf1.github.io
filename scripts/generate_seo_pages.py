@@ -180,6 +180,7 @@ def render_page(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="S85CvqOMIN91gapfFj6xu2JcIcislV1S8PxoaHjrVSQ">
   <meta name="theme-color" content="{THEME_COLOR}">
   <meta name="description" content="{esc(short)}">
   <title>{esc(name)}</title>
