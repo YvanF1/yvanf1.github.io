@@ -275,9 +275,25 @@ def render_page(
 
     <section id="about" class="about" aria-labelledby="about-heading">
       <div class="wrap about-inner">
-        <h2 id="about-heading" data-copy="aboutTitle">{esc(ui['aboutTitle'])}</h2>
-        <div id="description" class="description">
+        <div class="about-aside">
+          <h2 id="about-heading" data-copy="aboutTitle">{esc(ui['aboutTitle'])}</h2>
+          <button type="button" class="poster-trigger" aria-haspopup="dialog">
+            <img id="about-poster" src="{root_prefix}assets/{lang2}/poster.webp" width="640" height="960" alt="{esc(name)}" loading="lazy" decoding="async">
+            <span class="zoom" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="about-body">
+          <div id="description" class="description">
 {description_html}
+          </div>
+          <div class="store-links about-cta">
+            <a class="store-link primary" href="{GOOGLE_PLAY_URL}">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="{MICROSOFT_STORE_URL}">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

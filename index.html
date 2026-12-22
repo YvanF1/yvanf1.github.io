@@ -157,8 +157,15 @@
 
     <section id="about" class="about" aria-labelledby="about-heading">
       <div class="wrap about-inner">
-        <h2 id="about-heading" data-copy="aboutTitle">À propos de LotoExpert</h2>
-        <div id="description" class="description">
+        <div class="about-aside">
+          <h2 id="about-heading" data-copy="aboutTitle">À propos de LotoExpert</h2>
+          <button type="button" class="poster-trigger" aria-haspopup="dialog">
+            <img id="about-poster" src="assets/fr/poster.webp" width="640" height="960" alt="LotoExpert: Générateur &amp; Stats" loading="lazy" decoding="async">
+            <span class="zoom" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="about-body">
+          <div id="description" class="description">
           <p>Quels numéros jouer ? LotoExpert vous aide à composer vos grilles à partir de vos propres critères. Explorez les statistiques des tirages, choisissez un modèle de génération et créez des combinaisons adaptées au jeu qui vous intéresse.</p>
           <h3>COMPOSEZ VOS GRILLES À VOTRE FAÇON</h3>
           <ul>
@@ -186,6 +193,15 @@
           <h3>CONSULTEZ LES RÉSULTATS ET VÉRIFIEZ VOS TICKETS</h3>
           <p>Retrouvez les derniers résultats et l’historique de vos jeux. Enregistrez vos tickets pour comparer vos grilles aux numéros tirés, voir les correspondances et suivre les gains associés.</p>
           <p>LotoExpert est une application indépendante. Les statistiques décrivent les tirages passés et les modèles vous aident à choisir vos combinaisons. Chaque tirage reste aléatoire. L’achat des tickets et le versement des gains se font auprès des opérateurs de loterie.</p>
+          </div>
+          <div class="store-links about-cta">
+            <a class="store-link primary" href="https://play.google.com/store/apps/details?id=com.yvanf.lotoexpert">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="https://apps.microsoft.com/detail/9N9H5VJGSHB5">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

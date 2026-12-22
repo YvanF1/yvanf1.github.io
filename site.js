@@ -26,6 +26,8 @@ const description = document.querySelector('#description');
 const descriptionMeta = document.querySelector('meta[name="description"]');
 const desktop = document.querySelector('#hero-desktop');
 const phone = document.querySelector('#hero-phone');
+const poster = document.querySelector('#about-poster');
+const posterTrigger = document.querySelector('.poster-trigger');
 const gallery = document.querySelector('#screens-grid');
 const platformButtons = [...document.querySelectorAll('[data-platform]')];
 const narrowViewport = matchMedia('(max-width: 650px)');
@@ -169,6 +171,10 @@ function updateLocale(locale) {
 
   desktop.src = assetPath + 'desktop.webp';
   phone.src = assetPath + 'home.webp';
+  if (poster) {
+    poster.src = assetPath + 'poster.webp';
+    poster.alt = listing.name;
+  }
   for (const link of document.querySelectorAll('[data-legal]')) {
     const directory = locale === 'fr-FR' ? '' : 'legal/' + locale + '/';
     link.href = rootPrefix + directory + link.dataset.legal + '.html';
@@ -204,6 +210,15 @@ narrowViewport.addEventListener('change', () => {
   if (!selectedPlatform && !lightbox.open) updateGallery(languageSelect.value);
 });
 
+if (posterTrigger && poster) {
+  posterTrigger.addEventListener('click', () => {
+    lightbox.dataset.platformView = 'android';
+    lightboxTitle.textContent = poster.alt;
+    lightboxImage.src = poster.src;
+    lightboxImage.alt = poster.alt;
+    lightbox.showModal();
+  });
+}
 gallery.addEventListener('click', event => {
   const button = event.target.closest('.screen-trigger');
   if (!button) return;

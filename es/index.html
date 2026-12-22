@@ -157,8 +157,15 @@
 
     <section id="about" class="about" aria-labelledby="about-heading">
       <div class="wrap about-inner">
-        <h2 id="about-heading" data-copy="aboutTitle">Acerca de LotoExpert</h2>
-        <div id="description" class="description">
+        <div class="about-aside">
+          <h2 id="about-heading" data-copy="aboutTitle">Acerca de LotoExpert</h2>
+          <button type="button" class="poster-trigger" aria-haspopup="dialog">
+            <img id="about-poster" src="../assets/es/poster.webp" width="640" height="960" alt="LotoExpert: Generador y Stats" loading="lazy" decoding="async">
+            <span class="zoom" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="about-body">
+          <div id="description" class="description">
           <p>¿Qué números jugar? LotoExpert te ayuda a crear tus apuestas según tus propios criterios. Explora estadísticas de sorteos, elige un modelo de generación y crea combinaciones adaptadas a tu juego preferido.</p>
           <h3>CREA TUS APUESTAS A TU MANERA</h3>
           <ul>
@@ -186,6 +193,15 @@
           <h3>CONSULTA RESULTADOS Y COMPRUEBA TUS BOLETOS</h3>
           <p>Consulta los últimos resultados y el histórico completo. Guarda tus apuestas para comprobar aciertos y seguir tus premios automáticamente.</p>
           <p>LotoExpert es una aplicación independiente. Las estadísticas describen sorteos anteriores y los modelos ayudan a seleccionar combinaciones. Cada sorteo sigue siendo completamente aleatorio. La compra de boletos y el cobro de premios se realizan ante los operadores oficiales.</p>
+          </div>
+          <div class="store-links about-cta">
+            <a class="store-link primary" href="https://play.google.com/store/apps/details?id=com.yvanf.lotoexpert">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="https://apps.microsoft.com/detail/9N9H5VJGSHB5">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

@@ -157,8 +157,15 @@
 
     <section id="about" class="about" aria-labelledby="about-heading">
       <div class="wrap about-inner">
-        <h2 id="about-heading" data-copy="aboutTitle">O aplikaci LotoExpert</h2>
-        <div id="description" class="description">
+        <div class="about-aside">
+          <h2 id="about-heading" data-copy="aboutTitle">O aplikaci LotoExpert</h2>
+          <button type="button" class="poster-trigger" aria-haspopup="dialog">
+            <img id="about-poster" src="../assets/cs/poster.webp" width="640" height="960" alt="LotoExpert: Generátor a Stats" loading="lazy" decoding="async">
+            <span class="zoom" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="about-body">
+          <div id="description" class="description">
           <p>Jaká čísla vsadit? LotoExpert vám pomůže sestavit tikety podle vašich vlastních kritérií. Prozkoumejte statistiky losování, vyberte model generování a vytvářejte kombinace pro svou oblíbenou loterii.</p>
           <h3>SESTAVTE SI TIKETY PODLE SEBE</h3>
           <ul>
@@ -186,6 +193,15 @@
           <h3>VÝSLEDKY A KONTROLA TIKETŮ</h3>
           <p>Získejte nejnovější výsledky a kompletní historii. Ukládejte si své tikety a nechte aplikaci automaticky vyhodnotit trefená čísla a případné výhry.</p>
           <p>LotoExpert je nezávislá aplikace. Statistiky zachycují minulá losování a modely pomáhají s výběrem kombinací. Každé losování zůstává zcela náhodné. Nákup tiketů a vyplácení výher probíhá výhradně u oficiálních provozovatelů.</p>
+          </div>
+          <div class="store-links about-cta">
+            <a class="store-link primary" href="https://play.google.com/store/apps/details?id=com.yvanf.lotoexpert">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="https://apps.microsoft.com/detail/9N9H5VJGSHB5">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
