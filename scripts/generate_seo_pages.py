@@ -111,7 +111,8 @@ def render_page(
     is_root = locale == "fr-FR"
     root_prefix = "" if is_root else "../"
     page_url = canonical_url(locale, lang2)
-    og_image_url = f"{BASE_URL}/assets/{lang2}/og.jpg"
+    og_image_url = f"{BASE_URL}/assets/og-icon.jpg"
+    twitter_image_url = f"{BASE_URL}/assets/{lang2}/og.jpg"
     og_locale = locale.replace("-", "_")
     name = listing["name"]
     short = listing["short"]
@@ -192,13 +193,13 @@ def render_page(
   <meta property="og:description" content="{esc(short)}">
   <meta property="og:image" content="{og_image_url}">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
   <meta property="og:image:alt" content="{esc(name)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc(name)}">
   <meta name="twitter:description" content="{esc(short)}">
-  <meta name="twitter:image" content="{og_image_url}">
+  <meta name="twitter:image" content="{twitter_image_url}">
   <meta name="twitter:image:alt" content="{esc(name)}">
   <script type="application/ld+json">
 {json_ld_str}
