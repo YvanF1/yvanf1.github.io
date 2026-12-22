@@ -111,7 +111,7 @@ def render_page(
     is_root = locale == "fr-FR"
     root_prefix = "" if is_root else "../"
     page_url = canonical_url(locale, lang2)
-    og_image_url = f"{BASE_URL}/assets/og-icon.jpg"
+    og_image_url = f"{BASE_URL}/assets/og-icon-v2.jpg"
     twitter_image_url = f"{BASE_URL}/assets/{lang2}/og.jpg"
     og_locale = locale.replace("-", "_")
     name = listing["name"]
