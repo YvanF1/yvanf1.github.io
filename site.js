@@ -1,22 +1,22 @@
 'use strict';
 
-const labels = ['skip', 'language', 'screens', 'about', 'screensTitle', 'aboutTitle',
+const labels = ['skip', 'language', 'screens', 'about', 'guide', 'screensTitle', 'aboutTitle',
   'generator', 'statistics', 'results', 'support', 'privacy', 'terms', 'close'];
 
 const interfaceCopy = {
-  'fr-FR': ['Aller au contenu', 'Langue', 'Captures', 'À propos', 'Captures d’écran', 'À propos de LotoExpert', 'Générateur de grilles', 'Statistiques', 'Vérification des grilles', 'Assistance', 'Confidentialité', 'Conditions d’utilisation', 'Fermer'],
-  'cs-CZ': ['Přejít na obsah', 'Jazyk', 'Snímky', 'O aplikaci', 'Snímky obrazovky', 'O aplikaci LotoExpert', 'Generátor kombinací', 'Statistiky', 'Kontrola kombinací', 'Podpora', 'Ochrana soukromí', 'Podmínky použití', 'Zavřít'],
-  'da-DK': ['Gå til indhold', 'Sprog', 'Skærmbilleder', 'Om appen', 'Skærmbilleder', 'Om LotoExpert', 'Talkombinationer', 'Statistik', 'Kontrol af rækker', 'Support', 'Privatliv', 'Brugsvilkår', 'Luk'],
-  'de-DE': ['Zum Inhalt', 'Sprache', 'Screenshots', 'Über die App', 'Screenshots', 'Über LotoExpert', 'Zahlengenerator', 'Statistiken', 'Tipps prüfen', 'Support', 'Datenschutz', 'Nutzungsbedingungen', 'Schließen'],
-  'en-GB': ['Skip to content', 'Language', 'Screenshots', 'About', 'Screenshots', 'About LotoExpert', 'Number generator', 'Statistics', 'Check combinations', 'Support', 'Privacy', 'Terms of use', 'Close'],
-  'es-ES': ['Ir al contenido', 'Idioma', 'Capturas', 'Acerca de', 'Capturas de pantalla', 'Acerca de LotoExpert', 'Generador de combinaciones', 'Estadísticas', 'Comprobar combinaciones', 'Asistencia', 'Privacidad', 'Condiciones de uso', 'Cerrar'],
-  'hu-HU': ['Ugrás a tartalomhoz', 'Nyelv', 'Képernyőképek', 'Névjegy', 'Képernyőképek', 'A LotoExpertről', 'Kombinációgenerátor', 'Statisztikák', 'Kombinációk ellenőrzése', 'Támogatás', 'Adatvédelem', 'Felhasználási feltételek', 'Bezárás'],
-  'is-IS': ['Fara í efni', 'Tungumál', 'Skjámyndir', 'Um forritið', 'Skjámyndir', 'Um LotoExpert', 'Talnasamsetningar', 'Tölfræði', 'Athuga talnasamsetningar', 'Aðstoð', 'Persónuvernd', 'Notkunarskilmálar', 'Loka'],
-  'it-IT': ['Vai al contenuto', 'Lingua', 'Schermate', 'Informazioni', 'Schermate dell’app', 'Informazioni su LotoExpert', 'Generatore di combinazioni', 'Statistiche', 'Verifica delle combinazioni', 'Assistenza', 'Privacy', 'Condizioni d’uso', 'Chiudi'],
-  'no-NO': ['Gå til innhold', 'Språk', 'Skjermbilder', 'Om appen', 'Skjermbilder', 'Om LotoExpert', 'Tallgenerator', 'Statistikk', 'Kontroll av rekker', 'Brukerstøtte', 'Personvern', 'Bruksvilkår', 'Lukk'],
-  'pl-PL': ['Przejdź do treści', 'Język', 'Zrzuty ekranu', 'O aplikacji', 'Zrzuty ekranu', 'O aplikacji LotoExpert', 'Generator kombinacji', 'Statystyki', 'Sprawdzanie kombinacji', 'Pomoc', 'Prywatność', 'Warunki korzystania', 'Zamknij'],
-  'pt-PT': ['Saltar para o conteúdo', 'Idioma', 'Capturas', 'Sobre', 'Capturas de ecrã', 'Sobre o LotoExpert', 'Gerador de combinações', 'Estatísticas', 'Verificar combinações', 'Apoio', 'Privacidade', 'Termos de utilização', 'Fechar'],
-  'sv-SE': ['Hoppa till innehållet', 'Språk', 'Skärmbilder', 'Om appen', 'Skärmbilder', 'Om LotoExpert', 'Nummergenerator', 'Statistik', 'Kontroll av rader', 'Support', 'Integritet', 'Användarvillkor', 'Stäng'],
+  'fr-FR': ['Aller au contenu', 'Langue', 'Captures', 'À propos', 'Guide', 'Captures d’écran', 'À propos de LotoExpert', 'Générateur de grilles', 'Statistiques', 'Vérification des grilles', 'Assistance', 'Confidentialité', 'Conditions d’utilisation', 'Fermer'],
+  'cs-CZ': ['Přejít na obsah', 'Jazyk', 'Snímky', 'O aplikaci', 'Návod', 'Snímky obrazovky', 'O aplikaci LotoExpert', 'Generátor kombinací', 'Statistiky', 'Kontrola kombinací', 'Podpora', 'Ochrana soukromí', 'Podmínky použití', 'Zavřít'],
+  'da-DK': ['Gå til indhold', 'Sprog', 'Skærmbilleder', 'Om appen', 'Guide', 'Skærmbilleder', 'Om LotoExpert', 'Talkombinationer', 'Statistik', 'Kontrol af rækker', 'Support', 'Privatliv', 'Brugsvilkår', 'Luk'],
+  'de-DE': ['Zum Inhalt', 'Sprache', 'Screenshots', 'Über die App', 'Anleitung', 'Screenshots', 'Über LotoExpert', 'Zahlengenerator', 'Statistiken', 'Tipps prüfen', 'Support', 'Datenschutz', 'Nutzungsbedingungen', 'Schließen'],
+  'en-GB': ['Skip to content', 'Language', 'Screenshots', 'About', 'Guide', 'Screenshots', 'About LotoExpert', 'Number generator', 'Statistics', 'Check combinations', 'Support', 'Privacy', 'Terms of use', 'Close'],
+  'es-ES': ['Ir al contenido', 'Idioma', 'Capturas', 'Acerca de', 'Guía', 'Capturas de pantalla', 'Acerca de LotoExpert', 'Generador de combinaciones', 'Estadísticas', 'Comprobar combinaciones', 'Asistencia', 'Privacidad', 'Condiciones de uso', 'Cerrar'],
+  'hu-HU': ['Ugrás a tartalomhoz', 'Nyelv', 'Képernyőképek', 'Névjegy', 'Útmutató', 'Képernyőképek', 'A LotoExpertről', 'Kombinációgenerátor', 'Statisztikák', 'Kombinációk ellenőrzése', 'Támogatás', 'Adatvédelem', 'Felhasználási feltételek', 'Bezárás'],
+  'is-IS': ['Fara í efni', 'Tungumál', 'Skjámyndir', 'Um forritið', 'Leiðbeiningar', 'Skjámyndir', 'Um LotoExpert', 'Talnasamsetningar', 'Tölfræði', 'Athuga talnasamsetningar', 'Aðstoð', 'Persónuvernd', 'Notkunarskilmálar', 'Loka'],
+  'it-IT': ['Vai al contenuto', 'Lingua', 'Schermate', 'Informazioni', 'Guida', 'Schermate dell’app', 'Informazioni su LotoExpert', 'Generatore di combinazioni', 'Statistiche', 'Verifica delle combinazioni', 'Assistenza', 'Privacy', 'Condizioni d’uso', 'Chiudi'],
+  'no-NO': ['Gå til innhold', 'Språk', 'Skjermbilder', 'Om appen', 'Guide', 'Skjermbilder', 'Om LotoExpert', 'Tallgenerator', 'Statistikk', 'Kontroll av rekker', 'Brukerstøtte', 'Personvern', 'Bruksvilkår', 'Lukk'],
+  'pl-PL': ['Przejdź do treści', 'Język', 'Zrzuty ekranu', 'O aplikacji', 'Poradnik', 'Zrzuty ekranu', 'O aplikacji LotoExpert', 'Generator kombinacji', 'Statystyki', 'Sprawdzanie kombinacji', 'Pomoc', 'Prywatność', 'Warunki korzystania', 'Zamknij'],
+  'pt-PT': ['Saltar para o conteúdo', 'Idioma', 'Capturas', 'Sobre', 'Guia', 'Capturas de ecrã', 'Sobre o LotoExpert', 'Gerador de combinações', 'Estatísticas', 'Verificar combinações', 'Apoio', 'Privacidade', 'Termos de utilização', 'Fechar'],
+  'sv-SE': ['Hoppa till innehållet', 'Språk', 'Skärmbilder', 'Om appen', 'Guide', 'Skärmbilder', 'Om LotoExpert', 'Nummergenerator', 'Statistik', 'Kontroll av rader', 'Support', 'Integritet', 'Användarvillkor', 'Stäng'],
 };
 
 const languageSelect = document.querySelector('#language');
@@ -34,7 +34,8 @@ const narrowViewport = matchMedia('(max-width: 650px)');
 const galleryShots = {
   android: [
     ['home', 'home'], ['generator', 'generator'], ['generated', 'generated'],
-    ['statistics', 'statistics'], ['tickets', 'tickets'], ['results', 'results'],
+    ['statistics', 'statistics'], ['draws', 'draws'], ['tickets', 'tickets'],
+    ['results', 'results'], ['settings', 'settings'],
   ],
   windows: [
     ['desktop', 'home'], ['win-generator', 'generator'], ['win-statistics', 'statistics'],
@@ -58,7 +59,16 @@ const galleryCopy = {
   'pt-PT': ['Ecrã inicial', 'Combinações geradas', 'Histórico de sorteios', 'Os meus boletins', 'Definições'],
   'sv-SE': ['Startsida', 'Genererade rader', 'Dragningshistorik', 'Mina kuponger', 'Inställningar'],
 };
-let selectedPlatform;
+const platformStorageKey = 'lotoexpert-site-platform';
+let selectedPlatform = (() => {
+  const fromUrl = new URLSearchParams(location.search).get('platform')?.toLowerCase();
+  if (fromUrl === 'android' || fromUrl === 'windows') return fromUrl;
+  try {
+    const saved = localStorage.getItem(platformStorageKey);
+    if (saved === 'android' || saved === 'windows') return saved;
+  } catch {}
+  return undefined;
+})();
 const lightbox = document.querySelector('#lightbox');
 const lightboxTitle = document.querySelector('#lightbox-title');
 const lightboxImage = document.querySelector('#lightbox-image');
@@ -137,7 +147,7 @@ function updateGallery(locale) {
 
     const image = document.createElement('img');
     image.width = windows ? 1280 : 504;
-    image.height = windows ? 720 : 1120;
+    image.height = windows ? 720 : 974;
     image.loading = 'lazy';
     image.decoding = 'async';
     image.alt = copy[label];
@@ -179,6 +189,10 @@ function updateLocale(locale) {
     const directory = locale === 'fr-FR' ? '' : 'legal/' + locale + '/';
     link.href = rootPrefix + directory + link.dataset.legal + '.html';
   }
+  for (const link of document.querySelectorAll('[data-guide-link]')) {
+    const directory = locale === 'fr-FR' ? '' : locale.split('-')[0] + '/';
+    link.href = rootPrefix + directory + 'guide/';
+  }
   updateGallery(locale);
 }
 
@@ -203,6 +217,7 @@ languageSelect.addEventListener('change', () => {
 for (const button of platformButtons) {
   button.addEventListener('click', () => {
     selectedPlatform = button.dataset.platform;
+    try { localStorage.setItem(platformStorageKey, selectedPlatform); } catch {}
     updateGallery(languageSelect.value);
   });
 }

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="hu-HU" data-root="../../../" data-page-locale="hu-HU" data-guide-slug="generator">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10142b">
+  <meta name="description" content="Hozzon létre 1–100 mezőt a stratégia, a szerencseszámok és az eloszlási szűrők kiválasztásával.">
+  <title>Mezők generálása — LotoExpert</title>
+  <link rel="canonical" href="https://yvanf1.github.io/hu/guide/generator/">
+  <link rel="alternate" hreflang="cs" href="https://yvanf1.github.io/cs/guide/generator/">
+  <link rel="alternate" hreflang="da" href="https://yvanf1.github.io/da/guide/generator/">
+  <link rel="alternate" hreflang="de" href="https://yvanf1.github.io/de/guide/generator/">
+  <link rel="alternate" hreflang="en" href="https://yvanf1.github.io/en/guide/generator/">
+  <link rel="alternate" hreflang="es" href="https://yvanf1.github.io/es/guide/generator/">
+  <link rel="alternate" hreflang="fr" href="https://yvanf1.github.io/guide/generator/">
+  <link rel="alternate" hreflang="hu" href="https://yvanf1.github.io/hu/guide/generator/">
+  <link rel="alternate" hreflang="is" href="https://yvanf1.github.io/is/guide/generator/">
+  <link rel="alternate" hreflang="it" href="https://yvanf1.github.io/it/guide/generator/">
+  <link rel="alternate" hreflang="no" href="https://yvanf1.github.io/no/guide/generator/">
+  <link rel="alternate" hreflang="pl" href="https://yvanf1.github.io/pl/guide/generator/">
+  <link rel="alternate" hreflang="pt" href="https://yvanf1.github.io/pt/guide/generator/">
+  <link rel="alternate" hreflang="sv" href="https://yvanf1.github.io/sv/guide/generator/">
+  <link rel="alternate" hreflang="x-default" href="https://yvanf1.github.io/guide/generator/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LotoExpert">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:url" content="https://yvanf1.github.io/hu/guide/generator/">
+  <meta property="og:title" content="Mezők generálása — LotoExpert">
+  <meta property="og:description" content="Hozzon létre 1–100 mezőt a stratégia, a szerencseszámok és az eloszlási szűrők kiválasztásával.">
+  <meta property="og:image" content="https://yvanf1.github.io/assets/og-icon-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Mezők generálása — LotoExpert">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mezők generálása — LotoExpert">
+  <meta name="twitter:description" content="Hozzon létre 1–100 mezőt a stratégia, a szerencseszámok és az eloszlási szűrők kiválasztásával.">
+  <meta name="twitter:image" content="https://yvanf1.github.io/assets/hu/og.jpg">
+  <meta name="twitter:image:alt" content="Mezők generálása — LotoExpert">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "LotoExpert",
+      "item": "https://yvanf1.github.io/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "A LotoExpert használata",
+      "item": "https://yvanf1.github.io/hu/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mezők generálása",
+      "item": "https://yvanf1.github.io/hu/guide/generator/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Mezők generálása",
+  "description": "Hozzon létre 1–100 mezőt a stratégia, a szerencseszámok és az eloszlási szűrők kiválasztásával.",
+  "inLanguage": "hu-HU",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Játék kiválasztása és a legutóbbi sorsolás megtekintése",
+      "text": "A Generátor bal felső részén válassza ki a lottójátékot, és azonnal tekintse meg a legutóbbi hivatalos sorsolás adatait."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Stratégia, profil és kedvencek beállítása",
+      "text": "Nyissa ki a beállításokat (fogaskerék ⚙️) a generálás személyre szabásához:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Generált mezők kezelése (érvényesített, összecsukott vagy áttekintendő)",
+      "text": "A jobb oldali panel megjeleníti az 5 legenerált mezőt és állapotukat (pl. „3/5 érvényesítve”):"
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="../../../assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="../../../styles.css?v=2">
+  <script defer src="../../../guide.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ugrás a tartalomhoz</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../../hu/" aria-label="LotoExpert">
+        <img src="../../../assets/logo.webp" width="36" height="36" alt="">
+        <span>LotoExpert</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../../hu/#screens">Képernyőképek</a>
+        <a href="../../../hu/#about">Névjegy</a>
+        <a href="../../../hu/guide/" class="nav-guide-keep">Útmutató</a>
+      </nav>
+      <label class="language">
+        <span class="globe" aria-hidden="true"></span>
+        <span class="visually-hidden">Nyelv</span>
+        <select id="language" disabled>
+          <option value="cs-CZ" lang="cs">Čeština</option>
+          <option value="da-DK" lang="da">Dansk</option>
+          <option value="de-DE" lang="de">Deutsch</option>
+          <option value="en-GB" lang="en">English</option>
+          <option value="es-ES" lang="es">Español</option>
+          <option value="fr-FR" lang="fr">Français</option>
+          <option value="hu-HU" lang="hu" selected>Magyar</option>
+          <option value="is-IS" lang="is">Íslenska</option>
+          <option value="it-IT" lang="it">Italiano</option>
+          <option value="no-NO" lang="no">Norsk</option>
+          <option value="pl-PL" lang="pl">Polski</option>
+          <option value="pt-PT" lang="pt">Português</option>
+          <option value="sv-SE" lang="sv">Svenska</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main">
+    <section class="guide-hero">
+      <div class="wrap">
+        <nav aria-label="Breadcrumb">
+          <ol class="guide-breadcrumb">
+            <li><a href="../../../hu/">LotoExpert</a></li>
+            <li><a href="../">Útmutató</a></li>
+            <li aria-current="page">Mezők generálása</li>
+          </ol>
+        </nav>
+        <h1>Mezők generálása</h1>
+        <p class="guide-hero-lead">A Generátor modullal másodpercek alatt állíthat össze strukturált kombinációkat, és közvetlenül összehasonlíthatja őket a hivatalos előzményekkel.</p>
+        <div class="guide-hero-meta">
+          <span class="guide-game-badge">🎯 Illusztrált példák: Eurojackpot</span>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="guide-toolbar-label">Képernyőképek:</span>
+            <div class="platform-switch" role="group" aria-label="Képernyőképek:">
+              <button type="button" data-platform="android" aria-pressed="false" disabled>Android</button>
+              <button type="button" data-platform="windows" aria-pressed="false" disabled>Windows</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="guide-main">
+      <div class="wrap">
+        <div class="guide-steps">
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 1</span>
+              <h2>Játék kiválasztása és a legutóbbi sorsolás megtekintése</h2>
+              <p data-platform-only="windows">A Generátor bal felső részén válassza ki a lottójátékot, és azonnal tekintse meg a legutóbbi hivatalos sorsolás adatait.</p>
+              <p data-platform-only="android" hidden>A Generátor tetején válassza ki a lottójátékot, és azonnal tekintse meg a legutóbbi hivatalos sorsolás adatait.</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>Játékválasztó (itt Eurojackpot) és „Útmutató” gomb a játék szabályainak megismeréséhez.</span></li>
+                <li><span class="guide-point-num">2</span><span>Utolsó hivatalos sorsolás dátummal, 5 fő számmal és 2 EuroSzámmal.</span></li>
+                <li><span class="guide-point-num">3</span><span>Bejelentett jackpot és a következő sorsolás időpontja.</span></li>
+              </ol>
+              <div class="guide-example"><strong>Példa (Eurojackpot):</strong> Válassza az Eurojackpot játékot 5 szám (1–50) + 2 EuroSzám (1–12) formátumú mezők generálásához.</div>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-generator.webp"
+                       data-src-android="../../../assets/hu/guide/android-generator.webp"
+                       data-src-windows="../../../assets/hu/guide/win-generator.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Játékválasztó, utolsó sorsolás és meghirdetett jackpot.">
+                  <span class="guide-pin" data-pin-android="86.0,22.0" data-pin-windows="19.5,21.3" style="left:86.0%;top:22.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="32.0,35.0" data-pin-windows="25.5,31.8" style="left:32.0%;top:35.0%;">2</span>
+                  <span class="guide-pin" data-pin-android="72.0,42.5" data-pin-windows="13.8,39.5" style="left:72.0%;top:42.5%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Játékválasztó, utolsó sorsolás és meghirdetett jackpot.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 2</span>
+              <h2>Stratégia, profil és kedvencek beállítása</h2>
+              <p>Nyissa ki a beállításokat (fogaskerék ⚙️) a generálás személyre szabásához:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>Generálási stratégia és „Útmutató” gomb a 12 modellhez.</span></li>
+                <li><span class="guide-point-num">2</span><span>Beállítások ⚙️: „Profil és előzmények” (kizárja a már kihúzott kombinációkat) és „Szerencseszámok”.</span></li>
+                <li><span class="guide-point-num">3</span><span>Mezők száma (itt 5) és „Mezők generálása” gomb.</span></li>
+                <li><span class="guide-point-num">4</span><span>„Ingyenes bemenet” (kézi bevitel) saját kombináció manuális hozzáadásához.</span></li>
+              </ol>
+              <p class="guide-note" data-platform-only="android"><strong>Android:</strong> Görgessen lefelé a generálás gomb és a legenerált mezők eléréséhez.</p>
+              <p class="guide-note" data-platform-only="windows"><strong>Windows:</strong> A beállítások bal oldalon maradnak, miközben a mezői élőben megjelennek jobb oldalon.</p>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-generator-options.webp"
+                       data-src-android="../../../assets/hu/guide/android-generator-options.webp"
+                       data-src-windows="../../../assets/hu/guide/win-generator.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="A generálási beállítások konfigurálása (nyitott fogaskerék).">
+                  <span class="guide-pin" data-pin-android="60.0,16.0" data-pin-windows="19.0,43.8" style="left:60.0%;top:16.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="88.0,16.0" data-pin-windows="29.0,49.6" style="left:88.0%;top:16.0%;">2</span>
+                  <span class="guide-pin" data-pin-android="87.0,59.0" data-pin-windows="17.5,76.8" style="left:87.0%;top:59.0%;">3</span>
+                  <span class="guide-pin" data-pin-android="85.0,74.5" data-pin-windows="21.5,93.8" style="left:85.0%;top:74.5%;">4</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>A generálási beállítások konfigurálása (nyitott fogaskerék).</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 3</span>
+              <h2>Generált mezők kezelése (érvényesített, összecsukott vagy áttekintendő)</h2>
+              <p data-platform-only="windows">A jobb oldali panel megjeleníti az 5 legenerált mezőt és állapotukat (pl. „3/5 érvényesítve”):</p>
+              <p data-platform-only="android" hidden>Görgessen lefelé az 5 generált mező áttekintéséhez, profiljuk ellenőrzéséhez és a műveletek indításához:</p>
+              <ol class="guide-points" data-platform-only="windows">
+                <li><span class="guide-point-num">1</span><span>Az 1. és 2. mező érvényesítve és összecsukva (▼) a helytakarékosság érdekében.</span></li>
+                <li><span class="guide-point-num">2</span><span>A 3. mező érvényesítve és kibontva (▲): profilpontszám, paritás, összeg, előzmények és gyors műveletek.</span></li>
+                <li><span class="guide-point-num">3</span><span>A 4. és 5. mező „Áttekintéshez” (még nem érvényesített) az „Érvényesítse” gombbal.</span></li>
+                <li><span class="guide-point-num">4</span><span>Alsó globális műveletsáv: „Játssz” (szelvény létrehozása), „Másolás” vagy „Az összes törlése”.</span></li>
+              </ol>
+              <ol class="guide-points" data-platform-only="android" hidden>
+                <li><span class="guide-point-num">1</span><span>Összecsukás/kibontás gomb (▲) minden kártyán (#2, #3…): összecsuk egy mezőt a helytakarékos nézethez.</span></li>
+                <li><span class="guide-point-num">2</span><span>«Elemzés és szerkesztés» gomb: közvetlenül az Ellenőrzőben nyitja meg a mezőt a teljes előzményjelentéssel.</span></li>
+                <li><span class="guide-point-num">3</span><span>«Érvényesítse» gomb: megjelöli a megtartani kívánt mezőket (jelenleg «Áttekintéshez») a szelvény létrehozása előtt.</span></li>
+                <li><span class="guide-point-num">4</span><span>Rögzített alsó műveletsáv: «Megjátszás» (szelvény létrehozása), «Másolás» vagy «Minden törlése».</span></li>
+              </ol>
+              <div class="guide-example"><strong>Példa (Eurojackpot):</strong> Egy Eurojackpot mezőnél egy pillantással ellenőrizheti, hogy az adott kombináció pontosan így még soha nem jelent meg az előzményekben.</div>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-generator-results.webp"
+                       data-src-android="../../../assets/hu/guide/android-generator-results.webp"
+                       data-src-windows="../../../assets/hu/guide/win-generator.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="5 generált mező: 2 érvényesített és összecsukott, 1 érvényesített kibontott, 2 áttekintésre vár.">
+                  <span class="guide-pin" data-pin-android="87.0,14.5" data-pin-windows="55.0,25.4" style="left:87.0%;top:14.5%;">1</span>
+                  <span class="guide-pin" data-pin-android="46.0,44.5" data-pin-windows="51.5,40.0" style="left:46.0%;top:44.5%;">2</span>
+                  <span class="guide-pin" data-pin-android="17.0,44.5" data-pin-windows="83.5,40.0" style="left:17.0%;top:44.5%;">3</span>
+                  <span class="guide-pin" data-pin-android="21.0,83.0" data-pin-windows="52.0,94.6" style="left:21.0%;top:83.0%;">4</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>5 generált mező: 2 érvényesített és összecsukott, 1 érvényesített kibontott, 2 áttekintésre vár.</figcaption>
+            </figure>
+          </article>
+        </div>
+        <p class="guide-disclaimer">Fontos emlékeztető: A LotoExpert egy statisztikai elemző és mezőszervező eszköz. A sorsolások teljesen véletlenszerűek; semmilyen módszer nem jósolja meg és nem garantálja a nyereményt. Ez az útmutató és a megjelenített eredmények soha nem helyettesítik a hivatalos szelvényigazolást.</p>
+        <nav class="guide-pager" aria-label="Pagination">
+          <a class="prev" href="../home/"><span>← Előző útmutató</span><strong>Főoldal</strong></a>
+          <a class="next" href="../strategies/"><span>Következő útmutató →</span><strong>A 12 stratégia megértése</strong></a>
+        </nav>
+        <aside class="guide-cta">
+          <div>
+            <h2>Készen áll a LotoExpert kipróbálására?</h2>
+            <p>Ingyenesen elérhető Androidon és Windowson, opcionális szinkronizálással akár 3 eszközön.</p>
+          </div>
+          <div class="store-links">
+            <a class="store-link primary" href="https://play.google.com/store/apps/details?id=com.yvanf.lotoexpert">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="https://apps.microsoft.com/detail/9N9H5VJGSHB5">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../../../hu/" aria-label="LotoExpert"><img src="../../../assets/logo.webp" width="34" height="34" alt=""><span>LotoExpert</span></a>
+      <nav class="footer-links">
+        <a href="../../../hu/guide/">Útmutató</a>
+        <a href="mailto:LotoExpert.contact@gmail.com">Támogatás</a>
+        <a href="../../../legal/hu-HU/privacy.html">Adatvédelem</a>
+        <a href="../../../legal/hu-HU/terms.html">Felhasználási feltételek</a>
+      </nav>
+    </div>
+  </footer>
+  <dialog class="lightbox" id="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-header">
+      <h2 id="lightbox-title"></h2>
+      <form method="dialog"><button type="submit">Bezárás</button></form>
+    </div>
+    <img id="lightbox-image" alt="">
+  </dialog>
+</body>
+</html>

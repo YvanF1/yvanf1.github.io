@@ -1,0 +1,1973 @@
+{
+  "gameName": "Eurojackpot",
+  "ui": {
+    "indexTitle": "Slik bruker du LotoExpert",
+    "indexLead": "Gå først gjennom oppsettsveiviseren trinn for trinn, og utforsk deretter hver enkelt side i appen vist i lyst tema (Eurojackpot-eksempler).",
+    "catOnboardingTitle": "1. Kom i gang — Oppsettsveiviseren",
+    "catOnboardingDesc": "En veiledet gjennomgang i 7 trinn for å velge språk, lyst tema, valuta, Eurojackpot som favorittspill, kontoen din og varslene dine.",
+    "catPagesTitle": "2. Alle sider i appen",
+    "catPagesDesc": "En oversiktlig veiledning til hvert skjermbilde i LotoExpert: funksjon, viktigste valg, tips og nyttige påminnelser.",
+    "gameExampleLabel": "Viste eksempler",
+    "platformLabel": "Skjermbilder:",
+    "readGuide": "Les veiledningen",
+    "stepLabel": "Trinn",
+    "exampleLabel": "Eksempel",
+    "prevLabel": "Forrige guide",
+    "nextLabel": "Neste guide",
+    "demoTitle": "Animert forhåndsvisning av genereringen",
+    "demoBody": "Fra startskjermen til generatoren og videre til rekker som er klare til å sjekkes eller lagres som kupong.",
+    "ctaTitle": "Klar til å prøve LotoExpert?",
+    "ctaBody": "Tilgjengelig gratis på Android og Windows med valgfri synkronisering på opptil 3 enheter.",
+    "disclaimer": "Viktig påminnelse: LotoExpert er et verktøy for statistisk analyse og organisering av rekker. Alle trekninger er helt tilfeldige; ingen metode kan forutsi eller garantere gevinst. Denne veiledningen og de viste resultatene erstatter aldri den offisielle kvitteringen."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Oppsettsveiviser (7 trinn)",
+      "summary": "Følg oppsettsveiviseren trinn for trinn: språk, lyst tema, valuta, Eurojackpot som favoritt, konto, varsler og oppsummering.",
+      "intro": "Ved første oppstart (eller når som helst fra Innstillinger → Relanseringsveiviser) gjør oppsettsveiviseren LotoExpert klar i 7 enkle trinn.",
+      "steps": {
+        "wizard-1": {
+          "title": "Språk og utseende",
+          "body": "Velg appens visningsspråk (eller «System») og det visuelle temaet. For best mulig lesbarhet bruker vi her det lyse temaet.",
+          "bullets": [
+            "13 språk tilgjengelig umiddelbart uten omstart.",
+            "Lyst, mørkt eller automatisk tema etter systeminnstillingen."
+          ],
+          "example": "Velg Norsk og Lys.",
+          "callout": "Trinn 1 / 7",
+          "caption": "Oppsettsveiviser — Appens språk og lyst tema."
+        },
+        "wizard-2": {
+          "title": "Region og valuta",
+          "body": "Velg valutaen som skal brukes til å vise innsatser, gevinster og den økonomiske oversikten over kupongene dine.",
+          "example": "Velg € Euro (Europa) til Eurojackpot-rekkene dine.",
+          "callout": "Trinn 2 / 7",
+          "caption": "Oppsettsveiviser — Valg av valuta."
+        },
+        "wizard-3": {
+          "title": "Dine spill (Eurojackpot som favoritt ★)",
+          "body": "Aktiver lotteriene du følger (minst ett er påkrevd), og trykk deretter på stjernen ★ til høyre for hovedspillet ditt for å åpne det som standard ved oppstart.",
+          "bullets": [
+            "Knappene «Velg alle» og «Velg ingen» gjør utvalget raskere.",
+            "Gullstjernen ★ markerer favorittspillet som åpnes automatisk ved oppstart."
+          ],
+          "example": "Aktiver Eurojackpot (5 hovedtall 1–50 + 2 EuroTall 1–12), og sett gullstjernen ★ på spillet.",
+          "callout": "Trinn 3 / 7",
+          "caption": "Oppsettsveiviser — Valg av lotterier og Eurojackpot ★ som favorittspill."
+        },
+        "wizard-4": {
+          "title": "Bruksinnstillinger",
+          "body": "Aktiver eller skjul modulen for kuponghåndtering, og velg mellom detaljert startskjerm eller forenklet startskjerm (store ikoner uten beskrivelser).",
+          "callout": "Trinn 4 / 7",
+          "caption": "Oppsettsveiviser — Kuponghåndtering og visningsstil på Hjem."
+        },
+        "wizard-5": {
+          "title": "Din LotoExpert-konto",
+          "body": "Ved første innlogging kan du opprette en konto eller logge inn for å synkronisere kupongene og innstillingene dine mellom enhetene dine (opptil 3 autoriserte enheter). Når du er logget inn, kan du også aktivere biometrisk pålogging for raskere tilgang.",
+          "bullets": [
+            "Bekreftet tilkobling med skysynkronisering klar mellom Android og Windows.",
+            "Alternativet «Biometrisk pålogging» kan aktiveres på kompatible enheter.",
+            "Det er helt valgfritt å opprette konto for å starte i Free-modus."
+          ],
+          "androidTip": "Du kan aktivere biometrisk pålogging med fingeravtrykk eller ansiktsgjenkjenning på telefonen.",
+          "windowsTip": "Den autoriserte kontoen din synkroniserer automatisk kupongene dine mellom Windows og Android.",
+          "callout": "Trinn 5 / 7",
+          "caption": "Oppsettsveiviser — Tilkoblet konto (eksempeladresse) og biometrisk pålogging."
+        },
+        "wizard-6": {
+          "title": "Varsler & Meldinger",
+          "body": "Aktiver varselkategoriene du ønsker, og klikk deretter på «Lagre». På PC vises ingen Windows-varsler, men valgene dine gjelder for hele kontoen og aktiverer push-varsler på de tilkoblede Android-telefonene dine.",
+          "bullets": [
+            "Kontosikkerhet: ny enhet og ekstern utlogging.",
+            "Premievarsler - Pro: varsler for synkroniserte kuponger (sjekk alltid den offisielle kvitteringen).",
+            "Påminnelser før trekning og Trekningresultater fra offisielle trekninger.",
+            "Store jackpoter og Fellesskapsgevinster."
+          ],
+          "callout": "Trinn 6 / 7",
+          "caption": "Oppsettsveiviser — Fullstendig oppsett av varsler og meldinger.",
+          "bodyAndroid": "Kontroller at «Android-tillatelse: gitt» vises, aktiver ønskede varselskategorier og trykk på «Lagre» for å motta push-varsler på denne telefonen."
+        },
+        "wizard-7": {
+          "title": "Oppsettet er fullført!",
+          "body": "Se over oppsummeringen av alle valgene dine (språk, tema, valuta, aktive spill, konto og varsler), og klikk deretter på «Begynn å analysere» for å åpne appen.",
+          "example": "Du kan alltid starte denne veiviseren på nytt senere fra Innstillinger.",
+          "callout": "Trinn 7 / 7",
+          "caption": "Oppsettsveiviser — Endelig oppsummering før du åpner LotoExpert."
+        }
+      }
+    },
+    "home": {
+      "title": "Hjem",
+      "summary": "Få oversikt over hovedskjermen, kompakt og detaljert visning og hurtigtilgang til hver modul.",
+      "intro": "Siden Hjem samler tilgangen til alle verktøyene i LotoExpert og viser status for kontoen og abonnementet ditt med ett blikk.",
+      "steps": {
+        "home-dashboard": {
+          "title": "Alle verktøy samlet på én skjerm",
+          "body": "Fra Hjem starter du Generatoren direkte eller åpner Sjekk, dine spilte Kuponger, offisielle Trekninger og Statistikk.",
+          "bullets": [
+            "Øverste menylinje i Windows: alle faner er tilgjengelige med ett klikk.",
+            "Kontokort nederst: viser innloggingsstatus og Pro-merket ditt."
+          ],
+          "androidTip": "De 4 hovedverktøyene ligger i bunnlinjen; «Mer» gir tilgang til Trekninger, Statistikk og Innstillinger.",
+          "windowsTip": "Den øverste vannrette menylinjen samler Hjem, Generator, Sjekk, Kuponger, Trekninger, Statistikk, Innstillinger og Tilbakemelding.",
+          "callout": "Hjem",
+          "caption": "Siden Hjem i lyst tema med hurtigtilgang.",
+          "bulletsAndroid": [
+            "Nederste navigasjonslinje: direkte tilgang til Hjem, Generator, Sjekk, Kuponger og «Mer» (Trekninger, Statistikk, Innstillinger).",
+            "Kuponger-kort med merket «2 gevinster å sjekke»: viser oppdagede gevinster med én gang på startskjermen."
+          ]
+        },
+        "home-layout": {
+          "title": "Bytt mellom kompakt og detaljert startskjerm",
+          "body": "Velgeren øverst til høyre lar deg bytte mellom en ren visning (store bilder og kun titler) og en detaljert visning med beskrivelser.",
+          "callout": "Visning",
+          "caption": "Layoutvelger for startskjermen."
+        }
+      }
+    },
+    "generator": {
+      "title": "Generer rekker",
+      "summary": "Lag 1 til 100 rekker ved å velge strategi, lykketall og fordelingsfiltre.",
+      "intro": "Modulen Generator lar deg sette sammen strukturerte kombinasjoner på få sekunder samtidig som de sammenlignes med den offisielle historikken.",
+      "steps": {
+        "select-game": {
+          "title": "Velg spill og se siste trekning",
+          "body": "Øverst til venstre i Generatoren velger du lotteriet ditt og ser umiddelbart informasjonen fra siste offisielle trekning.",
+          "bullets": [
+            "Spillvelger (her Eurojackpot) og knappen «Veiledning» for å forstå spillet.",
+            "Siste offisielle trekning med dato, de 5 hovedtallene og de 2 EuroTallene.",
+            "Annonsert jackpot og tidspunkt for neste trekning."
+          ],
+          "example": "Velg Eurojackpot for å generere rekker i formatet 5 hovedtall (1–50) + 2 EuroTall (1–12).",
+          "callout": "Eurojackpot",
+          "caption": "Spillvelger, siste trekning og annonsert jackpot.",
+          "bodyAndroid": "Øverst i Generatoren velger du lotteriet ditt og ser umiddelbart detaljene fra siste offisielle trekning."
+        },
+        "configure-options": {
+          "title": "Still inn strategi, profil og favoritter",
+          "body": "Åpne alternativene (tannhjulet ⚙️) for å tilpasse genereringen etter dine ønsker:",
+          "bullets": [
+            "Genereringsstrategi og knappen «Veiledning» for de 12 modellene.",
+            "Alternativer ⚙️: «Profil og historie» (utelukker allerede trukne kombinasjoner) og «Lykketall».",
+            "Antall rekker (her 5) og knappen «Generer rekker».",
+            "«Gratis inngang» (manuell inntasting) for å legge til din egen kombinasjon."
+          ],
+          "androidTip": "Bla nedover for å nå genereringsknappen og de genererte rekkene dine.",
+          "windowsTip": "Alternativene blir stående synlige til venstre mens rekkene dine dukker opp fortløpende til høyre.",
+          "callout": "Alternativer & Strategi",
+          "caption": "Oppsett av genereringsalternativer (tannhjulet åpnet)."
+        },
+        "review-grids": {
+          "title": "Håndter de genererte rekkene dine (validert, minimert eller for å vurdere)",
+          "body": "Panelet til høyre viser de 5 genererte rekkene dine og fremdriften («3/5 validert»):",
+          "bullets": [
+            "Rekke #1 og #2 er validert og minimert (▼) for å spare plass på skjermen.",
+            "Rekke #3 er validert og utvidet (▲): profilscore, paritet, sum, historikksjekk og hurtighandlinger.",
+            "Rekke #4 og #5 står som «For å vurdere» (ikke validert ennå) med knappen «Bekreft».",
+            "Samlet handlingslinje nederst: «Spill» (opprett en kupong), «Kopier» eller «Fjern alt»."
+          ],
+          "example": "På en Eurojackpot-rekke ser du med ett blikk om akkurat denne kombinasjonen noen gang er trukket tidligere.",
+          "callout": "Rekker klare",
+          "caption": "5 genererte rekker: 2 validert og minimert, 1 validert og utvidet, 2 for å vurdere.",
+          "bodyAndroid": "Rull nedover for å se gjennom de 5 genererte rekkene dine, kontrollere profilen og utføre handlinger:",
+          "bulletsAndroid": [
+            "Skjul/utvid-knapp (▲) på hvert kort (#2, #3…): brett sammen en rekke for å spare plass på skjermen.",
+            "Knappen «Analyser og rediger»: åpner rekken direkte i Sjekk med hele den historiske rapporten.",
+            "Knappen «Bekreft»: merker rekkene du vil beholde (for øyeblikket «For å vurdere») før du lagrer kupongen.",
+            "Fast handlingslinje nederst: «Spill» (lag kupong), «Kopier» eller «Fjern alt»."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "Forstå de 12 strategiene",
+      "summary": "Se den komplette oversikten over de 12 strategiene med nøyaktige beskrivelser: 2 i Free-modus (i tillegg til manuell inntasting) og 10 i Pro-modus.",
+      "intro": "LotoExperts 12 modeller er matematiske eller statistiske metoder for å organisere tallvalget ditt — aldri spådommer om trekninger. Free-modus inkluderer Tilfeldig, Balansert profil og manuell inntasting; de 10 andre strategiene er inkludert i Pro-modus (månedlig eller årlig).",
+      "steps": {
+        "simple-strategies": {
+          "title": "Strategiguide & enkle modeller (Free-modus)",
+          "body": "Trykk på knappen «Veiledning» i Generatoren for å sammenligne de 12 modellene gruppert etter tilnærming og se hvilke som inngår i planen din:",
+          "bullets": [
+            "Banneret «Systemet som er valgt for øyeblikket»: viser øverst hvilken modell som brukes på rekkene dine nå.",
+            "Metodisk påminnelse: siden hver trekning er uavhengig, kan ingen av de 12 modellene forutsi eller garantere gevinst.",
+            "Gruppen «Enkle valg» (Free-modus): Tilfeldig og Balansert profil, tilgjengelige gratis sammen med manuell inntasting.",
+            "Knappen «Forstå denne modellen» (eller ikonet ℹ️): åpner hele veiledningen med forklaring, fiktive eksempler og begrensninger."
+          ],
+          "example": "I Eurojackpot filtrerer «Balansert profil» rekkene for for eksempel å gi 3 oddetall / 2 partall fordelt mellom 1 og 50.",
+          "callout": "Guide til 12 modeller",
+          "caption": "Strategiguidens vindu med aktiv modell, påminnelse og enkle valg."
+        },
+        "history-strategies": {
+          "title": "Les den detaljerte forklaringen på en modell",
+          "body": "Hver strategi har sin egen forklaringsside i appen før du bruker den på rekkene dine:",
+          "bullets": [
+            "Modellens tittel: viser strategien du leser om (her Tilfeldig i Free-modus; de 10 avanserte modellene er tilgjengelige i Pro-modus).",
+            "«Detaljert forklaring»: beskriver den nøyaktige regelen som brukes til å velge ut eller vekte hvert tall.",
+            "Fiktive talleksempler (basis 1 til 50 uten EuroTall eller bonustall): illustrerer konkret mulige kombinasjoner etter metoden.",
+            "Tilleggseksempler og begrensninger: bla nedover for å se spesialtilfeller og modellens begrensninger."
+          ],
+          "callout": "Modellbeskrivelse",
+          "caption": "Detaljert side for en strategi med forklaring og fiktive talleksempler."
+        }
+      },
+      "catalog": {
+        "title": "Komplett liste over de 12 strategiene",
+        "intro": "Her er alle 12 modellene delt inn i LotoExperts 5 nøyaktige grupper med hele appens innhold: beskrivelse, prinsipp, mekanisme, anbefalt bruk, detaljert forklaring, fiktive talleksempler og begrensninger.",
+        "contextNote": "Viktig: alle tallene ovenfor er fiktive utvalgseksempler som illustrerer regelen (5 hovedtall av 1–50, uten stjerner eller bonus). De er verken prognoser eller tall mer sannsynlig å bli trukket. Ved reell bruk avhenger resultatene også av det valgte spillet, dine favoritter og ekskluderinger (duplikater eller historiefilter).",
+        "labels": {
+          "principle": "Prinsipp",
+          "mechanism": "Mekanisme",
+          "why": "Anbefalt for",
+          "understand": "Forstå denne modellen",
+          "howItWorks": "Detaljert forklaring",
+          "fictitiousHistory": "Fiktiv illustrativ historie (ikke fra ekte trekninger)",
+          "examplesTitle": "Eksempler på numerisk utvalg (1 til 50, ingen bonus)",
+          "initialPool": "Opprinnelig nummergruppe (pool)",
+          "builtGrids": "Rekker bygget fra denne gruppen",
+          "gridLabel": "Rekker {0}",
+          "limitsTitle": "Modellgrenser"
+        },
+        "groups": [
+          {
+            "name": "Enkle valg",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Tilfeldig",
+                "tier": "Free",
+                "desc": "Velg tall tilfeldig, uten å bruke tidligere trekninger.",
+                "principle": "Trekker hvert tall strengt ensartet og uavhengig, uten å bruke tidligere trekningshistorikk.",
+                "mechanism": "Trekker hvert manglende tall med nøyaktig lik sannsynlighet ved hjelp av en kryptografisk tilfeldig generator, uten repetisjon inne i en rekke. Bruker ingen tidligere statistikk og bruker ingen formfilter (sum, paritet eller påfølgende kjøringer). Bare dine aktive favoritter og ekskluderinger blir respektert.",
+                "why": "Rask, fullstendig nøytral nettgenerering uten statistisk skjevhet eller mønsterbegrensning.",
+                "detailIntro": "Den tilfeldige modellen trekker hvert manglende tall med ensartet sannsynlighet (kryptografisk tilfeldig kilde), uten repetisjon innenfor et rekker. Den bruker ingen tidligere statistikk og håndhever ikke noe spesifikt mønster. Det er den nøytrale grunnlinjen i appen.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 — Naturlig spredt utvalg",
+                    "desc": "Disse 5 tallene (3, 14, 27, 35, 48) illustrerer et utvalg plukket uten vekter eller filtre. De tilfeldigvis spenner fra 1 til 50 ved en ren tilfeldighet, ikke ved begrensning.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — Påfølgende par tillatt",
+                    "desc": "I dette eksemplet (8, 9, 15, 41, 42) vises to påfølgende par (8–9 og 41–42). Den tilfeldige modellen avviser dem ikke fordi et rekker med tilstøtende tall er like sannsynlig.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 — Mulig gruppering i en halvdel",
+                    "desc": "Her (1, 12, 19, 24, 30) er alle tall ≤ 30. Uten et lavt/høyt filter eller ekskluderinger er dette mønsteret normalt og har nøyaktig samme iboende sannsynlighet som alle andre gyldige rekker.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Unngår ikke sekvenser eller populære datoer (1–31), og diversifiserer ikke med vilje separate kjøringer utover økt duplikatforebygging (med mindre ekskluderinger eller favoritter er aktivert)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Balansert profil",
+                "tier": "Free",
+                "desc": "Lag rekker med en balansert layout.",
+                "principle": "Behold bare randomiserte rekker som passerer 4 numeriske balansekriterier skreddersydd for det valgte spillet.",
+                "mechanism": "Genererer kandidatrutenett og avviser eventuelle sviktende 4 spillspesifikke balansekriterier: oddetall/partall, lav/høy deling rundt midtpunktet, totalsum innenfor det sentrale båndet, og ingen 3 påfølgende tall. Bruker enhetlig sampling som standard, eller nylige frekvensvekter hvis aktivert (opptil 50 000 forsøk).",
+                "why": "Filtrere ut atypiske rekker (kjøringer av 3 påfølgende tall, ekstreme summer eller oddetall/partall) på en nøytral base.",
+                "detailIntro": "Den balanserte profilen genererer kandidatrutenett (uniform som standard, eller vektet av nylig frekvens hvis du aktiverer det alternativet) og beholder bare de som passerer alle 4 spillspesifikke reglene samtidig: oddetall/partall-balanse, lav/høy fordeling rundt spillets midtpunkt, totalsum innenfor det sentrale båndet, og ingen 3 påfølgende tall.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 — 2 oddetall / 3 partall og 3 lav / 2 høy balanse",
+                    "desc": "Sjekket på 1–50: 2 oddetall (7, 35) og 3 partall (16, 24, 44); 3 lav ≤ 25 (7, 16, 24) og 2 høy > 25 (35, 44); sum = 126 (innen 95–160); ingen 3 påfølgende tall.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — Reversert 3 oddetall / 2 partall balanse",
+                    "desc": "Sjekket: 3 oddetall (5, 29, 37) og 2 partall (18, 46); 2 lav ≤ 25 (5, 18) og 3 høy > 25 (29, 37, 46); sum = 135 (innen 95–160); ingen 3 påfølgende tall.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 — Lavere sum fortsatt innenfor rekkevidde",
+                    "desc": "Sjekket: 2 oddetall (11, 33) / 3 partall (4, 22, 40); 3 lav (4, 11, 22) / 2 høy (33, 40); sum = 110 (innerst 95–160); ingen 3 påfølgende tall.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Avviser et flertall på 5/50 hovedsett (ca. 60–65 %) fordi de faller utenfor minst ett av de 4 kriteriene, men beholdte rekker har nøyaktig samme individuelle sannsynlighet som avviste. Stopper etter 50 000 forsøk hvis begrensninger er inkompatible, og lar et fullstendig låst manuelt rekker være uendret."
+              }
+            ]
+          },
+          {
+            "name": "Organiser flere rekker",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Porteføljemangfold",
+                "tier": "Pro",
+                "desc": "Varier tall på tvers av rekkene dine.",
+                "principle": "Fordel hovedtall på tvers av flere rekker ved å prioritere antall som er minst brukt så langt i porteføljen din.",
+                "mechanism": "Teller hvor mange ganger hvert hovednummer allerede vises i porteføljen din og nåværende batch, og fyller deretter hvert nye rekker som starter med de minst brukte tallene (tilfeldig trekning ved like antall). Bonustall forblir ensartede; dette sprer enkelttall over flere rekker uten å optimalisere parene eller endre trekningsoddsene.",
+                "why": "Spille flere rekker sammen mens du maksimerer distinkt hovednummervariasjon i stedet for å gjenta de samme tallene.",
+                "detailIntro": "Porteføljediversitet teller hvor mange ganger hvert hovednummer allerede vises på tvers av eksisterende porteføljenett og rekker generert så langt i batchen. For hvert nytt rekker sorteres tall etter stigende brukstall (med tilfeldig trekning), slik at ubrukte eller minst brukte tall kommer først.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 — To rekker med null overlapping",
+                    "desc": "Rekker 1 [2, 11, 23, 34, 46] bruker 5 tall én gang hver. For rekker 2 [4, 15, 27, 38, 49] har 45 tall fortsatt 0 bruksområder: null tall gjentas (0 overlapper), og dekker 10 distinkte tall av 50.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 – Utvidelse til 3 rekker (15 forskjellige tall)",
+                    "desc": "Å legge til rekker 3 [6, 18, 29, 41, 50] trekker fra de 40 gjenværende ubrukte tallene. Alle 3 rekkene er fullstendig usammenhengende (0 overlapp mellom et hvilket som helst par) og dekker 15 forskjellige tall (30 % av 1–50).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 – Når overlapping oppstår (favoritt eller andre pass)",
+                    "desc": "Hvis favorittnummer 11 pålegges, overlapper rekker 2 [9, 11, 25, 37, 44] på 11 med rekker 1 [2, 11, 23, 34, 46] (1 overlapping, totalt 9 forskjellige tall) mens de 4 gjenværende sporene diversifiseres. På samme måte, etter at 10 usammenhengende rekker dekker alle 50 tallene én gang, gjenbruker et 11. rekker tall som er sett én gang.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Optimaliserer enkeltnummervariasjon kun i gjeldende portefølje, ikke matematisk dekning av par eller spesifikke premienivåer, og endrer ikke forventet avkastning for et likt budsjett eller bonustall."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Verifisert redusert system",
+                "tier": "Pro",
+                "desc": "Dekk et tallbasseng med færre rekker.",
+                "principle": "Dekk en større gruppe tall med langt færre rekker enn et fullt hjul, under en eksakt hovednummerbetingelse.",
+                "mechanism": "Starter fra en større innledende pool av tall (valgt eller bygget i henhold til favorittmodusen din), konstruerer et verifisert dekksett med langt færre rekker enn å spille alle kombinasjoner. Nøyaktig betingelse: Hvis ALLE trukket hovedtall faller innenfor den puljen, når minst ett rekker måltallet (3, 4 eller 5 hovedtall). Dekker verken bonus/stjerner eller netto fortjeneste.",
+                "why": "Å spille en utvidet pool på et kontrollert budsjett med en matematisk verifisert betinget hovednummergaranti.",
+                "detailIntro": "Et redusert system starter fra en første gruppe med tall du velger (en pool, f.eks. 7 eller 8 tall i stedet for 5). Et fullt hjul vil spille hver 5-tallskombinasjon i den puljen. Et redusert system velger en verifisert kortere liste over rekker med en eksakt betinget garanti på hovednummer.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 — 7-talls pool, garanti 4 (3 rekker i stedet for 21)",
+                    "desc": "Innledende pulje: 7 tall [4, 12, 19, 23, 35, 44, 48] (fullt hjul = 21 rekker). Dette reduserte systemet bygger nøyaktig 3 rekker (85,7 % færre rekker). Nøyaktig betingelse: hvis ALLE 5 tegnede hovednummer er i denne 7-tallspoolen, samsvarer minst ett av de 3 rekkene med minst 4 hovednummer (f.eks. hvis 12, 19, 23, 44, 48 er trukket, samsvarer rekker 2 med 4). Hvis selv én vinner faller utenfor bassenget (f.eks. 50 på 12, 23, 44, 48, 50), gjelder ikke garantien (maks 3 kamper her).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — 8-talls pool, garanti 3 (2 rekker i stedet for 56)",
+                    "desc": "Innledende pulje: 8 tall [3, 10, 17, 24, 31, 38, 42, 49] (fullt hjul = 56 rekker). Disse 2 rekkene dekker hvert 5-vinnerundersett av de 8 tallene med minst 3 hovedtreff (f.eks. hvis 17, 24, 38, 42, 49 trekkes, får rekker 2 3 treff: 38, 42, 49). Svært lav pris, men bare 2 av de 56 kombinasjonene kan nå 5/5.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 — 8-talls pool, garanti 4 (5 rekker i stedet for 56)",
+                    "desc": "På den samme 8-tallspoolen krever å heve garantien fra 3 til 4 5 rekker i stedet for 2. Hvis alle 5 vinnende hovednummer er i 8, oppnår minst ett av de 5 rekkene 4 eller 5 kamper. Avgjørende skille mellom kamper, premie og fortjeneste: Å treffe 4 hovedkamper garanterer verken en bonuskamp eller en premie som overstiger den totale kostnaden for de 5 spilte rutene.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "Garantien mislykkes hvis til og med ett vinnende nummer er utenfor din opprinnelige pool, eller hvis du sletter eller redigerer et rekker. Bonus/stjerner dekkes aldri, netto fortjeneste er aldri garantert, og jackpotdekningen er lavere enn et fullt hjul.",
+                "link": "../reduced-system/",
+                "linkLabel": "Åpne den egne guiden for redusert system →"
+              }
+            ]
+          },
+          {
+            "name": "Utforsk tidligere trekninger",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Nylige hyppige numre",
+                "tier": "Pro",
+                "desc": "Favørnummer hyppige i de siste trekningene.",
+                "principle": "Vekt nummervalg oppover i henhold til hvert nummers nylige opptreden over det valgte rullende vinduet.",
+                "mechanism": "Teller opptredener av hvert hoved- og bonusnummer over det valgte siste vinduet (20, 50 eller 100 trekninger), deretter prøver med vekt (1 + 2 × nylig frekvens). Hyppigere nyere tall får høyere vekt, mens annethvert tall beholder minst vekt 1 og forblir sannsynlig valgbart.",
+                "why": "Utforsk de oftest tegnede tallene i ditt valgte nylige vindu, mens du holder hvert tall valgbart.",
+                "detailIntro": "Denne modellen teller opptredener for hvert tall over et nylig vindu (20, 50 eller 100 trekninger) og tildeler vekt (1 + 2 × nylig frekvens). Hyppigere nyere tall får høyere utvalgsvekt, mens annethvert tall beholder minst vekt 1.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 — Utvalg dominert av nyere høye frekvenser",
+                    "desc": "Tallene 7, 19, 28, 34 og 43 har de høyeste fiktive vektene (23 ned til 17 mot 3 for et 1-treff-nummer), og forklarer deres valg her.",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — Moderat eller sjeldent antall fortsatt mulig",
+                    "desc": "Rekker [7, 12, 19, 34, 46] blander hot picks (7, 19, 34) med moderat (12, vekt 11) og sjeldne (46, vekt 5) fordi vektet prøvetaking aldri utelukker noe tall.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 — Variasjon med vindusstørrelse",
+                    "desc": "Dette alternative vektede valget [14, 19, 28, 39, 43] viser at flere utfall fortsatt er mulige, og å endre vinduet (20 mot 100 trekninger) endrer vekten.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Høy nylig frekvens beskriver bare det valgte tidligere vinduet; det skaper ingen fart for fremtidige uavhengige trekninger. Med en tom historie er alle vekter like.",
+                "fictitiousHistory": "I denne fiktive historien med 50 remis: 7 (11 treff), 19 (10), 28 (9), 34 (9) og 43 (8) dukket opp oftest; 14 (7) og 39 (6) følger; 12 (5) er moderat; 46 (2) og 5 (1) er sjeldne."
+              },
+              {
+                "icon": "❄️",
+                "title": "Sjeldnere tall",
+                "tier": "Pro",
+                "desc": "Favorittall sjeldnere i tidligere trekninger.",
+                "principle": "Gi en høyere relativ seleksjonsvekt til tall med færre totale opptredener over hele innlastede historikk.",
+                "mechanism": "Måler det totale antallet forekomster av hvert tall over hele innlastede historikk og setter vekt (1 + maks frekvens − tallfrekvens) for både hoved- og bonustall. Historisk sett får sjeldnere tall høyere prøvevekt, uten å ekskludere noe tall eller antyde noen innhenting i fremtidige trekninger.",
+                "why": "Bygge et utvalg vippet mot tall som dukket opp minst ofte i all lastet historie.",
+                "detailIntro": "Denne modellen måler hvert talls totale opptredener over den innlastede historikken og tildeler vekt (1 + maks frekvens − tallfrekvens). Tall med færre tidligere opptredener får høyere relativ vekt.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 – Fokuser på de laveste kumulative tellingene",
+                    "desc": "Tallene 6, 14, 29, 37 og 48 har de høyeste fiktive vektene (fra 37 for 6 ned til 29 for 48, vs 1 for 10).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — Vektet trekning inkludert et gjennomsnittstall",
+                    "desc": "I [6, 22, 29, 37, 41] vises gjennomsnittsfrekvens 22 (vekt 17) ved siden av fire sjeldne tall, noe som viser at utvalget forblir sannsynlighet i stedet for å være fast på de fem nederste.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 — En annen lavfrekvent kombinasjon",
+                    "desc": "Rekker [14, 29, 37, 41, 48] viser et annet plausibelt vektet utvalg fra den samme lavfrekvente rangeringen.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Tidligere sjeldenhet skaper ingen «underskudd å ta igjen» (trekninger har ingen hukommelse). Historiske regelendringer som utvider tallpoolen kan også få høyere tall til å se kunstig sjeldne ut.",
+                "fictitiousHistory": "I denne fiktive kumulative historien med 500 trekninger (maksimalt 68 treff for nummer 10): 6 (32 treff), 14 (35), 29 (37), 37 (39), 48 (40) og 41 (42) er minst trukket; 22 (52) er gjennomsnittlig."
+              },
+              {
+                "icon": "⏱",
+                "title": "Lenge fraværende tall",
+                "tier": "Pro",
+                "desc": "Favørnummer mangler for mange trekninger.",
+                "principle": "Øk utvalgets vekt på tall som har gått flest påfølgende trekninger uten å vises.",
+                "mechanism": "Teller hvor mange påfølgende trekninger som har gått siden hvert talls siste opptreden (0 hvis trukket i siste trekning) og setter vekt (1 + gjeldende gap) for både hoved- og bonustall. Lengre fravær har større vekt i den vektede trekningen, selv om alle tall beholder identiske sanne odds.",
+                "why": "Fremheve tall fraværende lenge først uten å ekskludere tall som er trukket nylig.",
+                "detailIntro": "Et talls gap teller hvor mange trekninger trekninger påfølgende siden sist opptreden (0 hvis den ble trukket i den siste trekningen). Denne modellen setter vekten til (1 + gjeldende gap), og favoriserer tall som er lenge fraværende.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 — Sentrert på de lengste fraværene",
+                    "desc": "Tallene 9, 18, 26, 39 og 50 har de høyeste fiktive vektene (32 ned til 20, mot 1 for nummer 4).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — Blanding i et moderat gap",
+                    "desc": "Her [9, 15, 18, 26, 44], er nummer 15 (gap 6, vekt 7) trukket sammen med forfalte valg fordi hvert tall holder positiv vekt.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 — Andre langfraværsvariant",
+                    "desc": "Utvalg [18, 26, 39, 44, 50] bytter 9 med 44 (gap 15, vekt 16), som illustrerer variasjon i vektede trekninger.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "I uavhengige trekninger er det verken «forsinket» eller mer sannsynlig at et tall fraværende for 30 trekninger dukker opp enn en trekning i går.",
+                "fictitiousHistory": "I denne fiktive historien: gjeldende hull er 9 (31 trekninger fraværende), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6) og 4 (0 trekning, trekning sist gang)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Historisk blanding",
+                "tier": "Pro",
+                "desc": "Kombiner flere historiske preferanser.",
+                "principle": "Fyll hvert rekker gradvis ved å blande tre kriterier: nylig frekvens, nåværende fravær og jevnt tilfeldig utvalg.",
+                "mechanism": "Fyller gjenværende åpne rutenettspor i tre trinn: først opptil 2 tall vektet etter nylig frekvens, deretter opptil 2 vektet av nåværende fravær, og gjenværende spor jevnt tilfeldig (bonusplasser veksler mellom disse tre reglene). Låste favoritter reduserer de åpne sporene som håndteres av disse stadiene.",
+                "why": "Å få et hybridnett som blander nyere frekvenstrender, lange fravær og jevn tilfeldighet i én kombinasjon.",
+                "detailIntro": "I stedet for én regel, fyller Historisk miks åpne rutenettspor i trinn: først opptil 2 tall vektet etter nylig frekvens, deretter opptil 2 vektet av gjeldende fravær, og gjenværende spor jevnt tilfeldig. Låste favoritter reduserer de åpne sporene som er tilgjengelige for disse fasene.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 – Full 3-fase blanding (2 + 2 + 1)",
+                    "desc": "Med 5 åpne spor: 7 og 34 kommer fra fase 1 (nylig hyppig), 9 og 26 fra fase 2 (lenge fraværende), og 15 fyller spor 5 jevnt.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — Alternativ 2 + 2 + 1 blanding",
+                    "desc": "Samme regel med forskjellige kandidater: 19 og 34 (nylig hyppig), 26 og 50 (lenge fraværende) og 41 (uniform tilfeldig).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 – Hvordan favoritter endrer blandingen",
+                    "desc": "Hvis 4 og 42 allerede er låst som favoritter, er det bare 3 plasser igjen: 2 går til nylig frekvens (7, 19) og bare 1 til fravær (28), og etterlater 0 ensartede plasser.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Håndhever ikke oddetalls-/partalls- eller sentrale sum-regler som Balansert profil, og varme/forfalte kriterier kan overlappe avhengig av historikk og favoritter.",
+                "fictitiousHistory": "I denne fiktive historien: nylig hyppig = 7, 19, 34; lenge fraværende = 9, 26, 28, 50; nøytrale eksempler = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Historiske par",
+                "tier": "Pro",
+                "desc": "Utforsk tall ofte trukket sammen.",
+                "principle": "Vekt hvert neste tall etter hvor ofte det forekom sammen med tall som allerede er plassert i rekken over lastet historie.",
+                "mechanism": "Bygger en parvis samtidig forekomstmatrise fra innlastet historikk: når du starter uten låste tall, seeds rekken jevnt fra de 10 mest hyppige historiske parene. Hvert neste spor bruker vekt (1 + summen av tidligere samtidige forekomster med tall som allerede er i rekken), mens bonustall følger nylige frekvensvekter.",
+                "why": "Utforsker historiske par og tallkombinasjoner som dukket opp sammen i tidligere trekninger.",
+                "detailIntro": "Når du starter uten låste tall, velger denne modellen jevnt fra de 10 beste parene som oftest er trukket sammen i lastet historie. Hvert påfølgende tall vektes med (1 + summen av tidligere samtidige forekomster med hvert tall som allerede er valgt i rekken).",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 – Tilknytningskjede fra par (12, 27)",
+                    "desc": "Fiktivt par (12, 27) starter rekken, etterfulgt av 35, 41 og 48 på grunn av høye kumulative samtidige forekomster med tall som allerede er i rekken.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 – Et annet topp-10 frøpar (5, 21)",
+                    "desc": "Med utgangspunkt i et annet fiktivt topp-10-par (5, 21), favoriserer kumulativ affinitet 14, 33 og 47 fra den fiktive samforekomstmatrisen.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 – Tall med lav affinitet kan fortsatt velges",
+                    "desc": "I [8, 12, 27, 35, 49] kan 49 fortsatt trekkes til tross for sjeldne sammenkoblinger fordi (+1) basisleddet holder hver vekt positiv.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Samtidige forekomster er råtall ujustert for individuelle frekvenser eller tidligere regelendringer. De innebærer ingen fysisk kobling mellom baller i fremtidige trekninger.",
+                "fictitiousHistory": "I denne fiktive 300-trekningshistorien: par (12, 27) (18 ganger sammen) og (5, 21) (16 ganger) er i den fiktive topp 10. Med (12, 27), 35 (14 samtidige forekomster), 41 (12) og 48 (11) par ofte; med (5, 21), 14, 33 og 47 bly; 8 og 49 har bare 1 samtidig forekomst."
+              }
+            ]
+          },
+          {
+            "name": "Oppsettspreferanser",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Spredt over flere tiår",
+                "tier": "Pro",
+                "desc": "Spre tall på flere ti-grupper.",
+                "principle": "Spre tall over flere tiere grupper mens du setter et tak for hvor mange som deler samme sluttsiffer.",
+                "mechanism": "Tegner ensartede rekker til den finner en som spenner over minst 3 distinkte tiere-grupper (4 i sveitsisk loto; på 1–50 tilhører 50 41–50) mens de avgrenser gjentatte sluttsiffer (0–9) til 2 per rekker. Hvis ingen kandidat tilfredsstiller begge begrensningene innen 1000 forsøk (eller på grunn av låsninger), faller tilbake til uniform tilfeldig.",
+                "why": "Unngå tette tallklynger innenfor et enkelt tiår eller slutter på samme enhetssiffer.",
+                "detailIntro": "Denne modellen trekker enhetlige rekker til den finner en som spenner over minst 3 distinkte tiergrupper (4 i Swiss Loto; på 1–50 er 50 gruppert i 41–50) med maksimalt 2 tall som deler samme sluttsiffer (0–9). Etter 1000 mislykkede forsøk, faller det tilbake til uniformt tilfeldig utvalg.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 — 5 tiergrupper og 5 distinkte avslutninger",
+                    "desc": "Verifisert: ett valg i hvert bånd (3, 14, 26, 38, 49) som gir 5 distinkte grupper (≥ 3) og ingen gjentatte sluttsiffer (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — 5 tiergrupper med to samsvarende avslutninger tillatt",
+                    "desc": "I [7, 17, 23, 35, 41] er alle 5 tiergruppene dekket og to tall ender på 7 (7 og 17), som oppfyller maksimalt 2 gjentatte avslutninger.",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 — 4 tiergrupper og en gjentatt avslutning",
+                    "desc": "I [2, 8, 24, 34, 49] deler to tall 1–10 (2, 8), men 4 grupper er dekket (≥ 3) og slutt 4 vises to ganger (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Sjekker ikke totalsum, oddetall/partallsaldo eller påfølgende kjøringer. Hvis låser eller favoritter gjør profilen umulig innen 1000 forsøk, faller den tilbake til uniform tilfeldig."
+              },
+              {
+                "icon": "👑",
+                "title": "Unngå populære valg",
+                "tier": "Pro",
+                "desc": "Unngå noen vanlige valg, for eksempel datoer.",
+                "principle": "Styr valget bort fra vanlige kalenderdatonummer (1–31) og avvis sekvenser med 3 påfølgende tall.",
+                "mechanism": "Bruker utvalgsvekter bort fra vanlige kalenderdatoer: vekt 3,5 over 31, 1,0 for 13–31 og 0,45 for 1–12, mens sekvenser med 3 påfølgende tall (opptil 500 forsøk) avvises. Har kun som mål å redusere potensiell premiedeling hvis andre spiller dater, uten å endre trekningsodds.",
+                "why": "Å favorisere mindre ofte valgte høye tall (> 31) for å redusere teoretisk premiedeling hvis kombinasjonen din vinner.",
+                "detailIntro": "Mange spillere velger bursdager og måneder (1–12 og 1–31). Denne modellen tildeler vekt 3,5 over 31, 1,0 for 13–31 og 0,45 for 1–12, mens den avviser rekker som inneholder 3 påfølgende tall.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 – Alle valg over 31",
+                    "desc": "Hvert tall (33, 36, 41, 45, 50) overstiger 31 (vekt 3,5), og unngår helt kalenderdatoer (1–31) uten 3 påfølgende tall.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — Majoritet > 31 med ett tall i mellomområdet",
+                    "desc": "I [19, 33, 38, 44, 49] er fire tall > 31 ved siden av 19 (13–31, vekt 1,0), som viser at ≤ 31 er nedvektet i stedet for forbudt.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 — Noen ganger lavt tall fortsatt mulig",
+                    "desc": "Her vises [11, 25, 34, 40, 47], 11 (vekt 0,45) til tross for sin lave vekt, uten 3 påfølgende tall, noe som viser at vekting er sannsynlig.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Øker aldri trekning odds. Tar kun sikte på å muligens dele premier sjeldnere hvis spillere foretrekker datoer – umålt mot ekte billettsalg og smalere i spill begrenset til 40 eller 42."
+              }
+            ]
+          },
+          {
+            "name": "Avansert utforskning",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Gap nær gjennomsnittet",
+                "tier": "Pro",
+                "desc": "Utforsk en eksperimentell gappreferanse.",
+                "principle": "Utforskende modell som favoriserer tall hvis nåværende fravær er nær deres historiske gjennomsnittsintervall.",
+                "mechanism": "Utforskende modell som beregner hvert talls historiske gjennomsnittsintervall (totalt trekker ÷ frekvens) og sammenligner gjeldende gap med det gjennomsnittet med en klokkekurve (1 + 3 × exp(−2,5 × (forhold − 1)²)). Vekten topper seg ved 4 når gapet samsvarer med gjennomsnittsintervallet, og faller mot 1 for svært korte eller svært lange fravær.",
+                "why": "Tester en eksperimentell gap-to-mean-preferanse utelukkende for utforskning (ekte trekninger følger ikke sykluser).",
+                "detailIntro": "For hvert tidligere trukket tall, beregner denne modellen dets gjennomsnittlige intervall (totalt trekker ÷ frekvens) og sammenligner gjeldende gap med det gjennomsnittet. Vekttopper ved 4 når gap ≈ gjennomsnittlig intervall, faller tilbake mot 1 for svært korte eller svært lange gap.",
+                "examples": [
+                  {
+                    "title": "Eksempel 1 – Huller nær historisk gjennomsnitt",
+                    "desc": "Alle 5 tallene (8, 16, 25, 36, 44) sitter nær et 1:1-forhold mellom gjeldende gap og fiktivt gjennomsnittsintervall, nær toppvekten på 4.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 2 — Tall med kort avstand kan fortsatt velges",
+                    "desc": "I [8, 12, 25, 36, 44] forblir nummer 12 (gap 1) valgbart fordi minimumsvekten aldri faller under 1.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Eksempel 3 – Kontrast med «Lange fraværende»",
+                    "desc": "I [16, 25, 31, 36, 44], er nummer 31 (stort gap 29, vekt ~1,0) IKKE forsterket her i motsetning til Long-absent, fordi gapet er langt over tidligere gjennomsnitt.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Rent utforskende: et tidligere gjennomsnittsintervall er ikke en syklus. Tall kommer ikke tilbake på en tidsplan og beholder identiske odds uavhengig av gap.",
+                "fictitiousHistory": "I denne fiktive 500-trekningshistorien: 8 (gjennomsnitt 10,0 / gap 10), 16 (9,6 / 10), 25 (10,4 / 9), 36 (10,0 / 11) og 44 (9,8 / 9) sitter nær forhold 1 (vekt ~3,9–4,0); 12 (gjennomsnitt 10,0 / gap 1, vekt ~1,4) er for nylig og 31 (gjennomsnitt 10,0 / gap 29, vekt ~1,0) er langt forbi gjennomsnittet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Mestre verifisert redusert system",
+      "summary": "Dekk et basseng på 7 til 12 tall med færre rekker enn et fullt system, med betinget garanti på hovedtallene (Pro-modus).",
+      "intro": "Verifisert redusert system er et kombinatorisk verktøy i Pro-modus (månedlig eller årlig). Det bygger et redusert antall rekker fra et utvidet tallbasseng på 7 til 12 tall, med et garantert minimumsnivå bare dersom vinnertallene finnes i det valgte bassenget ditt — uten å noensinne forutsi eller love gevinst.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Aktiver modellen og velg garanti",
+          "body": "Velg «Verifisert redusert system» i Generatoren for å åpne det dedikerte oppsettspanelet:",
+          "bullets": [
+            "Strategivelger: aktiver «Verifisert redusert system» (inkludert i Pro-modus).",
+            "Merket «OPTIMAL» og prinsippet: systemet reduserer antallet nødvendige rekker samtidig som den matematiske dekningen verifiseres.",
+            "Betinget treffgaranti: velg mellom Garanti 4 (hvis alle 5 vinnertallene er i bassenget) og Garanti 3 ut fra budsjettet ditt."
+          ],
+          "example": "Med et Eurojackpot-basseng på 8 tall og Garanti 4 lager LotoExpert et verifisert system på bare 5 rekker.",
+          "callout": "Betinget garanti",
+          "caption": "Valg av strategien Verifisert redusert system og ønsket garantinivå."
+        },
+        "build-pool": {
+          "title": "Sett sammen bassenget ditt på 7 til 12 tall",
+          "body": "Velg det opprinnelige utvalget av hovedtall som det reduserte systemet skal beregne dekningen ut fra:",
+          "bullets": [
+            "Telleren «Systemnummer» (f.eks. 8/12) og knappen «Tøm» for å starte på nytt med et tomt utvalg.",
+            "Automatisk uttrekk etter modell («Tilfeldig» + «Trekning») og valg av bassengstørrelse mellom Min (7) og Max (12).",
+            "Interaktivt rutenett: trykk på tallene for å legge dem til eller fjerne dem manuelt. For Eurojackpot må du også huske å velge dine 2 EuroTall rett nedenfor før du genererer."
+          ],
+          "callout": "Basseng 7 til 12",
+          "caption": "Oppbygging av Eurojackpot-bassenget med 8 tall i panelet Verifisert redusert system."
+        },
+        "generate-validate": {
+          "title": "Generer, sjekk og spill de reduserte rekkene dine",
+          "body": "Start genereringen for å få hele det optimaliserte systemet umiddelbart i panelet til høyre:",
+          "bullets": [
+            "Oppsummering av porteføljen: viser hvor mange ulike tall som dekkes (her 8 av 50) og hvor mye rekkene overlapper (16 %).",
+            "Rekkekort merket «Verifisert redusert system»: hver rekke viser profilscore, paritet, sum og historikksjekk.",
+            "Handlinger per rekke: klikk på «Bekreft», «Analyser og rediger», «Kopier» eller «Slett».",
+            "Samlet handlingslinje nederst: opprett en kupong med «Spill», kopier hele systemet med «Kopier» eller nullstill med «Fjern alt»."
+          ],
+          "callout": "System klart",
+          "caption": "5 reduserte Eurojackpot-rekker generert, klare til gjennomgang og lagring som kupong.",
+          "bodyAndroid": "Start genereringen og rull nedover for å se hele det verifiserte reduserte systemet:"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Les statistikk og diagrammer",
+      "summary": "Utforsk oversikten, de 9 visuelle diagrammene (2 i Free-modus, 7 i Pro-modus) og den komplette rangeringen basert på offisiell historikk.",
+      "intro": "Skjermen Statistikk samler 9 interaktive diagrammer for å observere den faktiske fordelingen av tidligere trekninger: 2 er tilgjengelige i Free-modus (Frekvenser og Paritet og tiergrupper) og 7 er inkludert i Pro-modus (månedlig eller årlig).",
+      "steps": {
+        "choose-scope": {
+          "title": "Velg lotteri, kilde og les oversikten",
+          "body": "Øverst på skjermen velger du analyseområde før du går gjennom nøkkeltallene og raden med de 9 diagrammene:",
+          "bullets": [
+            "Lotterivelger: velg spillet ditt (her Eurojackpot; EuroTall analyseres fra 25.03.2022 med 12 EuroTall).",
+            "Trekningskilde: bytt mellom «Offisielle trekninger» og dine egne lagrede rekker for å sammenligne vanene dine.",
+            "Kortet «Oversikt»: dekket periode (23.03.2012 → 25.12.2026), antall trekninger i databasen (1 019), gjennomsnittlig sum (126,5; Smart Zone: 95–160) og gjennomsnittlig fordeling partall/oddetall.",
+            "«Visuelle diagrammer og analyser»: de 9 diagramfanene og knappen ℹ️ («Forstå dette diagrammet») med forklarende hjelp."
+          ],
+          "example": "Utforsk de 1 019 lokalt lagrede Eurojackpot-trekningene med den automatisk beregnede gjennomsnittssummen (126,5).",
+          "callout": "Analyseområde",
+          "caption": "Eurojackpot-velger, trekningskilde, oversikt og fanene for de 9 diagrammene."
+        },
+        "read-charts": {
+          "title": "Analyser paritet og tiergrupper med ett blikk",
+          "body": "Fanen «Paritet og tiergrupper» (inkludert i Free-modus) viser den overordnede fordelingen av historiske trekninger:",
+          "bullets": [
+            "Aktiv fane «Paritet og tiergrupper»: bytt enkelt mellom diagrammene med ett klikk (2 Free-diagrammer og 7 Pro-diagrammer).",
+            "Smultringdiagrammet «Paritet»: viser andelen partall/oddetall (f.eks. utgjør 3 oddetall / 2 partall og 2 oddetall / 3 partall brorparten av historikken).",
+            "Stolpediagrammet «Tiergrupper»: sammenligner den samlede prosentandelen utfall per intervall (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Vri enheten til liggende format for en bredere diagramvisning.",
+          "windowsTip": "Utnytt skjermbredden til å vise både smultringdiagrammet og stolpene for tiergrupper side om side.",
+          "callout": "Diagrammer",
+          "caption": "Fordeling av paritet (smultring) og tiergrupper i Eurojackpot-historikken."
+        },
+        "compare-pool": {
+          "title": "Skill hovedtall / EuroTall og les rangeringen",
+          "body": "Under diagrammene viser seksjonen «Frekvenser og rangering» hvert enkelt tall med nøyaktig hyppighet:",
+          "bullets": [
+            "Velgeren «Tallbasseng»: undersøk hovedtallene (1–50) og Eurojackpot EuroTall (1–12) hver for seg.",
+            "Overskriften «Frekvenser og rangering»: kan utvides eller skjules for å fokusere på de detaljerte tabellene.",
+            "Detaljert rangering: sorter etter «Mest trukket», «Minst trukket» eller forsinkelser med visuell stolpe, prosentandel og eksakt antall ganger (f.eks. 119×)."
+          ],
+          "callout": "Rangering",
+          "caption": "Valg av tallbasseng, sorteringstype og detaljerte absolutte frekvenser."
+        }
+      },
+      "catalog": {
+        "title": "De 9 analysediagrammene",
+        "intro": "Nedenfor finner du alle 9 diagrammene i LotoExpert: 2 i Free-modus og 7 i Pro-modus (månedlig eller årlig). Åpne kortet for å se hele hjelpeteksten og skjermbildet fra appen.",
+        "contextNote": "Velgeren Tall / Euronummer tilpasser analysen til tilleggstall (Bonustall / sjanse / stjerner). I Innstillinger kan du også skjule eller endre rekkefølgen på diagrammene i Statistikk.",
+        "labels": {
+          "understand": "Forstå dette diagrammet"
+        },
+        "groups": [
+          {
+            "name": "Diagrammer inkludert i Free-modus (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Tallfrekvenshistogram",
+                "tier": "Free",
+                "desc": "Se gjennom trekningstallene for hver individuelle ball over det valgte observasjonsvinduet.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Se gjennom trekningstallene for hver individuelle ball over det valgte observasjonsvinduet."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [
+                      ". 👆 Trykk på en hvilken som helst linje for å se nøyaktig antall trekninger og prosentandel."
+                    ],
+                    "bullets": [
+                      "🟡 Gullstenger: De hyppigste tallene (\"Hot\").",
+                      "🔵 Cyan søyler: Minst hyppige tall (\"Kaldt gjennomsnitt\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Veksle observasjonsfiltre (80 trekninger, 1 år, hele historien) for å skille kortsiktige trender fra langsiktige grunnlinjer."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Paritet og tiår balanse",
+                "tier": "Free",
+                "desc": "Visualiser den samlede andelen trekninger etter paritetsmønster (oddetall/partall) og tiårskiver.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Visualiser den samlede andelen trekninger etter paritetsmønster (oddetall/partall) og tiårskiver."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [
+                      "Demulativ 📊 Demulativ 📊). volum etter grupper på ti (1-9, 10-19, 20-29...)."
+                    ],
+                    "bullets": [
+                      "🍩 Smultringring: Historiske prosentandeler av paritetsdelinger (f.eks. 3 Odd / 2 Partall vs. 5 Partall 0 histo:"
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Dette diagrammet viser at ekstreme trekninger (f.eks. alle partall eller alle tall i samme tiår) representerer mindre enn 3 % av historien."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Avanserte diagrammer i Pro-modus (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Lotteriets varmekart",
+                "tier": "Pro",
+                "desc": "Mål umiddelbart den statistiske temperaturen til hele lotteritrommelen på en enkelt visuell matrise.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Mål umiddelbart den statistiske temperaturen til hele lotteritrommelen på en enkelt visuell matrise."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [
+                      "balansert gjennomsnittlig oransje • frekvens:. tall."
+                    ],
+                    "bullets": [
+                      "Isblå: Kalde tall (sjelden trukket).",
+                      "🟩 Grønn/cyan: Hyppig",
+                      "🟥 Brennende rød: Tall for de beste resultatene.",
+                      "🔢 Hver celle: Tall på toppen, totalt antall trekninger på bunnen.",
+                      "🟣 Lilla kant: Fremhever de valgte rutenettnumrene dine."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Varmekartet er det raskeste verktøyet for å oppdage forsømte eller overrepresenterte deler av drum."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Tegn summer og likevektssone",
+                "tier": "Pro",
+                "desc": "Observe den kronologiske utviklingen av trekningstotaler hendelse for hendelse.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Observe den kronologiske utviklingen av trekningstotaler hendelse for hendelse."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Tidslinjekurve: Summen av tallene for de siste 80 trekningene.",
+                      "🟩 Grønt sentralbånd: Det ideelle likevektsområdet som inneholder 0 % av historiske likevektssoner.•n 🔴 Ytterligere poeng: Eksepsjonelle trekninger med uvanlig lave eller høye summer."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Legg merke til hvor sterkt kurven trekker tilbake mot det grønne båndet: sumavvik vedvarer sjelden over påfølgende trekninger."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Antall tidslinje og intervaller",
+                "tier": "Pro",
+                "desc": "Undersøk tegnerytmen og hvileintervallene til et spesifikt tall over tid.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Undersøk tegnerytmen og hvileintervallene til et spesifikt tall over tid."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📍 Påvirkningspunkter: Hver spesifikk trekning der tallet dukket opp.",
+                      "📏 Intervallstreker: Antall tapte trekninger mellom påfølgende visninger. historisk gap, og rekord fravær."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Identifiser om et tall har en tendens til å vises i tette klynger (\"bursts\") eller følger lengre mellomromssykluser."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Nummerpar og samtidige forekomster",
+                "tier": "Pro",
+                "desc": "Oppdag hvilke tallpar som oftest har blitt trukket sammen gjennom lotterihistorien.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Oppdag hvilke tallpar som oftest har blitt trukket sammen gjennom lotterihistorien."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [
+                      ". 👆 Trykk på et hvilket som helst par for detaljert felles statistikk."
+                    ],
+                    "bullets": [
+                      "👥 Rangeringsliste: Topppar sortert i synkende rekkefølge av vanlige trekninger.",
+                      "📊 Horisontale streker i forhold til prosentvis trekk"
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Å utnytte gjentatte paringer er en velprøvd metode for å designe reduserte hjul og vedvarende rekker."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Forsinkede tall (nåværende gap vs rekord)",
+                "tier": "Pro",
+                "desc": "Ranger hvert tall i spillet etter gjeldende fraværsvarighet sammenlignet med rekordavstanden gjennom tidene.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Ranger hvert tall i spillet etter gjeldende fraværsvarighet sammenlignet med rekordavstanden gjennom tidene."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Grønne søyler: Standardgap (trukket nylig).",
+                      "🟠 Oransje søyler: Moderat forsinkelse (50 % av rød søylerekord til 80 %). Kritisk forsinkelse (>80 % av alle rekordfravær).",
+                      "➖ Gullreferansemarkør: Maksimalt fravær hele tiden registrert for den ballen."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Tidligere forsinkelser garanterer ikke en fremtidig trekning, men sporing av rekordhull hjelper med å forutse statistisk reversering til gjennomsnittet."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Sluttsifferdistribusjon (0 til 9)",
+                "tier": "Pro",
+                "desc": "Observer fordelingen av siste sifre (enheter 0 til 9) på tvers av alle historiske trekninger.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Observer fordelingen av siste sifre (enheter 0 til 9) på tvers av alle historiske trekninger."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Lilla søyler: Faktisk historisk telling for hvert sluttsiffer (🎯, ...1, ...9).",
+                      "t referanse-merket basert på drum. (f.eks. i 1-49, slutter 0 har 4 kuler = 8,16 %, andre har 5 = 10,2%).",
+                      "👆 Trykk på en hvilken som helst linje for å sammenligne observasjon med den teoretiske målestokken."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Unngå rekker der alle tallene deler det samme sluttsifferet 3,.3, 3, 3, 3, 3)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Draw-spredning (maks - min)",
+                "tier": "Pro",
+                "desc": "Mål den totale numeriske spredningen for hvert trekk (forskjellen mellom høyeste og laveste ball som trekkes).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Mål den totale numeriske spredningen for hvert trekk (forskjellen mellom høyeste og laveste ball som trekkes)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Tidslinjekurve: Spredt over de siste 80 dragningene.",
+                      "🟩 Grønt bånd: Anbefalt. 8 naturlige trekkområder (f.eks. 44).",
+                      "⚠️ Høye/lave pigger: Atypiske trekninger samlet i den ene halvdelen eller spredt til ekstreme grenser."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Hvis du holder rutenettets spredning innenfor det grønne båndet, garanterer du en naturlig spredning over hele slipen."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Sjekk en kombinasjon",
+      "summary": "Test tallene dine mot den offisielle historikken, utforsk den visuelle gjennomgangen og rediger en rekke direkte fra Generatoren.",
+      "intro": "Før eller etter at du har spilt, sammenligner Sjekk kombinasjonen din med tidligere trekninger og tilbyr en interaktiv visuell gjennomgang (2 diagrammer i Free-modus, 7 avanserte diagrammer i Pro-modus). Du kan også åpne den direkte fra hvilken som helst rekke i Generatoren.",
+      "steps": {
+        "enter-grid": {
+          "title": "Legg inn en rekke og start analysen",
+          "body": "Velg lotteriet ditt og sett sammen hele kombinasjonen i det interaktive rutenettet:",
+          "bullets": [
+            "Lotterivelger og interaktivt rutenett: velg Eurojackpot og deretter dine 5 hovedtall (1–50) og 2 EuroTall (1–12).",
+            "Knappen «Sjekk historikk»: aktiveres så snart valget er komplett (5/5 og 2/2) for å starte sammenligningen umiddelbart.",
+            "Bryteren «Autoanalyse»: oppdaterer rapporten og diagrammene så snart rekken er komplett."
+          ],
+          "example": "For Eurojackpot velger du 5 hovedtall mellom 1 og 50 og 2 EuroTall mellom 1 og 12.",
+          "callout": "Rask inntasting",
+          "caption": "Komplett Eurojackpot-valg (5/5 og 2/2), sjekk-knapp og faner for visuell gjennomgang."
+        },
+        "past-matches": {
+          "title": "Les den komplette historiske rapporten",
+          "body": "Panelet «Historisk rapport» kontrollerer umiddelbart rekken din mot alle lagrede offisielle trekninger:",
+          "bullets": [
+            "Overskriften «Historisk rapport»: kan utvides eller skjules for å beholde oversikten mens du gjør endringer.",
+            "Umiddelbart svar: viser om kombinasjonen av 5 tall noen gang er trukket tidligere, og oppsummerer treffene i de 1 019 offisielle trekningene.",
+            "Detaljer per premienivå og nøyaktige datoer: viser tidligere treff (5, 4 eller 3 tall, med eller uten EuroTall) samt datoen for hver enkelt trekning."
+          ],
+          "callout": "Historikk",
+          "caption": "Detaljert historisk rapport med samlet resultat, treff per nivå og nøyaktige datoer."
+        },
+        "audit-gauges": {
+          "title": "Utforsk den visuelle gjennomgangen og bytt ut et tall",
+          "body": "Den visuelle gjennomgangen sammenligner rekken din med historikken (Frekvenser og Paritet i Free-modus; 7 ekstra diagrammer i Pro-modus) og lar deg bytte ut et tall direkte:",
+          "bullets": [
+            "Bytt mellom «Tall / EuroTall» og sortering: se hovedtall eller EuroTall i tallrekkefølge eller synkende frekvens.",
+            "Interaktivt diagram: de 5 valgte tallene dine fremheves i lilla mot det historiske gjennomsnittet (trykk eller dra for å bytte).",
+            "Knappen «Bytt ut dette nummeret»: gjennomfører umiddelbart byttet du valgte i nedtrekksmenyene over."
+          ],
+          "androidTip": "Bla ned under rutenettet for å se hele den visuelle gjennomgangen.",
+          "windowsTip": "Erstatningsvelgerne og det interaktive diagrammet vises side om side med kombinasjonen din.",
+          "callout": "Visuell gjennomgang",
+          "caption": "Frekvensdiagram med fremhevede tall og verktøy for raskt bytte."
+        },
+        "from-generator": {
+          "title": "Åpne en rekke direkte fra Generatoren",
+          "body": "For å sjekke eller finpusse en nygenerert rekke uten å taste den inn på nytt åpner du Sjekk direkte fra kortet i Generatoren:",
+          "bullets": [
+            "Generert rekkekort (her #3): finn rekken du vil kontrollere eller justere i panelet til høyre.",
+            "Rask historisk oversikt: viser allerede om hovedkombinasjonen har vært trukket tidligere, og antall treff med 5, 4 eller 3 tall.",
+            "Knappen «Analyser og rediger»: åpner rekken umiddelbart i Sjekk i en koblet økt fra Generatoren."
+          ],
+          "callout": "Fra Generator",
+          "caption": "Knappen «Analyser og rediger» på en generert Eurojackpot-rekke."
+        },
+        "return-to-generator": {
+          "title": "Bekreft endringene og gå tilbake til Generatoren",
+          "body": "Når Sjekk åpnes fra Generatoren, kan du trygt teste justeringer i en sikker redigeringsmodus før de brukes:",
+          "bullets": [
+            "Øktbanner: viser øverst rekkens nummer og lotteri («#1 • Eurojackpot — Sjekk og rediger fra Generator»).",
+            "Knappen «✓ Bekreft og returner»: erstatter rekken i Generatoren med den endrede kombinasjonen din.",
+            "Knappen «‹ Gå tilbake til generator uten å bruke»: avbryter endringene og beholder den opprinnelige rekken urørt."
+          ],
+          "callout": "Tur-retur",
+          "caption": "Koblet økt fra Generatoren med toppbanner, byttediagram og returknapper."
+        }
+      },
+      "catalog": {
+        "title": "De 9 visuelle kontrolldiagrammene",
+        "intro": "Nedenfor finner du alle 9 kontrolldiagrammene i Sjekker: 2 i Free-modus (Frekvenser og Paritet) og 7 i Pro-modus (månedlig eller årlig). Åpne et kort for å se skjermbildet og hele forklaringen fra appen.",
+        "contextNote": "Som standard vises 5 kontrolldiagrammer i Sjekker. Du kan slå alle 9 diagrammer av eller på under Innstillinger → Lotterier → Revisjonsdiagrammer.",
+        "labels": {
+          "understand": "Forstå dette diagrammet"
+        },
+        "groups": [
+          {
+            "name": "Kontrolldiagrammer inkludert i Free-modus (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Frekvenser (1 til N)",
+                "tier": "Free",
+                "desc": "Plasser dine valgte tall mot den generelle spillfrekvensfordelingen.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Plasser dine valgte tall mot den generelle spillfrekvensfordelingen."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Gullstenger: Høyfrekvente tall (\"Hot\").",
+                      "🔵 Cyan søyler: Lavfrekvente tall (\"N•Cold 🔸\" på utsiden av \"N•Lilla:\"). tall i ditt nåværende valg.",
+                      "➖ Midtlinje: Teoretisk forventet gjennomsnitt hvis alle ballene ble trukket likt."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Naturlige vinnende trekninger inneholder vanligvis en sunn blanding av hyppige og sjeldnere tall.",
+                      "⚠️ Tidligere frekvenser endrer ikke sannsynlighetene for neste trekning."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Paritetssmultring",
+                "tier": "Free",
+                "desc": "Sjekk oddetalls-/partall-paritet og numerisk tiår fordelt på kombinasjonen din.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Sjekk oddetalls-/partall-paritet og numerisk tiår fordelt på kombinasjonen din."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Paritetssmultring: Historisk fordeling av oddetalls-/partallsdelinger. En lilla prikk markerer rekken ditt.",
+                      "📊 Horisontale tiårslinjer: Inndeling etter grupper på ti (1–9, 10–19, 20–29...). Lilla puss viser hvor mange av tallene dine som opptar hvert tiår."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Favoritter balanserte delinger (2 partall / 3 oddetall eller 3 partall / 2 oddetall) og spre tallene dine over minst 3 til 4 distinkte tiår."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Avanserte kontrolldiagrammer i Pro-modus (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "6-akset statistisk radar",
+                "tier": "Pro",
+                "desc": "Vurder rutenettets overordnede statistiske balanse på tvers av 6 nøkkelberegninger samtidig (oddetall/partall, tiår, sum, gap, påfølgende løp og spredning).",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Vurder rutenettets overordnede statistiske balanse på tvers av 6 nøkkelberegninger samtidig (oddetall/partall, tiår, sum, gap, påfølgende løp og spredning)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [
+                      "for åpen form.",
+                      ". En akse som kollapser mot sentrum (0) indikerer en betydelig ubalanse (f.eks. alle partall eller flere påfølgende tall)."
+                    ],
+                    "bullets": [
+                      "🔩 Mørkegrønn bakgrunnsprofil av trukket historn. Plottet farget form: Ditt nåværende valg, poengsum hver akse.",
+                      "🕸️ Konsentriske nettringer (25 %, 50 %, 75 %, 100%): Samsvarsskala.",
+                      "👆 Trykk på en akse for å avsløre nøyaktige beregninger som sammenligner rekken ditt med den anbefalte referansen."
+                    ]
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Fordeling av summer",
+                "tier": "Pro",
+                "desc": "Sørg for at den totale summen av tallene dine faller innenfor den gaussiske klokkekurven der de fleste vinnende trekninger finner sted.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Sørg for at den totale summen av tallene dine faller innenfor den gaussiske klokkekurven der de fleste vinnende trekninger finner sted."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Grå klokkekurve: Normal sannsynlighetsfordeling av alle mulige summer.",
+                      "🟩 🟩Skygget grønt område\"I skravert grønt område (% 7\") med historiske vinnende trekninger.",
+                      "📍 Vertikal markør: rekken ditt. Grønn (\"Ideell\") innenfor sonen, rød (\"Ekstrem\") utenfor."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Hold deg innenfor den grønne klokkekurven. Rekker med små summer (f.eks. 1-2-3-4-5) eller enorme summer har minimal kombinert sannsynlighet."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Par tilknytningsnettverk",
+                "tier": "Pro",
+                "desc": "Analyser historisk samtidig forekomst mellom hvert par med tall innenfor utvalget ditt.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Analyser historisk samtidig forekomst mellom hvert par med tall innenfor utvalget ditt."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Lilla sirkler: Rutenettnumrene dine ordnet i en sirkulær ring.",
+                      "🟧 Tykke gull-par trekker ofte sammen",
+                      "(svært mange). 🟩 Smaragdgrønne linjer: Solide, vanlige par som forekommer samtidig.",
+                      "⚪ Subtile grå linjer: Nøytrale eller ennå usynlige par.",
+                      "👆 Trykk på en linje for å vise det nøyaktige antallet delte trekk og felles forekomstprosent."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "En kombinasjon av en enkelt og robust kombinasjon uten indekser og robuste kombinasjoner."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Dynamikk og nylig momentum",
+                "tier": "Pro",
+                "desc": "Mål nylig tegningsfrekvens for hvert tall sammenlignet med dets langsiktige historiske grunnlinje.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Mål nylig tegningsfrekvens for hvert tall sammenlignet med dets langsiktige historiske grunnlinje."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Øverste blå søyle: Samlet historisk tegningsfrekvens.",
+                      "🟢/🟠 Nederste frekvenslinje: Nylig frekvenslinje. Grønt indikerer akselererende momentum (\"Varmt / Trending\"), oransje indikerer kjøleaktivitet (\"Kald / Lags\").",
+                      "🏷️ Høyre statusmerke: Rask diagnostikk (\"Trending\", \"Nøytral\", \"Kald\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Kombiner tall med sterke, jevne resultater ved siden av."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Tallforsinkelsesbarometer",
+                "tier": "Pro",
+                "desc": "Spor hvor lenge hvert valgt nummer har vært fraværende i forhold til dets historiske fraværsvaner.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Spor hvor lenge hvert valgt nummer har vært fraværende i forhold til dets historiske fraværsvaner."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Grønn søyle: Standard gap (nylig trukket eller innenfor typisk syklus).",
+                      "🟠 Oransje søyle: Moderat normal forsinkelse ca. forsinkelse (nærmer seg eller overskrider historisk rekordfravær).",
+                      "➖ Gullstiplet markør: Historisk rekordavstand for dette nummeret."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Unngå å bygge et rekker som utelukkende består av kritiske røde forsinkelsestall: Samtidige rekordavganger er statistisk sett svært sjeldne."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Tidslinje for historiske treff",
+                "tier": "Pro",
+                "desc": "Sjekk om kombinasjonen din eller signifikante delsett (2, 3, 4, 5 samsvarende tall) har dukket opp i tidligere trekninger.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Sjekk om kombinasjonen din eller signifikante delsett (2, 3, 4, 5 samsvarende tall) har dukket opp i tidligere trekninger."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [
+                      ". 5 eller 6-nummer jackpot-kombinasjoner har nesten aldri gjentatt identisk i nasjonal lotterihistorie."
+                    ],
+                    "bullets": [
+                      "📅 Horisontal tidslinje: Fra eldste trekninger til venstre til siste til høyre.",
+                      "s ringnummer: 5. (nesten perfekt match).",
+                      "🔴 Røde stolper: Tidligere trekninger som deler 4 tall.",
+                      "🟠 Oransje stolper: Tidligere trekninger som deler 3 tall.",
+                      "🔵 Cyanfelt: Tidligere trekninger som deler 2 tall.",
+                      "👆 Trykk på en hvilken som helst stolpe for å se den nøyaktige trekningsdatoen💡n"
+                    ]
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Romlig spredning av kuponger",
+                "tier": "Pro",
+                "desc": "Visualiser det geometriske oppsettet til tallene dine direkte på den fysiske lotterispilleslippen.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 FORMÅL",
+                    "paragraphs": [
+                      "Visualiser det geometriske oppsettet til tallene dine direkte på den fysiske lotterispilleslippen."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTER",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Lilla celler: De valgte tallene markert på spilleslippen.",
+                      "🎯 Senter gullbullseye: Det geometriske tyngdepunktet ditt. stiplet sirkel: Total spredningsradius over slipen.",
+                      "🏷️ Toppdiagnosemerke: Layoutvurdering (f.eks. \"Balansert layout\" eller \"Overclustered\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPS",
+                    "paragraphs": [
+                      "Unngå tette klynger i et enkelt hjørne eller åpenbare geometriske former ved offentlig overspilling av diagonaler (ofte."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Følg kupongene og gevinstene dine",
+      "summary": "Lagre de spilte rekkene dine, følg innsats, netto saldo, synkronisering mellom enheter og oppdagede gevinster.",
+      "intro": "Modulen Kuponger samler kupongene du har spilt, synkroniserer dem mellom enhetene dine (opptil 3 med en tilkoblet konto) og sammenligner dem automatisk med tilgjengelige offisielle resultater. Kun den offisielle kvitteringen fra spilloperatøren gjelder for utbetaling av gevinst.",
+      "steps": {
+        "save-ticket": {
+          "title": "Lagre en kupong fra Generatoren",
+          "body": "Valider favorittrekkene dine i Generatoren og lagre dem deretter som kupong for automatisk å følge den aktuelle trekningen:",
+          "bullets": [
+            "Valideringsteller («3/5 validert»): viser øverst til høyre hvor mange rekker som er klare til å spilles.",
+            "Merket «✓ Validert» (og knappen «Bekreft»): velger hvilke rekker du vil ta med i kupongen.",
+            "Handlingsknappen «Spill»: oppretter kupongen knyttet til riktig Eurojackpot-trekning og rekkepris."
+          ],
+          "example": "Legg til Eurojackpot-rekkene dine til tirsdags- eller fredagstrekningen på noen få sekunder.",
+          "callout": "Knappen Spill",
+          "caption": "Validering og lagring av rekker som kupong direkte fra Generatoren."
+        },
+        "track-status": {
+          "title": "Se innsats, netto saldo, varsler og filtre",
+          "body": "Skjermen Mine kuponger oppsummerer hele spillbudsjettet ditt og synkroniseringsstatusen for kupongene dine:",
+          "bullets": [
+            "Overskriften «Mine kuponger»: status for skysynkronisering, knappen «+ Ny kupong» og manuell oppdatering.",
+            "4 budsjettall: Totalt satset, Utbetalte gevinster, Netto saldo og Tilbakebetaling beregnet automatisk.",
+            "Varselbanneret «2 gevinster oppdaget»: fremhever gevinster som må sjekkes med merket «Handling kreves» (push-varsler er tilgjengelige i Pro-modus).",
+            "Filtre etter spill / status og «Auto-kollaps»: vis kun «Alle spill» eller «Uavhentede gevinster» og lukk automatisk tidligere åpnede kort."
+          ],
+          "callout": "Budsjettoversikt",
+          "caption": "Oversikten Mine kuponger med nøkkeltall, gevinstvarsel og filtre."
+        },
+        "check-prizes": {
+          "title": "Kontroller og bekreft en oppdaget gevinst",
+          "body": "Utvid en vinnende kupong for å sammenligne hvert tall med den offisielle trekningen før du bekrefter gevinsten mot den offisielle papirkvitteringen din eller hos spilloperatøren:",
+          "bullets": [
+            "Kort for vinnende Eurojackpot-kupong: offisiell trekningsdato, trukket kombinasjon og merket «Offisiell gevinst: 19,00 €».",
+            "Utvidet rekke med treff i grønt: vinnende hovedtall og EuroTall fremhevet samt oppnådd nivå («Nivå 9 (3 + 1)»).",
+            "Knappen «Løs inn»: registrerer gevinsten i budsjettstatistikken din først etter at du har kontrollert den på den offisielle kvitteringen.",
+            "Hurtighandlinger: «Spill vinnende tall på nytt», «Kopier», «Slett» og «Slett fullførte» nederst på listen for å holde historikken ryddig."
+          ],
+          "callout": "Oppdagede gevinster",
+          "caption": "Utvidet vinnende Eurojackpot-kupong med grønne treff, premienivå og hurtighandlinger."
+        }
+      }
+    },
+    "draws": {
+      "title": "Se trekningshistorikken",
+      "summary": "Bla gjennom offisielle trekninger som er lagret lokalt, filtrer etter år og synkroniser eller legg til en trekning fra menyen ⋮.",
+      "intro": "Seksjonen Trekninger samler de offisielle resultatene lagret på enheten din for rask tilgang også uten nett, med direkte varsel hvis en av kupongene dine har gevinst.",
+      "steps": {
+        "browse-history": {
+          "title": "Bla gjennom de siste offisielle resultatene",
+          "body": "Velg lotteriet ditt for å se de nyeste trekningene, eventuelle oppdagede gevinster og nøkkeltall for hver kombinasjon:",
+          "bullets": [
+            "Trekningsteller («105 / 1019 trekker»): viser antall viste resultater av hele den lokalt lagrede historikken.",
+            "Lotterivelger (Eurojackpot): bytt spill og legg merke til varselbanneret over hvis det finnes gevinster å bekrefte.",
+            "Kortet «Siste trekning»: dato, merket «Premien vunnet! (19,00 €)» hvis en kupong matcher, 5 hovedtall og 2 EuroTall.",
+            "Indikatorene «Σ • oddetall» og søppelbøtte: totalsum, antall oddetall og mulighet til å slette en enkelt trekning."
+          ],
+          "example": "Hver Eurojackpot-linje viser dato, de 5 hovedtallene, de 2 EuroTallene og et kupongikon når du har spilt denne trekningen.",
+          "callout": "Siste trekning",
+          "caption": "Kronologisk Eurojackpot-historikk med gevinstmerke, sum, paritet og handlinger."
+        },
+        "filter-period": {
+          "title": "Filtrer etter periode eller år",
+          "body": "Åpne periodefilteret for å begrense visningen og raskt finne en bestemt trekning:",
+          "bullets": [
+            "Filterknappen («Siste 365 dager»): åpner vinduet «År» for å velge ønsket tidsrom.",
+            "Aktivt valg («Siste 365 dager ✓»): viser som standard det siste rullende året.",
+            "Valg per år (2026, 2025, 2024…): hopp direkte til et bestemt år i den offisielle historikken."
+          ],
+          "callout": "Årsfilter",
+          "caption": "Filtervindu for rullende periode eller bestemt år."
+        },
+        "sync-manual": {
+          "title": "Synkroniser, legg til eller rens trekninger",
+          "body": "Alternativmenyen (⋮) øverst til høyre samler alle handlinger for håndtering av den lokale databasen for det valgte lotteriet:",
+          "bullets": [
+            "Alternativknappen «⋮»: åpner hurtigmenyen for aktivt lotteri (her Eurojackpot).",
+            "«Legg til trekning»: legg inn et resultat manuelt hvis du vil teste det umiddelbart uten nett.",
+            "«Synkroniser» og «Rensing»: henter de nyeste offisielle resultatene eller nullstiller den lokale databasen for det valgte spillet."
+          ],
+          "callout": "Meny ⋮",
+          "caption": "Eurojackpot-meny: Legg til trekning, Synkroniser og Rensing."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Konto, synkronisering & varsler",
+      "summary": "Synkroniser kupongene dine på opptil 3 enheter, administrer valgfrie varsler og sikkerhetskopier dataene dine i JSON.",
+      "intro": "En LotoExpert-konto er helt valgfri i Free-modus, men den aktiverer synkronisering mellom flere enheter (opptil 3 Android- og Windows-enheter) samt varsler og skysporing av kupongene dine.",
+      "steps": {
+        "create-account": {
+          "title": "Få tilgang til kontoen og sikre økten",
+          "body": "Under Innstillinger → Data logger du inn på LotoExpert-kontoen din for å dele kupongene dine og din aktive Pro-tilgang mellom Windows og Android:",
+          "bullets": [
+            "Underfanen «💾 Data»: samler konto, autoriserte enheter, lokal database og sikkerhetskopier.",
+            "Kortet «Konto- og multi-enhetslisens»: viser e-postadressen din (eksempel@lotoexpert.app), aktiv Pro-status og knappene «Gjenopprett kjøp» / «Oppdater».",
+            "Bryteren «Biometrisk pålogging»: beskytter tilgangen til kontoen din med fingeravtrykk eller ansiktsgjenkjenning."
+          ],
+          "callout": "Konto & Pro",
+          "caption": "Innstillinger → Data: tilkoblet konto, Pro-status og biometrisk pålogging."
+        },
+        "manage-devices": {
+          "title": "Administrer opptil 3 autoriserte enheter",
+          "body": "Kontoen din fungerer samtidig på opptil 3 enheter (Android og Windows) med fjernstyring av hver økt:",
+          "bullets": [
+            "Telleren «Autoriserte enheter (2 / 3)»: viser hvor mange enheter som bruker en plass på kontoen din nå.",
+            "Listen over tilkoblede enheter: identifiserer denne enheten («Windows-PC (eksempel)») og lar deg når som helst fjerne en annen enhet («Android-telefon (eksempel)»).",
+            "Knappen «Administrer varsler»: åpner skjermen for varselinnstillinger og kontoens varslingshistorikk."
+          ],
+          "callout": "Maks 3 enheter",
+          "caption": "Liste over autoriserte enheter (2 / 3), ekstern utlogging og tilgang til varsler.",
+          "bulletsAndroid": [
+            "Nåværende enhet («Denne enheten»): viser Android-telefonen din og datoen for siste synkronisering.",
+            "Annen tilkoblet enhet («Windows-PC (eksempel)»): trykk på «Fjern» for å fjerne tilgangen eksternt.",
+            "Knappen «Administrer varsler»: åpner den egne skjermen for varselinnstillinger og kontohistorikk."
+          ]
+        },
+        "notifications": {
+          "title": "Konfigurer varsler og se historikken",
+          "body": "Varsler er helt valgfrie og synkroniseres på tvers av hele kontoen din:",
+          "bullets": [
+            "Merk for PC / Android: på Windows gjelder innstillingene for hele kontoen, fyller historikken nedenfor og utløser push-varsler på de tilkoblede Android-telefonene dine.",
+            "6 aktiverbare kategorier: Kontosikkerhet, Premievarsler - Pro, Fellesskapsgevinster, Store jackpoter, Trekningresultater og Påminnelser før trekning.",
+            "Knappen «Lagre»: lagrer valgene dine (Android push-varsler inneholder verken spilte tall eller e-postadresse)."
+          ],
+          "androidTip": "Android push-varsler (FCM) melder fra om en oppdaget gevinst (Pro) eller en ny sikkerhetspålogging uten å ta med spilte tall eller e-post i meldingen.",
+          "windowsTip": "På Windows lagrer historikken de siste 50 varslene fra de siste 30 dagene, uten vist premiebeløp.",
+          "callout": "Varsler",
+          "caption": "Skjermen Varsler med de 6 kategoriene og kontoens varslingshistorikk.",
+          "bulletsAndroid": [
+            "Status «Android-tillatelse: gitt»: bekrefter at systemet tillater push-varsler selv når appen er lukket.",
+            "6 valgbare kategorier: Kontosikkerhet, Premievarsler - Pro, Fellesskapsgevinster, Store jackpoter, Trekningresultater og Påminnelser før trekning.",
+            "Knappen «Lagre»: lagrer valgene dine (Android push-varsler inneholder aldri spilte tall eller e-postadresse)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Importer trekninger og eksporter en JSON-sikkerhetskopi",
+          "body": "Nederst i fanen Data beholder du full kontroll over lokale filer og personlige sikkerhetskopier:",
+          "bullets": [
+            "«Manuell import (CSV / JSON)»: importer eldre trekningsarkiver per spill med hjelp fra den innebygde veiledningen.",
+            "Seksjonen «Data og sikkerhetskopiering»: lagre kupongene og favorittene dine i en lokal JSON-fil for trygt bytte av enhet.",
+            "Knappene «Eksporter» og «Gjenopprett»: lag eller hent inn JSON-sikkerhetskopien når som helst (irreversible handlinger i «Faresone» holdes atskilt nederst)."
+          ],
+          "windowsTip": "På Windows synkroniseres kupongene dine automatisk når appen åpnes, og kan også eksporteres i JSON.",
+          "callout": "Sikkerhetskopi",
+          "caption": "CSV/JSON-import, JSON-sikkerhetskopiering/gjenoppretting og separat faresone."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Free- & Pro-modus (månedlig / årlig)",
+      "summary": "Forstå forskjellene mellom Free-modus og Pro-abonnementet per måned eller per år (7 gratis dager første gang på årsplanen).",
+      "intro": "LotoExpert tilbyr en gratis Free-modus for kjernefunksjonene og en betalt Pro-modus som månedlig eller årlig abonnement. Årsplanen kan første gang tilby 7 gratis dager før abonnementet går automatisk over til betaling (kan sies opp før de 7 dagene er ute i Google Play Store eller Microsoft Store).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Free-modus vs. Pro-modus",
+          "body": "Velg fritt mellom gratis Free-modus og Pro-tilgang etter behovene dine for analyse og oppfølging:",
+          "bullets": [
+            "Moduler som allerede er inkludert i Free-modus: Sjekk, offisielle Trekninger, Kuponger, grunnleggende statistikk (Frekvenser og Paritet og tiergrupper) samt grunnleggende visuell gjennomgang.",
+            "Avanserte funksjoner i Pro-modus: de 10 avanserte strategiene (inkludert Verifisert redusert system), de 7 avanserte diagrammene i Statistikk og Sjekk samt push-varsler ved gevinster.",
+            "Banneret «Konto tilkoblet ★ PRO»: gjenkjenner automatisk den aktive Pro-tilgangen din på autoriserte enheter (opptil 3 Android- og Windows-enheter)."
+          ],
+          "callout": "Free & Pro",
+          "caption": "Startskjerm som viser Free-modulene, Generatoren og banneret for tilkoblet Pro-konto.",
+          "bulletsAndroid": [
+            "Inkludert i Free: Sjekk, offisielle trekninger, kuponger og grunnleggende statistikk (Frekvenser og Paritet og tiergrupper).",
+            "Avanserte Pro-funksjoner: de 10 avanserte strategiene (inkludert verifisert redusert system), de 7 avanserte diagrammene i Statistikk og Sjekk samt gevinstvarsler.",
+            "Nederste navigasjonslinje («Mer» → Innstillinger → Data): se kontostatus og aktiv Pro-tilgang på opptil 3 Android- og Windows-enheter."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Månedlig eller årlig med 7 gratis dager første gang",
+          "body": "Finn abonnementsstatusen din og administrer enhetene dine under Innstillinger → Data:",
+          "bullets": [
+            "Statusen «PRO LISENS AKTIV»: viser at måneds- eller årsplanen din er aktiv (årsplanen kan første gang tilby 7 gratis dager før automatisk overgang til betalt abonnement).",
+            "Knappene «Gjenopprett kjøp» og «Oppdater»: synkroniserer umiddelbart Pro-rettigheten din fra Google Play Store eller Microsoft Store.",
+            "«Autoriserte enheter (2 / 3)»: bruk samme abonnement på opptil 3 Android- og Windows-enheter; administrasjon og oppsigelse gjøres i butikken før de 7 dagene er omme."
+          ],
+          "androidTip": "Administrasjon og oppsigelse av abonnementet (også i løpet av de 7 gratis dagene) gjøres direkte i Google Play Store.",
+          "windowsTip": "Administrasjon og oppsigelse av abonnementet (også i løpet av de 7 gratis dagene) gjøres direkte i Microsoft Store.",
+          "callout": "Innstillinger",
+          "caption": "Innstillinger → Data: aktiv Pro-lisens, gjenoppretting av kjøp og autoriserte enheter."
+        }
+      },
+      "faq": [
+        {
+          "q": "Må jeg opprette en konto for å bruke LotoExpert?",
+          "a": "Nei. I Free-modus kan du bruke generatoren (Tilfeldig, Balansert profil og manuell inntasting), trekningene og den grunnleggende statistikken lokalt uten konto. En konto er kun nødvendig for synkronisering på flere enheter og skyfunksjoner."
+        },
+        {
+          "q": "Hvordan fungerer de 7 gratis dagene på årsabonnementet?",
+          "a": "Første gang du velger årsplanen, kan du få 7 gratis dager. Hvis du ikke sier opp før de 7 dagene er over i Google Play Store eller Microsoft Store, starter det betalte årsabonnementet automatisk."
+        },
+        {
+          "q": "Øker LotoExpert sjansen for å vinne?",
+          "a": "Nei… og ja. Nei rent matematisk i selve trekningen: hver offisielle trekning er uavhengig og helt tilfeldig; alle gyldige kombinasjoner har nøyaktig samme matematiske sannsynlighet for å bli trukket, uten noen spådom eller garanti for gevinst. Og ja når det gjelder kvaliteten på organiseringen og rekkene dine: med Sjekk og den visuelle gjennomgangen luker du bort kombinasjoner som allerede er trukket likt før, eller svært uvanlige profiler (tallrekker, bare partall/oddetall, ekstreme summer); med Statistikk og Balansert profil tilpasser du rekkene dine til fordelingene som oftest ses i historikken (paritet, tiergrupper, spredning); med Unngå populære valg og Porteføljemangfold unngår du ofte spilte mønstre (f.eks. datoer 1–31, noe som senker den teoretiske risikoen for å dele en gevinst) og fjerner duplikater mellom rekkene dine; med Verifisert redusert system (Pro) dekker du et utvidet basseng på 7 til 12 tall til lavere budsjett under forutsetning av at vinnertallene ligger i bassenget ditt; til slutt kontrollerer kupongsporingen automatisk de offisielle resultatene slik at du aldri går glipp av en gevinst som skal sjekkes på den offisielle kvitteringen."
+        },
+        {
+          "q": "Kan jeg bruke samme abonnement på Android og Windows?",
+          "a": "Ja, når du er logget inn på den samme LotoExpert-kontoen, gjenkjennes den aktive Pro-tilgangen din på de autoriserte enhetene dine (opptil 3 enheter)."
+        },
+        {
+          "q": "Erstatter lagrede kuponger den offisielle kvitteringen?",
+          "a": "Aldri. LotoExpert er et personlig verktøy for oppfølging; kun kvitteringen utstedt av den offisielle spilloperatøren gjelder ved utbetaling av gevinst."
+        }
+      ]
+    }
+  }
+}

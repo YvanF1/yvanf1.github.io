@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="hu-HU" data-root="../../../" data-page-locale="hu-HU" data-guide-slug="checker">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10142b">
+  <meta name="description" content="Tesztelje számait a hivatalos előzmények alapján, fedezze fel a vizuális auditot, és módosítson közvetlenül egy Generátorból származó mezőt.">
+  <title>Kombináció ellenőrzése — LotoExpert</title>
+  <link rel="canonical" href="https://yvanf1.github.io/hu/guide/checker/">
+  <link rel="alternate" hreflang="cs" href="https://yvanf1.github.io/cs/guide/checker/">
+  <link rel="alternate" hreflang="da" href="https://yvanf1.github.io/da/guide/checker/">
+  <link rel="alternate" hreflang="de" href="https://yvanf1.github.io/de/guide/checker/">
+  <link rel="alternate" hreflang="en" href="https://yvanf1.github.io/en/guide/checker/">
+  <link rel="alternate" hreflang="es" href="https://yvanf1.github.io/es/guide/checker/">
+  <link rel="alternate" hreflang="fr" href="https://yvanf1.github.io/guide/checker/">
+  <link rel="alternate" hreflang="hu" href="https://yvanf1.github.io/hu/guide/checker/">
+  <link rel="alternate" hreflang="is" href="https://yvanf1.github.io/is/guide/checker/">
+  <link rel="alternate" hreflang="it" href="https://yvanf1.github.io/it/guide/checker/">
+  <link rel="alternate" hreflang="no" href="https://yvanf1.github.io/no/guide/checker/">
+  <link rel="alternate" hreflang="pl" href="https://yvanf1.github.io/pl/guide/checker/">
+  <link rel="alternate" hreflang="pt" href="https://yvanf1.github.io/pt/guide/checker/">
+  <link rel="alternate" hreflang="sv" href="https://yvanf1.github.io/sv/guide/checker/">
+  <link rel="alternate" hreflang="x-default" href="https://yvanf1.github.io/guide/checker/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LotoExpert">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:url" content="https://yvanf1.github.io/hu/guide/checker/">
+  <meta property="og:title" content="Kombináció ellenőrzése — LotoExpert">
+  <meta property="og:description" content="Tesztelje számait a hivatalos előzmények alapján, fedezze fel a vizuális auditot, és módosítson közvetlenül egy Generátorból származó mezőt.">
+  <meta property="og:image" content="https://yvanf1.github.io/assets/og-icon-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Kombináció ellenőrzése — LotoExpert">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kombináció ellenőrzése — LotoExpert">
+  <meta name="twitter:description" content="Tesztelje számait a hivatalos előzmények alapján, fedezze fel a vizuális auditot, és módosítson közvetlenül egy Generátorból származó mezőt.">
+  <meta name="twitter:image" content="https://yvanf1.github.io/assets/hu/og.jpg">
+  <meta name="twitter:image:alt" content="Kombináció ellenőrzése — LotoExpert">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "LotoExpert",
+      "item": "https://yvanf1.github.io/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "A LotoExpert használata",
+      "item": "https://yvanf1.github.io/hu/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kombináció ellenőrzése",
+      "item": "https://yvanf1.github.io/hu/guide/checker/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Kombináció ellenőrzése",
+  "description": "Tesztelje számait a hivatalos előzmények alapján, fedezze fel a vizuális auditot, és módosítson közvetlenül egy Generátorból származó mezőt.",
+  "inLanguage": "hu-HU",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Mező megadása és az elemzés indítása",
+      "text": "Válassza ki a lottójátékot, majd állítsa össze teljes kombinációját az interaktív rácson:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "A részletes történelmi jelentés megtekintése",
+      "text": "A „Történelmi jelentés” panel azonnal ellenőrzi mezőjét az összes tárolt hivatalos sorsolással szemben:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Vizuális audit felfedezése és egy szám cseréje",
+      "text": "A Vizuális audit és összehasonlítás a múltbeli adatokhoz viszonyítja mezőjét (Frekvenciák és Paritás Free módban; 7 további diagram Pro módban), és lehetővé teszi egy szám élő cseréjét:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Mező megnyitása közvetlenül a Generátorból",
+      "text": "Ha újrabeírás nélkül szeretne ellenőrizni vagy finomhangolni egy frissen generált mezőt, indítsa el az Ellenőrzőt a Generátorbeli kártyájáról:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Módosítások jóváhagyása és visszatérés a Generátorba",
+      "text": "Ha az Ellenőrzőt a Generátorból nyitotta meg, biztonságos szerkesztési mód engedi kipróbálni a módosításokat az alkalmazás előtt:"
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="../../../assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="../../../styles.css?v=2">
+  <script defer src="../../../guide.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ugrás a tartalomhoz</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../../hu/" aria-label="LotoExpert">
+        <img src="../../../assets/logo.webp" width="36" height="36" alt="">
+        <span>LotoExpert</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../../hu/#screens">Képernyőképek</a>
+        <a href="../../../hu/#about">Névjegy</a>
+        <a href="../../../hu/guide/" class="nav-guide-keep">Útmutató</a>
+      </nav>
+      <label class="language">
+        <span class="globe" aria-hidden="true"></span>
+        <span class="visually-hidden">Nyelv</span>
+        <select id="language" disabled>
+          <option value="cs-CZ" lang="cs">Čeština</option>
+          <option value="da-DK" lang="da">Dansk</option>
+          <option value="de-DE" lang="de">Deutsch</option>
+          <option value="en-GB" lang="en">English</option>
+          <option value="es-ES" lang="es">Español</option>
+          <option value="fr-FR" lang="fr">Français</option>
+          <option value="hu-HU" lang="hu" selected>Magyar</option>
+          <option value="is-IS" lang="is">Íslenska</option>
+          <option value="it-IT" lang="it">Italiano</option>
+          <option value="no-NO" lang="no">Norsk</option>
+          <option value="pl-PL" lang="pl">Polski</option>
+          <option value="pt-PT" lang="pt">Português</option>
+          <option value="sv-SE" lang="sv">Svenska</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main">
+    <section class="guide-hero">
+      <div class="wrap">
+        <nav aria-label="Breadcrumb">
+          <ol class="guide-breadcrumb">
+            <li><a href="../../../hu/">LotoExpert</a></li>
+            <li><a href="../">Útmutató</a></li>
+            <li aria-current="page">Kombináció ellenőrzése</li>
+          </ol>
+        </nav>
+        <h1>Kombináció ellenőrzése</h1>
+        <p class="guide-hero-lead">Játék előtt vagy után az Ellenőrző összehasonlítja kombinációját a korábbi sorsolásokkal, és interaktív vizuális auditot kínál (2 diagram Free módban, 7 haladó diagram Pro módban). Közvetlenül a Generátor bármely mezőjéből is megnyithatja.</p>
+        <div class="guide-hero-meta">
+          <span class="guide-game-badge">🎯 Illusztrált példák: Eurojackpot</span>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="guide-toolbar-label">Képernyőképek:</span>
+            <div class="platform-switch" role="group" aria-label="Képernyőképek:">
+              <button type="button" data-platform="android" aria-pressed="false" disabled>Android</button>
+              <button type="button" data-platform="windows" aria-pressed="false" disabled>Windows</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="guide-main">
+      <div class="wrap">
+        <div class="guide-steps">
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 1</span>
+              <h2>Mező megadása és az elemzés indítása</h2>
+              <p>Válassza ki a lottójátékot, majd állítsa össze teljes kombinációját az interaktív rácson:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>Lottóválasztó és interaktív rács: válassza az Eurojackpot játékot, majd az 5 fő számot (1–50) és 2 EuroSzámot (1–12).</span></li>
+                <li><span class="guide-point-num">2</span><span>„Ellenőrizze az előzményeket” gomb: a teljes kijelölés (5/5 és 2/2) után aktiválódik az azonnali összehasonlításhoz.</span></li>
+                <li><span class="guide-point-num">3</span><span>„Automatikus elemzés” kapcsoló: frissíti a jelentést és a diagramokat, amint elkészült a mező.</span></li>
+              </ol>
+              <div class="guide-example"><strong>Példa (Eurojackpot):</strong> Eurojackpot esetén válasszon 5 számot 1 és 50 között, majd 2 EuroSzámot 1 és 12 között.</div>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-results.webp"
+                       data-src-android="../../../assets/hu/guide/android-results.webp"
+                       data-src-windows="../../../assets/hu/guide/win-results.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Teljes Eurojackpot kijelölés (5/5 és 2/2), ellenőrzés gomb és vizuális audit fülek.">
+                  <span class="guide-pin" data-pin-android="48.0,17.5" data-pin-windows="18.0,21.8" style="left:48.0%;top:17.5%;">1</span>
+                  <span class="guide-pin" data-pin-android="66.5,32.5" data-pin-windows="85.0,34.8" style="left:66.5%;top:32.5%;">2</span>
+                  <span class="guide-pin" data-pin-android="82.5,32.5" data-pin-windows="91.0,41.5" style="left:82.5%;top:32.5%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Teljes Eurojackpot kijelölés (5/5 és 2/2), ellenőrzés gomb és vizuális audit fülek.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 2</span>
+              <h2>A részletes történelmi jelentés megtekintése</h2>
+              <p>A „Történelmi jelentés” panel azonnal ellenőrzi mezőjét az összes tárolt hivatalos sorsolással szemben:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>„Történelmi jelentés” fejléc: kibontható vagy összecsukható a módosítások alatti áttekinthetőségért.</span></li>
+                <li><span class="guide-point-num">2</span><span>Azonnali eredmény: jelzi, hogy az 5 fő szám kombinációja kihúzásra került-e már, és összegzi az előfordulásokat a tárolt hivatalos sorsolásokban.</span></li>
+                <li><span class="guide-point-num">3</span><span>Bontás találati szint és pontos dátum szerint: felsorolja a múltbeli egyezéseket (5, 4 vagy 3 szám, EuroSzámmal vagy anélkül) és az érintett sorsolások dátumát.</span></li>
+              </ol>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-checker-from-gen.webp"
+                       data-src-android="../../../assets/hu/guide/android-checker-from-gen.webp"
+                       data-src-windows="../../../assets/hu/guide/win-checker-from-gen.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Részletes történelmi jelentés összegzéssel, találati szintekkel és pontos dátumokkal.">
+                  <span class="guide-pin" data-pin-android="50.0,20.0" data-pin-windows="66.2,51.5" style="left:50.0%;top:20.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="66.5,39.0" data-pin-windows="88.5,55.2" style="left:66.5%;top:39.0%;">2</span>
+                  <span class="guide-pin" data-pin-android="82.5,39.0" data-pin-windows="90.0,87.2" style="left:82.5%;top:39.0%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Részletes történelmi jelentés összegzéssel, találati szintekkel és pontos dátumokkal.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 3</span>
+              <h2>Vizuális audit felfedezése és egy szám cseréje</h2>
+              <p>A Vizuális audit és összehasonlítás a múltbeli adatokhoz viszonyítja mezőjét (Frekvenciák és Paritás Free módban; 7 további diagram Pro módban), és lehetővé teszi egy szám élő cseréjét:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>„Fő számok / EuroSzámok” kapcsoló és rendezés: tekintse meg a fő számokat vagy az EuroSzámokat számsorrendben vagy csökkenő gyakoriság szerint.</span></li>
+                <li><span class="guide-point-num">2</span><span>Interaktív diagram: az 5 száma lilával kiemelve jelenik meg a történelmi átlaghoz képest (húzással vagy érintéssel cserélhetők).</span></li>
+                <li><span class="guide-point-num">3</span><span>„Cserélje ki ezt a számot” gomb: azonnal alkalmazza a fenti legördülő menükben választott cserét.</span></li>
+              </ol>
+              <p class="guide-note" data-platform-only="android"><strong>Android:</strong> A teljes vizuális audit megtekintéséhez görgessen a rács alá.</p>
+              <p class="guide-note" data-platform-only="windows"><strong>Windows:</strong> A csereválasztók és az interaktív diagram egymás mellett jelennek meg a kombinációjával.</p>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-checker-audit.webp"
+                       data-src-android="../../../assets/hu/guide/android-checker-audit.webp"
+                       data-src-windows="../../../assets/hu/guide/win-checker-audit.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Gyakorisági audit diagram kiemelt számokkal és gyorscsere eszközzel.">
+                  <span class="guide-pin" data-pin-android="46.0,23.0" data-pin-windows="69.5,41.5" style="left:46.0%;top:23.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="74.0,38.0" data-pin-windows="92.0,58.0" style="left:74.0%;top:38.0%;">2</span>
+                  <span class="guide-pin" data-pin-android="74.0,75.0" data-pin-windows="92.0,96.4" style="left:74.0%;top:75.0%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Gyakorisági audit diagram kiemelt számokkal és gyorscsere eszközzel.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 4</span>
+              <h2>Mező megnyitása közvetlenül a Generátorból</h2>
+              <p>Ha újrabeírás nélkül szeretne ellenőrizni vagy finomhangolni egy frissen generált mezőt, indítsa el az Ellenőrzőt a Generátorbeli kártyájáról:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>Generált mező kártyája (itt a 3.): válassza ki a jobb oldali panelen az ellenőrizni vagy finomítani kívánt mezőt.</span></li>
+                <li><span class="guide-point-num">2</span><span>Gyors előzménynézet: máris mutatja, hogy a fő kombináció szerepelt-e korábban, valamint az 5, 4 vagy 3 találatos egyezések számát.</span></li>
+                <li><span class="guide-point-num">3</span><span>„Elemzés és szerkesztés” gomb: azonnal megnyitja a mezőt az Ellenőrzőben a Generátorhoz kapcsolt munkamenetben.</span></li>
+              </ol>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-generator-results.webp"
+                       data-src-android="../../../assets/hu/guide/android-generator-results.webp"
+                       data-src-windows="../../../assets/hu/guide/win-generator.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="„Elemzés és szerkesztés” gomb egy generált Eurojackpot mezőn.">
+                  <span class="guide-pin" data-pin-android="87.0,14.5" data-pin-windows="51.5,39.8" style="left:87.0%;top:14.5%;">1</span>
+                  <span class="guide-pin" data-pin-android="46.0,44.5" data-pin-windows="59.0,52.8" style="left:46.0%;top:44.5%;">2</span>
+                  <span class="guide-pin" data-pin-android="76.0,44.5" data-pin-windows="42.2,66.2" style="left:76.0%;top:44.5%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>„Elemzés és szerkesztés” gomb egy generált Eurojackpot mezőn.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 5</span>
+              <h2>Módosítások jóváhagyása és visszatérés a Generátorba</h2>
+              <p>Ha az Ellenőrzőt a Generátorból nyitotta meg, biztonságos szerkesztési mód engedi kipróbálni a módosításokat az alkalmazás előtt:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>Kapcsolt munkamenet sáv: felül emlékeztet az ellenőrzött mező sorszámára és lottójára (pl. „#1 • Eurojackpot — Ellenőrzés és szerkesztés a Generátorból”).</span></li>
+                <li><span class="guide-point-num">2</span><span>„✓ Megerősítés és visszaküldés” gomb: lecseréli a Generátorban lévő mezőt a módosított kombinációra.</span></li>
+                <li><span class="guide-point-num">3</span><span>„‹ Alkalmazás nélkül térjen vissza a generátorhoz” gomb: elveti a módosításokat, és érintetlenül hagyja az eredeti mezőt.</span></li>
+              </ol>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-checker-return.webp"
+                       data-src-android="../../../assets/hu/guide/android-checker-return.webp"
+                       data-src-windows="../../../assets/hu/guide/win-checker-return.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Generátorhoz kapcsolt munkamenet felső sávval, cserediagrammal és visszatérés gombokkal.">
+                  <span class="guide-pin" data-pin-android="50.0,50.0" data-pin-windows="94.0,22.8" style="left:50.0%;top:50.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="50.0,71.5" data-pin-windows="83.0,87.6" style="left:50.0%;top:71.5%;">2</span>
+                  <span class="guide-pin" data-pin-android="50.0,79.8" data-pin-windows="92.5,93.8" style="left:50.0%;top:79.8%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Generátorhoz kapcsolt munkamenet felső sávval, cserediagrammal és visszatérés gombokkal.</figcaption>
+            </figure>
+          </article>
+        </div>
+        <section class="guide-catalog">
+          <h2>A 9 vizuális ellenőrző diagram</h2>
+          <p class="guide-catalog-intro">Alább mind a 9 ellenőrző diagramot megtalálod az Ellenőrzőben: 2 a Free módban (Gyakoriságok és Paritás), 7 pedig a Pro módban (havi vagy éves). Nyisd le a kártyát a külön képernyőképhez és a teljes magyarázathoz.</p>
+          <div class="guide-catalog-group">
+            <h3>A Free módban elérhető ellenőrző diagramok (2)</h3>
+            <div class="guide-catalog-grid">
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">📊</span>
+                  <h4>Frekvenciák (1-től N-ig)</h4>
+                  <span class="guide-tier-badge is-free">Free</span>
+                </div>
+                <p class="guide-strategy-desc">Pozicionálja a kiválasztott számokat a játék általános gyakorisági eloszlásához.</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-frequency.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-frequency.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-frequency.webp" data-w-android="860" data-h-android="1351" data-w-windows="1000" data-h-windows="873" width="860" height="1351" loading="lazy" decoding="async" alt="Frekvenciák (1-től N-ig)">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>Pozicionálja a kiválasztott számokat a játék általános gyakorisági eloszlásához.</p>
+                    <h5>🎨 VIZUÁLIS ELEMEK</h5>
+                    <ul class="guide-detail-bullets">
+                      <li>🟡 Aranyrudak: Magas frekvenciájú számok (&quot;Forró&quot;).</li>
+                      <li>🔵 Cián sávok: Alacsony frekvenciájú számok (&quot;Hideg&quot;).</li>
+                      <li>Világítsd ki a lila számokat a vonalon. kiválasztás.</li>
+                      <li>➖ Középvonal: Elméleti várható átlag, ha minden labdát egyenlően húztak volna.</li>
+                    </ul>
+                    <h5>💡 TIPP</h5>
+                    <p>A természetes nyerő húzások általában a gyakori és ritkábban előforduló számok egészséges keverékét tartalmazzák.</p>
+                    <p>⚠️ A múltbeli gyakoriságok nem változtatják meg a következő sorsolás valószínűségét.</p>
+                  </div>
+                </details>
+              </article>
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">⚖️</span>
+                  <h4>Paritásos fánk</h4>
+                  <span class="guide-tier-badge is-free">Free</span>
+                </div>
+                <p class="guide-strategy-desc">Ellenőrizze a páratlan/páros paritást és a numerikus évtized eloszlását a kombinációban.</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-parity.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-parity.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-parity.webp" data-w-android="860" data-h-android="1206" data-w-windows="1000" data-h-windows="873" width="860" height="1206" loading="lazy" decoding="async" alt="Paritásos fánk">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>Ellenőrizze a páratlan/páros paritást és a numerikus évtized eloszlását a kombinációban.</p>
+                    <h5>🎨 VIZUÁLIS ELEMEK</h5>
+                    <ul class="guide-detail-bullets">
+                      <li>🍩 Paritásos fánkgyűrű: A páratlan/páros felosztások történeti eloszlása. Lila pont jelöli a rácsodat.</li>
+                      <li>📊 Vízszintes dekádsávok: tízfős csoportok szerinti bontás (1-9, 10-19, 20-29...). A lila kockák azt mutatják, hogy a számok közül hányat foglalnak el minden évtizedben.</li>
+                    </ul>
+                    <h5>💡 TIPP</h5>
+                    <p>Kedvezd a kiegyensúlyozott felosztásokat (2 páros / 3 páratlan vagy 3 páros / 2 páratlan), és oszd el a számokat legalább 3-4 különböző évtizedben.</p>
+                  </div>
+                </details>
+              </article>
+            </div>
+          </div>
+          <div class="guide-catalog-group">
+            <h3>Speciális ellenőrző diagramok a Pro módban (7)</h3>
+            <div class="guide-catalog-grid">
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">🎯</span>
+                  <h4>6 tengelyes statisztikai radar</h4>
+                  <span class="guide-tier-badge is-pro">Pro</span>
+                </div>
+                <p class="guide-strategy-desc">A mező általános statisztikai egyenlegének felmérése 6 kulcsfontosságú mérőszámon egyszerre (páratlan/páros, évtizedek, összeg, hézagok, egymást követő futások és szóródás).</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-radar.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-radar.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-radar.webp" data-w-android="860" data-h-android="1206" data-w-windows="1000" data-h-windows="873" width="860" height="1206" loading="lazy" decoding="async" alt="6 tengelyes statisztikai radar">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>A mező általános statisztikai egyenlegének felmérése 6 kulcsfontosságú mérőszámon egyszerre (páratlan/páros, évtizedek, összeg, hézagok, egymást követő futások és szóródás).</p>
+                    <h5>🎨 VIZUÁLIS ELEMEK</h5>
+                    <p>💡Kerekített, nyitott alakzathoz</p>
+                    <p>👆. A középpont felé összeeső tengely (0) jelentős egyensúlyhiányt jelez (pl. minden páros szám vagy több egymást követő szám).</p>
+                    <ul class="guide-detail-bullets">
+                      <li>🟩 A történelmi sokszög optimális kiegyensúlyozott profilja. Ábrázolt színes alakzat: Az Ön jelenlegi kijelölése, minden tengely pontozása.</li>
+                      <li>🕸️ Koncentrikus hálógyűrűk (25%, 50%, 75%, 100%): Megfelelőségi skála.</li>
+                      <li>👆 Érintse meg bármelyik tengelyt, hogy felfedje azokat a pontos mutatókat, amelyek összehasonlítják a mezőt az ajánlott viszonyítási alappal.</li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">🔔</span>
+                  <h4>Az összegek felosztása</h4>
+                  <span class="guide-tier-badge is-pro">Pro</span>
+                </div>
+                <p class="guide-strategy-desc">Győződjön meg arról, hogy a számok összege a Gauss-féle haranggörbén belülre esik, ahol a legtöbb nyerő húzás történik.</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-sums.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-sums.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-sums.webp" data-w-android="860" data-h-android="1043" data-w-windows="1000" data-h-windows="873" width="860" height="1043" loading="lazy" decoding="async" alt="Az összegek felosztása">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>Győződjön meg arról, hogy a számok összege a Gauss-féle haranggörbén belülre esik, ahol a legtöbb nyerő húzás történik.</p>
+                    <h5>🎨 VIZUÁLIS ELEMEK</h5>
+                    <ul class="guide-detail-bullets">
+                      <li>🔔 Szürke haranggörbe: Az összes lehetséges összeg normális valószínűségi eloszlása.</li>
+                      <li>&quot;Állított zöld terület&quot;: A történelmi nyerő húzások ~70%-a.</li>
+                      <li>📍 Függőleges jelölő: Az Ön rácsja. Zöld (&quot;Ideális&quot;) a zónán belül, piros (&quot;Extrém&quot;) kívül.</li>
+                    </ul>
+                    <h5>💡 TIPP</h5>
+                    <p>Maradjon a zöld haranggörbén belül. Az apró összegeket (pl. 1-2-3-4-5) vagy hatalmas összegeket tartalmazó mezők kombinált valószínűsége minimális.</p>
+                  </div>
+                </details>
+              </article>
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">🕸️</span>
+                  <h4>Párosítsa az Affinity Networket</h4>
+                  <span class="guide-tier-badge is-pro">Pro</span>
+                </div>
+                <p class="guide-strategy-desc">Elemezze a kiválasztott számpárok történelmi együttállását.</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-pairs.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-pairs.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-pairs.webp" data-w-android="860" data-h-android="1115" data-w-windows="1000" data-h-windows="873" width="860" height="1115" loading="lazy" decoding="async" alt="Párosítsa az Affinity Networket">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>Elemezze a kiválasztott számpárok történelmi együttállását.</p>
+                    <h5>🎨 VIZUÁLIS ELEMEK</h5>
+                    <ul class="guide-detail-bullets">
+                      <li>🟣 Lila körök: Az Ön rácsszámai körgyűrűben vannak elrendezve.</li>
+                      <li>Vastag arany vonalak: nagyon gyakori affinitás (nagy affinitás). 🟩 Smaragdzöld vonalak: Folyamatos, szabályosan előforduló párok.</li>
+                      <li>⚪ Finom szürke vonalak: Semleges vagy még nem látott párok.</li>
+                      <li>👆 Érintsen meg egy vonalat a megosztott húzások pontos számának és a közös előfordulások százalékos arányának megjelenítéséhez.</li>
+                    </ul>
+                    <h5>💡 TIPP</h5>
+                    <p>Egyetlen páros kombinációval bizonyítva a párosító egyenleget.</p>
+                  </div>
+                </details>
+              </article>
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">⚡</span>
+                  <h4>Dinamika és legutóbbi lendület</h4>
+                  <span class="guide-tier-badge is-pro">Pro</span>
+                </div>
+                <p class="guide-strategy-desc">Mérje meg az egyes számok közelmúltbeli rajzolási gyakoriságát a hosszú távú előzmény alapvonalához képest.</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-momentum.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-momentum.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-momentum.webp" data-w-android="860" data-h-android="1115" data-w-windows="1000" data-h-windows="873" width="860" height="1115" loading="lazy" decoding="async" alt="Dinamika és legutóbbi lendület">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>Mérje meg az egyes számok közelmúltbeli rajzolási gyakoriságát a hosszú távú előzmény alapvonalához képest.</p>
+                    <h5>🎨 VIZUÁLIS ELEMEK</h5>
+                    <ul class="guide-detail-bullets">
+                      <li>🔵 Felső kék sáv: Általános előzményrajzi gyakoriság.</li>
+                      <li>🟢/🟠 Alsó dinamikus sáv: Legutóbbi gyakoriság. A zöld a gyorsuló lendületet jelöli (&quot;Meleg / Felkapott&quot;), a narancssárga a hűtési tevékenységet (&quot;Hideg / Lags&quot;).</li>
+                      <li>🏷️ Jobb állapotjelvény: Gyors diagnosztika (&quot;Trending&quot;, &quot;Semleges&quot;, &quot;Hideg&quot;).</li>
+                    </ul>
+                    <h5>💡 TIPP</h5>
+                    <p>Az erős közelmúltbeli ütések elkerülése érdekében.</p>
+                  </div>
+                </details>
+              </article>
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">⏳</span>
+                  <h4>Számkésleltetési barométer</h4>
+                  <span class="guide-tier-badge is-pro">Pro</span>
+                </div>
+                <p class="guide-strategy-desc">Nyomon követheti, hogy az egyes kiválasztott számok mennyi ideig hiányoztak a korábbi hiányzási szokásaihoz képest.</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-gaps.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-gaps.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-gaps.webp" data-w-android="860" data-h-android="1115" data-w-windows="1000" data-h-windows="873" width="860" height="1115" loading="lazy" decoding="async" alt="Számkésleltetési barométer">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>Nyomon követheti, hogy az egyes kiválasztott számok mennyi ideig hiányoztak a korábbi hiányzási szokásaihoz képest.</p>
+                    <h5>🎨 VIZUÁLIS ELEMEK</h5>
+                    <p>normál késleltetés (túllépés). késleltetés (közelít vagy meghaladja a történelmi rekordok hiányát).</p>
+                    <ul class="guide-detail-bullets">
+                      <li>🟢 Zöld sáv: Normál hézag (nemrég rajzolva vagy a tipikus cikluson belül).</li>
+                      <li>Narancssárga sáv: Mérsékelt piros sáv</li>
+                      <li>➖ Arany szaggatott jelző: minden idők rekordhiánya ennél a számnál.</li>
+                    </ul>
+                    <h5>💡 TIPP</h5>
+                    <p>Kerülje a kritikus piros késleltetési számokból álló mező felépítését: statisztikailag nagyon ritkák az egyidejű rekordok.</p>
+                  </div>
+                </details>
+              </article>
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">📈</span>
+                  <h4>Történelmi slágerek idővonala</h4>
+                  <span class="guide-tier-badge is-pro">Pro</span>
+                </div>
+                <p class="guide-strategy-desc">Ellenőrizze, hogy az Ön kombinációja vagy jelentős részhalmazai (2, 3, 4, 5 egyező szám) megjelentek-e a múltbeli sorsolások során.</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-hits.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-hits.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-hits.webp" data-w-android="860" data-h-android="1115" data-w-windows="1000" data-h-windows="873" width="860" height="1115" loading="lazy" decoding="async" alt="Történelmi slágerek idővonala">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>Ellenőrizze, hogy az Ön kombinációja vagy jelentős részhalmazai (2, 3, 4, 5 egyező szám) megjelentek-e a múltbeli sorsolások során.</p>
+                    <h5>🎨 VIZUÁLIS ELEMEK</h5>
+                    <p>:👆 A 6 számból álló jackpot kombináció szinte soha nem ismétlődött meg ugyanúgy a nemzeti lottó történetében.</p>
+                    <ul class="guide-detail-bullets">
+                      <li>📅 Vízszintes idővonal: A bal oldalon lévő legrégebbi húzástól a jobb oldalon lévő legfrissebb sorsolásig.</li>
+                      <li>Aranysávok: 5 vagy 6. (majdnem tökéletes egyezés).</li>
+                      <li>🔴 Piros sávok: A múltbeli sorsolások 4 számot osztanak meg.</li>
+                      <li>🟠 Narancssárga sávok: A múltbeli sorsolások 3 számot osztanak meg.</li>
+                      <li>🔵 Cián sávok: A múltbeli sorsolások 2 számot osztanak meg.</li>
+                      <li>👆 Érintsen meg egy sávot a sorsolás dátumának és a pontos egyező IP-címének megtekintéséhez.</li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+              <article class="guide-strategy-card">
+                <div class="guide-strategy-head">
+                  <span class="guide-strategy-icon" aria-hidden="true">🧭</span>
+                  <h4>Szelvény térbeli eloszlása</h4>
+                  <span class="guide-tier-badge is-pro">Pro</span>
+                </div>
+                <p class="guide-strategy-desc">Jelenítse meg a számok geometriai elrendezését közvetlenül a sorsolási játékszelvényen.</p>
+                <details class="guide-strategy-details">
+                  <summary>Értsd meg ezt a diagramot</summary>
+                  <div class="guide-strategy-detail-body">
+                    <figure class="guide-catalog-shot" data-platform-view="android">
+                      <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                        <img src="../../../assets/hu/guide/android-checker-chart-spatial.webp" data-src-android="../../../assets/hu/guide/android-checker-chart-spatial.webp" data-src-windows="../../../assets/hu/guide/win-checker-chart-spatial.webp" data-w-android="860" data-h-android="1115" data-w-windows="1000" data-h-windows="873" width="860" height="1115" loading="lazy" decoding="async" alt="Szelvény térbeli eloszlása">
+                        <span class="zoom" aria-hidden="true"></span>
+                      </button>
+                    </figure>
+                    <h5>🎯 CÉL</h5>
+                    <p>Jelenítse meg a számok geometriai elrendezését közvetlenül a sorsolási játékszelvényen.</p>
+                    <h5>🎨 LÁTÁSELEMEK</h5>
+                    <ul class="guide-detail-bullets">
+                      <li>🟣 Lila cellák: A kiválasztott számok a játékszelvényen.</li>
+                      <li>🎯 Center gold bullseye: Az arany telitalálat középpontja: az arany súlypontjának geometriai kijelölése.•b. szaggatott kör: A teljes eloszlási sugár a csúszáson.</li>
+                      <li>🏷️ Legjobb diagnosztikai jelvény: Elrendezés értékelése (pl. &quot;Kiegyensúlyozott elrendezés&quot; vagy &quot;Túlfürtözött&quot;).</li>
+                    </ul>
+                    <h5>💡 TIPP</h5>
+                    <p>Kerülje el a sűrű klasztereket egyetlen sarokban vagy a nyilvánvaló, geometriai átlós vonalak gyakori geometriai alakzatait.</p>
+                  </div>
+                </details>
+              </article>
+            </div>
+          </div>
+          <p class="guide-catalog-context">Alapértelmezés szerint 5 ellenőrző diagram látható az Ellenőrzőben. Mind a 9 diagramot bármikor be- vagy kikapcsolhatod a Beállítások → Lottók → Auditdiagramok menüben.</p>
+        </section>
+        <p class="guide-disclaimer">Fontos emlékeztető: A LotoExpert egy statisztikai elemző és mezőszervező eszköz. A sorsolások teljesen véletlenszerűek; semmilyen módszer nem jósolja meg és nem garantálja a nyereményt. Ez az útmutató és a megjelenített eredmények soha nem helyettesítik a hivatalos szelvényigazolást.</p>
+        <nav class="guide-pager" aria-label="Pagination">
+          <a class="prev" href="../statistics/"><span>← Előző útmutató</span><strong>Statisztikák és diagramok értelmezése</strong></a>
+          <a class="next" href="../tickets/"><span>Következő útmutató →</span><strong>Szelvények és nyeremények követése</strong></a>
+        </nav>
+        <aside class="guide-cta">
+          <div>
+            <h2>Készen áll a LotoExpert kipróbálására?</h2>
+            <p>Ingyenesen elérhető Androidon és Windowson, opcionális szinkronizálással akár 3 eszközön.</p>
+          </div>
+          <div class="store-links">
+            <a class="store-link primary" href="https://play.google.com/store/apps/details?id=com.yvanf.lotoexpert">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="https://apps.microsoft.com/detail/9N9H5VJGSHB5">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../../../hu/" aria-label="LotoExpert"><img src="../../../assets/logo.webp" width="34" height="34" alt=""><span>LotoExpert</span></a>
+      <nav class="footer-links">
+        <a href="../../../hu/guide/">Útmutató</a>
+        <a href="mailto:LotoExpert.contact@gmail.com">Támogatás</a>
+        <a href="../../../legal/hu-HU/privacy.html">Adatvédelem</a>
+        <a href="../../../legal/hu-HU/terms.html">Felhasználási feltételek</a>
+      </nav>
+    </div>
+  </footer>
+  <dialog class="lightbox" id="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-header">
+      <h2 id="lightbox-title"></h2>
+      <form method="dialog"><button type="submit">Bezárás</button></form>
+    </div>
+    <img id="lightbox-image" alt="">
+  </dialog>
+</body>
+</html>

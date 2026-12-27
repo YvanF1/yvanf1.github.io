@@ -1,0 +1,1647 @@
+{
+  "version": 2,
+  "baseSlug": "guide",
+  "euroMillionsLangs": [
+    "fr",
+    "en",
+    "es",
+    "pt"
+  ],
+  "eurojackpotLangs": [
+    "de",
+    "it",
+    "da",
+    "sv",
+    "no",
+    "pl",
+    "cs",
+    "hu",
+    "is"
+  ],
+  "categories": [
+    {
+      "id": "onboarding",
+      "titleKey": "catOnboardingTitle",
+      "descKey": "catOnboardingDesc"
+    },
+    {
+      "id": "pages",
+      "titleKey": "catPagesTitle",
+      "descKey": "catPagesDesc"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "getting-started",
+      "category": "onboarding",
+      "icon": "🧭",
+      "order": 1,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-wizard-1",
+        "windows": "guide/win-wizard-1",
+        "androidFallback": "settings"
+      },
+      "steps": [
+        {
+          "id": "wizard-1",
+          "shot": {
+            "android": "guide/android-wizard-1",
+            "windows": "guide/win-wizard-1",
+            "androidFallback": "settings"
+          },
+          "pins": [
+            {
+              "windows": [
+                68.0,
+                17.5
+              ],
+              "android": [
+                48.0,
+                26.5
+              ]
+            },
+            {
+              "windows": [
+                54.0,
+                52.0
+              ],
+              "android": [
+                50.0,
+                86.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wizard-2",
+          "shot": {
+            "android": "guide/android-wizard-2",
+            "windows": "guide/win-wizard-2",
+            "androidFallback": "settings"
+          }
+        },
+        {
+          "id": "wizard-3",
+          "shot": {
+            "android": "guide/android-wizard-3",
+            "windows": "guide/win-wizard-3",
+            "androidFallback": "home"
+          },
+          "pins": [
+            {
+              "windows": [
+                72.5,
+                24.0
+              ],
+              "android": [
+                29.0,
+                27.0
+              ]
+            },
+            {
+              "windows": [
+                64.0,
+                47.0
+              ],
+              "android": [
+                67.0,
+                59.5
+              ],
+              "androidEurojackpot": [
+                67.0,
+                52.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wizard-4",
+          "shot": {
+            "android": "guide/android-wizard-4",
+            "windows": "guide/win-wizard-4",
+            "androidFallback": "settings"
+          }
+        },
+        {
+          "id": "wizard-5",
+          "shot": {
+            "android": "guide/android-wizard-5",
+            "windows": "guide/win-wizard-5",
+            "androidFallback": "settings"
+          },
+          "pins": [
+            {
+              "windows": [
+                44.0,
+                17.2
+              ],
+              "android": [
+                35.0,
+                16.0
+              ]
+            },
+            {
+              "windows": [
+                67.0,
+                30.0
+              ],
+              "android": [
+                83.0,
+                34.8
+              ]
+            },
+            {
+              "windows": [
+                21.8,
+                95.8
+              ],
+              "android": [
+                26.0,
+                94.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wizard-6",
+          "shot": {
+            "android": "guide/android-wizard-6",
+            "windows": "guide/win-wizard-6",
+            "androidFallback": "settings"
+          },
+          "pins": [
+            {
+              "windows": [
+                66.0,
+                31.8
+              ],
+              "android": [
+                83.0,
+                35.5
+              ]
+            },
+            {
+              "windows": [
+                66.0,
+                49.0
+              ],
+              "android": [
+                83.0,
+                58.0
+              ]
+            },
+            {
+              "windows": [
+                55.0,
+                58.2
+              ],
+              "android": [
+                83.0,
+                66.5
+              ]
+            },
+            {
+              "windows": [
+                66.0,
+                71.5
+              ],
+              "android": [
+                83.0,
+                85.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wizard-7",
+          "shot": {
+            "android": "guide/android-wizard-7",
+            "windows": "guide/win-wizard-7",
+            "androidFallback": "home"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "home",
+      "category": "pages",
+      "icon": "🏠",
+      "order": 2,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-home",
+        "windows": "guide/win-home",
+        "androidFallback": "home"
+      },
+      "steps": [
+        {
+          "id": "home-dashboard",
+          "shot": {
+            "android": "guide/android-home",
+            "windows": "guide/win-home",
+            "androidFallback": "home"
+          },
+          "pins": [
+            {
+              "windows": [
+                70.0,
+                6.2
+              ],
+              "android": [
+                50.0,
+                93.0
+              ]
+            },
+            {
+              "windows": [
+                88.5,
+                96.5
+              ],
+              "android": [
+                87.5,
+                53.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "home-layout",
+          "shot": {
+            "android": "guide/android-home-detailed",
+            "windows": "guide/win-home-detailed",
+            "androidFallback": "home"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "generator",
+      "category": "pages",
+      "icon": "🎲",
+      "order": 3,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-generator",
+        "windows": "guide/win-generator",
+        "androidFallback": "generator"
+      },
+      "steps": [
+        {
+          "id": "select-game",
+          "shot": {
+            "android": "guide/android-generator",
+            "windows": "guide/win-generator",
+            "androidFallback": "generator"
+          },
+          "pins": [
+            {
+              "windows": [
+                19.5,
+                21.3
+              ],
+              "android": [
+                86.0,
+                22.0
+              ]
+            },
+            {
+              "windows": [
+                25.5,
+                31.8
+              ],
+              "android": [
+                32.0,
+                35.0
+              ]
+            },
+            {
+              "windows": [
+                13.8,
+                39.5
+              ],
+              "android": [
+                72.0,
+                42.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "configure-options",
+          "shot": {
+            "android": "guide/android-generator-options",
+            "windows": "guide/win-generator",
+            "androidFallback": "generator"
+          },
+          "pins": [
+            {
+              "windows": [
+                19.0,
+                43.8
+              ],
+              "android": [
+                60.0,
+                16.0
+              ]
+            },
+            {
+              "windows": [
+                29.0,
+                49.6
+              ],
+              "android": [
+                88.0,
+                16.0
+              ]
+            },
+            {
+              "windows": [
+                17.5,
+                76.8
+              ],
+              "android": [
+                87.0,
+                59.0
+              ]
+            },
+            {
+              "windows": [
+                21.5,
+                93.8
+              ],
+              "android": [
+                85.0,
+                74.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "review-grids",
+          "shot": {
+            "android": "guide/android-generator-results",
+            "windows": "guide/win-generator",
+            "androidFallback": "generated"
+          },
+          "pins": [
+            {
+              "windows": [
+                55.0,
+                25.4
+              ],
+              "android": [
+                87.0,
+                14.5
+              ]
+            },
+            {
+              "windows": [
+                51.5,
+                40.0
+              ],
+              "android": [
+                46.0,
+                44.5
+              ]
+            },
+            {
+              "windows": [
+                83.5,
+                40.0
+              ],
+              "android": [
+                17.0,
+                44.5
+              ]
+            },
+            {
+              "windows": [
+                52.0,
+                94.6
+              ],
+              "android": [
+                21.0,
+                83.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "strategies",
+      "category": "pages",
+      "icon": "🧠",
+      "order": 4,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-strategies-guide",
+        "windows": "guide/win-strategies-guide",
+        "androidFallback": "generator"
+      },
+      "steps": [
+        {
+          "id": "simple-strategies",
+          "shot": {
+            "android": "guide/android-strategies-guide",
+            "windows": "guide/win-strategies-guide",
+            "androidFallback": "generator"
+          },
+          "pins": [
+            {
+              "windows": [
+                55.0,
+                29.0
+              ],
+              "android": [
+                50.0,
+                22.0
+              ]
+            },
+            {
+              "windows": [
+                67.8,
+                37.8
+              ],
+              "android": [
+                50.0,
+                40.0
+              ]
+            },
+            {
+              "windows": [
+                64.5,
+                67.0
+              ],
+              "android": [
+                50.0,
+                62.0
+              ]
+            },
+            {
+              "windows": [
+                44.5,
+                77.9
+              ],
+              "android": [
+                50.0,
+                80.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-strategies",
+          "shot": {
+            "android": "guide/android-strategies-detail",
+            "windows": "guide/win-strategies-detail",
+            "androidFallback": "statistics"
+          },
+          "pins": [
+            {
+              "windows": [
+                51.5,
+                17.5
+              ],
+              "android": [
+                35.0,
+                64.5
+              ]
+            },
+            {
+              "windows": [
+                42.0,
+                23.6
+              ],
+              "android": [
+                80.0,
+                68.5
+              ]
+            },
+            {
+              "windows": [
+                58.0,
+                40.5
+              ],
+              "android": [
+                45.0,
+                78.5
+              ]
+            },
+            {
+              "windows": [
+                66.0,
+                77.0
+              ],
+              "android": [
+                45.0,
+                87.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "reduced-system",
+      "category": "pages",
+      "icon": "🛡️",
+      "order": 5,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-strategies-reduced",
+        "windows": "guide/win-strategies-reduced",
+        "androidFallback": "generated"
+      },
+      "steps": [
+        {
+          "id": "choose-guarantee",
+          "shot": {
+            "android": "guide/android-strategies-reduced",
+            "windows": "guide/win-strategies-reduced",
+            "androidFallback": "generated"
+          },
+          "pins": [
+            {
+              "windows": [
+                19.0,
+                20.0
+              ],
+              "android": [
+                45.0,
+                26.8
+              ]
+            },
+            {
+              "windows": [
+                27.8,
+                32.0
+              ],
+              "android": [
+                79.0,
+                33.5
+              ]
+            },
+            {
+              "windows": [
+                22.5,
+                44.5
+              ],
+              "android": [
+                46.0,
+                50.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "build-pool",
+          "shot": {
+            "android": "guide/android-strategies-reduced",
+            "windows": "guide/win-strategies-reduced",
+            "androidFallback": "generated"
+          },
+          "pins": [
+            {
+              "windows": [
+                16.8,
+                57.5
+              ],
+              "android": [
+                65.0,
+                67.5
+              ]
+            },
+            {
+              "windows": [
+                26.1,
+                69.0
+              ],
+              "android": [
+                75.0,
+                75.0
+              ]
+            },
+            {
+              "windows": [
+                25.8,
+                84.0
+              ],
+              "android": [
+                56.0,
+                83.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "generate-validate",
+          "shot": {
+            "android": "guide/android-strategies-reduced-results",
+            "windows": "guide/win-strategies-reduced",
+            "androidFallback": "generated"
+          },
+          "pins": [
+            {
+              "windows": [
+                46.8,
+                18.7
+              ],
+              "android": [
+                56.0,
+                6.8
+              ]
+            },
+            {
+              "windows": [
+                76.0,
+                25.0
+              ],
+              "android": [
+                52.0,
+                33.5
+              ]
+            },
+            {
+              "windows": [
+                60.8,
+                47.8
+              ],
+              "android": [
+                63.0,
+                51.0
+              ]
+            },
+            {
+              "windows": [
+                52.2,
+                94.6
+              ],
+              "android": [
+                32.0,
+                83.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "statistics",
+      "category": "pages",
+      "icon": "📊",
+      "order": 6,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-statistics",
+        "windows": "guide/win-statistics",
+        "androidFallback": "statistics"
+      },
+      "steps": [
+        {
+          "id": "choose-scope",
+          "shot": {
+            "android": "guide/android-statistics",
+            "windows": "guide/win-statistics",
+            "androidFallback": "statistics"
+          },
+          "pins": [
+            {
+              "windows": [
+                15.8,
+                21.2
+              ],
+              "android": [
+                50.0,
+                16.5
+              ]
+            },
+            {
+              "windows": [
+                28.0,
+                27.9
+              ],
+              "android": [
+                50.0,
+                24.5
+              ]
+            },
+            {
+              "windows": [
+                91.0,
+                34.4
+              ],
+              "android": [
+                86.0,
+                34.5
+              ]
+            },
+            {
+              "windows": [
+                91.0,
+                71.7
+              ],
+              "android": [
+                52.0,
+                53.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "read-charts",
+          "shot": {
+            "android": "guide/android-statistics-parity",
+            "windows": "guide/win-statistics-parity",
+            "androidFallback": "statistics"
+          },
+          "pins": [
+            {
+              "windows": [
+                43.0,
+                45.2
+              ],
+              "android": [
+                50.0,
+                6.8
+              ]
+            },
+            {
+              "windows": [
+                21.5,
+                68.5
+              ],
+              "android": [
+                26.0,
+                38.5
+              ]
+            },
+            {
+              "windows": [
+                58.0,
+                62.5
+              ],
+              "android": [
+                50.0,
+                67.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "compare-pool",
+          "shot": {
+            "android": "guide/android-statistics-ranking",
+            "windows": "guide/win-statistics-ranking",
+            "androidFallback": "statistics"
+          },
+          "pins": [
+            {
+              "windows": [
+                16.0,
+                30.8
+              ],
+              "android": [
+                29.0,
+                33.5
+              ]
+            },
+            {
+              "windows": [
+                91.5,
+                22.8
+              ],
+              "android": [
+                71.0,
+                33.5
+              ]
+            },
+            {
+              "windows": [
+                92.5,
+                39.2
+              ],
+              "android": [
+                86.0,
+                44.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "checker",
+      "category": "pages",
+      "icon": "🔍",
+      "order": 7,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-results",
+        "windows": "guide/win-results",
+        "androidFallback": "results"
+      },
+      "steps": [
+        {
+          "id": "enter-grid",
+          "shot": {
+            "android": "guide/android-results",
+            "windows": "guide/win-results",
+            "androidFallback": "results"
+          },
+          "pins": [
+            {
+              "windows": [
+                18.0,
+                21.8
+              ],
+              "android": [
+                48.0,
+                17.5
+              ]
+            },
+            {
+              "windows": [
+                85.0,
+                34.8
+              ],
+              "android": [
+                66.5,
+                32.5
+              ]
+            },
+            {
+              "windows": [
+                91.0,
+                41.5
+              ],
+              "android": [
+                82.5,
+                32.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "past-matches",
+          "shot": {
+            "android": "guide/android-checker-from-gen",
+            "windows": "guide/win-checker-from-gen",
+            "androidFallback": "results"
+          },
+          "pins": [
+            {
+              "windows": [
+                66.2,
+                51.5
+              ],
+              "android": [
+                50.0,
+                20.0
+              ]
+            },
+            {
+              "windows": [
+                88.5,
+                55.2
+              ],
+              "android": [
+                66.5,
+                39.0
+              ]
+            },
+            {
+              "windows": [
+                90.0,
+                87.2
+              ],
+              "android": [
+                82.5,
+                39.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "audit-gauges",
+          "shot": {
+            "android": "guide/android-checker-audit",
+            "windows": "guide/win-checker-audit",
+            "androidFallback": "results"
+          },
+          "pins": [
+            {
+              "windows": [
+                69.5,
+                41.5
+              ],
+              "android": [
+                46.0,
+                23.0
+              ]
+            },
+            {
+              "windows": [
+                92.0,
+                58.0
+              ],
+              "android": [
+                74.0,
+                38.0
+              ]
+            },
+            {
+              "windows": [
+                92.0,
+                96.4
+              ],
+              "android": [
+                74.0,
+                75.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "from-generator",
+          "shot": {
+            "android": "guide/android-generator-results",
+            "windows": "guide/win-generator",
+            "androidFallback": "generated"
+          },
+          "pins": [
+            {
+              "windows": [
+                51.5,
+                39.8
+              ],
+              "android": [
+                87.0,
+                14.5
+              ]
+            },
+            {
+              "windows": [
+                59.0,
+                52.8
+              ],
+              "android": [
+                46.0,
+                44.5
+              ]
+            },
+            {
+              "windows": [
+                42.2,
+                66.2
+              ],
+              "android": [
+                76.0,
+                44.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "return-to-generator",
+          "shot": {
+            "android": "guide/android-checker-return",
+            "windows": "guide/win-checker-return",
+            "androidFallback": "results"
+          },
+          "pins": [
+            {
+              "windows": [
+                94.0,
+                22.8
+              ],
+              "android": [
+                50.0,
+                50.0
+              ]
+            },
+            {
+              "windows": [
+                83.0,
+                87.6
+              ],
+              "android": [
+                50.0,
+                71.5
+              ]
+            },
+            {
+              "windows": [
+                92.5,
+                93.8
+              ],
+              "android": [
+                50.0,
+                79.8
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tickets",
+      "category": "pages",
+      "icon": "🎟️",
+      "order": 8,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-tickets",
+        "windows": "guide/win-tickets",
+        "androidFallback": "tickets"
+      },
+      "steps": [
+        {
+          "id": "save-ticket",
+          "shot": {
+            "android": "guide/android-generator-results",
+            "windows": "guide/win-generator",
+            "androidFallback": "generated"
+          },
+          "pins": [
+            {
+              "windows": [
+                89.5,
+                13.8
+              ],
+              "android": [
+                74.0,
+                14.5
+              ]
+            },
+            {
+              "windows": [
+                51.5,
+                39.8
+              ],
+              "android": [
+                17.0,
+                44.5
+              ]
+            },
+            {
+              "windows": [
+                52.2,
+                94.8
+              ],
+              "android": [
+                21.0,
+                83.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "track-status",
+          "shot": {
+            "android": "guide/android-tickets",
+            "windows": "guide/win-tickets",
+            "androidFallback": "tickets"
+          },
+          "pins": [
+            {
+              "windows": [
+                85.2,
+                21.0
+              ],
+              "android": [
+                65.5,
+                16.5
+              ]
+            },
+            {
+              "windows": [
+                94.5,
+                34.0
+              ],
+              "android": [
+                50.0,
+                31.0
+              ]
+            },
+            {
+              "windows": [
+                90.5,
+                48.0
+              ],
+              "android": [
+                80.0,
+                51.0
+              ]
+            },
+            {
+              "windows": [
+                87.0,
+                62.0
+              ],
+              "android": [
+                88.0,
+                77.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check-prizes",
+          "shot": {
+            "android": "guide/android-tickets-gain",
+            "windows": "guide/win-tickets-gain",
+            "androidFallback": "tickets"
+          },
+          "pins": [
+            {
+              "windows": [
+                21.2,
+                57.0
+              ],
+              "windowsEurojackpot": [
+                21.2,
+                44.5
+              ],
+              "android": [
+                46.0,
+                46.5
+              ],
+              "androidEurojackpot": [
+                46.0,
+                29.0
+              ]
+            },
+            {
+              "windows": [
+                90.8,
+                72.5
+              ],
+              "windowsEurojackpot": [
+                91.0,
+                58.6
+              ],
+              "android": [
+                86.0,
+                75.0
+              ],
+              "androidEurojackpot": [
+                86.0,
+                53.0
+              ]
+            },
+            {
+              "windows": [
+                88.2,
+                57.5
+              ],
+              "windowsEurojackpot": [
+                87.5,
+                44.8
+              ],
+              "android": [
+                80.0,
+                47.0
+              ],
+              "androidEurojackpot": [
+                79.0,
+                25.0
+              ]
+            },
+            {
+              "windows": [
+                23.8,
+                80.5
+              ],
+              "windowsEurojackpot": [
+                23.8,
+                67.8
+              ],
+              "android": [
+                40.0,
+                83.5
+              ],
+              "androidEurojackpot": [
+                32.0,
+                62.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "draws",
+      "category": "pages",
+      "icon": "📅",
+      "order": 9,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-draws",
+        "windows": "guide/win-draws",
+        "androidFallback": "draws"
+      },
+      "steps": [
+        {
+          "id": "browse-history",
+          "shot": {
+            "android": "guide/android-draws",
+            "windows": "guide/win-draws",
+            "androidFallback": "draws"
+          },
+          "pins": [
+            {
+              "windows": [
+                20.0,
+                12.8
+              ],
+              "android": [
+                76.0,
+                4.0
+              ]
+            },
+            {
+              "windows": [
+                16.0,
+                26.2
+              ],
+              "android": [
+                77.0,
+                22.8
+              ]
+            },
+            {
+              "windows": [
+                27.0,
+                56.2
+              ],
+              "android": [
+                56.0,
+                62.5
+              ]
+            },
+            {
+              "windows": [
+                86.5,
+                45.0
+              ],
+              "android": [
+                92.0,
+                58.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "filter-period",
+          "shot": {
+            "android": "guide/android-draws-period",
+            "windows": "guide/win-draws-period",
+            "androidFallback": "draws"
+          },
+          "pins": [
+            {
+              "windows": [
+                20.5,
+                32.5
+              ],
+              "android": [
+                86.0,
+                12.2
+              ]
+            },
+            {
+              "windows": [
+                59.0,
+                31.2
+              ],
+              "android": [
+                50.0,
+                21.5
+              ]
+            },
+            {
+              "windows": [
+                46.0,
+                48.8
+              ],
+              "android": [
+                50.0,
+                42.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sync-manual",
+          "shot": {
+            "android": "guide/android-draws-menu",
+            "windows": "guide/win-draws-menu",
+            "androidFallback": "draws"
+          },
+          "pins": [
+            {
+              "windows": [
+                94.8,
+                26.2
+              ],
+              "android": [
+                90.0,
+                22.8
+              ]
+            },
+            {
+              "windows": [
+                53.0,
+                44.8
+              ],
+              "android": [
+                45.0,
+                42.5
+              ]
+            },
+            {
+              "windows": [
+                38.0,
+                51.8
+              ],
+              "android": [
+                45.0,
+                56.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "account-sync",
+      "category": "pages",
+      "icon": "☁️",
+      "order": 10,
+      "type": "howto",
+      "defaultShot": {
+        "android": "guide/android-account-profile",
+        "windows": "guide/win-account-profile",
+        "androidFallback": "settings"
+      },
+      "steps": [
+        {
+          "id": "create-account",
+          "shot": {
+            "android": "guide/android-account-profile",
+            "windows": "guide/win-account-profile",
+            "androidFallback": "settings"
+          },
+          "pins": [
+            {
+              "windows": [
+                19.8,
+                17.6
+              ],
+              "android": [
+                77.0,
+                17.5
+              ]
+            },
+            {
+              "windows": [
+                24.0,
+                38.8
+              ],
+              "android": [
+                42.0,
+                48.5
+              ]
+            },
+            {
+              "windows": [
+                92.0,
+                51.8
+              ],
+              "android": [
+                79.0,
+                67.5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "manage-devices",
+          "shot": {
+            "android": "guide/android-account-devices",
+            "windows": "guide/win-account-devices",
+            "androidFallback": "settings"
+          },
+          "pins": [
+            {
+              "windows": [
+                18.0,
+                32.5
+              ],
+              "android": [
+                62.0,
+                2.0
+              ]
+            },
+            {
+              "windows": [
+                90.0,
+                49.5
+              ],
+              "android": [
+                90.0,
+                9.5
+              ]
+            },
+            {
+              "windows": [
+                16.2,
+                65.0
+              ],
+              "android": [
+                54.0,
+                30.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "notifications",
+          "shot": {
+            "android": "guide/android-account-notifications",
+            "windows": "guide/win-account-notifications",
+            "androidFallback": "settings"
+          },
+          "pins": [
+            {
+              "windows": [
+                71.0,
+                20.5
+              ],
+              "android": [
+                45.0,
+                26.5
+              ]
+            },
+            {
+              "windows": [
+                69.0,
+                45.8
+              ],
+              "android": [
+                83.0,
+                55.0
+              ]
+            },
+            {
+              "windows": [
+                58.5,
+                36.8
+              ],
+              "android": [
+                50.0,
+                42.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "notifications-backup",
+          "shot": {
+            "android": "guide/android-account-backup",
+            "windows": "guide/win-account-backup",
+            "androidFallback": "settings"
+          },
+          "pins": [
+            {
+              "windows": [
+                25.5,
+                20.5
+              ],
+              "android": [
+                50.0,
+                13.0
+              ]
+            },
+            {
+              "windows": [
+                24.0,
+                53.8
+              ],
+              "android": [
+                45.0,
+                25.5
+              ]
+            },
+            {
+              "windows": [
+                50.0,
+                61.5
+              ],
+              "android": [
+                72.0,
+                37.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pro-faq",
+      "category": "pages",
+      "icon": "⭐",
+      "order": 11,
+      "type": "faq",
+      "defaultShot": {
+        "android": "guide/android-home",
+        "windows": "guide/win-home",
+        "androidFallback": "home"
+      },
+      "steps": [
+        {
+          "id": "free-vs-pro",
+          "shot": {
+            "android": "guide/android-home",
+            "windows": "guide/win-home",
+            "androidFallback": "home"
+          },
+          "pins": [
+            {
+              "windows": [
+                45.5,
+                56.5
+              ],
+              "android": [
+                27.0,
+                59.0
+              ]
+            },
+            {
+              "windows": [
+                88.5,
+                28.0
+              ],
+              "android": [
+                73.0,
+                74.0
+              ]
+            },
+            {
+              "windows": [
+                88.5,
+                96.5
+              ],
+              "android": [
+                50.0,
+                93.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pass-and-trial",
+          "shot": {
+            "android": "guide/android-account-profile",
+            "windows": "guide/win-account-profile",
+            "androidFallback": "settings"
+          },
+          "pins": [
+            {
+              "windows": [
+                24.0,
+                38.8
+              ],
+              "android": [
+                32.0,
+                52.0
+              ]
+            },
+            {
+              "windows": [
+                92.0,
+                46.2
+              ],
+              "android": [
+                69.0,
+                58.5
+              ]
+            },
+            {
+              "windows": [
+                18.5,
+                58.6
+              ],
+              "android": [
+                30.0,
+                77.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

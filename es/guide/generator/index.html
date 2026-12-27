@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es-ES" data-root="../../../" data-page-locale="es-ES" data-guide-slug="generator">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10142b">
+  <meta name="description" content="Cree de 1 a 100 combinaciones eligiendo su estrategia, sus números favoritos y sus filtros de reparto.">
+  <title>Generar combinaciones — LotoExpert</title>
+  <link rel="canonical" href="https://yvanf1.github.io/es/guide/generator/">
+  <link rel="alternate" hreflang="cs" href="https://yvanf1.github.io/cs/guide/generator/">
+  <link rel="alternate" hreflang="da" href="https://yvanf1.github.io/da/guide/generator/">
+  <link rel="alternate" hreflang="de" href="https://yvanf1.github.io/de/guide/generator/">
+  <link rel="alternate" hreflang="en" href="https://yvanf1.github.io/en/guide/generator/">
+  <link rel="alternate" hreflang="es" href="https://yvanf1.github.io/es/guide/generator/">
+  <link rel="alternate" hreflang="fr" href="https://yvanf1.github.io/guide/generator/">
+  <link rel="alternate" hreflang="hu" href="https://yvanf1.github.io/hu/guide/generator/">
+  <link rel="alternate" hreflang="is" href="https://yvanf1.github.io/is/guide/generator/">
+  <link rel="alternate" hreflang="it" href="https://yvanf1.github.io/it/guide/generator/">
+  <link rel="alternate" hreflang="no" href="https://yvanf1.github.io/no/guide/generator/">
+  <link rel="alternate" hreflang="pl" href="https://yvanf1.github.io/pl/guide/generator/">
+  <link rel="alternate" hreflang="pt" href="https://yvanf1.github.io/pt/guide/generator/">
+  <link rel="alternate" hreflang="sv" href="https://yvanf1.github.io/sv/guide/generator/">
+  <link rel="alternate" hreflang="x-default" href="https://yvanf1.github.io/guide/generator/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LotoExpert">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://yvanf1.github.io/es/guide/generator/">
+  <meta property="og:title" content="Generar combinaciones — LotoExpert">
+  <meta property="og:description" content="Cree de 1 a 100 combinaciones eligiendo su estrategia, sus números favoritos y sus filtros de reparto.">
+  <meta property="og:image" content="https://yvanf1.github.io/assets/og-icon-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Generar combinaciones — LotoExpert">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generar combinaciones — LotoExpert">
+  <meta name="twitter:description" content="Cree de 1 a 100 combinaciones eligiendo su estrategia, sus números favoritos y sus filtros de reparto.">
+  <meta name="twitter:image" content="https://yvanf1.github.io/assets/es/og.jpg">
+  <meta name="twitter:image:alt" content="Generar combinaciones — LotoExpert">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "LotoExpert",
+      "item": "https://yvanf1.github.io/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cómo usar LotoExpert",
+      "item": "https://yvanf1.github.io/es/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Generar combinaciones",
+      "item": "https://yvanf1.github.io/es/guide/generator/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Generar combinaciones",
+  "description": "Cree de 1 a 100 combinaciones eligiendo su estrategia, sus números favoritos y sus filtros de reparto.",
+  "inLanguage": "es-ES",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Elegir el juego y consultar el último sorteo",
+      "text": "Arriba a la izquierda del Generador, seleccione su lotería y consulte al instante los datos del último sorteo oficial."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Ajustar la estrategia, el perfil y los favoritos",
+      "text": "Despliegue las opciones (rueda dentada ⚙️) para personalizar la generación según sus preferencias:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Gestionar sus combinaciones generadas (validadas, contraídas o por revisar)",
+      "text": "El panel derecho muestra sus 5 combinaciones generadas y su estado («3/5 validada(s)»):"
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="../../../assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="../../../styles.css?v=2">
+  <script defer src="../../../guide.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../../es/" aria-label="LotoExpert">
+        <img src="../../../assets/logo.webp" width="36" height="36" alt="">
+        <span>LotoExpert</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../../es/#screens">Capturas</a>
+        <a href="../../../es/#about">Acerca de</a>
+        <a href="../../../es/guide/" class="nav-guide-keep">Guía</a>
+      </nav>
+      <label class="language">
+        <span class="globe" aria-hidden="true"></span>
+        <span class="visually-hidden">Idioma</span>
+        <select id="language" disabled>
+          <option value="cs-CZ" lang="cs">Čeština</option>
+          <option value="da-DK" lang="da">Dansk</option>
+          <option value="de-DE" lang="de">Deutsch</option>
+          <option value="en-GB" lang="en">English</option>
+          <option value="es-ES" lang="es" selected>Español</option>
+          <option value="fr-FR" lang="fr">Français</option>
+          <option value="hu-HU" lang="hu">Magyar</option>
+          <option value="is-IS" lang="is">Íslenska</option>
+          <option value="it-IT" lang="it">Italiano</option>
+          <option value="no-NO" lang="no">Norsk</option>
+          <option value="pl-PL" lang="pl">Polski</option>
+          <option value="pt-PT" lang="pt">Português</option>
+          <option value="sv-SE" lang="sv">Svenska</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main">
+    <section class="guide-hero">
+      <div class="wrap">
+        <nav aria-label="Breadcrumb">
+          <ol class="guide-breadcrumb">
+            <li><a href="../../../es/">LotoExpert</a></li>
+            <li><a href="../">Guía</a></li>
+            <li aria-current="page">Generar combinaciones</li>
+          </ol>
+        </nav>
+        <h1>Generar combinaciones</h1>
+        <p class="guide-hero-lead">El módulo Generador permite crear combinaciones estructuradas en pocos segundos mientras las compara con el historial oficial.</p>
+        <div class="guide-hero-meta">
+          <span class="guide-game-badge">🎯 Ejemplos ilustrados: EuroMillions</span>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="guide-toolbar-label">Capturas:</span>
+            <div class="platform-switch" role="group" aria-label="Capturas:">
+              <button type="button" data-platform="android" aria-pressed="false" disabled>Android</button>
+              <button type="button" data-platform="windows" aria-pressed="false" disabled>Windows</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="guide-main">
+      <div class="wrap">
+        <div class="guide-steps">
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Paso 1</span>
+              <h2>Elegir el juego y consultar el último sorteo</h2>
+              <p data-platform-only="windows">Arriba a la izquierda del Generador, seleccione su lotería y consulte al instante los datos del último sorteo oficial.</p>
+              <p data-platform-only="android" hidden>En la parte superior del Generador, seleccione su lotería y consulte al instante los datos del último sorteo oficial.</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>Selector de juego (aquí EuroMillions) y botón «Guía» para conocer el funcionamiento.</span></li>
+                <li><span class="guide-point-num">2</span><span>Último sorteo oficial con la fecha, los 5 números principales y las 2 estrellas.</span></li>
+                <li><span class="guide-point-num">3</span><span>Bote anunciado y cuenta atrás hasta el próximo sorteo.</span></li>
+              </ol>
+              <div class="guide-example"><strong>Ejemplo (EuroMillions):</strong> Seleccione EuroMillions para generar combinaciones con formato 5 números (1–50) + 2 estrellas (1–12).</div>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/es/guide/android-generator.webp"
+                       data-src-android="../../../assets/es/guide/android-generator.webp"
+                       data-src-windows="../../../assets/es/guide/win-generator.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Selector de juego, último sorteo y bote anunciado.">
+                  <span class="guide-pin" data-pin-android="86.0,22.0" data-pin-windows="19.5,21.3" style="left:86.0%;top:22.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="32.0,35.0" data-pin-windows="25.5,31.8" style="left:32.0%;top:35.0%;">2</span>
+                  <span class="guide-pin" data-pin-android="72.0,42.5" data-pin-windows="13.8,39.5" style="left:72.0%;top:42.5%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Selector de juego, último sorteo y bote anunciado.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Paso 2</span>
+              <h2>Ajustar la estrategia, el perfil y los favoritos</h2>
+              <p>Despliegue las opciones (rueda dentada ⚙️) para personalizar la generación según sus preferencias:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>Estrategia de generación y botón «Guía» de los 12 modelos.</span></li>
+                <li><span class="guide-point-num">2</span><span>Opciones ⚙️: «Perfil e historial» (descarta combinaciones ya salidas) y «Números favoritos».</span></li>
+                <li><span class="guide-point-num">3</span><span>Número de combinaciones (aquí 5) y botón «Generar combinaciones».</span></li>
+                <li><span class="guide-point-num">4</span><span>«Entrada manual» para añadir manualmente su propia combinación.</span></li>
+              </ol>
+              <p class="guide-note" data-platform-only="android"><strong>Android:</strong> Desplácese hacia abajo para llegar al botón de generación y a sus combinaciones generadas.</p>
+              <p class="guide-note" data-platform-only="windows"><strong>Windows:</strong> Las opciones permanecen visibles a la izquierda mientras sus combinaciones aparecen en directo a la derecha.</p>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/es/guide/android-generator-options.webp"
+                       data-src-android="../../../assets/es/guide/android-generator-options.webp"
+                       data-src-windows="../../../assets/es/guide/win-generator.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Configuración de opciones de generación (rueda dentada abierta).">
+                  <span class="guide-pin" data-pin-android="60.0,16.0" data-pin-windows="19.0,43.8" style="left:60.0%;top:16.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="88.0,16.0" data-pin-windows="29.0,49.6" style="left:88.0%;top:16.0%;">2</span>
+                  <span class="guide-pin" data-pin-android="87.0,59.0" data-pin-windows="17.5,76.8" style="left:87.0%;top:59.0%;">3</span>
+                  <span class="guide-pin" data-pin-android="85.0,74.5" data-pin-windows="21.5,93.8" style="left:85.0%;top:74.5%;">4</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Configuración de opciones de generación (rueda dentada abierta).</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Paso 3</span>
+              <h2>Gestionar sus combinaciones generadas (validadas, contraídas o por revisar)</h2>
+              <p data-platform-only="windows">El panel derecho muestra sus 5 combinaciones generadas y su estado («3/5 validada(s)»):</p>
+              <p data-platform-only="android" hidden>Desplácese hacia abajo para revisar sus 5 combinaciones generadas, comprobar su perfil y ejecutar acciones rápidas:</p>
+              <ol class="guide-points" data-platform-only="windows">
+                <li><span class="guide-point-num">1</span><span>Combinaciones #1 y #2 validadas y contraídas (▼) para ahorrar espacio en pantalla.</span></li>
+                <li><span class="guide-point-num">2</span><span>Combinación #3 validada y desplegada (▲): puntuación de perfil, paridad, suma, historial y acciones rápidas.</span></li>
+                <li><span class="guide-point-num">3</span><span>Combinaciones #4 y #5 «Por revisar» (sin validar) con el botón «Validar».</span></li>
+                <li><span class="guide-point-num">4</span><span>Barra de acciones global inferior: «Jugar» (crear boleto), «Copiar» o «Eliminar todo».</span></li>
+              </ol>
+              <ol class="guide-points" data-platform-only="android" hidden>
+                <li><span class="guide-point-num">1</span><span>Botón contraer/desplegar (▲) en cada tarjeta (#2, #3…): pliegue una combinación para ahorrar espacio en pantalla.</span></li>
+                <li><span class="guide-point-num">2</span><span>Botón «Analizar y Modificar»: abre la combinación directamente en el Comprobador con su informe histórico completo.</span></li>
+                <li><span class="guide-point-num">3</span><span>Botón «Validar»: marca las combinaciones seleccionadas (actualmente «Por revisar») antes de crear su boleto.</span></li>
+                <li><span class="guide-point-num">4</span><span>Barra de acciones fija en la parte inferior: «Jugar» (crear un boleto), «Copiar» o «Eliminar todo».</span></li>
+              </ol>
+              <div class="guide-example"><strong>Ejemplo (EuroMillions):</strong> En una combinación EuroMillions, compruebe de un vistazo que nunca haya salido exactamente igual en el historial.</div>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/es/guide/android-generator-results.webp"
+                       data-src-android="../../../assets/es/guide/android-generator-results.webp"
+                       data-src-windows="../../../assets/es/guide/win-generator.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="5 combinaciones generadas: 2 validadas y contraídas, 1 validada desplegada y 2 por revisar.">
+                  <span class="guide-pin" data-pin-android="87.0,14.5" data-pin-windows="55.0,25.4" style="left:87.0%;top:14.5%;">1</span>
+                  <span class="guide-pin" data-pin-android="46.0,44.5" data-pin-windows="51.5,40.0" style="left:46.0%;top:44.5%;">2</span>
+                  <span class="guide-pin" data-pin-android="17.0,44.5" data-pin-windows="83.5,40.0" style="left:17.0%;top:44.5%;">3</span>
+                  <span class="guide-pin" data-pin-android="21.0,83.0" data-pin-windows="52.0,94.6" style="left:21.0%;top:83.0%;">4</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>5 combinaciones generadas: 2 validadas y contraídas, 1 validada desplegada y 2 por revisar.</figcaption>
+            </figure>
+          </article>
+        </div>
+        <p class="guide-disclaimer">Recordatorio importante: LotoExpert es una herramienta de análisis estadístico y organización de combinaciones. Los sorteos son totalmente aleatorios; ningún método predice ni garantiza premios. Esta guía y los resultados mostrados nunca sustituyen al recibo oficial.</p>
+        <nav class="guide-pager" aria-label="Pagination">
+          <a class="prev" href="../home/"><span>← Guía anterior</span><strong>Inicio</strong></a>
+          <a class="next" href="../strategies/"><span>Guía siguiente →</span><strong>Comprender las 12 estrategias</strong></a>
+        </nav>
+        <aside class="guide-cta">
+          <div>
+            <h2>¿Listo para probar LotoExpert?</h2>
+            <p>Disponible gratis en Android y Windows, con sincronización opcional en hasta 3 dispositivos.</p>
+          </div>
+          <div class="store-links">
+            <a class="store-link primary" href="https://play.google.com/store/apps/details?id=com.yvanf.lotoexpert">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="https://apps.microsoft.com/detail/9N9H5VJGSHB5">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../../../es/" aria-label="LotoExpert"><img src="../../../assets/logo.webp" width="34" height="34" alt=""><span>LotoExpert</span></a>
+      <nav class="footer-links">
+        <a href="../../../es/guide/">Guía</a>
+        <a href="mailto:LotoExpert.contact@gmail.com">Asistencia</a>
+        <a href="../../../legal/es-ES/privacy.html">Privacidad</a>
+        <a href="../../../legal/es-ES/terms.html">Condiciones de uso</a>
+      </nav>
+    </div>
+  </footer>
+  <dialog class="lightbox" id="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-header">
+      <h2 id="lightbox-title"></h2>
+      <form method="dialog"><button type="submit">Cerrar</button></form>
+    </div>
+    <img id="lightbox-image" alt="">
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,1970 @@
+{
+  "gameName": "Eurojackpot",
+  "ui": {
+    "indexTitle": "Jak používat LotoExpert",
+    "indexLead": "Nejprve projděte průvodce nastavením krok za krokem a poté objevte každou stránku aplikace ilustrovanou ve světlém motivu (ukázky Eurojackpot).",
+    "catOnboardingTitle": "1. Začínáme — Průvodce nastavením",
+    "catOnboardingDesc": "Provedení v 7 krocích pro nastavení jazyka, světlého motivu, měny, hry Eurojackpot jako oblíbené, účtu a upozornění.",
+    "catPagesTitle": "2. Všechny stránky aplikace",
+    "catPagesDesc": "Přehledná karta pro každou obrazovku LotoExpert: její účel, hlavní volby, tipy a užitečná připomenutí.",
+    "gameExampleLabel": "Ilustrované ukázky",
+    "platformLabel": "Snímky:",
+    "readGuide": "Přečíst průvodce",
+    "stepLabel": "Krok",
+    "exampleLabel": "Příklad",
+    "prevLabel": "Předchozí průvodce",
+    "nextLabel": "Další průvodce",
+    "demoTitle": "Animovaná ukázka generování",
+    "demoBody": "Od domovské obrazovky přes generátor až po sloupce připravené ke kontrole nebo uložení jako sázenka.",
+    "ctaTitle": "Chcete vyzkoušet LotoExpert?",
+    "ctaBody": "K dispozici zdarma pro Android a Windows s volitelnou synchronizací na 3 zařízeních.",
+    "disclaimer": "Důležité upozornění: LotoExpert je nástroj pro statistickou analýzu a organizaci sloupců. Slosování zůstávají zcela náhodná; žádná metoda výhru nepředpovídá ani nezaručuje. Tento průvodce ani zobrazené výsledky nikdy nenahrazují oficiální potvrzenku."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Průvodce nastavením (7 kroků)",
+      "summary": "Projděte krok za krokem průvodce nastavením: jazyk, světlý motiv, měna, oblíbený Eurojackpot, účet, upozornění a souhrn.",
+      "intro": "Při prvním spuštění (nebo kdykoli z Nastavení → Znovu spusťte průvodce) připraví průvodce nastavením aplikaci LotoExpert v 7 jednoduchých krocích.",
+      "steps": {
+        "wizard-1": {
+          "title": "Jazyk a vzhled",
+          "body": "Vyberte jazyk rozhraní aplikace (nebo „Výchozí systémový“) a vizuální motiv. Pro co nejpohodlnější čtení zde používáme světlý motiv.",
+          "bullets": [
+            "13 jazyků dostupných okamžitě bez nutnosti restartu.",
+            "Světlý, tmavý nebo systémový motiv podle nastavení zařízení."
+          ],
+          "example": "Vyberte Čeština a Světlý.",
+          "callout": "Krok 1 / 7",
+          "caption": "Průvodce nastavením — Jazyk aplikace a světlý motiv."
+        },
+        "wizard-2": {
+          "title": "Oblast a měna",
+          "body": "Vyberte měnu používanou pro zobrazování vašich sázek, výher a finančního přehledu vašich sázenek.",
+          "example": "Vyberte € Euro (Europe) pro správu vašich sloupců Eurojackpot.",
+          "callout": "Krok 2 / 7",
+          "caption": "Průvodce nastavením — Výběr měny."
+        },
+        "wizard-3": {
+          "title": "Vaše hry (oblíbený Eurojackpot ★)",
+          "body": "Povolte loterie, které sledujete (alespoň jednu povinně), a poté klepněte na hvězdičku ★ vpravo u své hlavní hry, aby se otevírala jako výchozí při spuštění.",
+          "bullets": [
+            "Tlačítka „Vyberte vše“ a „Vyberte žádné“ urychlují výběr.",
+            "Zlatá hvězda ★ označuje vaši oblíbenou hru zobrazenou po otevření."
+          ],
+          "example": "Povolte Eurojackpot (5 čísel 1–50 + 2 EuroČísla 1–12) a nastavte na něj zlatou hvězdičku ★.",
+          "callout": "Krok 3 / 7",
+          "caption": "Průvodce nastavením — Výběr loterií a oblíbená hra Eurojackpot ★."
+        },
+        "wizard-4": {
+          "title": "Předvolby použití",
+          "body": "Zapněte nebo skryjte modul správy sázenek a vyberte si mezi podrobnou nebo zjednodušenou domovskou obrazovkou (velké ikony bez popisů).",
+          "callout": "Krok 4 / 7",
+          "caption": "Průvodce nastavením — Správa sázenek a styl domovské obrazovky."
+        },
+        "wizard-5": {
+          "title": "Váš LotoExpert účet",
+          "body": "Při prvním připojení si vytvořte účet nebo se přihlaste, abyste mohli synchronizovat své sázenky a předvolby mezi zařízeními (až 3 autorizovaná zařízení). Po přihlášení můžete také aktivovat biometrické přihlášení pro rychlejší odemknutí účtu.",
+          "bullets": [
+            "Přihlášení potvrzeno s připravenou cloudovou synchronizací mezi Androidem a Windows.",
+            "Volbu „Biometrické přihlášení“ lze zapnout na kompatibilních zařízeních.",
+            "Vytvoření účtu zůstává volitelné pro spuštění v režimu Free."
+          ],
+          "androidTip": "Na chytrém telefonu můžete aktivovat biometrické přihlášení otiskem prstu nebo rozpoznáním obličeje.",
+          "windowsTip": "Váš autorizovaný účet automaticky synchronizuje sázenky mezi Windows a Androidem.",
+          "callout": "Krok 5 / 7",
+          "caption": "Průvodce nastavením — Připojený účet (ukázková adresa) a biometrické přihlášení."
+        },
+        "wizard-6": {
+          "title": "Oznámení a Upozornění",
+          "body": "Aktivujte požadované kategorie upozornění a klikněte na „Uložit“. Na PC se nezobrazují žádná oznámení Windows, ale vaše volby platí pro celý účet a spouštějí upozornění na připojených telefonech Android.",
+          "bullets": [
+            "Zabezpečení účtu: nové zařízení a vzdálené odhlášení.",
+            "Upozornění na ceny — Pro: upozornění na vaše synchronizované sázenky (vždy si ověřte oficiální potvrzenku).",
+            "Připomenutí před losováním a Výsledky losování.",
+            "Velké jackpoty a Výhry komunity."
+          ],
+          "callout": "Krok 6 / 7",
+          "caption": "Průvodce nastavením — Kompletní nastavení oznámení a upozornění.",
+          "bodyAndroid": "Ověřte, že se zobrazuje «Povolení Android: uděleno», zapněte požadované kategorie upozornění a klepněte na «Uložit» pro příjem push oznámení na tomto telefonu."
+        },
+        "wizard-7": {
+          "title": "Nastavení dokončeno!",
+          "body": "Zkontrolujte úplný souhrn svých voleb (jazyk, motiv, měna, aktivní hry, účet a oznámení) a poté klikněte na „Začněte analyzovat“ pro otevření aplikace.",
+          "example": "Tohoto průvodce můžete kdykoli později znovu spustit v Nastavení.",
+          "callout": "Krok 7 / 7",
+          "caption": "Průvodce nastavením — Závěrečný souhrn před otevřením LotoExpert."
+        }
+      }
+    },
+    "home": {
+      "title": "Domů",
+      "summary": "Seznamte se s hlavním přehledem, kompaktním a podrobným zobrazením a rychlým přístupem do každého modulu.",
+      "intro": "Stránka Domů soustřeďuje přístup ke všem nástrojům LotoExpert a jedním pohledem zobrazuje stav vašeho účtu i předplatného.",
+      "steps": {
+        "home-dashboard": {
+          "title": "Všechny nástroje na jedné obrazovce",
+          "body": "Přímo ze stránky Domů spusťte Generátor optimalizovaných sloupců nebo otevřete Kontrolu sloupce, své Sázenky, oficiální Slosování a Statistiky.",
+          "bullets": [
+            "Horní lišta Windows: všechny záložky jsou dostupné na jedno kliknutí.",
+            "Karta účtu dole: zobrazuje stav přihlášení a váš odznak Pro."
+          ],
+          "androidTip": "4 hlavní nástroje jsou ve spodní liště; „Více“ otevírá Slosování, Statistiky a Nastavení.",
+          "windowsTip": "Horní vodorovná lišta sdružuje Domů, Generátor, Kontrola, Sázenky, Slosování, Statistiky, Nastavení a Zpětná vazba.",
+          "callout": "Domů",
+          "caption": "Stránka Domů ve světlém motivu s rychlými odkazy.",
+          "bulletsAndroid": [
+            "Spodní navigační lišta: přímý přístup na Domů, Generátor, Kontrola, Sázenky a «Více» (Slosování, Statistiky, Nastavení).",
+            "Karta Sázenky se štítkem «2 výhry ke kontrole»: okamžitě upozorní na zjištěné výhry přímo na úvodní obrazovce."
+          ]
+        },
+        "home-layout": {
+          "title": "Přepínání mezi kompaktní a podrobnou domovskou stránkou",
+          "body": "Přepínač vpravo nahoře umožňuje střídat čisté zobrazení (velké obrázky a samotné názvy) s podrobným pohledem včetně popisů.",
+          "callout": "Zobrazení",
+          "caption": "Přepínač rozložení domovské obrazovky."
+        }
+      }
+    },
+    "generator": {
+      "title": "Generování sloupců",
+      "summary": "Vytvořte 1 až 100 sloupců výběrem strategie, šťastných čísel a filtrů rozložení.",
+      "intro": "Modul Generátor umožňuje během několika sekund sestavit strukturované kombinace a okamžitě je porovnat s oficiální historií.",
+      "steps": {
+        "select-game": {
+          "title": "Výběr hry a náhled posledního slosování",
+          "body": "Vlevo nahoře v Generátoru vyberte svou loterii a okamžitě si prohlédněte údaje z posledního oficiálního slosování.",
+          "bullets": [
+            "Výběr hry (zde Eurojackpot) a tlačítko „Průvodce“ pro vysvětlení pravidel hry.",
+            "Poslední oficiální slosování s datem, 5 hlavními čísly a 2 EuroČísly.",
+            "Oznámený jackpot a termín dalšího slosování."
+          ],
+          "example": "Vyberte Eurojackpot pro generování sloupců ve formátu 5 čísel (1–50) + 2 EuroČísla (1–12).",
+          "callout": "Eurojackpot",
+          "caption": "Výběr hry, poslední slosování a oznámený jackpot.",
+          "bodyAndroid": "V horní části Generátoru vyberte loterii a ihned zobrazte podrobnosti o posledním oficiálním slosování."
+        },
+        "configure-options": {
+          "title": "Nastavení strategie, profilu a oblíbených čísel",
+          "body": "Rozbalte nastavení (ozubené kolečko ⚙️) a přizpůsobte generování podle svých preferencí:",
+          "bullets": [
+            "Strategie generování a tlačítko „Průvodce“ pro všech 12 modelů.",
+            "Možnosti ⚙️: „Profil a historie“ (vyřazuje již vylosované kombinace) a „Šťastná čísla“.",
+            "Počet sloupců (zde 5) a tlačítko „Generovat sloupce“.",
+            "„Vstup zdarma“ (ruční zadání) pro přidání vlastní kombinace."
+          ],
+          "androidTip": "Posuňte se dolů, abyste se dostali k tlačítku generování a vygenerovaným sloupcům.",
+          "windowsTip": "Volby zůstávají zobrazeny vlevo, zatímco se vaše sloupce zobrazují živě vpravo.",
+          "callout": "Možnosti a strategie",
+          "caption": "Konfigurace voleb generování (otevřené ozubené kolečko)."
+        },
+        "review-grids": {
+          "title": "Správa vygenerovaných sloupců (ověřené, sbalené nebo ke kontrole)",
+          "body": "Pravý panel zobrazuje vašich 5 vygenerovaných sloupců a jejich stav (např. „3/5 ověřeno“):",
+          "bullets": [
+            "Sloupce #1 a #2 ověřené a sbalené (▼) pro úsporu místa na obrazovce.",
+            "Sloupec #3 ověřený a rozbalený (▲): skóre profilu, parita, součet, historie a rychlé akce.",
+            "Sloupce #4 a #5 „Ke kontrole“ (dosud neověřené) s tlačítkem „Ověřit“.",
+            "Globální lišta akcí dole: „Hrajte“ (vytvořit sázenku), „Kopírovat“ nebo „Smazat vše“."
+          ],
+          "example": "U sloupce Eurojackpot jedním pohledem ověříte, zda přesně taková kombinace ještě nikdy v historii nepadla.",
+          "callout": "Sloupce připraveny",
+          "caption": "5 vygenerovaných sloupců: 2 ověřené a sbalené, 1 ověřený rozbalený, 2 ke kontrole.",
+          "bodyAndroid": "Posuňte se dolů pro přehled 5 vygenerovaných sloupců, kontrolu jejich profilu a spuštění akcí:",
+          "bulletsAndroid": [
+            "Tlačítko sbalit/rozbalit (▲) na každé kartě (#2, #3…): sbalí sloupec a šetří místo na obrazovce.",
+            "Tlačítko «Analyzovat a upravovat»: otevře sloupec přímo v Kontrole s úplnou historickou zprávou.",
+            "Tlačítko «Ověřit»: označí vybrané sloupce (aktuálně «Ke kontrole») před vytvořením sázenky.",
+            "Pevná spodní lišta akcí: «Vsadit» (vytvořit sázenku), «Kopírovat» nebo «Vymazat vše»."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "Pochopení 12 strategií",
+      "summary": "Prohlédněte si úplný seznam 12 strategií s přesnými popisy: 2 v režimu Free (kromě ručního zadání) a 10 v režimu Pro.",
+      "intro": "12 modelů LotoExpert představuje matematické nebo statistické metody pro uspořádání výběru čísel — nikdy nejde o předpovědi slosování. Režim Free zahrnuje Náhodné, Vyvážený profil a ruční zadání; zbývajících 10 strategií je součástí režimu Pro (měsíčního nebo ročního).",
+      "steps": {
+        "simple-strategies": {
+          "title": "Průvodce strategiemi a jednoduché modely (režim Free)",
+          "body": "Otevřete tlačítko „Průvodce“ z generátoru, abyste porovnali 12 modelů seskupených podle přístupu a zjistili, které jsou součástí vašeho tarifu:",
+          "bullets": [
+            "Lišta „Aktuálně vybraný systém“: nahoře připomíná model, který se právě používá pro vaše sloupce.",
+            "Metodické připomenutí: protože každé slosování je nezávislé, žádný z 12 modelů výhru nepředpovídá ani nezaručuje.",
+            "Skupina „Jednoduché volby“ (režim Free): Náhodné a Vyvážený profil, dostupné zdarma spolu s ručním zadáním.",
+            "Tlačítko „Pochopte tento model“ (nebo ikona ℹ️): otevře úplný přehled s vysvětlením, fiktivními příklady a limity."
+          ],
+          "example": "U hry Eurojackpot filtruje „Vyvážený profil“ sloupce tak, aby upřednostnil například 3 lichá / 2 sudá čísla rozložená mezi 1 a 50.",
+          "callout": "Průvodce 12 modely",
+          "caption": "Okno průvodce strategiemi zobrazující aktivní model, připomenutí a jednoduché volby."
+        },
+        "history-strategies": {
+          "title": "Prohlížení podrobné karty modelu",
+          "body": "Každá strategie má v aplikaci vlastní výukovou kartu, kterou si můžete přečíst před jejím použitím na své sloupce:",
+          "bullets": [
+            "Název modelu: určuje prohlíženou strategii (zde Náhodné v režimu Free; 10 pokročilých modelů je dostupných v režimu Pro).",
+            "„Podrobné vysvětlení“: popisuje přesné pravidlo používané pro výběr nebo vážení každého čísla.",
+            "Fiktivní číselné příklady (základ 1 až 50, bez EuroČísel a bonusů): názorně ukazují možné kombinace podle dané metody.",
+            "Doplňující příklady a limity: posuňte se níže a seznamte se se zvláštními případy a omezeními modelu."
+          ],
+          "callout": "Výuková karta",
+          "caption": "Podrobná karta strategie s vysvětlením a fiktivními číselnými příklady."
+        }
+      },
+      "catalog": {
+        "title": "Kompletní seznam 12 strategií",
+        "intro": "Zde je všech 12 modelů rozdělených do přesných 5 skupin LotoExpert s kompletním obsahem programu: popis, princip, mechanismus, doporučené použití, podrobné vysvětlení, fiktivní číselné příklady a omezení.",
+        "contextNote": "Důležité: všechna výše uvedená čísla jsou fiktivní příklady výběru ilustrující pravidlo (5 hlavních čísel z 1–50, bez hvězdiček nebo bonusu). Nejsou to ani prognózy, ani čísla, u kterých je pravděpodobnější, že budou vypracovány. V reálném použití závisí výsledky také na zvolené hře, vašich oblíbených a vyloučeních (duplikáty nebo filtr historie).",
+        "labels": {
+          "principle": "Princip",
+          "mechanism": "Mechanismus",
+          "why": "Doporučeno pro",
+          "understand": "Pochopte tento model",
+          "howItWorks": "Podrobné vysvětlení",
+          "fictitiousHistory": "Fiktivní ilustrativní historie (ne ze skutečných losování)",
+          "examplesTitle": "Příklady číselného výběru (1 až 50, žádný bonus)",
+          "initialPool": "Počáteční skupina čísel (pool)",
+          "builtGrids": "Sloupce postavené z této skupiny",
+          "gridLabel": "Sloupec {0}",
+          "limitsTitle": "Limity modelu"
+        },
+        "groups": [
+          {
+            "name": "Jednoduché volby",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Náhodné",
+                "tier": "Free",
+                "desc": "Vybírejte čísla náhodně, bez použití minulých losování.",
+                "principle": "Nakreslete každé číslo přísně jednotně a nezávisle, bez použití historie losování.",
+                "mechanism": "Kreslí každé chybějící číslo se striktně stejnou pravděpodobností pomocí kryptografického náhodného generátoru, bez opakování uvnitř sloupce. Nepoužívá žádné minulé statistiky a nepoužívá žádný filtr tvaru (součet, parita nebo po sobě jdoucí běhy). Respektují se pouze vaše aktivní oblíbené položky a vyloučení.",
+                "why": "Rychlé, zcela neutrální generování sloupce bez statistického zkreslení nebo omezení vzoru.",
+                "detailIntro": "Náhodný model losuje každé chybějící číslo s jednotnou pravděpodobností (kryptografický náhodný zdroj), bez opakování v rámci sloupce. Nepoužívá žádné minulé statistiky a nevynucuje žádný konkrétní vzor. Je to neutrální základní linie v aplikaci.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — Přirozeně rozšířený výběr",
+                    "desc": "Těchto 5 čísel (3, 14, 27, 35, 48) znázorňuje výběr vybraný bez závaží nebo filtrů. Náhodou se pohybují mezi 1 až 50 čirou náhodou, ne omezením.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Povoleny po sobě jdoucí páry",
+                    "desc": "V tomto příkladu (8, 9, 15, 41, 42) se objeví dva po sobě jdoucí páry (8–9 a 41–42). Náhodný model je neodmítá, protože sloupec se sousedními čísly je stejně pravděpodobná.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Možné shlukování v jedné polovině",
+                    "desc": "Zde (1, 12, 19, 24, 30) jsou všechna čísla ≤ 30. Bez nízkého/vysokého filtru nebo vyloučení je tento vzor normální a má přesně stejnou vnitřní pravděpodobnost jako jakákoli jiná platná sloupec.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Nevyhýbá se sekvencím nebo oblíbeným datům (1–31) a záměrně nediverzifikuje samostatné běhy nad rámec prevence duplicitních relací (pokud nejsou povoleny vyloučení nebo oblíbené položky)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Vyvážený profil",
+                "tier": "Free",
+                "desc": "Vytvářejte sloupce s vyváženým rozložením.",
+                "principle": "Udržujte pouze náhodné sloupce, které splňují 4 kritéria numerické rovnováhy přizpůsobená zvolené hře.",
+                "mechanism": "Generuje kandidátní sloupce a odmítá jakákoli selhávající 4 kritéria vyvážení specifická pro hru: lichá/sudá parita, nízké/vysoké rozdělení kolem středu, celkový součet uvnitř centrálního pásma a žádná 3 po sobě jdoucí čísla. Ve výchozím nastavení používá jednotné vzorkování nebo váhy poslední frekvence, pokud je povoleno (až 50 000 pokusů).",
+                "why": "Filtrování atypických sloupců (běhy 3 po sobě jdoucích čísel, extrémní součty nebo všechny liché/sudé rozdělení) na neutrálním základě.",
+                "detailIntro": "Vyvážený profil generuje kandidátní sloupce (ve výchozím nastavení jednotně nebo vážené podle aktuální frekvence, pokud tuto možnost povolíte) a ponechává pouze ty, kteří splňují všechna 4 specifická pravidla hry současně: liché/sudé vyvážení, nízké/vysoké rozdělení kolem středu hry, celkový součet uvnitř středního pásma a žádná 3 po sobě jdoucí čísla.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — 2 liché / 3 sudé a 3 nízké / 2 vysoké zůstatky",
+                    "desc": "Kontrolováno na 1–50: 2 liché (7, 35) a 3 sudé (16, 24, 44); 3 nízké ≤ 25 (7, 16, 24) a 2 vysoké > 25 (35, 44); součet = 126 (v rozmezí 95–160); žádná 3 po sobě jdoucí čísla.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Obrácený zůstatek 3 lichý / 2 sudý",
+                    "desc": "Kontrolováno: 3 liché (5, 29, 37) a 2 sudé (18, 46); 2 nízké ≤ 25 (5, 18) a 3 vysoké > 25 (29, 37, 46); součet = 135 (v rozmezí 95–160); žádná 3 po sobě jdoucí čísla.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Nižší součet stále uvnitř rozsahu",
+                    "desc": "Kontrolováno: 2 liché (11, 33) / 3 sudé (4, 22, 40); 3 nízké (4, 11, 22) / 2 vysoké (33, 40); součet = 110 (uvnitř 95–160); žádná 3 po sobě jdoucí čísla.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Odmítne většinu 5/50 hlavních sad (přibližně 60–65 %), protože nespadají alespoň do jednoho ze 4 kritérií, přesto mají zachovány sloupce přesně stejnou individuální pravděpodobnost jako zamítnuté. Zastaví se po 50 000 pokusech, pokud jsou omezení nekompatibilní, a ponechá plně uzamčenou ruční sloupec beze změny."
+              }
+            ]
+          },
+          {
+            "name": "Uspořádejte více sloupců",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Rozmanitost portfolia",
+                "tier": "Pro",
+                "desc": "Měňte čísla napříč vašimi sloupci.",
+                "principle": "Rozložte hlavní čísla do více sloupců tak, že upřednostníte čísla, která jsou ve vašem portfoliu dosud nejméně používaná.",
+                "mechanism": "Spočítá, kolikrát se každé hlavní číslo již objevilo ve vašem portfoliu a aktuální dávce, a poté vyplní každou novou sloupec počínaje nejméně používanými čísly (náhodné rozdělení na stejný počet). Bonusová čísla zůstávají jednotná; to rozloží jednotlivá čísla do více sloupců bez optimalizace párů nebo změny losovacích kurzů.",
+                "why": "Hraní více sloupců společně při maximalizaci odlišné rozmanitosti hlavních čísel namísto opakování stejných čísel.",
+                "detailIntro": "Rozmanitost portfolia počítá, kolikrát se každé hlavní číslo již objevilo v existujících sloupcích portfolia a sloupcích dosud vygenerovaných v dávce. Pro každou novou sloupec jsou čísla seřazena podle vzestupného počtu použití (s náhodným rozdělením), takže nepoužívaná nebo nejméně používaná čísla jsou na prvním místě.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — Dvě sítě s nulovým překrytím",
+                    "desc": "Sloupec 1 [2, 11, 23, 34, 46] používá vždy 5 čísel. Pro sloupec 2 [4, 15, 27, 38, 49] má 45 čísel stále 0 použití: nula se opakují (0 se překrývají), pokrývají 10 různých čísel z 50.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Rozšíření na 3 sloupce (15 různých čísel)",
+                    "desc": "Přidání Sloupce 3 [6, 18, 29, 41, 50] losuje ze 40 zbývajících nepoužitých čísel. Všechny 3 sloupce jsou zcela nesouvislé (0 se překrývají mezi libovolným párem) a pokrývají 15 odlišných čísel (30 % z 1–50).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Když dojde k překrytí (oblíbené nebo 2. průchod)",
+                    "desc": "Pokud je nastaveno oblíbené číslo 11, Sloupec 2 [9, 11, 25, 37, 44] se překrývá na 11 s Mřížkou 1 [2, 11, 23, 34, 46] (1 překrytí, celkem 9 odlišných čísel) a zároveň diverzifikuje 4 zbývající sloty. Podobně poté, co 10 nesouvislých sloupců jednou pokryje všech 50 čísel, 11. sloupec znovu použije jednou viděná čísla.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Optimalizuje pouze jednočíselnou rozmanitost v aktuálním portfoliu, nikoli matematické pokrytí párů nebo konkrétních cenových úrovní, a nemění očekávanou návratnost za stejný rozpočet nebo bonusová čísla."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Ověřený redukovaný systém",
+                "tier": "Pro",
+                "desc": "Zakryjte skupinu čísel s menším počtem sloupců.",
+                "principle": "Pokryjte větší skupinu čísel mnohem menším počtem sloupců než plné kolo, za přesné podmínky hlavního čísla.",
+                "mechanism": "Počínaje větší počáteční zásobou čísel (vybraných nebo sestavených podle vašeho oblíbeného režimu) vytvoříte ověřenou krycí sadu s mnohem menším počtem sloupců než při hraní všech kombinací. Přesná podmínka: pokud VŠECHNA tažená hlavní čísla spadají do tohoto fondu, alespoň jedna sloupec dosáhne cílového počtu zápasů (3, 4 nebo 5 hlavních čísel). Nezahrnuje bonus/hvězdy ani čistý zisk.",
+                "why": "Hraní rozšířeného fondu s kontrolovaným rozpočtem s matematicky ověřenou podmíněnou zárukou hlavního čísla.",
+                "detailIntro": "Redukovaný systém začíná od počáteční skupiny čísel, kterou si vyberete (skupina, např. 7 nebo 8 čísel místo 5). Celé kolo by hrálo každou kombinaci 5 čísel v tomto poolu. Redukovaný systém vybírá ověřený kratší seznam sloupců s přesnou podmíněnou zárukou na hlavní čísla.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — fond 7 čísel, záruka 4 (3 sloupce místo 21)",
+                    "desc": "Počáteční počet: 7 čísel [4, 12, 19, 23, 35, 44, 48] (plné kolo = 21 sloupců). Tento redukovaný systém vytváří přesně 3 sloupce (o 85,7 % méně sloupců). Přesná podmínka: pokud je VŠECH 5 vylosovaných hlavních čísel uvnitř tohoto fondu 7 čísel, alespoň jedno ze 3 sloupců odpovídá alespoň 4 hlavním číslům (např. pokud je taženo 12, 19, 23, 44, 48, sloupec 2 odpovídá 4). Pokud i jeden výherce padne mimo pool (např. 50 v 12, 23, 44, 48, 50), záruka neplatí (zde max 3 zápasy).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — 8číselný fond, záruka 3 (2 sloupce místo 56)",
+                    "desc": "Počáteční skupina: 8 čísel [3, 10, 17, 24, 31, 38, 42, 49] (plné kolo = 56 sloupců). Tyto 2 sloupce pokrývají každou podmnožinu 5 vítězů z 8 čísel s alespoň 3 hlavními shodami (např. pokud je taženo 17, 24, 38, 42, 49, sloupec 2 získá 3 shody: 38, 42, 49). Velmi nízká cena, ale pouze 2 z 56 kombinací mohou dosáhnout 5/5.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — 8číselný fond, záruka 4 (5 sloupců místo 56)",
+                    "desc": "Na stejném 8číselném poolu vyžaduje zvýšení záruky ze 3 na 4 5 sloupců místo 2. Pokud je všech 5 vítězných hlavních čísel v 8, alespoň jedno z 5 sloupců dosáhne 4 nebo 5 shod. Zásadní rozdíl mezi zápasy, cenou a ziskem: trefit se do 4 hlavních zápasů nezaručuje ani bonusový zápas, ani cenu převyšující celkovou cenu 5 odehraných polí.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "Záruka selže, pokud se byť jedno výherní číslo nachází mimo váš počáteční fond nebo pokud smažete nebo upravíte sloupec. Bonusy/hvězdy nejsou nikdy kryty, čistý zisk není nikdy zaručen a pokrytí jackpotem je nižší než celé kolo.",
+                "link": "../reduced-system/",
+                "linkLabel": "Otevřít samostatného průvodce redukovaným systémem →"
+              }
+            ]
+          },
+          {
+            "name": "Prozkoumejte minulá losování",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Nedávná častá čísla",
+                "tier": "Pro",
+                "desc": "Čísla favoritů častá v posledních losováních.",
+                "principle": "Výběr čísla váhy nahoru podle frekvence posledního výskytu každého čísla ve vybraném rolovacím okně.",
+                "mechanism": "Počítá výskyty každého hlavního a bonusového čísla ve vámi zvoleném posledním okně (20, 50 nebo 100 tahů), poté vzorky s váhou (1 + 2 × nedávná frekvence). Častější poslední čísla mají vyšší váhu, zatímco každé další číslo si zachovává alespoň váhu 1 a zůstává pravděpodobnostně volitelné.",
+                "why": "Prozkoumání nejčastěji tažených čísel ve vámi zvoleném posledním okně, přičemž každé číslo bude možné vybrat.",
+                "detailIntro": "Tento model počítá výskyty každého čísla v posledním okně (20, 50 nebo 100 tahů) a přiřazuje váhu (1 + 2 × nedávná frekvence). Častější poslední čísla mají vyšší váhu výběru, zatímco každé další číslo si zachovává váhu alespoň 1.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — Výběr, kterému dominují nedávné vysoké frekvence",
+                    "desc": "Čísla 7, 19, 28, 34 a 43 mají nejvyšší fiktivní váhy (23 až 17 vs 3 pro číslo s 1 zásahem), jejich výběr vysvětluje zde.",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Střední nebo vzácné číslo je stále možné",
+                    "desc": "Sloupec [7, 12, 19, 34, 46] míchá horké výběry (7, 19, 34) se středními (12, váha 11) a vzácnými (46, váha 5), protože vážené vzorkování nikdy nevylučuje žádné číslo.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Variace s velikostí okna",
+                    "desc": "Tento alternativní vážený výběr [14, 19, 28, 39, 43] ukazuje, že je možné dosáhnout více výsledků a změna okna (20 vs 100 tahů) mění váhy.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Vysoká aktuální frekvence popisuje pouze vybrané minulé okno; nevytváří žádný impuls pro budoucí nezávislá losování. S prázdnou historií jsou všechny váhy stejné.",
+                "fictitiousHistory": "V této fiktivní historii 50 tahů se nejčastěji objevovalo 7 (11 zásahů), 19 (10), 28 (9), 34 (9) a 43 (8); 14 (7) a 39 (6) následují; 12 (5) je střední; 46 (2) a 5 (1) jsou vzácné."
+              },
+              {
+                "icon": "❄️",
+                "title": "Méně frekventovaná čísla",
+                "tier": "Pro",
+                "desc": "Čísla favoritů méně častá v minulých losováních.",
+                "principle": "Přidělte vyšší relativní váhu výběru číslům s menším počtem výskytů v celé načtené historii.",
+                "mechanism": "Měří celkový výskyt každého čísla v celé načtené historii a nastavuje váhu (1 + max. frekvence − frekvence čísel) pro hlavní i bonusová čísla. Historicky vzácnější čísla mají vyšší váhu vzorku, aniž by se vyloučil jakýkoli počet nebo naznačovalo jakékoli dohánění v budoucích losováních.",
+                "why": "Vytváření výběru se přiklonilo k číslům, která se v celé načtené historii objevovala nejméně často.",
+                "detailIntro": "Tento model měří celkový výskyt každého čísla v načtené historii a přiřazuje mu váhu (1 + max. frekvence − frekvence čísel). Čísla s méně výskyty v minulosti mají vyšší relativní váhu.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — Zaměřte se na nejnižší kumulativní počty",
+                    "desc": "Čísla 6, 14, 29, 37 a 48 mají nejvyšší fiktivní váhy (od 37 pro 6 až po 29 pro 48, vs 1 pro 10).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Vážené losování včetně průměrného čísla",
+                    "desc": "V [6, 22, 29, 37, 41] se průměrná frekvence 22 (váha 17) objevuje vedle čtyř vzácných čísel, což ukazuje, že výběr zůstává spíše pravděpodobnostní než fixní na spodních 5.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Další nízkofrekvenční kombinace",
+                    "desc": "Sloupec [14, 29, 37, 41, 48] ukazuje další přijatelný vážený výběr ze stejného nízkofrekvenčního žebříčku.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Minulá vzácnost nevytváří žádný „deficit, který je třeba dohnat“ (losování nemá paměť). Historické změny pravidel rozšiřující počet čísel mohou také způsobit, že vyšší čísla budou vypadat uměle vzácně.",
+                "fictitiousHistory": "V této fiktivní kumulativní historii 500 tahů (maximálně 68 zásahů pro číslo 10): 6 (32 zásahů), 14 (35), 29 (37), 37 (39), 48 (40) a 41 (42) je nejméně vylosováno; 22 (52) je průměr."
+              },
+              {
+                "icon": "⏱",
+                "title": "Dlouho nepřítomná čísla",
+                "tier": "Pro",
+                "desc": "Čísla favoritů chybí u mnoha tahů.",
+                "principle": "Zvyšte váhu výběru čísel, která prošla nejvíce po sobě jdoucími tahy, aniž by se objevila.",
+                "mechanism": "Počítá, kolik po sobě jdoucích tahů prošlo od posledního výskytu každého čísla (0, pokud je taženo v posledním tahu) a nastavuje váhu (1 + aktuální mezera) pro hlavní i bonusová čísla. Delší absence mají ve váženém losování větší váhu, i když všechna čísla si zachovávají stejný skutečný kurz.",
+                "why": "Nejprve zvýraznění dlouho nepřítomných čísel bez vyloučení čísel vylosovaných nedávno.",
+                "detailIntro": "Mezera čísla počítá, kolik po sobě jdoucích tahů prošlo od jeho posledního tahu (0, pokud je taženo v posledním tahu). Tento model nastavuje váhu na (1 + aktuální mezera), přičemž upřednostňuje čísla s dlouhou nepřítomností.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — Zaměřeno na nejdelší nepřítomnosti",
+                    "desc": "Čísla 9, 18, 26, 39 a 50 mají nejvyšší fiktivní váhy (32 až 20, vs 1 pro číslo 4).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Míchání v mírné mezeře",
+                    "desc": "Zde [9, 15, 18, 26, 44] je číslo 15 (mezera 6, váha 7) taženo vedle zpožděných tipů, protože každé číslo má kladnou váhu.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 – Druhá varianta dlouhodobé nepřítomnosti",
+                    "desc": "Výběr [18, 26, 39, 44, 50] vymění 9 za 44 (mezera 15, váha 16), což ilustruje rozmanitost vážených tahů.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "V nezávislých losováních není číslo chybějící u 30 tahů ani «po splatnosti», ani se s větší pravděpodobností neobjeví než číslo vylosované včera.",
+                "fictitiousHistory": "V této fiktivní historii: aktuální mezery jsou 9 (chybělo 31 slosování), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6) a 4 (0 slosování, naposledy remízováno)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Historický mix",
+                "tier": "Pro",
+                "desc": "Kombinujte několik historických preferencí.",
+                "principle": "Postupně vyplňte každou sloupec smícháním tří kritérií: aktuální frekvence, aktuální nepřítomnost a jednotný náhodný výběr.",
+                "mechanism": "Vyplňuje zbývající otevřené sloty sloupce ve třech krocích: nejprve až 2 čísla vážená aktuální frekvencí, poté až 2 vážená aktuální nepřítomností a zbývající sloty rovnoměrně náhodně (bonusové sloty střídají tato 3 pravidla). Uzamčené oblíbené redukují počet otevřených slotů zpracovávaných těmito fázemi.",
+                "why": "Získání hybridní sítě, která kombinuje nedávné frekvenční trendy, dlouhé nepřítomnosti a jednotnou náhodnost v jedné kombinaci.",
+                "detailIntro": "Místo jednoho pravidla vyplňuje Historical mix otevřené sloty sloupce postupně: nejprve až 2 čísla vážená aktuální frekvencí, poté až 2 vážená aktuální nepřítomností a zbývající sloty rovnoměrně náhodně. Uzamčené oblíbené redukují otevřené sloty dostupné pro tyto fáze.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — Plná 3fázová směs (2 + 2 + 1)",
+                    "desc": "S 5 otevřenými sloty: 7 a 34 pocházejí z fáze 1 (nedávno časté), 9 a 26 z fáze 2 (dlouho nepřítomné) a 15 zaplňuje slot 5 rovnoměrně.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Střídavě 2 + 2 + 1 mix",
+                    "desc": "Stejné pravidlo pro různé kandidáty: 19 a 34 (nedávno časté), 26 a 50 (dlouho nepřítomné) a 41 (jednotné náhodné).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Jak oblíbené položky mění mix",
+                    "desc": "Pokud jsou 4 a 42 již uzamčeny jako oblíbené, zbývají pouze 3 sloty: 2 přejdou na poslední frekvenci (7, 19) a pouze 1 na nepřítomnost (28), přičemž zůstane 0 jednotných slotů.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Nevynucuje pravidla pro liché/sudé nebo centrální součty, jako je vyvážený profil, a kritéria horká/zpožděná se mohou překrývat v závislosti na historii a oblíbených.",
+                "fictitiousHistory": "V této fiktivní historii: nedávné časté = 7, 19, 34; dlouho nepřítomný = 9, 26, 28, 50; neutrální příklady = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Historické dvojice",
+                "tier": "Pro",
+                "desc": "Prozkoumejte čísla často tažená společně.",
+                "principle": "Zvažte každé další číslo podle toho, jak často se vyskytovalo společně s čísly již umístěnými v sloupci v načtené historii.",
+                "mechanism": "Vytváří párovou matici společných výskytů z načtené historie: při startu bez uzamčených čísel nasadí sloupec jednotně z 10 nejčastějších historických párů. Každý další slot používá váhu (1 + součet minulých společných výskytů s čísly již v sloupci), zatímco bonusová čísla následují nedávné váhy frekvence.",
+                "why": "Zkoumání historických dvojic a číselných kombinací, které se objevily společně v minulých losováních.",
+                "detailIntro": "Když začínáte bez uzamčených čísel, tento model vybírá jednotně z 10 nejčastěji tažených párů v historii načtení. Každé následující číslo je váženo (1 + součet jeho minulých společných výskytů s každým číslem již vybraným v sloupci).",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — Řetězec přidružení z páru (12, 27)",
+                    "desc": "Fiktivní pár (12, 27) startuje na sloupci, následuje 35, 41 a 48 kvůli vysokým kumulativním společným výskytům s čísly již v sloupci.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Další pár top 10 semen (5, 21)",
+                    "desc": "Počínaje dalším fiktivním párem top-10 (5, 21) dává kumulativní afinita přednost 14, 33 a 47 z fiktivní matice společného výskytu.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Stále lze vybrat číslo s nízkou afinitou",
+                    "desc": "V [8, 12, 27, 35, 49] lze i přes vzácné párování stále kreslit 49, protože základní člen (+1) udržuje každou váhu kladnou.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Souběžné výskyty jsou hrubé počty neupravené pro jednotlivé frekvence nebo minulé změny pravidel. Nepředpokládají žádné fyzické spojení mezi míčky v budoucích losováních.",
+                "fictitiousHistory": "V této fiktivní historii 300 losování: páry (12, 27) (18krát dohromady) a (5, 21) (16krát) jsou ve fiktivních top 10. S (12, 27), 35 (14 společných výskytů), 41 (12) a 48 (11) páry často; s (5, 21), 14, 33 a 47 vedením; 8 a 49 mají pouze 1 společný výskyt."
+              }
+            ]
+          },
+          {
+            "name": "Předvolby rozvržení",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Rozprostřeno napříč desetiletími",
+                "tier": "Pro",
+                "desc": "Rozložte čísla do několika desítek skupin.",
+                "principle": "Rozložte čísla do několika desítek skupin a určete, kolik z nich sdílí stejnou koncovou číslici.",
+                "mechanism": "Kreslí jednotné sloupce, dokud nenajde jednu zahrnující alespoň 3 různé desítky skupin (4 ve švýcarském Lotu; na 1–50 patří 50 do 41–50), přičemž opakující se koncové číslice (0–9) uzavře po 2 na sloupec. Pokud žádný kandidát nesplní obě omezení do 1 000 pokusů (nebo kvůli zablokování), vrátí se zpět k jednotné náhodě.",
+                "why": "Vyhněte se těsným shlukům čísel v rámci jedné dekády nebo končícím stejnou jednotkovou číslicí.",
+                "detailIntro": "Tento model losuje jednotné sloupce, dokud nenajde jednu zahrnující alespoň 3 různé desítky skupin (4 ve švýcarském Lotu; na 1–50 je 50 seskupeno do 41–50) s nejvýše 2 čísly sdílejícími stejnou koncovou číslici (0–9). Po 1000 neúspěšných pokusech se vrací k jednotnému náhodnému výběru.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — 5 desítkových skupin a 5 různých koncovek",
+                    "desc": "Ověřeno: jeden výběr v každém pásmu (3, 14, 26, 38, 49) poskytující 5 různých skupin (≥ 3) a žádné opakované koncové číslice (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — 5 desítek skupin s povolenými dvěma shodnými koncovkami",
+                    "desc": "V [7, 17, 23, 35, 41] je pokryto všech 5 skupin desítek a dvě čísla končí na 7 (7 a 17), což splňuje maximum 2 opakujících se koncovek.",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — 4 desítky skupin a opakovaná koncovka",
+                    "desc": "V [2, 8, 24, 34, 49] mají dvě čísla společnou hodnotu 1–10 (2, 8), přesto jsou pokryty 4 skupiny (≥ 3) a koncovka 4 se objevuje dvakrát (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Nekontroluje celkový součet, lichý/sudý zůstatek ani po sobě jdoucí běhy. Pokud zámky nebo oblíbené položky znemožní profil během 1 000 pokusů, vrátí se zpět do jednotné náhodnosti."
+              },
+              {
+                "icon": "👑",
+                "title": "Vyhněte se oblíbeným volbám",
+                "tier": "Pro",
+                "desc": "Vyhněte se některým běžným volbám, jako jsou data.",
+                "principle": "Omezte výběr od běžných čísel kalendářního data (1–31) a odmítněte sekvence 3 po sobě jdoucích čísel.",
+                "mechanism": "Aplikuje váhy výběru mimo běžná kalendářní data: váha 3,5 nad 31, 1,0 pro 13–31 a 0,45 pro 1–12, přičemž se odmítají sekvence 3 po sobě jdoucích čísel (až 500 pokusů). Jeho cílem je pouze snížit potenciální sdílení cen, pokud ostatní hrají data, aniž by se měnily šance na losování.",
+                "why": "Upřednostnění méně často vybraných vysokých čísel (> 31), aby se snížilo teoretické sdílení cen, pokud vaše kombinace vyhraje.",
+                "detailIntro": "Mnoho hráčů si vybírá narozeniny a měsíce (1–12 a 1–31). Tento model přiděluje váhu 3,5 nad 31, 1,0 pro 13–31 a 0,45 pro 1–12, přičemž odmítá sloupce obsahující 3 po sobě jdoucí čísla.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 — Všechny tipy nad 31",
+                    "desc": "Každé číslo (33, 36, 41, 45, 50) přesahuje 31 (váha 3,5), zcela se vyhýbá kalendářním datům (1–31) bez 3 po sobě jdoucích čísel.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Většina > 31 s jedním středním číslem",
+                    "desc": "V [19, 33, 38, 44, 49] jsou čtyři čísla > 31 vedle 19 (13–31, váha 1,0), což ukazuje, že ≤ 31 je spíše nižší než zakázáno.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Občasné nízké číslo je stále možné",
+                    "desc": "Zde [11, 25, 34, 40, 47], 11 (váha 0,45) se objevuje i přes svou nízkou váhu, bez 3 po sobě jdoucích čísel, přičemž vážení je pravděpodobné.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Nikdy nezvyšuje šance na remízu. Zaměřuje se pouze na možné sdílení cen méně často, pokud hráči upřednostňují termíny – neměřené oproti skutečným prodejům sázenek a užší ve hrách s limitem 40 nebo 42."
+              }
+            ]
+          },
+          {
+            "name": "Pokročilý průzkum",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Mezera blízko průměru",
+                "tier": "Pro",
+                "desc": "Prozkoumejte experimentální předvolbu mezery.",
+                "principle": "Průzkumný model upřednostňující čísla, jejichž současná absence se blíží jejich historickému střednímu intervalu.",
+                "mechanism": "Průzkumný model, který počítá historický průměrný interval každého čísla (celkové čerpání ÷ frekvence) a porovnává jeho aktuální mezeru s tímto průměrem pomocí zvonové křivky (1 + 3 × exp (−2,5 × (poměr − 1)²)). Hmotnost vrcholí na 4, když mezera odpovídá průměrnému intervalu, klesá směrem k 1 pro velmi krátké nebo velmi dlouhé nepřítomnosti.",
+                "why": "Testování experimentální preference gap-to-mean čistě pro průzkum (skutečné losování se neřídí cykly).",
+                "detailIntro": "Pro každé dříve vylosované číslo tento model vypočítá jeho střední interval (celkový počet tahů ÷ frekvence) a porovná jeho aktuální mezeru s tímto průměrem. Hmotnost vrcholí na 4, když je mezera ≈ střední interval, klesá zpět k 1 pro velmi krátké nebo velmi dlouhé mezery.",
+                "examples": [
+                  {
+                    "title": "Příklad 1 – Mezery blízké historickému průměru",
+                    "desc": "Všech 5 čísel (8, 16, 25, 36, 44) je blízko poměru 1:1 mezi aktuální mezerou a fiktivním průměrným intervalem, blízko nejvyšší váhy 4.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 2 — Číslo s krátkou mezerou je stále možné zvolit",
+                    "desc": "V [8, 12, 25, 36, 44] zůstává volitelné číslo 12 (mezera 1), protože minimální hmotnost nikdy neklesne pod 1.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Příklad 3 — Kontrast s «Dlouho nepřítomný»",
+                    "desc": "V [16, 25, 31, 36, 44] zde číslo 31 (obrovská mezera 29, váha ~1,0) NENÍ posíleno na rozdíl od Long-absent, protože její mezera je daleko nad jejím minulým průměrem.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Čistě průzkumné: minulý průměrný interval není cyklus. Čísla se nevrací podle plánu a zachovávají si stejné kurzy bez ohledu na mezeru.",
+                "fictitiousHistory": "V této fiktivní historii 500 tahů: 8 (průměr 10,0 / mezera 10), 16 (9,6 / 10), 25 (10,4 / 9), 36 (10,0 / 11) a 44 (9,8 / 9) sedí blízko poměru 1 (váha ~3,9–4,0); 12 (průměr 10,0 / mezera 1, váha ~1,4) je příliš aktuální a 31 (průměr 10,0 / mezera 29, hmotnost ~1,0) je daleko za průměrem."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Zvládnutí ověřeného redukovaného systému",
+      "summary": "Pokryjte výběr 7 až 12 čísel menším počtem sloupců než u plného rozpisu s podmíněnou zárukou na hlavních číslech (režim Pro).",
+      "intro": "Ověřený redukovaný systém je kombinatorický nástroj režimu Pro (měsíčního nebo ročního). Vytvoří snížený počet sloupců z rozšířeného výběru 7 až 12 čísel s minimálním zaručeným pořadím pouze tehdy, pokud se výherní čísla nacházejí ve vašem zvoleném výběru — nikdy však nepředpovídá ani neslibuje výhru.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Aktivace modelu a volba záruky",
+          "body": "Vyberte „Ověřený redukovaný systém“ v generátoru a otevřete vyhrazený panel nastavení:",
+          "bullets": [
+            "Výběr strategie: aktivujte „Ověřený redukovaný systém“ (součást režimu Pro).",
+            "Odznak „OPTIMÁLNÍ“ a připomenutí principu: systém snižuje počet potřebných sloupců a zároveň ověřuje matematické pokrytí.",
+            "Podmíněná záruka shody: vyberte mezi Záruka 4 (pokud je všech 5 výherních čísel v poolu) a Záruka 3 podle svého rozpočtu."
+          ],
+          "example": "S výběrem 8 čísel Eurojackpot a volbou Záruka 4 vygeneruje LotoExpert ověřený systém pouhých 5 sloupců.",
+          "callout": "Podmíněná záruka",
+          "caption": "Výběr strategie Ověřený redukovaný systém a požadované úrovně záruky."
+        },
+        "build-pool": {
+          "title": "Sestavení výběru 7 až 12 čísel",
+          "body": "Určete výchozí skupinu hlavních čísel, ze které redukovaný systém vypočítá pokrytí:",
+          "bullets": [
+            "Počítadlo „Systémová čísla“ (např. 8/12) a tlačítko „Vymazat“ pro nový prázdný výběr.",
+            "Automatický výběr podle modelu („Náhodně“ + „Kresli“) a nastavení velikosti poolu mezi Min (7) a Max (12).",
+            "Interaktivní mřížka: klepnutím čísla ručně přidáte nebo odeberete. U hry Eurojackpot nezapomeňte těsně níže před generováním zvolit také svá 2 EuroČísla."
+          ],
+          "callout": "Výběr 7 až 12",
+          "caption": "Sestavení výběru 8 čísel Eurojackpot v panelu Ověřený redukovaný systém."
+        },
+        "generate-validate": {
+          "title": "Generování, kontrola a vsazení redukovaných sloupců",
+          "body": "Spusťte generování a okamžitě získejte celý optimalizovaný systém v pravém panelu:",
+          "bullets": [
+            "Souhrn košíku: ukazuje počet různých pokrytých čísel (zde 8 z 50) a míru překrytí mezi sloupci.",
+            "Karty sloupců s odznakem „Ověřený redukovaný systém“: každý sloupec zobrazuje skóre profilu, paritu, součet a kontrolu historie.",
+            "Akce u sloupce: klikněte na „Ověřit“, „Analyzovat a upravovat“, „Kopírovat“ nebo „Smazat“.",
+            "Globální lišta akcí dole: vytvořte sázenku přes „Hrajte“, zkopírujte vše přes „Kopírovat“ nebo začněte znovu přes „Smazat vše“."
+          ],
+          "callout": "Systém připraven",
+          "caption": "5 redukovaných sloupců Eurojackpot připravených ke kontrole a uložení do sázenky.",
+          "bodyAndroid": "Spusťte generování a posuňte se dolů pro zobrazení celého ověřeného redukovaného systému:"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Čtení statistik a grafů",
+      "summary": "Prozkoumejte přehled, 9 vizuálních grafů (2 v režimu Free, 7 v režimu Pro) a kompletní pořadí podle oficiální historie.",
+      "intro": "Obrazovka Statistiky sdružuje 9 interaktivních grafů pro sledování skutečného rozložení minulých slosování: 2 jsou dostupné v režimu Free (Frekvence a Parita a desítky) a 7 je součástí režimu Pro (měsíčního nebo ročního).",
+      "steps": {
+        "choose-scope": {
+          "title": "Výběr loterie, zdroje a čtení přehledu",
+          "body": "V horní části obrazovky nastavte rozsah analýzy, než projdete klíčové ukazatele a lištu 9 grafů:",
+          "bullets": [
+            "Výběr loterie: zvolte hru (zde Eurojackpot; EuroČísla se v novém formátu 12 čísel sledují od 25.03.2022).",
+            "Zdroj slosování: přepínejte mezi „Oficiální losování“ a vlastními uloženými sloupci pro porovnání vašich návyků.",
+            "Karta „Přehled“: sledované období, celkový počet uložených slosování, průměrný součet (zóna Smart) a průměrný poměr sudých/lichých.",
+            "„Vizuální grafy a analýzy“: 9 záložek grafů a tlačítko ℹ️ („Pochopte tento graf“) pro zobrazení podrobné nápovědy."
+          ],
+          "example": "Prohlédněte si všechna lokálně uložená slosování Eurojackpot včetně automaticky vypočteného průměrného součtu.",
+          "callout": "Rozsah",
+          "caption": "Výběr Eurojackpot, zdroj slosování, přehled a lišta 9 grafů."
+        },
+        "read-charts": {
+          "title": "Analýza parity a desítek na první pohled",
+          "body": "Záložka „Parita a desítky“ (zahrnuta v režimu Free) znázorňuje celkové rozložení historických slosování:",
+          "bullets": [
+            "Aktivní záložka „Parita a desítky“: přepínejte mezi grafy jediným kliknutím (2 grafy Free a 7 grafů Pro).",
+            "Graf „Parita“ (prstencový): znázorňuje podíl sudých a lichých profilů (např. poměry 3L/2S a 2L/3S v historii výrazně převažují).",
+            "Sloupce „Desetiletí“: porovnávají kumulativní podíl vylosovaných čísel po desítkách (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Otočte zařízení na šířku pro širší zobrazení grafů.",
+          "windowsTip": "Využijte šířku obrazovky pro současné zobrazení prstencového grafu i sloupců po desítkách.",
+          "callout": "Grafy",
+          "caption": "Rozložení parity (prstencový graf) a desítek v historii Eurojackpot."
+        },
+        "compare-pool": {
+          "title": "Oddělení hlavních čísel / EuroČísel a čtení pořadí",
+          "body": "Pod grafy sekce „Frekvence a pořadí“ podrobně zobrazuje každé číslo s jeho přesnou četností:",
+          "bullets": [
+            "Přepínač „Počet čísel“: zkoumejte odděleně hlavní čísla (1–50) a EuroČísla Eurojackpot (1–12).",
+            "Záhlaví „Frekvence a pořadí“: lze sbalit nebo rozbalit pro soustředění na detailní tabulky.",
+            "Podrobné pořadí: seřaďte podle „Nejvíce kreslený“ (nejčastěji tažená), „Nejméně kreslený“ nebo prodlevy s vizuálním pruhem, procenty a přesným počtem výskytů."
+          ],
+          "callout": "Pořadí",
+          "caption": "Výběr sady čísel, typ pořadí a přesné absolutní frekvence."
+        }
+      },
+      "catalog": {
+        "title": "9 analytických grafů",
+        "intro": "Níže najdete všech 9 grafů v LotoExpert: 2 v režimu Free a 7 v režimu Pro (měsíční nebo roční). Rozbalte kartu a zobrazte si kompletní nápovědu i snímek z aplikace.",
+        "contextNote": "Přepínač Čísla / Euročísla přizpůsobí analýzu dodatkovým číslům (Bonusová čísla / šance / hvězdy). V Nastavení můžete také skrýt nebo změnit pořadí grafů ve Statistikách.",
+        "labels": {
+          "understand": "Pochopte tento graf"
+        },
+        "groups": [
+          {
+            "name": "Grafy zahrnuté v režimu Free (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Histogram čísel a frekvencí",
+                "tier": "Free",
+                "desc": "Zkontrolujte počty losování pro každý jednotlivý míč nad vámi vybraným pozorovacím oknem.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Zkontrolujte počty losování pro každý jednotlivý míč nad vámi vybraným pozorovacím oknem."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Zlaté pruhy: Nejčastější čísla (\"Hot\").",
+                      "🔵 Azurové pruhy: Nejméně frekventovaná čísla (\"Studená\").",
+                      "Očekávaná čára👑 Čárkovaná čára: ↞ libovolný pruh pro zobrazení přesného počtu a procenta losování."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Přepněte pozorovací filtry (80 losování, 1 rok, celá historie), abyste odlišili krátkodobé trendy od dlouhodobých základních linií."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Parita a bilance desetiletí",
+                "tier": "Free",
+                "desc": "Vizualizovat celkový podíl tahů podle vzoru parity (lichá/sudá) a výsečí dekády.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Vizualizovat celkový podíl tahů podle vzoru parity (lichá/sudá) a výsečí dekády."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Prsten s prstenem: Historická procenta rozdělení parity (např. 3 lichá / 2 sudá 0 káda\\ jeho sudý gram):• Kumulativní objem podle skupin po deseti (1-9, 10-19, 20-29...)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Tento graf ukazuje, že extrémní losování (např. všechna sudá čísla nebo všechna čísla ve stejné dekádě) představují méně než 3 % historie."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pokročilé grafy v režimu Pro (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Tepelná mapa sloupce loterie",
+                "tier": "Pro",
+                "desc": "Okamžitě změřte statistickou teplotu celého loterijního bubnu na jediné vizuální matici.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Okamžitě změřte statistickou teplotu celého loterijního bubnu na jediné vizuální matici."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟦 Ledově modrá: Studená čísla (zřídka tažená).",
+                      "🟩 Zelená / Azurová: Vyvážená průměrná frekvence.",
+                      ". 🟥 Ohnivě červená: Nejvýkonnější čísla.",
+                      "🔢 Každá buňka: Číslo nahoře, celkový počet losování dole.",
+                      "🟣 Fialový rámeček: Zvýrazní vámi vybraná čísla sloupce."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Tepelná mapa je nejrychlejším nástrojem k odhalení zanedbaných nebo přehnaně zastoupených částí bubnu."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Kreslit součty a zónu rovnováhy",
+                "tier": "Pro",
+                "desc": "Pozorujte chronologický vývoj celkových tahů událost po události.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Pozorujte chronologický vývoj celkových tahů událost po události."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Křivka časové osy: Součet čísel za posledních 80 tahů.",
+                      "🟩 Zelený historický středový pruh: Ideální rovnovážná zóna obsahující téměř 70 bodů tahu: n• Výjimečná losuje s neobvykle nízkými nebo vysokými součty."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Všimněte si, jak silně se křivka stahuje zpět k zelenému pásmu: anomálie součtů zřídka přetrvávají během po sobě jdoucích losování."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Časová osa a intervaly čísel",
+                "tier": "Pro",
+                "desc": "Zkoumejte rytmus slosování a intervaly odpočinku konkrétního čísla v průběhu času.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Zkoumejte rytmus slosování a intervaly odpočinku konkrétního čísla v průběhu času."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [
+                      "️ Aktuální rekordy, průměry a ukazatele 🏠 nepřítomnost."
+                    ],
+                    "bullets": [
+                      "📍 Body dopadu: Každé konkrétní losování, kde se číslo objevilo.",
+                      "📷Čáry intervalů: Počet zmeškaných tahů mezi po sobě jdoucími výskyty."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Určete, zda má číslo tendenci se objevovat v úzkých shlucích (\"shlucích\") nebo po delších cyklech mezer."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Číselné páry a souběžné výskyty",
+                "tier": "Pro",
+                "desc": "Zjistěte, které dvojice čísel byly v historii loterie nejčastěji losovány.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Zjistěte, které dvojice čísel byly v historii loterie nejčastěji losovány."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "👥 Hodnocený seznam: Nejlepší páry seřazené v sestupném pořadí podle běžných tahů.",
+                      "📊 Vodorovné pruhy: Dotkněte se libovolného páru v procentech losování ve srovnání s celkovým spojem.•• Podrobný analyzovaný spoj statistiky."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Využití opakovaného párování je osvědčená metoda pro navrhování redukovaných kol a trvalých sloupců."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Čísla po splatnosti (aktuální mezera vs. rekord)",
+                "tier": "Pro",
+                "desc": "Seřaďte každé číslo ve hře podle jeho aktuální doby nepřítomnosti v porovnání s jeho rekordní mezerou za celou dobu.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Seřaďte každé číslo ve hře podle jeho aktuální doby nepřítomnosti v porovnání s jeho rekordní mezerou za celou dobu."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Zelené pruhy: Standardní mezera (nakreslená nedávno).",
+                      "🟠 Oranžové pruhy: Mírné zpoždění (50 % až 80 % kritické 🴴rekordní absence: kritické 🴔 červené pruhy). (>80 % rekordní absence).",
+                      "➖ Zlatá referenční značka: Celková maximální absence zaznamenaná pro daný míč."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Minulá zpoždění nezaručují budoucí remízu, ale sledování rekordních mezer pomáhá předvídat statistickou návratnost k průměru."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Distribuce koncových číslic (0 až 9)",
+                "tier": "Pro",
+                "desc": "Pozorujte rozložení posledních číslic (jednotky 0 až 9) ve všech historických losováních.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Pozorujte rozložení posledních číslic (jednotky 0 až 9) ve všech historických losováních."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Fialové pruhy: Skutečný historický počet pro každou koncovou číslici (...0, ...1, ...9).",
+                      "🟢. Značky na referenčním bubnu. 1-49, koncovka 0 má 4 koule = 8,16 %, ostatní mají 5 = 10,2 %).",
+                      "👆 Dotkněte se libovolného pruhu a porovnejte pozorování s teoretickým měřítkem."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Vyhněte se sloupcům, kde všechna čísla sdílejí stejnou koncovou číslici (např. 3, 13, 2)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Rozpětí losování (max. – min.)",
+                "tier": "Pro",
+                "desc": "Změřte celkový číselný rozptyl každého tahu (rozdíl mezi nejvyšší a nejnižší vytaženou koulí).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Změřte celkový číselný rozptyl každého tahu (rozdíl mezi nejvyšší a nejnižší vytaženou koulí)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Křivka časové osy: Rozprostřete se na posledních 80 tahů.",
+                      "🚩 Zelený pruh: Doporučený ideální rozsah, kde přistane většina přirozených tahů. nízké hroty: Atypické slosování seskupené do jedné poloviny nebo rozšířené do extrémních mezí."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Udržení rozpětí sloupce v zeleném pruhu zaručuje přirozený rozptyl po celém skluzu."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Kontrola kombinace",
+      "summary": "Otestujte svá čísla vůči oficiální historii, prozkoumejte vizuální audit a rovnou upravte sloupec z Generátoru.",
+      "intro": "Před podáním i po něm porovná Kontrola vaši kombinaci s minulými slosováními a nabídne interaktivní vizuální audit (2 grafy v režimu Free, 7 pokročilých grafů v režimu Pro). Můžete ji také otevřít přímo z libovolného sloupce v Generátoru.",
+      "steps": {
+        "enter-grid": {
+          "title": "Zadání sloupce a spuštění analýzy",
+          "body": "Vyberte loterii a poté na interaktivní mřížce sestavte svou úplnou kombinaci:",
+          "bullets": [
+            "Výběr loterie a interaktivní mřížka: zvolte Eurojackpot, poté 5 hlavních čísel (1–50) a 2 EuroČísla (1–12).",
+            "Tlačítko „Zkontrolujte historii“: aktivuje se hned po dokončení výběru (5/5 a 2/2) pro okamžité spuštění porovnání.",
+            "Přepínač „Automatická analýza“: aktualizuje zprávu a grafy hned po vyplnění celého sloupce."
+          ],
+          "example": "Pro Eurojackpot vyberte 5 čísel od 1 do 50 a poté 2 EuroČísla od 1 do 12.",
+          "callout": "Rychlé zadání",
+          "caption": "Úplný výběr Eurojackpot (5/5 a 2/2), tlačítko kontroly a záložky vizuálního auditu."
+        },
+        "past-matches": {
+          "title": "Prohlížení podrobné historické zprávy",
+          "body": "Panel „Historická zpráva“ okamžitě prověří váš sloupec napříč všemi uloženými oficiálními slosováními:",
+          "bullets": [
+            "Záhlaví „Historická zpráva“: lze rozbalit nebo sbalit pro přehlednější práci při úpravách.",
+            "Okamžitý výsledek: ukáže, zda již kombinace 5 čísel někdy padla, a shrne výskyty ve všech uložených oficiálních slosováních.",
+            "Rozpis podle pořadí a přesných dat: eviduje minulé shody (5, 4 nebo 3 čísla, s EuroČísly i bez nich) a zobrazuje datum každého příslušného slosování."
+          ],
+          "callout": "Historie",
+          "caption": "Podrobná historická zpráva s celkovým verdiktem, počtem shod podle pořadí a přesnými daty."
+        },
+        "audit-gauges": {
+          "title": "Průzkum vizuálního auditu a výměna čísla",
+          "body": "Vizuální audit a srovnání porovná váš sloupec s historií (Frekvence a Parita v režimu Free; 7 dalších grafů v režimu Pro) a umožní rovnou vyměnit libovolné číslo:",
+          "bullets": [
+            "Přepínač „Hlavní čísla / EuroČísla“ a řazení: zkoumejte hlavní čísla nebo EuroČísla podle číselného pořadí či sestupně podle četnosti.",
+            "Interaktivní graf: vašich 5 čísel je zvýrazněno fialově oproti historickému průměru (tažením nebo klepnutím je můžete prohodit).",
+            "Tlačítko „Nahraďte toto číslo“: okamžitě provede výměnu zvolenou v rozbalovacích nabídkách výše."
+          ],
+          "androidTip": "Pro zobrazení celého vizuálního auditu posuňte stránku pod mřížku.",
+          "windowsTip": "Nabídky pro výměnu a interaktivní graf se zobrazují vedle vaší kombinace.",
+          "callout": "Vizuální audit",
+          "caption": "Graf auditu frekvencí se zvýrazněnými čísly a nástrojem rychlé výměny."
+        },
+        "from-generator": {
+          "title": "Otevření sloupce přímo z Generátoru",
+          "body": "Chcete-li zkontrolovat nebo doladit čerstvě vygenerovaný sloupec bez přepisování, spusťte Kontrolu přímo z jeho karty v Generátoru:",
+          "bullets": [
+            "Karta vygenerovaného sloupce (zde #3): najděte v pravém panelu sloupec ke kontrole nebo úpravě.",
+            "Rychlý náhled historie: hned ukazuje, zda hlavní kombinace někdy padla, a počet shod na 5, 4 nebo 3 číslech.",
+            "Tlačítko „Analyzovat a upravovat“: okamžitě otevře tento sloupec v Kontrole v režimu propojeném s Generátorem."
+          ],
+          "callout": "Z Generátoru",
+          "caption": "Tlačítko „Analyzovat a upravovat“ u vygenerovaného sloupce Eurojackpot."
+        },
+        "return-to-generator": {
+          "title": "Potvrzení úprav a návrat do Generátoru",
+          "body": "Když otevřete Kontrolu z Generátoru, bezpečný režim úprav vám umožní vyzkoušet změny dříve, než je použijete:",
+          "bullets": [
+            "Lišta propojené relace: nahoře připomíná číslo a loterii kontrolovaného sloupce (např. „#1 • Eurojackpot — Kontrola a úprava z Generátoru“).",
+            "Tlačítko „✓ Potvrdit a vrátit“: nahradí sloupec v Generátoru vaší upravenou kombinací.",
+            "Tlačítko „‹ Vraťte se ke generátoru bez použití“: zruší probíhající zkoušení a ponechá původní sloupec beze změny."
+          ],
+          "callout": "Tam a zpět",
+          "caption": "Relace propojená s Generátorem s horní lištou, grafem pro výměnu a tlačítky pro návrat."
+        }
+      },
+      "catalog": {
+        "title": "9 grafů vizuální kontroly",
+        "intro": "Níže najdete všech 9 kontrolních grafů v Kontrole: 2 v režimu Free (Četnosti a Parita) a 7 v režimu Pro (měsíční nebo roční). Rozbalte kartu pro samostatný snímek a kompletní vysvětlení z aplikace.",
+        "contextNote": "Ve výchozím nastavení se v Kontrole zobrazuje 5 kontrolních grafů. Všech 9 grafů můžete kdykoli zapnout nebo skrýt v Nastavení → Loterie → Grafy auditu.",
+        "labels": {
+          "understand": "Pochopte tento graf"
+        },
+        "groups": [
+          {
+            "name": "Kontrolní grafy zahrnuté v režimu Free (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Frekvence (1 až N)",
+                "tier": "Free",
+                "desc": "Umístěte vybraná čísla proti celkovému rozložení četnosti hry.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Umístěte vybraná čísla proti celkovému rozložení četnosti hry."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Zlaté pruhy: Čísla s vysokou frekvencí (\"Horké\").",
+                      "🔵 Azurové pruhy: Čísla s nízkou frekvencí (\"Studená\").",
+                      ".Vás aktuální výběr zvýrazní fialová. ➖ Středová čára: Teoretický očekávaný průměr, pokud by byly všechny koule taženy stejně."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Přirozené výherní tahy obvykle obsahují zdravou směs častých a méně častých čísel.",
+                      "⚠️ Minulé frekvence nemění pravděpodobnost příštího losování."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Paritní kobliha",
+                "tier": "Free",
+                "desc": "Zkontrolujte lichou/sudou paritu a číselnou dekádu rozloženou ve vaší kombinaci.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Zkontrolujte lichou/sudou paritu a číselnou dekádu rozloženou ve vaší kombinaci."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Paritní prsten s koblihami: Historické rozložení lichých/sudých rozdělení. Fialová tečka označuje vaši sloupec.",
+                      "📊 Vodorovné pruhy desetiletí: Rozdělení podle skupin po deseti (1–9, 10–19, 20–29...). Fialové body ukazují, kolik vašich čísel zabírá každé desetiletí."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Upřednostněte vyvážené rozdělení (2 sudé / 3 liché nebo 3 sudé / 2 liché) a rozložte svá čísla na nejméně 3 až 4 různé dekády."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pokročilé kontrolní grafy v režimu Pro (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "6osý statistický radar",
+                "tier": "Pro",
+                "desc": "Zhodnoťte celkovou statistickou rovnováhu vaší sloupce v 6 klíčových metrikách současně (lichá/sudá, desítky let, součet, mezery, po sobě jdoucí běhy a rozptyl).",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Zhodnoťte celkovou statistickou rovnováhu vaší sloupce v 6 klíčových metrikách současně (lichá/sudá, desítky let, součet, mezery, po sobě jdoucí běhy a rozptyl)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟩 Tmavě zelené 👉 mnohoúhelník na pozadí: Optimální vykreslení profilu: vykreslení vašeho aktuálního vyváženého tvaru, vykreslení bodování každé osy.",
+                      "🕸️ Soustředné prstence (25 %, 50 %, 75 %, 100 %): Stupnice shody.",
+                      "👆 Klepnutím na libovolnou osu zobrazíte přesné metriky porovnávající vaši sloupec s doporučeným měřítkem."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Zaměřte se na dobře zaoblený tvar. Osa srážející se směrem ke středu (0) označuje významnou nerovnováhu (např. všechna sudá čísla nebo více po sobě jdoucích čísel)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Rozdělení částek",
+                "tier": "Pro",
+                "desc": "Zajistěte, aby celkový součet vašich čísel spadal do gaussovské křivky, kde dochází k většině výherních tahů.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Zajistěte, aby celkový součet vašich čísel spadal do gaussovské křivky, kde dochází k většině výherních tahů."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Křivka šedého zvonu: Normální rozložení pravděpodobnosti všech možných součtů.",
+                      "🩩 Stínovaná zelená plocha (\"Ideální losování ~0% z účtování.\\• 📍 Vertikální značka: Vaše sloupec. Zelená (\"Ideální\") uvnitř zóny, červená (\"Extrémní\") venku."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Zůstaňte uvnitř křivky zeleného zvonu. Sloupce s malými součty (např. 1-2-3-4-5) nebo velkými součty mají minimální kombinovanou pravděpodobnost."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Spárujte afinitní síť",
+                "tier": "Pro",
+                "desc": "Analyzujte historický společný výskyt mezi každou dvojicí čísel ve vašem výběru.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Analyzujte historický společný výskyt mezi každou dvojicí čísel ve vašem výběru."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Fialové kruhy: Čísla vaší sloupce uspořádaná do kruhového prstence.",
+                      "🟧 Tlusté zlaté čáry: Vysoce afinitní zelené páry (čísla tažená k sobě, velmi často). souběžně se vyskytující páry.",
+                      "⚪ Jemné šedé čáry: Neutrální nebo dosud neviditelné páry.",
+                      "👆 Klepnutím na libovolnou čáru zobrazíte přesný počet sdílených losování a procento společného výskytu."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Robustní kombinace vyvažuje osvědčené páry s neotřelými kombinacemi bez nadměrného indexování na jediném duu."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Dynamika a aktuální dynamika",
+                "tier": "Pro",
+                "desc": "Změřte nedávnou frekvenci slosování pro každé číslo v porovnání s jeho dlouhodobou historickou základní linií.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Změřte nedávnou frekvenci slosování pro každé číslo v porovnání s jeho dlouhodobou historickou základní linií."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Horní modrý pruh: Celková historická frekvence slosování.",
+                      "🟢/🟠 Spodní dynamický pruh: Nedávná frekvence. Zelená značí zrychlující se dynamiku (\"Horké / Trendy\"), oranžová značí aktivitu chlazení (\"Studená / Prodleva\").",
+                      "🏷️ Pravý stavový odznak: Rychlá diagnostika (\"Trendy\", \"Neutrální\", \"Studená\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Kombinujte čísla se silnými nedávnými výkony vedle sebe."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Barometr zpoždění čísel",
+                "tier": "Pro",
+                "desc": "Sledujte, jak dlouho bylo každé vybrané číslo nepřítomno ve vztahu k jeho historickým zvyklostem nepřítomnosti.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Sledujte, jak dlouho bylo každé vybrané číslo nepřítomno ve vztahu k jeho historickým zvyklostem nepřítomnosti."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🢢 Zelený pruh: Standardní mezera (nedávno nakreslená nebo v rámci typického cyklu).",
+                      "🟠 Oranžová lišta: Střední zpoždění (přesahující normální kadenci zpoždění).",
+                      ": Cri historické zpoždění záznamu. absence).",
+                      "➖ Zlatá čárkovaná značka: Mezera historických rekordů všech dob pro toto číslo."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Nevytvářejte sloupec tvořenou výhradně kritickými červenými čísly zpoždění: simultánní odchody rekordů jsou statisticky velmi vzácné."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Časová osa historických hitů",
+                "tier": "Pro",
+                "desc": "Zkontrolujte, zda se vaše kombinace nebo významné podmnožiny (2, 3, 4, 5 odpovídajících čísel) objevily v minulých losováních.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Zkontrolujte, zda se vaše kombinace nebo významné podmnožiny (2, 3, 4, 5 odpovídajících čísel) objevily v minulých losováních."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [
+                      "💡 počet kombinací je téměř 6 nebo nikdy identický. historie národní loterie."
+                    ],
+                    "bullets": [
+                      "📅 Horizontální časová osa: Od nejstarších tahů vlevo po nejnovější vpravo.",
+                      "🟡 posledních 5 tahů sdílení nebo 6 zlatých pruhů shoda).",
+                      "🔴 Červené pruhy: Minulá losování sdílela 4 čísla.",
+                      "🟠 Oranžové pruhy: Minulá losování sdílela 3 čísla.",
+                      "🔵 Azurové pruhy: Minulá losování sdílela 2 čísla.",
+                      "👆 Dotykem libovolného pruhu zobrazíte datum losování a přesná shodná čísla."
+                    ]
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Prostorové rozptýlení sázenek",
+                "tier": "Pro",
+                "desc": "Vizualizujte si geometrické rozložení svých čísel přímo na tiketu fyzické loterie.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ÚČEL",
+                    "paragraphs": [
+                      "Vizualizujte si geometrické rozložení svých čísel přímo na tiketu fyzické loterie."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLNÍ PRVKY",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Fialové buňky: Vámi vybraná čísla vyznačená na tiketu.",
+                      "🎯 Střed zlatého terče: Geometrický výběr těžiště čárkovaný kruh: celkový rozptyl zlata. poloměr přes skluz.",
+                      "🏷️ Nejlepší diagnostický odznak: Hodnocení rozvržení (např. \"Vyvážené rozvržení\" nebo \"Přeskupení\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Vyhněte se hustým shlukům v jednom rohu nebo zjevným geometrickým tvarům (čáry, úhlopříčky), které veřejnost často přehání."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Sledování sázenek a výher",
+      "summary": "Ukládejte své podané sloupce, sledujte sázky, čistý zůstatek, synchronizaci mezi zařízeními i zjištěné výhry.",
+      "intro": "Modul Sázenky shromažďuje vaše vsazené tikety, synchronizuje je mezi vašimi zařízeními (až 3 s připojeným účtem) a automaticky je porovnává s dostupnými oficiálními výsledky. Pro výplatu výhry je vždy rozhodující pouze oficiální potvrzenka provozovatele.",
+      "steps": {
+        "save-ticket": {
+          "title": "Uložení sázenky z generátoru",
+          "body": "Ověřte své oblíbené sloupce v Generátoru a poté je uložte jako sázenku pro automatické sledování příslušného slosování:",
+          "bullets": [
+            "Počítadlo ověření (např. „3/5 ověřeno“): vpravo nahoře ukazuje, kolik sloupců je připraveno ke hře.",
+            "Odznak „✓ Ověřeno“ (a tlačítko „Ověřit“): vybírá sloupce, které chcete zahrnout do své sázenky.",
+            "Tlačítko „Hrajte“ ve spodní liště: vytvoří sázenku propojenou se správným slosováním Eurojackpot a cenou za sloupec."
+          ],
+          "example": "Přidejte své sloupce Eurojackpot pro úterní nebo páteční slosování během několika sekund.",
+          "callout": "Tlačítko Hrajte",
+          "caption": "Ověření a uložení sloupců ze stránky Generátor."
+        },
+        "track-status": {
+          "title": "Přehled sázek, čistého zůstatku, upozornění a filtrů",
+          "body": "Obrazovka „Moje sázenky“ shrnuje celé sledování rozpočtu i stav synchronizace vašich tiketů:",
+          "bullets": [
+            "Záhlaví „Moje sázenky“: stav cloudové synchronizace, tlačítko „+ Nový lístek“ a ruční obnovení.",
+            "4 rozpočtové ukazatele: Celkem vsazeno, Vyplacené výhry, Čistý zůstatek a Návratnost vypočtené automaticky.",
+            "Banner upozornění (např. „2 zjištěné výhry“): zvýrazňuje výhry ke kontrole s odznakem „Je vyžadována akce“ (push upozornění jsou dostupná v režimu Pro).",
+            "Filtry podle hry / stavu a „Auto-kolaps“: zobrazte pouze „Všechny hry“ nebo „Nevyzvednuté výhry“ a sbalte již otevřené karty."
+          ],
+          "callout": "Přehled rozpočtu",
+          "caption": "Přehled sázenek s ukazateli, upozorněním na výhru a filtry."
+        },
+        "check-prizes": {
+          "title": "Kontrola a potvrzení zjištěné výhry",
+          "body": "Rozbalte výherní sázenku a porovnejte každé číslo s oficiálním slosováním před potvrzením výhry podle papírové potvrzenky nebo účtu u provozovatele:",
+          "bullets": [
+            "Karta výherní sázenky Eurojackpot: datum oficiálního slosování, vylosovaná kombinace a odznak „Oficiální výhra: 19,00 €“.",
+            "Rozbalený sloupec se shodami v zelené barvě: zvýrazněná výherní hlavní čísla a EuroČísla i dosažené pořadí („9. pořadí (3 + 1 EuroČíslo)“).",
+            "Tlačítko „Vybrat výhru“: zapíše výhru do rozpočtových statistik teprve po ověření na vaší oficiální potvrzence.",
+            "Rychlé akce: „Přehrajte si vylosovaná čísla“, „Kopírovat“, „Smazat“ a „Smazat vyřízené“ dole pro udržení přehledné historie."
+          ],
+          "callout": "Zjištěné výhry",
+          "caption": "Rozbalená výherní sázenka Eurojackpot se shodami v zelené barvě, dosaženým pořadím a rychlými akcemi."
+        }
+      }
+    },
+    "draws": {
+      "title": "Prohlížení historie slosování",
+      "summary": "Procházejte lokálně uložená oficiální slosování, filtrujte podle roku a synchronizujte nebo přidejte slosování z nabídky ⋮.",
+      "intro": "Sekce Slosování shromažďuje oficiální výsledky uložené ve vašem zařízení pro rychlé nahlédnutí i offline, včetně přímého upozornění, pokud některá z vašich sázenek obsahuje výhru.",
+      "steps": {
+        "browse-history": {
+          "title": "Procházení nejnovějších oficiálních výsledků",
+          "body": "Vyberte svou loterii pro zobrazení nejnovějších slosování, případných zjištěných výher a ukazatelů u každé kombinace:",
+          "bullets": [
+            "Počítadlo slosování: zobrazuje počet právě filtrovaných výsledků z celé historie uložené lokálně.",
+            "Výběr loterie (Eurojackpot): přepněte hru a všimněte si horního banneru, pokud jsou k dispozici výhry k ověření.",
+            "Karta „Nejnovější losování“: datum, odznak výhry (např. „19,00 €“), pokud se sázenka shoduje, 5 hlavních čísel a 2 EuroČísla.",
+            "Ukazatele „Σ • lichá“ a koš: celkový součet, počet lichých čísel a odebrání jednotlivého slosování."
+          ],
+          "example": "Každý řádek Eurojackpot ukazuje datum, 5 hlavních čísel, 2 EuroČísla a ikonu sázenky, pokud jste toto slosování hráli.",
+          "callout": "Nejnovější losování",
+          "caption": "Chronologická historie Eurojackpot s upozorněním na výhru, součtem, paritou a akcemi."
+        },
+        "filter-period": {
+          "title": "Filtrování podle období nebo roku",
+          "body": "Otevřete filtr období pro zúžení výpisu a rychlé vyhledání konkrétního slosování:",
+          "bullets": [
+            "Tlačítko filtru („Posledních 365 dní“): otevře okno „rok“ pro výběr zobrazovaného rozsahu.",
+            "Aktivní volba („Posledních 365 dní ✓“): ve výchozím nastavení zobrazuje poslední klouzavý rok.",
+            "Výběr podle roku (2026, 2025, 2024…): okamžitě projděte konkrétní rok oficiální historie."
+          ],
+          "callout": "Filtr roku",
+          "caption": "Okno filtrování podle klouzavého období nebo konkrétního roku."
+        },
+        "sync-manual": {
+          "title": "Synchronizace, ruční přidání nebo vyčištění slosování",
+          "body": "Nabídka možností (⋮) vpravo nahoře sdružuje všechny akce pro správu lokální databáze zobrazené loterie:",
+          "bullets": [
+            "Tlačítko možností „⋮“: otevře kontextovou nabídku aktivní loterie (zde Eurojackpot).",
+            "„Přidat losování“: ručně doplní výsledek, pokud jej chcete okamžitě otestovat offline.",
+            "„Synchronizovat“ a „Vyčištění“: stáhne nejnovější zveřejněné oficiální výsledky nebo vymaže lokální databázi zvolené hry."
+          ],
+          "callout": "Nabídka ⋮",
+          "caption": "Nabídka možností Eurojackpot: Přidat losování, Synchronizovat a Vyčištění."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Účet, synchronizace a oznámení",
+      "summary": "Synchronizujte své sázenky až na 3 zařízeních, spravujte volitelná upozornění a zálohujte data ve formátu JSON.",
+      "intro": "Účet LotoExpert je v režimu Free zcela volitelný, ale zapíná synchronizaci mezi zařízeními (až 3 zařízení Android a Windows), upozornění a cloudové sledování sázenek.",
+      "steps": {
+        "create-account": {
+          "title": "Přístup k účtu a zabezpečení relace",
+          "body": "V Nastavení → Údaje připojte svůj účet LotoExpert, abyste mohli sdílet sázenky a aktivní přístup Pro mezi Windows a Androidem:",
+          "bullets": [
+            "Podzáložka „💾 Údaje“: sdružuje účet, autorizovaná zařízení, lokální databázi a zálohy.",
+            "Karta „Licence pro účet a více zařízení“: zobrazuje připojenou adresu (priklad@lotoexpert.app), aktivní stav Pro a tlačítka „Obnovte nákupy“ / „Obnovit“.",
+            "Přepínač „Biometrické přihlášení“: chrání přístup k účtu otiskem prstu nebo rozpoznáním obličeje."
+          ],
+          "callout": "Účet a Pro",
+          "caption": "Nastavení → Údaje: připojený účet, stav Pro a biometrické přihlášení."
+        },
+        "manage-devices": {
+          "title": "Správa až 3 autorizovaných zařízení",
+          "body": "Váš účet funguje současně až na 3 zařízeních (Android a Windows) se vzdálenou správou každé relace:",
+          "bullets": [
+            "Počítadlo „Autorizovaná zařízení (2 / 3)“: ukazuje, kolik slotů na vašem účtu je aktuálně obsazeno.",
+            "Seznam připojených zařízení: označuje aktuální zařízení („Toto zařízení“ — např. PC Windows) a umožňuje kdykoli odebrat jiné zařízení („Odebrat“, např. Smartphone Android).",
+            "Tlačítko „Spravujte oznámení“: otevře obrazovku vyhrazenou pro předvolby upozornění a historii účtu."
+          ],
+          "callout": "Max. 3 zařízení",
+          "caption": "Seznam autorizovaných zařízení (2 / 3), vzdálené odhlášení a přístup k oznámením.",
+          "bulletsAndroid": [
+            "Aktuální zařízení («Toto zařízení»): zobrazuje váš telefon Android a datum poslední synchronizace.",
+            "Další připojené zařízení («PC Windows (priklad)»): klepněte na «Odebrat» pro vzdálené odebrání přístupu.",
+            "Tlačítko «Spravujte oznámení»: otevře obrazovku předvoleb upozornění a historie účtu."
+          ]
+        },
+        "notifications": {
+          "title": "Nastavení oznámení a prohlížení historie",
+          "body": "Upozornění jsou zcela volitelná a synchronizují se pro celý váš účet:",
+          "bullets": [
+            "Poznámka PC / Android: ve Windows platí nastavení pro celý účet, plní níže uvedenou historii a spouštějí push oznámení na připojených telefonech Android.",
+            "6 kategorií upozornění k zapnutí: Zabezpečení účtu, Upozornění na ceny — Pro, Výhry komunity, Velké jackpoty, Výsledky losování a Připomenutí před losováním.",
+            "Tlačítko „Uložit“: uloží vaše volby (push upozornění pro Android neobsahují vsazená čísla ani e-mailovou adresu)."
+          ],
+          "androidTip": "Push oznámení pro Android (FCM) informují o zjištěné výhře (Pro) nebo bezpečnostním přihlášení bez uvedení vsazených čísel či e-mailu.",
+          "windowsTip": "Ve Windows uchovává historie posledních 50 upozornění za posledních 30 dní bez zobrazení výše výhry.",
+          "callout": "Oznámení",
+          "caption": "Obrazovka Oznámení se 6 kategoriemi upozornění a historií účtu.",
+          "bulletsAndroid": [
+            "Stav «Povolení Android: uděleno»: potvrzuje, že systém povoluje push upozornění i při zavřené aplikaci.",
+            "6 volitelných kategorií: Zabezpečení účtu, Upozornění na ceny — Pro, Výhry komunity, Velké jackpoty, Výsledky losování a Připomenutí před losováním.",
+            "Tlačítko «Uložit»: uloží vaše volby (push oznámení Android nikdy neobsahují vsazená čísla ani e-mail)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Import slosování a export zálohy JSON",
+          "body": "Ve spodní části záložky Údaje máte plnou kontrolu nad svými lokálními soubory i osobními zálohami:",
+          "bullets": [
+            "„Ruční import (CSV / JSON)“: naimportujte starší archivy slosování pro jednotlivé hry podle vestavěného návodu.",
+            "Sekce „Data a zálohování“: uložte si sázenky a oblíbená čísla do lokálního souboru JSON pro klidný přechod na jiné zařízení.",
+            "Tlačítka „Exportovat“ a „Obnovit“: kdykoli vytvořte nebo nahrajte svou zálohu JSON (nevratné akce v „Nebezpečná zóna“ zůstávají oddělené dole)."
+          ],
+          "windowsTip": "Ve Windows se sázenky synchronizují automaticky po otevření aplikace a lze je také exportovat do formátu JSON.",
+          "callout": "Zálohy",
+          "caption": "Import CSV/JSON, zálohování a obnovení JSON a oddělená nebezpečná zóna."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Režim Free a Pro (měsíční / roční)",
+      "summary": "Poznejte rozdíly mezi režimem Free a předplatným Pro (měsíčním nebo ročním se 7 dny zdarma napoprvé u ročního tarifu).",
+      "intro": "LotoExpert nabízí bezplatný režim Free pro základní funkce a placený režim Pro v měsíční nebo roční variantě. Roční varianta může napoprvé zahrnovat 7 dní zdarma před automatickým spuštěním placeného předplatného (lze zrušit před koncem 7 dnů v Google Play Store nebo Microsoft Store).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Režim Free vs režim Pro",
+          "body": "Svobodně si zvolte mezi bezplatným režimem Free a přístupem Pro podle svých potřeb pro analýzu a sledování:",
+          "bullets": [
+            "Moduly zahrnuté již v režimu Free: Kontrola sloupce, oficiální Slosování, Sázenky, základní Statistiky (Frekvence a Parita a desítky) a základní vizuální audit.",
+            "Pokročilé funkce režimu Pro: 10 pokročilých strategií (včetně Ověřeného redukovaného systému), 7 pokročilých grafů ve Statistikách i Kontrole a push upozornění na výhry.",
+            "Odznak „★ PRO“ u účtu: automaticky rozpozná váš aktivní přístup Pro na autorizovaných zařízeních (až 3 zařízení Android a Windows)."
+          ],
+          "callout": "Free a Pro",
+          "caption": "Domovská obrazovka znázorňující moduly Free, Generátor a stav připojeného účtu ★ PRO.",
+          "bulletsAndroid": [
+            "Zahrnuto v režimu Free: Kontrola, oficiální slosování, sázenky a základní statistiky (Frekvence a Parita a desítky).",
+            "Pokročilé funkce Pro: 10 pokročilých strategií (včetně Ověřeného redukovaného systému), 7 pokročilých grafů ve Statistikách a Kontrole a push upozornění na výhry.",
+            "Spodní navigační lišta («Více» → Nastavení → Údaje): zkontrolujte stav účtu a aktivní přístup Pro až na 3 zařízeních Android a Windows."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Měsíční nebo roční tarif se 7 dny zdarma napoprvé",
+          "body": "Stav svého předplatného a správu zařízení najdete v Nastavení → Údaje:",
+          "bullets": [
+            "Stav „LICENCE PRO AKTIVNÍ“: ukazuje, že váš měsíční nebo roční tarif je aktivní (roční varianta může napoprvé nabízet 7 dní zdarma před automatickým přechodem na placené předplatné).",
+            "Tlačítka „Obnovte nákupy“ a „Obnovit“: okamžitě synchronizují vaše oprávnění Pro z Google Play Store nebo Microsoft Store.",
+            "„Autorizovaná zařízení (2 / 3)“: využívejte totéž předplatné až na 3 zařízeních Android a Windows; správa i zrušení probíhají přímo ve vašem obchodě před koncem 7 dnů."
+          ],
+          "androidTip": "Správa a zrušení předplatného (včetně období 7 dnů zdarma) probíhají přímo v Google Play Store.",
+          "windowsTip": "Správa a zrušení předplatného (včetně období 7 dnů zdarma) probíhají přímo v Microsoft Store.",
+          "callout": "Nastavení",
+          "caption": "Nastavení → Údaje: aktivní licence Pro, obnovení nákupů a autorizovaná zařízení."
+        }
+      },
+      "faq": [
+        {
+          "q": "Musím si vytvořit účet, abych mohl používat LotoExpert?",
+          "a": "Ne. V režimu Free můžete generátor (Náhodné, Vyvážený profil a ruční zadání), slosování a základní statistiky používat lokálně bez účtu. Účet je vyžadován pouze pro synchronizaci mezi více zařízeními a cloudové funkce."
+        },
+        {
+          "q": "Jak funguje 7 dní zdarma u ročního předplatného?",
+          "a": "Při prvním uzavření ročního tarifu můžete využít 7 dní zdarma. Pokud předplatné nezrušíte před koncem 7 dnů v Google Play Store nebo Microsoft Store, roční předplatné se automaticky spustí."
+        },
+        {
+          "q": "Zvyšuje LotoExpert šanci na výhru?",
+          "a": "Ne… a Ano. Ne ze striktně matematického hlediska samotného slosování: každé oficiální slosování je nezávislé a čistě náhodné; všechny platné kombinace mají naprosto stejnou matematickou pravděpodobnost tažení, bez jakékoli předpovědi nebo záruky výhry. A Ano z hlediska kvality vaší organizace a vašich sloupců: díky Kontrole a vizuálnímu auditu vyřadíte kombinace, které již přesně takto padly, nebo velmi atypické profily (postupky, samá sudá/lichá, extrémní součty); pomocí Statistik a Vyváženého profilu sladíte sloupce s rozloženími nejčastěji pozorovanými v historii (parita, desítky, rozprostření); díky strategiím Vyhněte se oblíbeným volbám a Rozmanitost portfolia se vyhnete příliš hraným vzorům (data 1–31, čímž snižujete teoretické riziko dělení výhry) a odstraníte duplicity mezi sloupci; s Ověřeným redukovaným systémem (Pro) pokryjete rozšířený výběr 7 až 12 čísel s nižším rozpočtem za podmínky, že jsou výherní čísla ve vašem výběru; a nakonec sledování sázenek automaticky kontroluje oficiální výsledky, abyste nikdy nezapomněli na výhru k ověření na oficiální potvrzence."
+        },
+        {
+          "q": "Mohu používat stejné předplatné na Androidu i ve Windows?",
+          "a": "Ano, když jste přihlášeni ke stejnému účtu LotoExpert, váš aktivní přístup Pro se rozpozná na všech autorizovaných zařízeních (až 3 zařízení)."
+        },
+        {
+          "q": "Nahrazují uložené sázenky oficiální potvrzenku?",
+          "a": "Nikdy. LotoExpert je nástroj pro osobní evidenci; pro výplatu jakékoli výhry je rozhodující pouze oficiální potvrzenka vydaná provozovatelem."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1986 @@
+{
+  "gameName": "EuroMillions",
+  "ui": {
+    "indexTitle": "Comment utiliser LotoExpert",
+    "indexLead": "Parcourez d’abord l’assistant de configuration pas à pas, puis découvrez chaque page de l’application illustrée en thème clair (exemples EuroMillions).",
+    "catOnboardingTitle": "1. Bien commencer — L’assistant de configuration",
+    "catOnboardingDesc": "Un parcours guidé en 7 étapes pour régler votre langue, le thème clair, votre devise, EuroMillions en jeu favori, votre compte et vos alertes.",
+    "catPagesTitle": "2. Toutes les pages de l’application",
+    "catPagesDesc": "Une fiche claire pour chaque écran de LotoExpert : rôle, options principales, astuces et rappels utiles.",
+    "gameExampleLabel": "Exemples illustrés",
+    "platformLabel": "Captures :",
+    "readGuide": "Lire le guide",
+    "stepLabel": "Étape",
+    "exampleLabel": "Exemple",
+    "prevLabel": "Guide précédent",
+    "nextLabel": "Guide suivant",
+    "demoTitle": "Aperçu animé de la génération",
+    "demoBody": "De l’écran d’accueil au générateur jusqu’aux grilles prêtes à être vérifiées ou enregistrées en ticket.",
+    "ctaTitle": "Prêt à essayer LotoExpert ?",
+    "ctaBody": "Disponible gratuitement sur Android et Windows, avec synchronisation optionnelle sur 3 appareils.",
+    "disclaimer": "Rappel important : LotoExpert est un outil d’analyse statistique et d’organisation de grilles. Les tirages restent totalement aléatoires ; aucune méthode ne prédit ni ne garantit de gain. Ce guide et les résultats affichés ne remplacent jamais le reçu officiel."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Assistant de configuration (7 étapes)",
+      "summary": "Suivez pas à pas l’assistant de configuration : langue, thème clair, devise, EuroMillions favori, compte, alertes et récapitulatif.",
+      "intro": "Au premier lancement (ou à tout moment depuis Paramètres → Relancer l’assistant), l’assistant de configuration prépare LotoExpert en 7 étapes simples.",
+      "steps": {
+        "wizard-1": {
+          "title": "Langue & Apparence",
+          "body": "Choisissez la langue d’affichage de l’interface (ou « Système ») et le thème visuel. Pour un confort de lecture maximal, nous utilisons ici le thème clair.",
+          "bullets": [
+            "13 langues disponibles immédiatement sans redémarrage.",
+            "Thème clair, sombre ou automatique selon le système."
+          ],
+          "example": "Sélectionnez Français et Clair.",
+          "callout": "Étape 1 / 7",
+          "caption": "Assistant de configuration — Langue de l’application et thème clair."
+        },
+        "wizard-2": {
+          "title": "Région & Devise",
+          "body": "Sélectionnez la devise monétaire utilisée pour afficher vos mises, vos gains et le bilan financier de vos tickets.",
+          "example": "Sélectionnez € Euro (Europe) pour accompagner vos grilles EuroMillions.",
+          "callout": "Étape 2 / 7",
+          "caption": "Assistant de configuration — Choix de la devise."
+        },
+        "wizard-3": {
+          "title": "Vos Jeux (favori EuroMillions ★)",
+          "body": "Activez les loteries que vous suivez (au moins une obligatoire) puis touchez l’étoile ★ à droite de votre jeu principal pour l’ouvrir par défaut au démarrage.",
+          "bullets": [
+            "Les boutons « Tout sélectionner » et « Rien sélectionner » accélèrent le choix.",
+            "L’étoile dorée ★ identifie votre jeu favori affiché à l’ouverture."
+          ],
+          "example": "Activez EuroMillions (5 numéros 1–50 + 2 étoiles 1–12) et placez l’étoile dorée ★ dessus.",
+          "callout": "Étape 3 / 7",
+          "caption": "Assistant de configuration — Sélection des loteries et jeu favori EuroMillions ★."
+        },
+        "wizard-4": {
+          "title": "Vos Préférences d’usage",
+          "body": "Activez ou masquez le module de gestion des tickets et choisissez entre l’accueil détaillé ou l’accueil simplifié (grandes icônes sans descriptions).",
+          "callout": "Étape 4 / 7",
+          "caption": "Assistant de configuration — Gestion des tickets et style d’accueil."
+        },
+        "wizard-5": {
+          "title": "Votre Compte LotoExpert",
+          "body": "Pour une première connexion, créez un compte ou connectez-vous afin de synchroniser vos tickets et préférences entre vos appareils (jusqu’à 3 appareils autorisés). Une fois connecté, vous pouvez aussi activer la connexion biométrique pour déverrouiller votre compte plus rapidement.",
+          "bullets": [
+            "Connexion confirmée avec synchronisation cloud prête entre Android et Windows.",
+            "Option « Connexion biométrique » activable sur les appareils compatibles.",
+            "La création de compte reste facultative pour démarrer en mode Free."
+          ],
+          "androidTip": "Vous pouvez activer la connexion biométrique par empreinte ou visage sur smartphone.",
+          "windowsTip": "Votre compte autorisé synchronise automatiquement vos tickets entre Windows et Android.",
+          "callout": "Étape 5 / 7",
+          "caption": "Assistant de configuration — Compte connecté (adresse d’exemple) et connexion biométrique."
+        },
+        "wizard-6": {
+          "title": "Notifications & Alertes",
+          "body": "Activez les catégories d’alertes souhaitées puis cliquez sur « Enregistrer ». Sur PC, aucune notification Windows n’est affichée, mais vos choix s’appliquent à tout le compte et déclenchent les alertes sur vos téléphones Android connectés.",
+          "bullets": [
+            "Sécurité du compte : nouvel appareil et déconnexion à distance.",
+            "Gains — Pro : alertes pour vos tickets synchronisés (vérifiez toujours le reçu officiel).",
+            "Rappels avant tirage et Résultats des tirages officiels.",
+            "Grosses cagnottes et Gains de la communauté."
+          ],
+          "callout": "Étape 6 / 7",
+          "caption": "Assistant de configuration — Paramétrage complet des notifications et alertes.",
+          "bodyAndroid": "Vérifiez que « Autorisation Android : accordée » s’affiche, activez les catégories d’alertes souhaitées puis appuyez sur « Enregistrer » pour recevoir vos notifications push sur ce téléphone."
+        },
+        "wizard-7": {
+          "title": "Configuration terminée !",
+          "body": "Vérifiez le récapitulatif complet de vos choix (langue, thème, devise, jeux actifs, compte et notifications), puis cliquez sur « Commencer à analyser » pour ouvrir l’application.",
+          "example": "Vous pourrez toujours relancer cet assistant plus tard depuis Paramètres.",
+          "callout": "Étape 7 / 7",
+          "caption": "Assistant de configuration — Récapitulatif final avant d’ouvrir LotoExpert."
+        }
+      }
+    },
+    "home": {
+      "title": "Accueil",
+      "summary": "Comprenez le tableau de bord principal, la vue compacte/détaillée et les accès rapides vers chaque module.",
+      "intro": "La page Accueil centralise l’accès à tous les outils LotoExpert et affiche en un coup d’œil l’état de votre compte et de votre abonnement.",
+      "steps": {
+        "home-dashboard": {
+          "title": "Tous les outils réunis sur un écran",
+          "body": "Depuis l’Accueil, lancez directement le Générateur de grilles optimisées ou ouvrez le Vérificateur de grille, vos Tickets joués, les Tirages officiels et les Statistiques.",
+          "bullets": [
+            "Barre supérieure Windows : tous les onglets restent accessibles en un clic.",
+            "Carte Compte en bas : affiche votre état de connexion et votre badge Pro."
+          ],
+          "androidTip": "Faites défiler vers le bas de l’Accueil pour accéder à votre carte Compte connecté, à « Comprendre la méthode » et aux Paramètres.",
+          "windowsTip": "La barre horizontale supérieure regroupe Accueil, Générateur, Vérificateur, Tickets, Tirages, Statistiques, Paramètres et Avis & Bugs.",
+          "callout": "Accueil",
+          "caption": "Page Accueil en thème clair avec les accès rapides.",
+          "bulletsAndroid": [
+            "Barre de navigation en bas : accès direct à Accueil, Générateur, Vérificateur, Tickets et « Plus » (Tirages, Statistiques, Paramètres).",
+            "Carte Tickets avec pastille « 2 gains à vérifier » : signale immédiatement vos gains détectés dès l’écran d’accueil."
+          ]
+        },
+        "home-layout": {
+          "title": "Basculer entre accueil compact et détaillé",
+          "body": "Le sélecteur en haut à droite vous permet d’alterner entre un affichage épuré (grandes images et titres seuls) et une vue détaillée avec descriptions.",
+          "callout": "Vue",
+          "caption": "Sélecteur de mise en page de l’accueil."
+        }
+      }
+    },
+    "generator": {
+      "title": "Générer des grilles",
+      "summary": "Créez 1 à 100 grilles en choisissant votre stratégie, vos numéros fétiches et vos filtres de répartition.",
+      "intro": "Le module Générateur permet de composer des combinaisons structurées en quelques secondes tout en les comparant à l’historique officiel.",
+      "steps": {
+        "select-game": {
+          "title": "Choisir le jeu et consulter le dernier tirage",
+          "body": "En haut à gauche du Générateur, sélectionnez votre loterie et consultez instantanément les informations du dernier tirage officiel.",
+          "bullets": [
+            "Sélecteur de jeu (ici EuroMillions) et bouton « Guide » pour comprendre le jeu.",
+            "Dernier tirage officiel avec la date, les 5 numéros principaux et les 2 étoiles.",
+            "Jackpot annoncé et échéance du prochain tirage."
+          ],
+          "example": "Sélectionnez EuroMillions pour générer des grilles au format 5 numéros (1–50) + 2 étoiles (1–12).",
+          "callout": "EuroMillions",
+          "caption": "Sélecteur de jeu, dernier tirage et jackpot annoncé.",
+          "bodyAndroid": "En haut du Générateur, sélectionnez votre loterie et consultez instantanément les informations du dernier tirage officiel."
+        },
+        "configure-options": {
+          "title": "Régler la stratégie, le profil et les favoris",
+          "body": "Déployez les options (roue dentée ⚙️) pour personnaliser votre génération selon vos préférences :",
+          "bullets": [
+            "Stratégie de génération et bouton « Guide » des 12 modèles.",
+            "Options ⚙️ : « Profil et historique » (écarte les combinaisons déjà sorties) et « Numéros fétiches ».",
+            "Nombre de grilles (ici 5) et bouton « Générer les grilles ».",
+            "« Saisie libre » pour ajouter manuellement votre propre combinaison."
+          ],
+          "androidTip": "Faites défiler vers le bas pour atteindre le bouton de génération et vos grilles générées.",
+          "windowsTip": "Les options restent affichées à gauche pendant que vos grilles apparaissent en direct à droite.",
+          "callout": "Options & Stratégie",
+          "caption": "Configuration des options de génération (roue dentée ouverte)."
+        },
+        "review-grids": {
+          "title": "Gérer vos grilles générées (validées, réduites ou à contrôler)",
+          "body": "Le panneau de droite affiche vos 5 grilles générées et leur état d’avancement (« 3/5 validée(s) ») :",
+          "bullets": [
+            "Grilles #1 et #2 validées et réduites (▼) pour gagner de la place à l’écran.",
+            "Grille #3 validée et développée (▲) : score de profil, parité, somme, historique et actions rapides.",
+            "Grilles #4 et #5 « À contrôler » (non validées) avec le bouton « Valider ».",
+            "Barre d’actions globale en bas : « Jouer » (créer un ticket), « Copier » ou « Tout supprimer »."
+          ],
+          "example": "Pour une grille EuroMillions, vérifiez en un coup d’œil qu’elle n’est jamais sortie exactement dans l’historique.",
+          "callout": "Grilles prêtes",
+          "caption": "5 grilles générées : 2 validées et réduites, 1 validée développée, 2 à contrôler.",
+          "bodyAndroid": "Faites défiler vers le bas pour parcourir vos 5 grilles générées, contrôler leur profil et lancer vos actions :",
+          "bulletsAndroid": [
+            "Bouton réduire/déplier (▲) sur chaque carte (#2, #3…) : repliez une grille pour gagner de la place à l’écran.",
+            "Bouton « Analyser & Modifier » : ouvre la grille directement dans le Vérificateur avec son rapport historique complet.",
+            "Bouton « Valider » : marque les grilles retenues (actuellement « À contrôler ») avant de créer votre ticket.",
+            "Barre d’actions fixe en bas : « Jouer » (créer un ticket), « Copier » ou « Tout supprimer »."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "Comprendre les 12 stratégies",
+      "summary": "Consultez la liste complète des 12 stratégies avec leurs descriptions exactes : 2 en mode Free (en plus de la saisie libre) et 10 en mode Pro.",
+      "intro": "Les 12 modèles de LotoExpert sont des méthodes mathématiques ou statistiques pour organiser un choix de numéros — jamais des prédictions de tirage. Le mode Free inclut Aléatoire, Profil équilibré et la saisie libre ; les 10 autres stratégies sont comprises dans le mode Pro (mensuel ou annuel).",
+      "steps": {
+        "simple-strategies": {
+          "title": "Guide des stratégies & modèles simples (mode Free)",
+          "body": "Ouvrez le bouton « Guide » depuis le générateur pour comparer les 12 modèles regroupés par approche et identifier ceux inclus dans votre formule :",
+          "bullets": [
+            "Bandeau « Système actuellement sélectionné » : rappelle en haut le modèle actuellement appliqué à vos grilles.",
+            "Rappel méthodologique : chaque tirage étant indépendant, aucun des 12 modèles ne prédit ni ne garantit de gain.",
+            "Groupe « Choisir simplement » (mode Free) : Sélection aléatoire et Profil équilibré, accessibles gratuitement avec la saisie libre.",
+            "Bouton « Comprendre ce modèle » (ou icône ℹ️) : ouvre la fiche pédagogique complète avec explication, exemples fictifs et limites."
+          ],
+          "example": "Sur EuroMillions, « Profil équilibré » filtre les grilles pour favoriser par exemple 3 impairs / 2 pairs répartis entre 1 et 50.",
+          "callout": "Guide des 12 modèles",
+          "caption": "Modale du guide des stratégies affichant le modèle actif, le rappel et les choix simples."
+        },
+        "history-strategies": {
+          "title": "Consulter la fiche détaillée d’un modèle",
+          "body": "Chaque stratégie dispose de sa propre fiche pédagogique dans l’application avant de l’appliquer à vos grilles :",
+          "bullets": [
+            "Titre du modèle : identifie la stratégie consultée (ici Sélection aléatoire en mode Free ; les 10 modèles avancés sont accessibles en mode Pro).",
+            "« Explication détaillée » : décrit la règle exacte utilisée pour sélectionner ou pondérer chaque numéro.",
+            "Exemples numériques fictifs (base 1 à 50, sans étoile ni bonus) : illustrent concrètement les combinaisons possibles selon la méthode.",
+            "Exemples complémentaires et limites : faites défiler la fiche pour consulter les cas particuliers et les limites du modèle."
+          ],
+          "callout": "Fiche pédagogique",
+          "caption": "Fiche détaillée d’une stratégie avec son explication et ses exemples numériques fictifs."
+        }
+      },
+      "catalog": {
+        "title": "Liste complète des 12 stratégies",
+        "intro": "Voici les 12 modèles classés dans les 5 groupes exacts de LotoExpert, avec le contenu complet du programme : description, principe, mécanisme, usage recommandé, explication détaillée, exemples numériques fictifs et limites.",
+        "contextNote": "Important : tous ces numéros sont des exemples fictifs de sélection destinés à illustrer la règle (base 5 numéros principaux sur 1–50, sans étoiles ni bonus). Ce ne sont ni des prévisions ni des numéros plus susceptibles de sortir. En usage réel, vos résultats dépendent aussi du jeu choisi, de vos fétiches et des exclusions (doublons ou filtre d’historique).",
+        "labels": {
+          "principle": "Principe",
+          "mechanism": "Mécanisme",
+          "why": "Recommandé pour",
+          "understand": "Comprendre ce modèle",
+          "howItWorks": "Explication détaillée",
+          "fictitiousHistory": "Historique fictif d’illustration (non issu de tirages réels)",
+          "examplesTitle": "Exemples de sélections numériques (1 à 50, sans bonus)",
+          "initialPool": "Groupe initial de numéros (vivier)",
+          "builtGrids": "Grilles construites à partir de ce groupe",
+          "gridLabel": "Grille {0}",
+          "limitsTitle": "Limites du modèle"
+        },
+        "groups": [
+          {
+            "name": "Choisir simplement",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Sélection aléatoire",
+                "tier": "Free",
+                "desc": "Choisissez vos numéros au hasard, sans utiliser l’historique.",
+                "principle": "Tirer chaque numéro de façon strictement uniforme et indépendante, sans tenir compte des tirages passés.",
+                "mechanism": "Tire chaque numéro manquant de façon strictement équiprobable grâce à un générateur aléatoire cryptographique, sans répétition dans une même grille. N’utilise aucune statistique passée et n’impose aucun filtre de forme (somme, parité ou suites). Seuls vos numéros fétiches et exclusions actifs restent appliqués.",
+                "why": "Une génération neutre et rapide sans biais statistique ni contrainte de forme.",
+                "detailIntro": "Le modèle aléatoire tire chaque numéro manquant avec une probabilité uniforme (source aléatoire cryptographique), sans remise à l’intérieur d’une grille. Il n’utilise aucune statistique passée et n’impose aucun motif particulier. C’est la référence neutre de l’application.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Répartition spontanément étalée",
+                    "desc": "Ces 5 numéros (3, 14, 27, 35, 48) illustrent une sélection tirée sans poids ni filtre. Ils se trouvent répartis de 1 à 50 par pur hasard, mais ce n’était pas une contrainte imposée.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Paires consécutives autorisées",
+                    "desc": "Dans cet exemple (8, 9, 15, 41, 42), deux paires consécutives apparaissent (8–9 et 41–42). Le modèle aléatoire ne les rejette pas, car une grille avec numéros voisins est tout aussi équiprobable qu’une grille espacée.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Concentration possible dans une moitié",
+                    "desc": "Ici (1, 12, 19, 24, 30), tous les numéros sont ≤ 30. Sans filtre bas/haut ni option d’exclusion, ce type de sélection est normal et possède exactement la même probabilité intrinsèque que toute autre grille valide.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "N’évite ni les suites, ni les dates populaires (1–31), et ne diversifie pas volontairement plusieurs grilles entre elles en dehors du contrôle de doublons de la session (sauf si vos options d’exclusions ou fétiches sont activées)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Profil équilibré",
+                "tier": "Free",
+                "desc": "Obtenez des grilles avec une répartition équilibrée.",
+                "principle": "Retenir uniquement des grilles respectant 4 critères d’équilibre numérique propres au jeu choisi.",
+                "mechanism": "Génère des grilles candidates puis écarte celles qui ne respectent pas 4 critères propres au jeu : équilibre pairs/impairs, répartition bas/haut autour du milieu, somme totale dans la bande centrale et absence de 3 numéros consécutifs. Fonctionne en tirage uniforme par défaut, ou avec pondération récente si vous activez l’option dédiée (jusqu’à 50 000 essais).",
+                "why": "Écarter les grilles atypiques (suites de 3 consécutifs, sommes extrêmes ou tout pair/impair) tout en gardant une base neutre.",
+                "detailIntro": "Le profil équilibré génère des grilles candidates (uniformément par défaut, ou pondérées par la fréquence récente si vous activez l’option associée) puis ne conserve que celles qui satisfont simultanément 4 critères définis pour le jeu : équilibre pairs/impairs, équilibre bas/haut autour de la moitié du jeu, somme totale dans la bande centrale, et aucune suite de 3 numéros consécutifs.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Équilibre 2 impairs / 3 pairs et 3 bas / 2 hauts",
+                    "desc": "Critères vérifiés sur 1–50 : 2 impairs (7, 35) et 3 pairs (16, 24, 44) ; 3 bas ≤ 25 (7, 16, 24) et 2 hauts > 25 (35, 44) ; somme = 126 (dans la plage 95–160) ; pas de suite de 3 consécutifs.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Équilibre inversé 3 impairs / 2 pairs",
+                    "desc": "Critères vérifiés : 3 impairs (5, 29, 37) et 2 pairs (18, 46) ; 2 bas ≤ 25 (5, 18) et 3 hauts > 25 (29, 37, 46) ; somme = 135 (dans 95–160) ; pas de 3 consécutifs.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Somme plus basse mais toujours conforme",
+                    "desc": "Critères vérifiés : 2 impairs (11, 33) / 3 pairs (4, 22, 40) ; 3 bas (4, 11, 22) / 2 hauts (33, 40) ; somme = 110 (bien entre 95 et 160) ; pas de 3 consécutifs.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Écarte une majorité des combinaisons 5/50 (environ 60–65 %) parce qu’elles sortent d’au moins un des 4 critères ; les grilles retenues ont pourtant exactement la même probabilité individuelle que les combinaisons écartées. S’arrête après 50 000 tentatives si vos contraintes rendent le profil impossible, et laisse intacte une grille entièrement verrouillée."
+              }
+            ]
+          },
+          {
+            "name": "Organiser plusieurs grilles",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Diversification du panier",
+                "tier": "Pro",
+                "desc": "Variez les numéros entre vos grilles.",
+                "principle": "Répartir vos numéros principaux entre plusieurs grilles en donnant la priorité aux numéros les moins utilisés jusque-là.",
+                "mechanism": "Compte combien de fois chaque numéro principal apparaît déjà dans les grilles de votre panier et de la série en cours, puis complète chaque nouvelle grille en priorité avec les numéros les moins utilisés (départagés aléatoirement en cas d’égalité). Les complémentaires restent tirés uniformément ; cela répartit mieux vos numéros simples sur plusieurs grilles, sans optimiser les paires ni augmenter les chances de gain.",
+                "why": "Jouer plusieurs grilles ensemble en maximisant la variété de numéros distincts plutôt que de rejouer les mêmes.",
+                "detailIntro": "La diversification compte combien de fois chaque numéro principal a déjà été utilisé dans les grilles existantes du panier et celles déjà créées pendant la génération. À chaque nouvelle grille, l’algorithme trie les numéros disponibles par nombre d’utilisations croissant (avec tirage au sort en cas d’égalité) afin de privilégier ceux encore peu ou pas utilisés.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Deux grilles sans aucun recoupement",
+                    "desc": "La Grille 1 [2, 11, 23, 34, 46] utilise 5 numéros une fois chacun. Pour la Grille 2 [4, 15, 27, 38, 49], il reste 45 numéros utilisés 0 fois : aucun numéro n’est répété (0 recoupement), ce qui couvre 10 numéros distincts sur 50.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Extension à 3 grilles (15 numéros distincts)",
+                    "desc": "En ajoutant la Grille 3 [6, 18, 29, 41, 50], l’algorithme pioche parmi les 40 numéros encore inutilisés. Les 3 grilles diffèrent entièrement les unes des autres (0 recoupement entre elles) et couvrent 15 numéros distincts (30 % des 50 numéros).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Quand un recoupement apparaît (fétiche ou 2e passe)",
+                    "desc": "Si vous imposez par exemple le numéro fétiche 11, la Grille 2 [9, 11, 25, 37, 44] partage le 11 avec la Grille 1 [2, 11, 23, 34, 46] (1 recoupement, 9 numéros distincts au total), tout en diversifiant les 4 autres places. De même, après 10 grilles disjointes (50 numéros couverts), une 11e grille réutilise des numéros déjà vus une fois.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Optimise uniquement la variété des numéros simples dans le panier en cours, pas la couverture mathématique de paires ou de rangs précis, et ne modifie ni l’espérance de gain à budget égal ni les complémentaires."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Système réduit vérifié",
+                "tier": "Pro",
+                "desc": "Couvrez un groupe de numéros avec moins de grilles.",
+                "principle": "Couvrir un groupe élargi de numéros avec moins de grilles qu’un jeu intégral, sous condition exacte sur les principaux.",
+                "mechanism": "À partir d’un groupe initial de numéros (vivier élargi choisi ou généré selon votre mode fétiches), construit un jeu réduit vérifié mathématiquement au lieu de jouer toutes les combinaisons possibles. Condition exacte : si TOUS les numéros principaux tirés figurent dans votre vivier, au moins une grille garantit le rang visé (3, 4 ou 5 bons numéros principaux). Ne couvre ni étoiles/complémentaires ni rentabilité.",
+                "why": "Jouer un groupe élargi de numéros à budget réduit, avec un rang minimum garanti sous condition sur les numéros principaux.",
+                "detailIntro": "Un système réduit part d’un groupe initial de numéros choisi par vous (le vivier, par exemple 7 ou 8 numéros au lieu de 5). Un système intégral jouerait toutes les combinaisons de 5 numéros possibles dans ce groupe. Le système réduit n’en retient qu’une liste vérifiée de grilles plus courte, avec une garantie conditionnelle exacte sur les numéros principaux.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Vivier de 7 numéros, garantie 4 (3 grilles au lieu de 21)",
+                    "desc": "Groupe initial : 7 numéros [4, 12, 19, 23, 35, 44, 48] (système intégral = 21 grilles). Ce système réduit construit exactement 3 grilles (-85,7 % de grilles). Condition exacte : si les 5 numéros principaux tirés font TOUS partie de ce groupe de 7, au moins une des 3 grilles contient au moins 4 bons numéros (ex. si 12, 19, 23, 44, 48 sortent, la Grille 2 en a 4). Si même un seul gagnant est hors du groupe (ex. le 50 dans 12, 23, 44, 48, 50), la garantie ne s’applique pas (ici maximum 3 correspondances).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Vivier de 8 numéros, garantie 3 (2 grilles au lieu de 56)",
+                    "desc": "Groupe initial : 8 numéros [3, 10, 17, 24, 31, 38, 42, 49] (système intégral = 56 grilles). Ces 2 grilles couvrent toutes les combinaisons de 5 gagnants possibles parmi ces 8 numéros avec au moins 3 correspondances principales (ex. si 17, 24, 38, 42, 49 sortent, la Grille 2 atteint 3 bons numéros : 38, 42, 49). Coût très faible, mais seulement 2 grilles sur 56 peuvent obtenir 5/5.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Vivier de 8 numéros, garantie 4 (5 grilles au lieu de 56)",
+                    "desc": "Avec le même vivier de 8 numéros, passer à la garantie 4 demande 5 grilles au lieu de 2. Si les 5 numéros principaux du tirage sont dans les 8, au moins une des 5 grilles aura 4 ou 5 bons numéros. Attention à la différence entre correspondances, gain et bénéfice : atteindre 4 correspondances principales ne garantit pas un rang avec étoile ni que le gain officiel dépassera le coût total des 5 grilles jouées.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "La garantie disparaît dès qu’un seul numéro gagnant est hors de votre groupe initial ou si vous supprimez/modifiez une grille. Elle ne porte jamais sur les étoiles/complémentaires, n’assure aucun bénéfice net, et réduit la couverture du rang maximal par rapport au système intégral.",
+                "link": "../reduced-system/",
+                "linkLabel": "Ouvrir le guide dédié du système réduit →"
+              }
+            ]
+          },
+          {
+            "name": "Explorer l’historique",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Numéros fréquents récemment",
+                "tier": "Pro",
+                "desc": "Privilégiez les numéros fréquents dans les tirages récents.",
+                "principle": "Pondérer la sélection selon la fréquence d’apparition récente de chaque numéro sur la fenêtre choisie.",
+                "mechanism": "Compte les sorties de chaque numéro (principaux et complémentaires) sur la fenêtre récente choisie (20, 50 ou 100 derniers tirages), puis tire avec le poids (1 + 2 × fréquence récente). Plus un numéro est sorti récemment, plus son poids augmente, mais chaque autre numéro garde au moins un poids de 1 et reste tiré de façon probabiliste.",
+                "why": "Explorer en priorité les numéros les plus fréquents sur la fenêtre récente choisie, tout en laissant chaque autre numéro sélectionnable.",
+                "detailIntro": "Ce modèle calcule le nombre de sorties de chaque numéro sur une fenêtre récente (20, 50 ou 100 derniers tirages) et attribue le poids (1 + 2 × fréquence récente). Plus un numéro est sorti récemment, plus son poids de sélection augmente, tout en laissant à chaque autre numéro un poids minimal de 1.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Sélection marquée par les fréquences récentes",
+                    "desc": "Les numéros 7, 19, 28, 34 et 43 ont les poids fictifs les plus élevés (de 23 à 17 contre 3 pour un numéro sorti 1 fois), d’où leur présence groupée dans cet exemple.",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Présence d’un numéro moyen ou rare",
+                    "desc": "La grille [7, 12, 19, 34, 46] mêle des numéros chauds (7, 19, 34) avec un numéro moyen (12, poids 11) et un rare (46, poids 5), car la pondération ne bannit aucun numéro.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Variation selon la fenêtre d’analyse",
+                    "desc": "Cet autre tirage pondéré [14, 19, 28, 39, 43] illustre que plusieurs sélections différentes restent possibles et qu’une fenêtre différente (20 vs 100 tirages) modifie les poids.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Une fréquence récente élevée décrit uniquement le passé sur la fenêtre choisie ; elle n’indique aucune inertie favorable pour le prochain tirage. Si l’historique est vide, tous les numéros ont le même poids.",
+                "fictitiousHistory": "Dans cet historique fictif sur 50 tirages : 7 (11 sorties), 19 (10), 28 (9), 34 (9) et 43 (8) sont les plus fréquents ; 14 (7) et 39 (6) suivent de près ; 12 (5) est moyen ; 46 (2) et 5 (1) sont rares."
+              },
+              {
+                "icon": "❄️",
+                "title": "Moins tirés dans l’historique",
+                "tier": "Pro",
+                "desc": "Privilégiez les numéros peu fréquents dans l’historique.",
+                "principle": "Accorder un poids relatif plus élevé aux numéros historiquement les moins sortis sur l’ensemble de la base chargée.",
+                "mechanism": "Mesure le total des sorties de chaque numéro sur tout l’historique chargé et attribue le poids (1 + fréquence maximale − fréquence du numéro), pour les numéros principaux comme complémentaires. Les numéros les moins sortis historiquement ont un poids plus élevé, sans jamais exclure les autres numéros ni supposer un rattrapage futur.",
+                "why": "Composer une sélection orientée vers les numéros statistiquement les moins fréquents de l’historique disponible.",
+                "detailIntro": "Ce modèle mesure la fréquence totale de chaque numéro sur tout l’historique disponible et lui attribue le poids (1 + fréquence max − fréquence du numéro). Les numéros les moins sortis reçoivent donc le plus grand poids relatif.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Cœur des plus faibles fréquences",
+                    "desc": "Les numéros 6, 14, 29, 37 et 48 reçoivent ici les plus forts poids fictifs (de 37 pour le 6 jusqu’à 29 pour le 48, contre 1 pour le 10).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Tirage pondéré avec numéro médian",
+                    "desc": "Dans [6, 22, 29, 37, 41], le 22 (poids 17) accompagne quatre numéros peu fréquents, illustrant que le tirage reste probabiliste et non figé aux 5 derniers du classement.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Variante parmi les moins tirés",
+                    "desc": "La grille [14, 29, 37, 41, 48] montre une autre combinaison plausible issue du même classement pondéré des faibles fréquences.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Un numéro moins sorti par le passé n’a aucun « déficit à rattraper » (l’effet mémoire du hasard est nul). Un changement historique de plage du jeu peut aussi faire paraître artificiellement rares les grands numéros plus récents.",
+                "fictitiousHistory": "Dans cet historique fictif cumulé sur 500 tirages (maximum 68 sorties pour le 10) : 6 (32 sorties), 14 (35), 29 (37), 37 (39), 48 (40) et 41 (42) sont les moins sortis ; 22 (52) est dans la moyenne."
+              },
+              {
+                "icon": "⏱",
+                "title": "Absents depuis longtemps",
+                "tier": "Pro",
+                "desc": "Privilégiez les numéros absents depuis longtemps.",
+                "principle": "Augmenter le poids de sélection des numéros absents depuis le plus grand nombre de tirages consécutifs.",
+                "mechanism": "Compte combien de tirages consécutifs se sont écoulés depuis la dernière apparition de chaque numéro (0 s’il est sorti au dernier tirage) et fixe son poids à (1 + écart actuel), pour les principaux et complémentaires. Les plus longues absences obtiennent un poids supérieur lors du tirage pondéré, même si chaque numéro garde en réalité une chance identique au tirage officiel.",
+                "why": "Mettre en avant les numéros absents depuis longtemps sans écarter ceux sortis plus récemment.",
+                "detailIntro": "L’écart d’un numéro compte combien de tirages consécutifs se sont écoulés depuis sa dernière apparition (0 s’il est sorti au dernier tirage). Ce modèle attribue le poids (1 + écart actuel), donnant plus de poids aux numéros absents depuis longtemps.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Sélection centrée sur les longues absences",
+                    "desc": "Les numéros 9, 18, 26, 39 et 50 ont les poids fictifs les plus élevés (de 32 à 20, contre 1 pour le numéro 4 sorti au dernier tirage).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Mélange avec un écart modéré",
+                    "desc": "Ici [9, 15, 18, 26, 44], le 15 (écart 6, poids 7) est tout de même tiré aux côtés de numéros en grand retard, car tous les numéros conservent un poids positif.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Deuxième combinaison de grands écarts",
+                    "desc": "La sélection [18, 26, 39, 44, 50] remplace le 9 par le 44 (écart 15, poids 16) pour montrer la variété des tirages pondérés.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Dans des tirages indépendants, un numéro absent depuis 30 tirages n’est ni « dû » ni plus proche de sortir qu’un numéro sorti la veille.",
+                "fictitiousHistory": "Dans cet historique fictif : les écarts actuels sont 9 (31 tirages sans sortie), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6) et 4 (0 tirage, sorti au dernier tirage)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Panachage historique",
+                "tier": "Pro",
+                "desc": "Mélangez plusieurs préférences historiques.",
+                "principle": "Composer chaque grille en panachant trois critères : fréquences récentes, absences actuelles et hasard uniforme.",
+                "mechanism": "Remplit les emplacements restants de la grille en trois étapes : d’abord jusqu’à 2 numéros pondérés par fréquence récente, puis jusqu’à 2 pondérés par absence actuelle, et enfin les places restantes au hasard uniforme (les complémentaires alternent ces 3 critères). Les fétiches déjà verrouillés réduisent d’autant le nombre de places attribuées par ces étapes.",
+                "why": "Obtenir une grille hybride mêlant tendances récentes, retards et aléatoire dans une même combinaison.",
+                "detailIntro": "Au lieu d’un seul critère, le panachage historique remplit la grille par étapes : d’abord jusqu’à 2 numéros avec les poids « fréquents récents », puis jusqu’à 2 numéros avec les poids « en retard », puis les places restantes par tirage aléatoire uniforme. Des fétiches imposés réduisent d’autant le nombre de places disponibles pour ces phases.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Panachage complet (2 + 2 + 1)",
+                    "desc": "Sur 5 places libres : 7 et 34 sont tirés en phase 1 (fréquents récents), 9 et 26 en phase 2 (en retard), et 15 complète en phase 3 par tirage uniforme.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Autre assemblage (2 + 2 + 1)",
+                    "desc": "Même règle avec d’autres candidats fictifs : 19 et 34 (phase fréquents récents), 26 et 50 (phase en retard), et 41 (complément aléatoire).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Effet des fétiches sur le panachage",
+                    "desc": "Si 4 et 42 sont déjà retenus comme fétiches, il ne reste que 3 places : 2 vont à la phase récente (7, 19) et 1 seule à la phase retard (28), sans place restante pour la phase uniforme.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Ne garantit ni l’équilibre pair/impair ni la somme centrale du Profil équilibré, et les profils chaud/retard peuvent se recouper selon l’historique et vos fétiches.",
+                "fictitiousHistory": "Dans cet historique fictif : fréquents récents = 7, 19, 34 ; longues absences = 9, 26, 28, 50 ; autres numéros neutres = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Paires historiques",
+                "tier": "Pro",
+                "desc": "Explorez les numéros souvent sortis ensemble.",
+                "principle": "Pondérer chaque nouveau numéro selon sa fréquence historique d’apparition avec les numéros déjà choisis dans la grille.",
+                "mechanism": "Construit une matrice de co-occurrences sur tout l’historique chargé : sans numéros déjà verrouillés, la grille démarre au hasard sur l’une des 10 paires historiquement les plus fréquentes. Chaque numéro suivant reçoit le poids (1 + somme de ses sorties passées avec les numéros déjà présents dans la grille) ; les complémentaires suivent les poids récents.",
+                "why": "Explorer les paires et combinaisons de numéros apparus ensemble dans l’historique chargé.",
+                "detailIntro": "Lorsque la grille démarre sans numéro imposé, ce modèle choisit au hasard une paire parmi les 10 couples sortis ensemble le plus souvent dans l’historique. Ensuite, chaque numéro suivant est choisi avec un poids égal à (1 + somme de ses sorties passées avec chacun des numéros déjà présents dans la grille).",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Chaîne d’associations depuis le duo (12, 27)",
+                    "desc": "Le couple fictif (12, 27) ouvre la grille, puis 35, 41 et 48 s’ajoutent successivement grâce à leur fort cumul de co-occurrences avec les numéros déjà sélectionnés.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Autre paire de départ (5, 21)",
+                    "desc": "En partant d’une autre paire fictive du top 10 (5, 21), la pondération cumulative favorise ici 14, 33 et 47 qui lui étaient fréquemment associés dans l’historique fictif.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Inclusion d’un numéro faiblement associé",
+                    "desc": "Dans [8, 12, 27, 35, 49], le 49 reste sélectionnable malgré peu de co-occurrences grâce au terme de base (+1) dans chaque poids.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Les co-occurrences sont des comptages bruts non corrigés des fréquences individuelles ou des anciens changements de règles. Elles ne prouvent aucun lien physique entre les boules lors des tirages futurs.",
+                "fictitiousHistory": "Dans cet historique fictif (300 tirages) : les duos (12, 27) (18 fois ensemble) et (5, 21) (16 fois) sont dans le top 10 fictif. Avec (12, 27), les numéros 35 (14 co-occurrences), 41 (12) et 48 (11) reviennent souvent ; avec (5, 21), ce sont 14, 33 et 47 ; 8 et 49 n’ont qu’une co-occurrence."
+              }
+            ]
+          },
+          {
+            "name": "Préférences de répartition",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Répartition par dizaines",
+                "tier": "Pro",
+                "desc": "Étalez les numéros sur plusieurs dizaines.",
+                "principle": "Étaler les numéros sur plusieurs tranches de dizaines tout en limitant la répétition d’un même chiffre final.",
+                "mechanism": "Tire des grilles uniformes jusqu’à couvrir au moins 3 tranches de dizaines distinctes (4 au Swiss Loto ; sur 1–50, le 50 est classé dans 41–50) tout en limitant à 2 le nombre maximal de numéros terminant par le même chiffre des unités (0–9). Si aucun tirage ne satisfait ces deux règles en 1 000 essais (ou selon vos fétiches), l’algorithme bascule en aléatoire uniforme.",
+                "why": "Éviter les grappes concentrées dans une seule dizaine ou terminant par le même chiffre des unités.",
+                "detailIntro": "Ce modèle tire des grilles uniformes jusqu’à en trouver une qui couvre au moins 3 tranches de dizaines distinctes (4 pour le Swiss Loto ; sur 1–50, le 50 est classé dans la tranche 41–50) et ne contient pas plus de 2 numéros partageant le même chiffre des unités (terminaison 0 à 9). Après 1 000 essais infructueux, il se replie sur une grille aléatoire simple.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — 5 dizaines et 5 terminaisons distinctes",
+                    "desc": "Critères vérifiés : un numéro dans chaque dizaine (3, 14, 26, 38, 49) donc 5 dizaines distinctes (≥ 3) et aucune terminaison répétée (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — 5 dizaines avec deux terminaisons identiques tolérées",
+                    "desc": "Dans [7, 17, 23, 35, 41], les 5 dizaines sont couvertes et deux numéros finissent par 7 (7 et 17), ce qui reste conforme au plafond maximal de 2 terminaisons identiques.",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — 4 dizaines et terminaison répétée deux fois",
+                    "desc": "Dans [2, 8, 24, 34, 49], deux numéros sont dans 1–10 (2, 8) mais 4 dizaines sont tout de même couvertes (≥ 3) et la terminaison 4 apparaît au plus 2 fois (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Ne contrôle ni la somme totale ni la parité pair/impair ni les numéros consécutifs. Si vos fétiches ou exclusions rendent le profil impossible en 1 000 essais, une grille aléatoire est générée en repli."
+              },
+              {
+                "icon": "👑",
+                "title": "Anti-choix populaires",
+                "tier": "Pro",
+                "desc": "Évitez certains choix courants, comme les dates.",
+                "principle": "Éloigner la sélection des numéros associés aux dates de naissance (1–31) et rejeter les suites de 3 consécutifs.",
+                "mechanism": "Pondère les numéros pour s’éloigner des choix fréquents liés aux dates de naissance et mois : poids 3,5 au-delà de 31, poids 1,0 entre 13 et 31, et poids réduit à 0,45 entre 1 et 12, tout en rejetant les suites de 3 numéros consécutifs (jusqu’à 500 essais). Vise uniquement à limiter le risque théorique de partage en cas de gain, sans modifier la probabilité du tirage.",
+                "why": "Privilégier des numéros peu joués (> 31) afin de réduire le risque théorique de partage si la combinaison sort.",
+                "detailIntro": "Beaucoup de joueurs composent leurs grilles avec des dates de naissance ou de mois (1–12 et 1–31). Ce modèle donne un poids de 3,5 aux numéros > 31, de 1,0 à ceux de 13 à 31, et de 0,45 aux numéros de 1 à 12, tout en rejetant les suites de 3 numéros consécutifs.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Sélection entièrement supérieure à 31",
+                    "desc": "Tous les numéros (33, 36, 41, 45, 50) dépassent 31 (poids fort 3,5), évitant complètement les jours du calendrier (1–31) et sans suite de 3 consécutifs.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Majorité > 31 avec un numéro intermédiaire",
+                    "desc": "Dans [19, 33, 38, 44, 49], quatre numéros sont > 31 et le 19 (13–31, poids 1,0) est présent, montrant que les numéros ≤ 31 ont un poids moindre mais ne sont pas interdits.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Présence occasionnelle d’un petit numéro",
+                    "desc": "Ici [11, 25, 34, 40, 47], le 11 (poids 0,45) apparaît malgré son faible poids, sans 3 consécutifs, rappelant qu’il s’agit d’une pondération et non d’un blocage strict.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Ne change jamais la chance de gagner. Vise seulement l’hypothèse de moins partager un éventuel gain avec d’autres joueurs, sans mesure réelle des grilles jouées par le public et avec peu de numéros > 31 dans les jeux plafonnés à 40 ou 42."
+              }
+            ]
+          },
+          {
+            "name": "Exploration avancée",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Écart proche de la moyenne",
+                "tier": "Pro",
+                "desc": "Explorez une préférence expérimentale fondée sur les écarts.",
+                "principle": "Modèle exploratoire favorisant les numéros dont l’absence actuelle se rapproche de leur intervalle moyen historique.",
+                "mechanism": "Modèle exploratoire qui calcule l’intervalle moyen passé de chaque numéro (tirages totaux ÷ fréquence) et compare son écart actuel à cette moyenne via une courbe en cloche (1 + 3 × exp(−2,5 × (ratio − 1)²)). Le poids culmine à 4 lorsque l’absence actuelle rejoint la moyenne passée, et retombe vers 1 pour les absences très courtes ou très longues.",
+                "why": "Expérimenter une sélection centrée sur la proximité entre écart actuel et moyenne passée, à titre purement exploratoire.",
+                "detailIntro": "Pour chaque numéro déjà sorti, le modèle calcule sa période moyenne passée (nombre total de tirages ÷ fréquence) puis compare son écart actuel à cette moyenne. Le poids culmine à 4 lorsque l’écart actuel égale la période moyenne, puis retombe vers 1 pour les écarts très courts ou très longs.",
+                "examples": [
+                  {
+                    "title": "Exemple 1 — Écarts proches de la moyenne",
+                    "desc": "Les 5 numéros (8, 16, 25, 36, 44) ont dans cet exemple fictif un écart très proche de leur intervalle moyen passé, près du pic de pondération.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 2 — Apparition d’un écart très court",
+                    "desc": "Dans [8, 12, 25, 36, 44], le 12 (écart 1) reste sélectionnable car son poids minimal reste supérieur ou égal à 1.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemple 3 — Différence avec le modèle « En retard »",
+                    "desc": "Dans [16, 25, 31, 36, 44], le 31 (très long écart de 29, poids ~1,0) n’est PAS favorisé ici contrairement au modèle « En retard », car il dépasse largement sa moyenne passée.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Approche purement exploratoire : un intervalle moyen passé ne constitue pas un cycle réel. Un numéro ne sort pas « à échéance régulière » et garde la même probabilité quel que soit son écart.",
+                "fictitiousHistory": "Dans cet historique fictif sur 500 tirages : 8 (moy. 10,0 / écart 10), 16 (9,6 / 10), 25 (10,4 / 9), 36 (10,0 / 11) et 44 (9,8 / 9) sont proches d’un ratio de 1 (poids ~3,9 à 4,0) ; 12 (moy. 10,0 / écart 1, poids ~1,4) est trop récent et 31 (moy. 10,0 / écart 29, poids ~1,0) est bien au-delà de sa moyenne."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Maîtriser le système réduit vérifié",
+      "summary": "Couvrez un vivier de 7 à 12 numéros avec moins de grilles qu’un jeu intégral, sous condition de garantie sur les numéros principaux (mode Pro).",
+      "intro": "Le Système réduit vérifié est un outil combinatoire du mode Pro (mensuel ou annuel). Il construit un nombre réduit de grilles à partir d’un groupe élargi de 7 à 12 numéros, avec un rang minimum garanti uniquement si les numéros gagnants figurent dans votre vivier choisi — sans jamais prédire ni promettre de gain.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Activer le modèle et choisir la garantie",
+          "body": "Sélectionnez « Système réduit vérifié » dans le générateur pour ouvrir le panneau de configuration dédié :",
+          "bullets": [
+            "Sélecteur de stratégie : activez « Système réduit vérifié » (inclus dans le mode Pro).",
+            "Badge « OPTIMAL » et rappel du principe : le système réduit le nombre de grilles nécessaires tout en vérifiant la couverture mathématique.",
+            "Correspondances garanties, sous condition : choisissez entre Garantie 4 (si 5 gagnants parmi vos numéros) et Garantie 3 selon votre budget."
+          ],
+          "example": "Avec un vivier de 8 numéros EuroMillions et la Garantie 4, LotoExpert génère un système vérifié en seulement 5 grilles.",
+          "callout": "Garantie conditionnelle",
+          "caption": "Sélection de la stratégie Système réduit vérifié et du niveau de garantie souhaité."
+        },
+        "build-pool": {
+          "title": "Composer votre vivier de 7 à 12 numéros",
+          "body": "Définissez le groupe initial de numéros principaux sur lequel le système réduit va calculer la couverture :",
+          "bullets": [
+            "Compteur « Numéros du système » (ex. 8/12) et bouton « Effacer » pour repartir d’une sélection vierge.",
+            "Tirage automatique par modèle (« Aléatoire » + « Tirer ») et réglage de la taille du vivier entre Min (7) et Max (12).",
+            "Grille interactive : touchez les numéros pour les ajouter ou les retirer manuellement. Pour EuroMillions, pensez aussi à sélectionner vos 2 étoiles juste en dessous avant de générer."
+          ],
+          "callout": "Vivier 7 à 12",
+          "caption": "Construction du vivier de 8 numéros EuroMillions dans le panneau Système réduit vérifié."
+        },
+        "generate-validate": {
+          "title": "Générer, contrôler et jouer vos grilles réduites",
+          "body": "Lancez la génération pour obtenir instantanément l’ensemble du système optimisé dans le panneau de droite :",
+          "bullets": [
+            "Synthèse du panier : indique le nombre de numéros distincts couverts (ici 8 sur 50) et le taux de recoupement entre les grilles.",
+            "Cartes de grilles badgées « Système réduit vérifié » : chaque grille affiche son score de profil, sa parité, sa somme et son contrôle historique.",
+            "Actions par grille : cliquez sur « Valider », « Analyser & Modifier », « Copier » ou « Supprimer ».",
+            "Barre d’actions globale en bas : créez un ticket avec « Jouer », copiez l’ensemble avec « Copier » ou réinitialisez avec « Tout supprimer »."
+          ],
+          "callout": "Système prêt",
+          "caption": "5 grilles réduites EuroMillions générées, prêtes à être contrôlées et enregistrées en ticket.",
+          "bodyAndroid": "Lancez la génération puis faites défiler vers le bas pour obtenir l’ensemble du système réduit vérifié :"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Lire les statistiques et graphiques",
+      "summary": "Explorez la vue d’ensemble, les 9 graphiques visuels (2 en mode Free, 7 en mode Pro) et le classement complet sur l’historique officiel.",
+      "intro": "L’écran Statistiques rassemble 9 graphiques interactifs pour observer la distribution réelle des tirages passés : 2 sont accessibles en mode Free (Fréquences et Parité & Dizaines) et 7 sont compris dans le mode Pro (mensuel ou annuel).",
+      "steps": {
+        "choose-scope": {
+          "title": "Choisir la loterie, la source et lire la vue d’ensemble",
+          "body": "En haut de l’écran, réglez le périmètre d’analyse avant de parcourir les indicateurs clés et la barre des 9 graphiques :",
+          "bullets": [
+            "Sélecteur de loterie : choisissez votre jeu (ici EuroMillions ; les étoiles sont analysées depuis le 27.09.2016 à 12 étoiles).",
+            "Source des tirages : basculez entre « Tirages officiels » et vos propres grilles enregistrées pour comparer vos habitudes.",
+            "Carte « Vue d’ensemble » : période couverte, nombre de tirages en base (2 009), somme moyenne (zone Smart) et répartition moyenne pairs/impairs.",
+            "« Analyses & Graphiques Visuels » : les 9 onglets de graphiques et le bouton ℹ️ (« Comprendre ce graphique ») pour lire l’aide dédiée."
+          ],
+          "example": "Consultez les 2 009 tirages EuroMillions enregistrés localement, avec la somme moyenne (127,7) calculée automatiquement.",
+          "callout": "Périmètre",
+          "caption": "Sélecteur EuroMillions, source des tirages, vue d’ensemble et barre des 9 graphiques."
+        },
+        "read-charts": {
+          "title": "Analyser parité et dizaines en un coup d’œil",
+          "body": "L’onglet « Parité & Dizaines » (inclus en mode Free) illustre la répartition globale des tirages historiques :",
+          "bullets": [
+            "Onglet actif « Parité & Dizaines » : passez d’un graphique à l’autre d’un simple clic (2 graphiques Free et 7 graphiques Pro).",
+            "Donut « Parité » : visualise la proportion des profils pairs/impairs (par ex. 3I/2P et 2I/3P dominent largement l’historique).",
+            "Barres « Dizaines » : compare le pourcentage cumulé de sorties par tranche (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Pivotez l’appareil en mode paysage pour afficher une vue graphique élargie.",
+          "windowsTip": "Profitez de la largeur d’écran pour afficher simultanément le donut et les barres par dizaines.",
+          "callout": "Graphiques",
+          "caption": "Répartition parité (donut) et dizaines sur l’historique EuroMillions."
+        },
+        "compare-pool": {
+          "title": "Séparer numéros principaux / étoiles et lire le classement",
+          "body": "Sous les graphiques, la section « Fréquences et classement » détaille chaque numéro avec sa fréquence exacte :",
+          "bullets": [
+            "Sélecteur « Pool de numéros » : examinez séparément les numéros principaux (1–50) et les étoiles EuroMillions (1–12).",
+            "En-tête « Fréquences et classement » : déployable/repliable pour concentrer l’affichage sur les tableaux détaillés.",
+            "Classement détaillé : triez par « Plus tirés », « Moins tirés » ou retards avec barre visuelle, pourcentage et nombre exact de sorties (ex. 231×)."
+          ],
+          "callout": "Classement",
+          "caption": "Sélecteur de pool, type de classement et fréquences absolues détaillées."
+        }
+      },
+      "catalog": {
+        "title": "Les 9 graphiques d’analyse",
+        "intro": "Retrouvez ci-dessous les 9 graphiques disponibles dans LotoExpert : 2 inclus en mode Free et 7 réservés au mode Pro (mensuel ou annuel). Cliquez sur « Comprendre ce graphique » pour afficher l’aide complète issue de l’application.",
+        "contextNote": "Le sélecteur Numéros / Étoiles adapte l’analyse aux numéros complémentaires (Numéros Complémentaires & Étoiles). Dans Paramètres, vous pouvez aussi masquer ou réordonner les graphiques affichés dans votre espace Statistiques.",
+        "labels": {
+          "understand": "Comprendre ce graphique"
+        },
+        "groups": [
+          {
+            "name": "Graphiques inclus en mode Free (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Histogramme des Fréquences (1 à N)",
+                "tier": "Free",
+                "desc": "Consulter l'historique de sortie de chaque numéro sur l'ensemble de la période d'observation choisie.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Consulter l'historique de sortie de chaque numéro sur l'ensemble de la période d'observation choisie."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Barres dorées : Les numéros les plus fréquents (« Chauds »).",
+                      "🔵 Barres cyan : Les numéros les moins fréquents (« Froids »).",
+                      "➖ Ligne horizontale en pointillés : La moyenne théorique d'apparitions.",
+                      "👆 Touchez une barre pour afficher le nombre exact de tirages et son pourcentage."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Basculez entre les filtres (80 tirages, 1 an, tout l'historique) pour distinguer les formes récentes des récurrences de long terme."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Équilibre Parité & Répartition des Dizaines",
+                "tier": "Free",
+                "desc": "Visualiser la proportion globale des tirages par profil de parité (pairs/impairs) et par tranche de dix numéros.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Visualiser la proportion globale des tirages par profil de parité (pairs/impairs) et par tranche de dix numéros."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Anneau / Donut : Pourcentages historiques des familles (ex. 3P/2I vs 5P/0I).",
+                      "📊 Histogramme des dizaines : Répartition cumulée des sorties de chaque groupe (1-9, 10-19, 20-29...)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Ce graphique démontre visuellement que les tirages extrêmes (ex. 5 numéros pairs ou 5 numéros dans la même dizaine) représentent moins de 3 % de tous les tirages historiques."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Graphiques avancés du mode Pro (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Carte Thermique du Boulier (Heatmap)",
+                "tier": "Pro",
+                "desc": "Visualiser instantanément la « température » statistique de l'ensemble du boulier sur une seule matrice.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Visualiser instantanément la « température » statistique de l'ensemble du boulier sur une seule matrice."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟦 Bleu glacier : Numéros très froids (faible nombre de sorties).",
+                      "🟩 Vert / Cyan : Numéros à fréquence moyenne équilibrée.",
+                      "🟧 Orange ambre : Numéros fréquents et actifs.",
+                      "🟥 Rouge ardent : Les numéros les plus prolifiques de l'historique.",
+                      "🔢 Chaque case : Numéro affiché en haut, total des sorties en bas.",
+                      "🟣 Bordure violette : Repère vos numéros sélectionnés dans la matrice."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "La carte thermique permet de repérer en un clin d'œil des secteurs entiers du boulier délaissés ou sur-représentés."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Somme des Tirages & Zone d'Équilibre",
+                "tier": "Pro",
+                "desc": "Observer l'évolution chronologique de l'addition des numéros tirage après tirage.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Observer l'évolution chronologique de l'addition des numéros tirage après tirage."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Courbe chronologique : La somme de chaque tirage sur les 80 derniers événements.",
+                      "🟩 Bande verte centrale : La zone d'équilibre idéale qui concentre près de 70 % des tirages historiques.",
+                      "🔴 Points hors zone : Tirages exceptionnels aux sommes particulièrement basses ou élevées."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Remarquez la puissante tendance de rappel de la courbe vers la bande verte centrale : les anomalies de somme ne durent jamais plusieurs tirages d'affilée."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Chronologie & Écarts d'un Numéro",
+                "tier": "Pro",
+                "desc": "Examiner la cadence d'apparition et les intervalles de repos d'un numéro précis au fil du temps.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Examiner la cadence d'apparition et les intervalles de repos d'un numéro précis au fil du temps."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📍 Points d'impact : Chaque tirage précis où le numéro est sorti.",
+                      "📏 Barres d'intervalle : Le nombre de tirages sans apparition entre deux sorties successives.",
+                      "🏷️ Indicateurs : Écart en cours, écart moyen historique et record maximal d'absence."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Permet d'identifier si ce numéro alterne des périodes de sorties rapprochées (« rafales ») et des périodes d'endormissement prolongé."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Paires & Co-occurrences de Numéros",
+                "tier": "Pro",
+                "desc": "Identifier les couples de numéros qui sortent le plus fréquemment ensemble lors d'un même tirage.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Identifier les couples de numéros qui sortent le plus fréquemment ensemble lors d'un même tirage."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "👥 Classement ordonné : Les duos les plus fréquents présentés par ordre décroissant de sorties.",
+                      "📊 Barres horizontales : Pourcentage d'apparition conjointe par rapport au total des tirages analysés.",
+                      "👆 Touchez une paire pour voir ses statistiques détaillées."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Repérer les synergies récurrentes permet de construire des bases solides pour vos systèmes réducteurs ou vos grilles fétiches."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Jaugeur des Retardataires (Écart vs Record)",
+                "tier": "Pro",
+                "desc": "Classer tous les numéros selon leur durée d'absence actuelle comparée à leur record historique absolu.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Classer tous les numéros selon leur durée d'absence actuelle comparée à leur record historique absolu."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Barres vertes : Écart standard (sorti récemment).",
+                      "🟠 Barres orange : Retard modéré (entre 50 % et 80 % du record historique).",
+                      "🔴 Barres rouges : Retard critique (> 80 % du record absolu d'absence).",
+                      "➖ Repère doré : L'écart maximal jamais enregistré pour chaque boule."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Un numéro en retard n'a pas plus de chance physique de sortir au tirage suivant (indépendance des tirages), mais surveiller les écarts records permet d'anticiper les rééquilibrages de long terme."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Distribution des Terminaisons (0 à 9)",
+                "tier": "Pro",
+                "desc": "Observer la fréquence de chaque chiffre final (terminaisons ou unités de 0 à 9) sur l'ensemble des tirages.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Observer la fréquence de chaque chiffre final (terminaisons ou unités de 0 à 9) sur l'ensemble des tirages."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Barres violettes : Nombre d'apparitions réelles de chaque terminaison (...0, ...1, ...9).",
+                      "🟢 Tirets verts horizontaux : La référence théorique calculée selon le boulier (ex. sur 49 boules, la terminaison 0 compte 4 boules = 8,16 %, les autres en comptent 5 = 10,2 %).",
+                      "👆 Touchez une barre pour comparer observation et valeur théorique."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Évitez de jouer une grille dont tous les numéros finissent par le même chiffre (ex. 3, 13, 23, 33, 43)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Amplitude du Tirage (Max - Min)",
+                "tier": "Pro",
+                "desc": "Mesurer la dispersion numérique totale du tirage (la différence entre le plus grand et le plus petit numéro sorti).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Mesurer la dispersion numérique totale du tirage (la différence entre le plus grand et le plus petit numéro sorti)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Courbe chronologique : L'amplitude de chaque tirage sur les 80 derniers tirages.",
+                      "🟩 Bande verte horizontale : L'intervalle optimal où se situent la majorité des tirages réels (ex. écartement de 28 à 44).",
+                      "⚠️ Pics hauts / bas : Tirages atypiques très resserrés ou au contraire écartés au maximum."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Vérifiez que l'amplitude de votre sélection s'inscrit dans la bande verte pour garantir un étalement naturel sur tout le bulletin."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Vérifier une combinaison",
+      "summary": "Testez vos numéros face à l’historique officiel, explorez l’audit visuel et modifiez directement une grille issue du Générateur.",
+      "intro": "Avant ou après avoir joué, le Vérificateur compare votre combinaison aux tirages passés et propose un audit visuel interactif (2 graphiques en mode Free, 7 graphiques avancés en mode Pro). Vous pouvez également l’ouvrir directement depuis n’importe quelle grille du Générateur.",
+      "steps": {
+        "enter-grid": {
+          "title": "Saisir une grille et lancer l’analyse",
+          "body": "Choisissez votre loterie puis composez votre combinaison complète sur la grille interactive :",
+          "bullets": [
+            "Sélecteur de loterie et grille interactive : sélectionnez EuroMillions puis vos 5 numéros principaux (1–50) et 2 étoiles (1–12).",
+            "Bouton « Vérifier l’historique » : actif dès que la sélection est complète (5/5 et 2/2) pour lancer instantanément la comparaison.",
+            "Interrupteur « Analyse automatique » : met à jour le rapport et les graphiques dès que votre grille est complète."
+          ],
+          "example": "Pour EuroMillions, choisissez 5 numéros entre 1 et 50 puis 2 étoiles entre 1 et 12.",
+          "callout": "Saisie rapide",
+          "caption": "Sélection complète EuroMillions (5/5 et 2/2), bouton de vérification et onglets d’audit visuel."
+        },
+        "past-matches": {
+          "title": "Consulter le rapport historique complet",
+          "body": "Le panneau « Rapport historique » vérifie immédiatement votre grille sur l’ensemble des tirages officiels enregistrés :",
+          "bullets": [
+            "En-tête « Rapport historique » : déployable ou repliable pour garder une vue claire pendant vos modifications.",
+            "Verdict instantané : indique si la combinaison de 5 numéros est déjà sortie et résume les occurrences sur les 2 009 tirages officiels.",
+            "Détail par rang et dates exactes : recense les correspondances passées (5, 4 ou 3 numéros, avec ou sans étoiles) et affiche la date de chaque tirage concerné."
+          ],
+          "callout": "Historique",
+          "caption": "Rapport historique détaillé avec verdict global, occurrences par rang et dates exactes."
+        },
+        "audit-gauges": {
+          "title": "Explorer l’audit visuel et ajuster un numéro",
+          "body": "L’Audit Visuel & Benchmarking compare votre grille à l’historique (Fréquences et Parité en mode Free ; 7 graphiques supplémentaires en mode Pro) et permet d’échanger un numéro en direct :",
+          "bullets": [
+            "Bascule « Numéros / Étoiles » et tri : examinez les numéros principaux ou les étoiles par ordre numérique ou par fréquence décroissante.",
+            "Graphique interactif : vos 5 numéros apparaissent surlignés en violet par rapport à la moyenne historique (glissez ou touchez pour permuter).",
+            "Bouton « Remplacer ce numéro » : applique immédiatement l’échange choisi via les menus déroulants ci-dessus."
+          ],
+          "androidTip": "Faites défiler vers le bas après la grille pour afficher l’audit visuel complet.",
+          "windowsTip": "Les sélecteurs de remplacement et le graphique interactif s’affichent côte à côte avec votre combinaison.",
+          "callout": "Audit visuel",
+          "caption": "Graphique d’audit des fréquences avec numéros surlignés et outil de remplacement rapide."
+        },
+        "from-generator": {
+          "title": "Ouvrir une grille directement depuis le Générateur",
+          "body": "Pour vérifier ou peaufiner une grille fraîchement générée sans aucune ressaisie, lancez le Vérificateur depuis sa carte dans le Générateur :",
+          "bullets": [
+            "Carte de grille générée (ici #3) : repérez la grille à contrôler ou à affiner dans le panneau de droite.",
+            "Aperçu historique rapide : affiche déjà si la combinaison principale est sortie et le nombre de correspondances à 5, 4 ou 3 numéros.",
+            "Bouton « Analyser & Modifier » : ouvre instantanément cette grille dans le Vérificateur en mode session liée au Générateur."
+          ],
+          "callout": "Depuis Générateur",
+          "caption": "Bouton « Analyser & Modifier » sur une grille EuroMillions générée."
+        },
+        "return-to-generator": {
+          "title": "Valider vos modifications et revenir au Générateur",
+          "body": "Lorsque le Vérificateur est ouvert depuis le Générateur, un mode d’édition sécurisé vous permet de tester vos ajustements avant de les appliquer :",
+          "bullets": [
+            "Bandeau de session liée : rappelle en haut le numéro et la loterie de la grille en cours de vérification (« #1 • EuroMillions — Vérification & Modification depuis le Générateur »).",
+            "Bouton « ✓ Valider & Revenir » : remplace la grille dans le Générateur par votre combinaison modifiée.",
+            "Bouton « ‹ Revenir au générateur sans appliquer » : annule les tests en cours et conserve la grille d’origine intacte."
+          ],
+          "callout": "Aller-retour",
+          "caption": "Session liée au Générateur avec bandeau supérieur, graphique de permutation et boutons de retour."
+        }
+      },
+      "catalog": {
+        "title": "Les 9 graphiques d’audit visuel",
+        "intro": "Retrouvez ci-dessous les 9 graphiques d’audit disponibles dans le Vérificateur : 2 inclus en mode Free (Fréquences et Parité) et 7 réservés au mode Pro (mensuel ou annuel). Cliquez sur « Comprendre ce graphique » pour afficher la capture dédiée et l’explication complète issue de l’application.",
+        "contextNote": "Par défaut, 5 graphiques d’audit sont affichés dans le Vérificateur. Vous pouvez activer ou masquer les 9 graphiques à tout moment depuis Paramètres → Graphiques d’audit.",
+        "labels": {
+          "understand": "Comprendre ce graphique"
+        },
+        "groups": [
+          {
+            "name": "Graphiques d’audit inclus en mode Free (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Fréquences (1 à N)",
+                "tier": "Free",
+                "desc": "Positionner les numéros de votre grille sur la courbe globale de fréquence de sortie du jeu.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Positionner les numéros de votre grille sur la courbe globale de fréquence de sortie du jeu."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Barres dorées : Numéros fréquents (« Chauds »).",
+                      "🔵 Barres cyan : Numéros rares (« Froids »).",
+                      "🟣 Contour violet fluo : Vos numéros sélectionnés mis en surbrillance.",
+                      "➖ Ligne médiane : La moyenne théorique attendue si toutes les boules sortaient équitablement."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Les tirages naturels combinent la plupart du temps des numéros réguliers et des numéros plus discrets.",
+                      "⚠️ Les fréquences passées ne modifient pas les probabilités du prochain tirage."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Répartition de Parité & Dizaines",
+                "tier": "Free",
+                "desc": "Vérifier l'équilibre entre pairs/impairs et la répartition par tranches de dizaines de votre combinaison.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Vérifier l'équilibre entre pairs/impairs et la répartition par tranches de dizaines de votre combinaison."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Anneau / Donut de parité : Proportions historiques des schémas. Une pastille violette indique où se place votre grille.",
+                      "📊 Barres horizontales de dizaines : Répartition par tranches (1-9, 10-19, 20-29...). Des puces violettes indiquent combien de numéros de votre grille occupent chaque dizaine."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Privilégiez les schémas équilibrés (2P/3I ou 3P/2I) et veillez à répartir vos numéros sur au moins 3 ou 4 dizaines différentes."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Graphiques d’audit avancés du mode Pro (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "Radar de Conformité (6 axes)",
+                "tier": "Pro",
+                "desc": "Évaluer l'équilibre global de votre sélection sur 6 critères statistiques clés simultanément (Parité, Dizaines, Somme, Écarts, Suites consécutives et Dispersion).",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Évaluer l'équilibre global de votre sélection sur 6 critères statistiques clés simultanément (Parité, Dizaines, Somme, Écarts, Suites consécutives et Dispersion)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟩 Polygone vert foncé en arrière-plan : Le profil idéal d'un tirage statistiquement harmonieux.",
+                      "🔷 Forme colorée tracée : Votre sélection. Chaque point correspond au score mesuré sur cet axe.",
+                      "🕸️ Toiles concentriques (25 %, 50 %, 75 %, 100 %) : L'échelle de conformité.",
+                      "👆 Touchez un axe pour afficher la comparaison chiffrée entre votre grille et le repère optimal."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Visez une toile bien ouverte et équilibrée. Un axe qui s'effondre vers le centre (0) révèle une anomalie flagrante (ex. trop de numéros pairs ou plusieurs numéros consécutifs)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Distribution des sommes",
+                "tier": "Pro",
+                "desc": "Contrôler si la somme de vos numéros respecte la cloche de Gauss où se concentre la majorité des tirages.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Contrôler si la somme de vos numéros respecte la cloche de Gauss où se concentre la majorité des tirages."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Courbe en cloche grise : La distribution mathématique de toutes les sommes possibles.",
+                      "🟩 Zone verte ombrée (« Zone idéale ») : Intervalle d'équilibre où tombent près de 70 % des tirages historiques.",
+                      "📍 Curseur vertical : Votre sélection. Coloré en vert (badge « Idéal ») si vous êtes au cœur de la cloche, ou en rouge (badge « Extrême ») en cas d'anomalie."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Visez le centre de la cloche verte. Les grilles à somme minuscule (ex. 1-2-3-4-5) ou gigantesque ont une probabilité globale dérisoire."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Graphe d'Affinité des Duos",
+                "tier": "Pro",
+                "desc": "Analyser les associations historiques entre chaque paire de numéros au sein de votre sélection.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Analyser les associations historiques entre chaque paire de numéros au sein de votre sélection."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Boules violettes : Les numéros de votre grille disposés en cercle.",
+                      "🟧 Lignes épaisses dorées : Paires à très forte affinité (sorties ensemble très souvent).",
+                      "🟩 Lignes vertes émeraudes : Paires à affinité solide et régulière.",
+                      "⚪ Lignes grises discrètes : Paires à affinité neutre ou encore inédites.",
+                      "👆 Touchez une ligne pour révéler le nombre exact de tirages partagés et leur pourcentage de co-sortie."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Une combinaison robuste associe généralement des duos éprouvés et des paires inédites, sans se concentrer sur une seule association."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Baromètre de Dynamique (Momentum)",
+                "tier": "Pro",
+                "desc": "Mesurer la forme récente de chaque numéro de votre grille par rapport à sa moyenne historique globale.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Mesurer la forme récente de chaque numéro de votre grille par rapport à sa moyenne historique globale."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Barre bleue (du haut) : Fréquence globale sur l'ensemble de l'historique.",
+                      "🟢/🟠 Barre dynamique (du bas) : Fréquence sur les tirages récents. Teintée en vert si le numéro accélère (« En forme ») ou en orange s'il ralentit (« En retrait »).",
+                      "🏷️ Étiquette à droite : Diagnostic instantané (« En forme », « Neutre », « En retrait »)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Mixer des numéros en pleine dynamique récente avec des numéros stables pour éviter les grilles composées uniquement de numéros essoufflés."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Jaugeur d'Écarts & Retards",
+                "tier": "Pro",
+                "desc": "Surveiller le retard de chaque numéro de votre grille face à ses habitudes historiques d'absence.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Surveiller le retard de chaque numéro de votre grille face à ses habitudes historiques d'absence."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Barre verte : Écart standard (sorti récemment ou dans sa moyenne normale).",
+                      "🟠 Barre orange : Retard modéré (le numéro commence à dépasser sa cadence habituelle).",
+                      "🔴 Barre rouge : Retard critique (le numéro approche ou dépasse son record historique d'absence).",
+                      "➖ Repère en tirets dorés : Le record absolu d'absence jamais enregistré pour ce numéro."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Évitez d'aligner uniquement des retardataires rouges dans une même grille : les sorties simultanées de gros retards sont statistiquement rarissimes."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Frise des Coïncidences (Déjà-vu)",
+                "tier": "Pro",
+                "desc": "Vérifier si votre combinaison exacte ou des sous-ensembles significatifs sont déjà sortis dans le passé.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Vérifier si votre combinaison exacte ou des sous-ensembles significatifs sont déjà sortis dans le passé."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📅 Axe chronologique horizontal : Des tirages les plus anciens à gauche jusqu'aux plus récents à droite.",
+                      "🟡 Barres dorées : Tirages ayant partagé 5 ou 6 numéros (coïncidence quasi-totale).",
+                      "🔴 Barres rouges : Tirages passés ayant partagé 4 numéros.",
+                      "🟠 Barres orange : Tirages passés ayant partagé 3 numéros.",
+                      "🔵 Barres cyan : Tirages passés ayant partagé 2 numéros.",
+                      "👆 Touchez une barre pour afficher la date précise du tirage et les numéros correspondants."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Une combinaison complète de 5 ou 6 numéros n'est quasiment jamais ressortie à l'identique dans l'histoire des grandes loteries."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Dispersion Spatiale & Barycentre",
+                "tier": "Pro",
+                "desc": "Visualiser la répartition géométrique de vos numéros directement sur la grille physique du bulletin.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJECTIF",
+                    "paragraphs": [
+                      "Visualiser la répartition géométrique de vos numéros directement sur la grille physique du bulletin."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ÉLÉMENTS VISUELS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Cases violettes : Vos numéros cochés sur la grille du bulletin.",
+                      "🎯 Cible dorée centrale : Le barycentre (centre de gravité géométrique) de votre sélection.",
+                      "🟡 Cercle en pointillés dorés : Le rayon de dispersion globale de vos numéros.",
+                      "🏷️ Diagnostic en haut : Évaluation du profil (ex. « Répartition harmonieuse » ou « Trop regroupé »)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEIL",
+                    "paragraphs": [
+                      "Évitez les amas compacts dans un coin du bulletin ou les motifs géométriques évidents (lignes, diagonales) souvent surjoués par le public."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Suivre ses tickets et ses gains",
+      "summary": "Enregistrez vos grilles jouées, suivez vos mises, votre balance nette, la synchronisation multi-appareils et vos gains détectés.",
+      "intro": "Le module Tickets centralise vos bulletins joués, les synchronise entre vos appareils (jusqu’à 3 avec un compte connecté) et les compare automatiquement aux résultats officiels disponibles. Seul le reçu officiel de l’opérateur fait foi pour le paiement d’un gain.",
+      "steps": {
+        "save-ticket": {
+          "title": "Enregistrer un ticket depuis le générateur",
+          "body": "Validez vos grilles favorites dans le Générateur puis enregistrez-les en ticket pour suivre automatiquement le tirage associé :",
+          "bullets": [
+            "Compteur de validation (« 3/5 validée(s) ») : vérifie en haut à droite combien de grilles sont prêtes à jouer.",
+            "Badge « ✓ Validée » (et bouton « Valider ») : sélectionne les grilles que vous souhaitez intégrer à votre ticket.",
+            "Barre d’action « Jouer » : crée le ticket associé au bon tirage EuroMillions et à son coût unitaire."
+          ],
+          "example": "Ajoutez vos grilles EuroMillions pour le tirage du mardi ou du vendredi en quelques secondes.",
+          "callout": "Bouton Jouer",
+          "caption": "Validation et enregistrement des grilles depuis le Générateur."
+        },
+        "track-status": {
+          "title": "Consulter mises, balance nette, alertes et filtres",
+          "body": "L’écran Tickets & Gains résume l’ensemble de votre suivi budgétaire et l’état de synchronisation de vos bulletins :",
+          "bullets": [
+            "En-tête « Tickets & Gains » : statut de synchronisation cloud, bouton « + Nouveau ticket » et actualisation manuelle.",
+            "4 indicateurs budgétaires : Mises totales, Gains encaissés, Balance nette et Taux de retour calculés automatiquement.",
+            "Bannière d’alerte « 2 gains détectés » : met en avant les gains à contrôler avec le badge « Action requise » (alertes push disponibles en mode Pro).",
+            "Filtres par jeu / par statut et « Fermeture auto » : affichez uniquement « Tous les jeux » ou « Gains à valider » et repliez les cartes déjà ouvertes."
+          ],
+          "callout": "Suivi budget",
+          "caption": "Tableau de bord Tickets & Gains avec indicateurs, alerte de gain et filtres."
+        },
+        "check-prizes": {
+          "title": "Contrôler et valider un gain détecté",
+          "body": "Déployez un ticket gagnant pour comparer chaque numéro au tirage officiel avant de confirmer le gain après vérification sur votre reçu papier ou opérateur :",
+          "bullets": [
+            "Carte du ticket gagnant EuroMillions : date du tirage officiel, combinaison tirée et badge « Gain officiel : 10,80 € ».",
+            "Grille déployée avec correspondances en vert : numéros et étoiles gagnants surlignés et rang atteint (« Rang 9 (3 + 1★) »).",
+            "Bouton « Encaisser » : enregistre le gain dans vos statistiques budgétaires uniquement après vérification sur votre reçu officiel.",
+            "Actions rapides : « Rejouer ce gain », « Copier », « Supprimer » et « Purger terminés » en bas de liste pour garder un historique propre."
+          ],
+          "callout": "Gains détectés",
+          "caption": "Ticket EuroMillions gagnant déployé avec correspondances en vert, rang atteint et actions rapides."
+        }
+      }
+    },
+    "draws": {
+      "title": "Consulter l’historique des tirages",
+      "summary": "Parcourez les tirages officiels stockés localement, filtrez par année et synchronisez ou ajoutez un tirage depuis le menu ⋮.",
+      "intro": "La section Tirages rassemble les résultats officiels enregistrés sur votre appareil pour une consultation rapide même hors ligne, avec alerte directe si un de vos tickets comporte un gain.",
+      "steps": {
+        "browse-history": {
+          "title": "Parcourir les derniers résultats officiels",
+          "body": "Sélectionnez votre loterie pour afficher les tirages les plus récents, les gains éventuels détectés et les indicateurs de chaque combinaison :",
+          "bullets": [
+            "Compteur de tirages (« 105 / 2009 tirages ») : indique le nombre de résultats affichés sur l’historique complet stocké localement.",
+            "Sélecteur de loterie (EuroMillions) : changez de jeu et repérez au-dessus la bannière d’alerte si des gains sont à valider.",
+            "Carte « Dernier tirage » : date, badge « Gain remporté ! (10,80 €) » si un ticket correspond, 5 numéros principaux et 2 étoiles.",
+            "Indicateurs « Σ • impairs » et corbeille : somme totale, nombre de numéros impairs et suppression individuelle d’un tirage."
+          ],
+          "example": "Chaque ligne EuroMillions présente la date, les 5 numéros principaux, les 2 étoiles et l’icône ticket lorsque vous avez joué ce tirage.",
+          "callout": "Dernier tirage",
+          "caption": "Historique chronologique EuroMillions avec alerte de gain, somme, parité et actions."
+        },
+        "filter-period": {
+          "title": "Filtrer par période ou par année",
+          "body": "Ouvrez le filtre de période pour réduire l’affichage et retrouver rapidement un tirage précis :",
+          "bullets": [
+            "Bouton de filtre (« 365 derniers jours ») : ouvre la fenêtre « Année » pour choisir la plage affichée.",
+            "Option active (« 365 derniers jours ✓ ») : affiche par défaut la dernière année glissante.",
+            "Sélection par année (2026, 2025, 2024…) : parcourez instantanément une année précise de l’historique officiel."
+          ],
+          "callout": "Filtre année",
+          "caption": "Fenêtre de filtrage par période glissante ou par année précise."
+        },
+        "sync-manual": {
+          "title": "Synchroniser, saisir ou purger des tirages",
+          "body": "Le menu d’options (⋮) en haut à droite regroupe toutes les actions de gestion de la base locale pour la loterie affichée :",
+          "bullets": [
+            "Bouton d’options « ⋮ » : ouvre le menu contextuel de la loterie active (ici EuroMillions).",
+            "« Saisir un tirage » : ajoute manuellement un résultat si vous souhaitez le tester immédiatement hors ligne.",
+            "« Synchroniser » et « Purger » : récupère les derniers résultats officiels publiés ou réinitialise la base locale du jeu sélectionné."
+          ],
+          "callout": "Menu ⋮",
+          "caption": "Menu d’options EuroMillions : Saisir un tirage, Synchroniser et Purger."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Compte, synchronisation & notifications",
+      "summary": "Synchronisez vos tickets sur 3 appareils, gérez vos alertes facultatives et sauvegardez vos données en JSON.",
+      "intro": "Un compte LotoExpert est totalement facultatif en mode Free, mais il active la synchronisation multi-appareils (jusqu’à 3 appareils Android et Windows) ainsi que les alertes et le suivi cloud de vos tickets.",
+      "steps": {
+        "create-account": {
+          "title": "Accéder à votre compte et sécuriser la session",
+          "body": "Depuis Paramètres → Données, connectez votre compte LotoExpert pour partager vos tickets et votre accès Pro actif entre Windows et Android :",
+          "bullets": [
+            "Sous-onglet « 💾 Données » : centralise le compte, les appareils autorisés, la base locale et les sauvegardes.",
+            "Carte « Compte & Licence Multi-Appareils » : affiche votre adresse connectée (exemple@lotoexpert.app), votre statut Pro actif et les boutons « Restaurer les achats » / « Actualiser ».",
+            "Interrupteur « Connexion biométrique » : protège l’accès à votre compte par empreinte ou reconnaissance faciale."
+          ],
+          "callout": "Compte & Pro",
+          "caption": "Paramètres → Données : compte connecté, statut Pro et connexion biométrique."
+        },
+        "manage-devices": {
+          "title": "Gérer jusqu’à 3 appareils autorisés",
+          "body": "Votre compte fonctionne simultanément sur 3 appareils (Android et Windows) avec contrôle à distance de chaque session :",
+          "bullets": [
+            "Compteur « Appareils autorisés (2 / 3) » : indique combien de postes occupent actuellement un emplacement sur votre compte.",
+            "Liste des appareils connectés : identifie l’appareil courant (« PC Windows (exemple) ») et permet de déconnecter un autre appareil (« Smartphone Android (exemple) ») à tout moment.",
+            "Bouton « Gérer les notifications » : ouvre l’écran dédié aux préférences d’alertes et à l’historique du compte."
+          ],
+          "callout": "3 appareils max",
+          "caption": "Liste des appareils autorisés (2 / 3), déconnexion à distance et accès aux notifications.",
+          "bulletsAndroid": [
+            "Appareil courant (« Cet appareil ») : affiche votre téléphone Android et la date de dernière synchronisation.",
+            "Autre appareil connecté (« PC Windows (exemple) ») : appuyez sur « Déconnecter » pour révoquer son accès à distance.",
+            "Bouton « Gérer les notifications » : ouvre l’écran dédié aux préférences d’alertes et à l’historique du compte."
+          ]
+        },
+        "notifications": {
+          "title": "Configurer vos notifications et consulter l’historique",
+          "body": "Les alertes sont entièrement facultatives et synchronisées sur l’ensemble de votre compte :",
+          "bullets": [
+            "Note PC / Android : sur Windows, les réglages s’appliquent à tout le compte, alimentent l’historique ci-dessous et déclenchent les notifications push sur vos téléphones Android connectés.",
+            "6 catégories d’alertes activables : Sécurité du compte, Gains — Pro, Gains de la communauté, Grosses cagnottes, Résultats des tirages et Rappels avant tirage.",
+            "Bouton « Enregistrer » : sauvegarde vos choix (les alertes push Android n’incluent ni numéros joués ni adresse e-mail)."
+          ],
+          "androidTip": "Les notifications push Android (FCM) préviennent d’un gain détecté (Pro) ou d’une connexion de sécurité, sans inclure de numéros joués ni d’e-mail dans le message.",
+          "windowsTip": "Sur Windows, l’historique conserve les 50 dernières alertes des 30 derniers jours, sans montant de gain affiché.",
+          "callout": "Notifications",
+          "caption": "Écran Notifications avec les 6 catégories d’alertes et l’historique du compte.",
+          "bulletsAndroid": [
+            "Statut « Autorisation Android : accordée » : confirme que le système autorise les alertes push même application fermée.",
+            "6 catégories d’alertes activables : Sécurité du compte, Gains — Pro, Gains de la communauté, Grosses cagnottes, Résultats des tirages et Rappels avant tirage.",
+            "Bouton « Enregistrer » : sauvegarde vos choix (les alertes push Android n’incluent ni numéros joués ni adresse e-mail)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Importer des tirages et exporter une sauvegarde JSON",
+          "body": "En bas de l’onglet Données, vous gardez un contrôle complet sur vos fichiers locaux et vos sauvegardes personnelles :",
+          "bullets": [
+            "« Importation manuelle (CSV / JSON) » : importez d’anciennes archives de tirages par jeu grâce au mode d’emploi intégré.",
+            "Section « Données & Sauvegarde » : sauvegardez vos tickets et favoris dans un fichier JSON local pour changer d’appareil sereinement.",
+            "Boutons « Exporter » et « Restaurer » : créez ou rechargez votre sauvegarde JSON à tout moment (les actions irréversibles de la « Zone de danger » restent séparées en bas)."
+          ],
+          "windowsTip": "Sur Windows, vos tickets se synchronisent automatiquement dès l’ouverture de l’application et peuvent aussi être exportés en JSON.",
+          "callout": "Sauvegardes",
+          "caption": "Importation CSV/JSON, sauvegarde & restauration JSON et zone de danger séparée."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Mode Free & Pro (mensuel / annuel)",
+      "summary": "Comprenez les différences entre le mode Free et les abonnements Pro mensuel ou annuel (7 jours gratuits la première fois sur l’annuel).",
+      "intro": "LotoExpert propose un mode Free gratuit pour les fonctions essentielles et un mode payant Pro en formule mensuelle ou annuelle. La formule annuelle peut inclure, la première fois, 7 jours gratuits avant abonnement automatique (annulable avant la fin des 7 jours dans Google Play Store ou Microsoft Store).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Mode Free vs mode Pro",
+          "body": "Choisissez librement entre le mode Free gratuit et l’accès Pro selon vos besoins d’analyse et de suivi :",
+          "bullets": [
+            "Modules inclus dès le mode Free : Vérificateur de grille, Tirages officiels, Tickets, Statistiques de base (Fréquences et Parité & Dizaines) et Audit visuel de base.",
+            "Fonctions avancées du mode Pro : les 10 stratégies avancées (dont le Système réduit vérifié), les 7 graphiques avancés dans Statistiques et Vérificateur, ainsi que les alertes push de gains.",
+            "Bandeau « Compte connecté ★ PRO » : reconnaît automatiquement votre accès Pro actif sur vos appareils autorisés (jusqu’à 3 appareils Android et Windows)."
+          ],
+          "callout": "Free & Pro",
+          "caption": "Écran d’accueil illustrant les modules Free, le Générateur et le bandeau Compte connecté ★ PRO.",
+          "bulletsAndroid": [
+            "Modules inclus dès le mode Free : Vérificateur de grille, Tirages officiels, Tickets et Statistiques de base (Fréquences et Parité & Dizaines).",
+            "Fonctions avancées du mode Pro : les 10 stratégies avancées (dont le Système réduit vérifié), les 7 graphiques avancés dans Statistiques et Vérificateur, ainsi que les alertes push de gains.",
+            "Barre de navigation en bas (« Plus » → Paramètres → Données) : vérifiez votre statut de compte et votre accès Pro actif sur jusqu’à 3 appareils Android et Windows."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Mensuel ou annuel avec 7 jours gratuits la première fois",
+          "body": "Retrouvez votre statut d’abonnement et gérez vos appareils depuis Paramètres → Données :",
+          "bullets": [
+            "Statut « LICENCE PRO ACTIVE » : indique que votre formule mensuelle ou annuelle est active (la formule annuelle peut proposer, la première fois, 7 jours gratuits avant passage automatique en abonnement payant).",
+            "Boutons « Restaurer les achats » et « Actualiser » : synchronisent instantanément votre droit Pro depuis Google Play Store ou Microsoft Store.",
+            "« Appareils autorisés (2 / 3) » : utilisez le même abonnement sur jusqu’à 3 appareils Android et Windows ; la gestion et l’annulation se font depuis votre store avant la fin des 7 jours."
+          ],
+          "androidTip": "La gestion et la résiliation de l’abonnement (y compris pendant les 7 jours gratuits) se font directement dans Google Play Store.",
+          "windowsTip": "La gestion et la résiliation de l’abonnement (y compris pendant les 7 jours gratuits) se font directement dans le Microsoft Store.",
+          "callout": "Paramètres",
+          "caption": "Paramètres → Données : licence Pro active, restauration des achats et appareils autorisés."
+        }
+      },
+      "faq": [
+        {
+          "q": "Faut-il créer un compte pour utiliser LotoExpert ?",
+          "a": "Non. En mode Free, vous pouvez utiliser le générateur (Aléatoire, Profil équilibré et saisie libre), les tirages et les statistiques de base localement sans compte. Le compte est uniquement requis pour la synchronisation multi-appareils et les fonctions cloud."
+        },
+        {
+          "q": "Comment fonctionnent les 7 jours gratuits de l’abonnement annuel ?",
+          "a": "La première fois que vous souscrivez à la formule annuelle, vous pouvez bénéficier de 7 jours gratuits. Si vous n’annulez pas avant la fin des 7 jours dans le Google Play Store ou le Microsoft Store, l’abonnement annuel démarre automatiquement."
+        },
+        {
+          "q": "LotoExpert augmente-t-il les chances de gagner ?",
+          "a": "Non… et Oui. Non sur le plan strictement mathématique du tirage : chaque tirage officiel est indépendant et purement aléatoire ; toutes les combinaisons valides conservent exactement la même probabilité mathématique de sortir, sans aucune prédiction ni garantie de gain. Et Oui sur la qualité de votre organisation et de vos grilles : grâce au Vérificateur et à l’Audit visuel, vous écartez les combinaisons déjà sorties à l’identique ou les profils très atypiques (suites, tout pair/impair, sommes extrêmes) ; avec les Statistiques et le Profil équilibré, vous alignez vos grilles sur les répartitions les plus couramment observées dans l’historique (parité, dizaines, dispersion) ; grâce à Anti-choix populaires et Diversification du panier, vous évitez les motifs trop joués (dates 1–31, réduisant le risque théorique de partage d’un gain) et supprimez les doublons entre vos grilles ; avec le Système réduit vérifié (Pro), vous couvrez un vivier élargi de 7 à 12 numéros à budget réduit sous condition que les numéros gagnants figurent dans votre vivier ; enfin, le suivi des tickets contrôle automatiquement les résultats officiels pour ne jamais oublier un gain à vérifier sur votre reçu officiel."
+        },
+        {
+          "q": "Puis-je utiliser le même abonnement sur Android et Windows ?",
+          "a": "Oui, lorsque vous êtes connecté au même compte LotoExpert, votre accès Pro actif est reconnu sur vos appareils autorisés (jusqu’à 3 appareils)."
+        },
+        {
+          "q": "Les tickets enregistrés remplacent-ils le reçu officiel ?",
+          "a": "Jamais. LotoExpert est un outil de suivi personnel ; seul le reçu délivré par l’opérateur officiel fait foi pour le paiement d’un gain."
+        }
+      ]
+    }
+  }
+}

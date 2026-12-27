@@ -1,0 +1,1986 @@
+{
+  "gameName": "Eurojackpot",
+  "ui": {
+    "indexTitle": "Come usare LotoExpert",
+    "indexLead": "Segui prima l’assistente di configurazione passo dopo passo, poi scopri ogni pagina dell’app illustrata in tema chiaro (esempi Eurojackpot).",
+    "catOnboardingTitle": "1. Per iniziare — L’assistente di configurazione",
+    "catOnboardingDesc": "Un percorso guidato in 7 passaggi per impostare lingua, tema chiaro, valuta, Eurojackpot come preferito, account e avvisi.",
+    "catPagesTitle": "2. Tutte le pagine dell’applicazione",
+    "catPagesDesc": "Una scheda chiara per ogni schermata di LotoExpert: funzione, opzioni principali, suggerimenti e promemoria utili.",
+    "gameExampleLabel": "Esempi illustrati",
+    "platformLabel": "Screenshot:",
+    "readGuide": "Leggi la guida",
+    "stepLabel": "Passaggio",
+    "exampleLabel": "Esempio",
+    "prevLabel": "Guida precedente",
+    "nextLabel": "Guida successiva",
+    "demoTitle": "Anteprima animata della generazione",
+    "demoBody": "Dalla schermata Home al generatore fino alle combinazioni pronte da verificare o salvare come biglietto.",
+    "ctaTitle": "Pronto a provare LotoExpert?",
+    "ctaBody": "Disponibile gratuitamente su Android e Windows, con sincronizzazione opzionale su 3 dispositivi.",
+    "disclaimer": "Promemoria importante: LotoExpert è uno strumento di analisi statistica e organizzazione di combinazioni. Le estrazioni restano totalmente casuali; nessun metodo prevede né garantisce vincite. Questa guida e i risultati mostrati non sostituiscono mai la ricevuta ufficiale."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Assistente di configurazione (7 passaggi)",
+      "summary": "Segui passo dopo passo l’assistente di configurazione: lingua, tema chiaro, valuta, Eurojackpot preferito, account, avvisi e riepilogo.",
+      "intro": "Al primo avvio (o in qualsiasi momento da Impostazioni → Riavvia procedura), l’assistente di configurazione prepara LotoExpert in 7 semplici passaggi.",
+      "steps": {
+        "wizard-1": {
+          "title": "Lingua e aspetto",
+          "body": "Scegli la lingua dell’interfaccia (o «Sistema») e il tema visivo. Per la massima leggibilità usiamo qui il tema chiaro.",
+          "bullets": [
+            "13 lingue disponibili subito senza riavviare l’app.",
+            "Tema chiaro, scuro o automatico in base al sistema."
+          ],
+          "example": "Seleziona Italiano e Chiaro.",
+          "callout": "Passaggio 1 / 7",
+          "caption": "Assistente di configurazione — Lingua dell’applicazione e tema chiaro."
+        },
+        "wizard-2": {
+          "title": "Regione e valuta",
+          "body": "Seleziona la valuta utilizzata per mostrare puntate, vincite e bilancio finanziario dei tuoi biglietti.",
+          "example": "Seleziona € Euro (Europa) per le tue combinazioni Eurojackpot.",
+          "callout": "Passaggio 2 / 7",
+          "caption": "Assistente di configurazione — Scelta della valuta."
+        },
+        "wizard-3": {
+          "title": "I Tuoi Giochi (preferito Eurojackpot ★)",
+          "body": "Attiva le lotterie che segui (almeno una obbligatoria), poi tocca l’icona ★ a destra del tuo gioco principale per aprirlo automaticamente all’avvio.",
+          "bullets": [
+            "I pulsanti «Seleziona tutto» e «Deseleziona tutto» velocizzano la scelta.",
+            "L’icona dorata ★ identifica il tuo gioco preferito all’apertura."
+          ],
+          "example": "Attiva Eurojackpot (5 numeri 1–50 + 2 numeri Euro 1–12) e imposta la ★ dorata.",
+          "callout": "Passaggio 3 / 7",
+          "caption": "Assistente di configurazione — Selezione delle lotterie e gioco preferito Eurojackpot ★."
+        },
+        "wizard-4": {
+          "title": "Preferenze d’uso",
+          "body": "Attiva o nascondi il modulo di gestione delle schedine e scegli tra la home dettagliata o la Home semplificata (icone grandi senza descrizioni).",
+          "callout": "Passaggio 4 / 7",
+          "caption": "Assistente di configurazione — Gestione delle schedine e stile della home."
+        },
+        "wizard-5": {
+          "title": "Il Tuo Account LotoExpert",
+          "body": "Al primo accesso, crea un account o accedi per sincronizzare biglietti e preferenze tra i tuoi dispositivi (fino a 3 dispositivi autorizzati). Una volta effettuato l’accesso puoi anche attivare l’accesso biometrico per sbloccare l’account più rapidamente.",
+          "bullets": [
+            "Accesso confermato con sincronizzazione cloud pronta tra Android e Windows.",
+            "Opzione «Accesso biometrico» attivabile sui dispositivi compatibili.",
+            "La creazione dell’account resta facoltativa per iniziare in modalità Free."
+          ],
+          "androidTip": "Su smartphone puoi attivare l’accesso biometrico con impronta digitale o riconoscimento facciale.",
+          "windowsTip": "Il tuo account autorizzato sincronizza automaticamente le schedine tra Windows e Android.",
+          "callout": "Passaggio 5 / 7",
+          "caption": "Assistente di configurazione — Account connesso (indirizzo di esempio) e accesso biometrico."
+        },
+        "wizard-6": {
+          "title": "Notifiche e Avvisi",
+          "body": "Attiva le categorie di avvisi desiderate poi clicca su «Salva». Su PC non vengono mostrate notifiche Windows, ma le scelte si applicano all’intero account e attivano gli avvisi sui tuoi smartphone Android collegati.",
+          "bullets": [
+            "Sicurezza account: nuovo dispositivo e disconnessione da remoto.",
+            "Vincite — Pro: avvisi per i biglietti sincronizzati (verifica sempre la ricevuta ufficiale).",
+            "Promemoria prima dell’estrazione e Risultati delle estrazioni.",
+            "Super jackpot e Vincite della community."
+          ],
+          "callout": "Passaggio 6 / 7",
+          "caption": "Assistente di configurazione — Impostazione completa di notifiche e avvisi.",
+          "bodyAndroid": "Verifica che appaia «Autorizzazione Android: concessa», attiva le categorie di avvisi desiderate e tocca «Salva» per ricevere le notifiche push su questo telefono."
+        },
+        "wizard-7": {
+          "title": "Configurazione completata!",
+          "body": "Controlla il riepilogo completo delle tue scelte (lingua, tema, valuta, giochi attivi, account e notifiche), poi clicca su «Inizia ad analizzare» per aprire l’applicazione.",
+          "example": "Potrai sempre riavviare questo assistente più tardi da Impostazioni.",
+          "callout": "Passaggio 7 / 7",
+          "caption": "Assistente di configurazione — Riepilogo finale prima di aprire LotoExpert."
+        }
+      }
+    },
+    "home": {
+      "title": "Home",
+      "summary": "Scopri la dashboard principale, la vista compatta o dettagliata e gli accessi rapidi a ogni modulo.",
+      "intro": "La pagina Home raccoglie l’accesso a tutti gli strumenti LotoExpert e mostra a colpo d’occhio lo stato del tuo account e del tuo abbonamento.",
+      "steps": {
+        "home-dashboard": {
+          "title": "Tutti gli strumenti in un’unica schermata",
+          "body": "Dalla Home avvia direttamente il Generatore di combinazioni ottimizzate oppure apri il Verificatore di combinazioni, le Giocate, le Ultime estrazioni e le Statistiche.",
+          "bullets": [
+            "Barra superiore Windows: tutte le schede restano accessibili con un clic.",
+            "Scheda Account in basso: mostra lo stato di connessione e il tuo badge Pro."
+          ],
+          "androidTip": "I 4 strumenti principali sono nella barra inferiore; «Altro» dà accesso a Estrazioni, Statistiche e Impostazioni.",
+          "windowsTip": "La barra orizzontale superiore raggruppa Home, Generatore, Verifica, Biglietti, Estrazioni, Statistiche, Impostazioni e Feedback.",
+          "callout": "Home",
+          "caption": "Pagina Home in tema chiaro con gli accessi rapidi.",
+          "bulletsAndroid": [
+            "Barra di navigazione inferiore: accesso diretto a Home, Generatore, Verifica, Biglietti e «Altro» (Estrazioni, Statistiche, Impostazioni).",
+            "Scheda Biglietti con il badge «2 vincite da verificare»: segnala subito le vincite rilevate dalla schermata iniziale."
+          ]
+        },
+        "home-layout": {
+          "title": "Passa tra home compatta e dettagliata",
+          "body": "Il selettore in alto a destra ti permette di alternare tra una visualizzazione essenziale (immagini grandi e solo titoli) e una vista dettagliata con descrizioni.",
+          "callout": "Vista",
+          "caption": "Selettore di layout della pagina Home."
+        }
+      }
+    },
+    "generator": {
+      "title": "Generare combinazioni",
+      "summary": "Crea da 1 a 100 combinazioni scegliendo strategia, numeri fortunati e filtri di distribuzione.",
+      "intro": "Il Generatore ti consente di comporre combinazioni strutturate in pochi secondi confrontandole subito con lo storico ufficiale.",
+      "steps": {
+        "select-game": {
+          "title": "Scegliere il gioco e vedere l’ultima estrazione",
+          "body": "In alto a sinistra nel Generatore seleziona la lotteria e consulta immediatamente i dati dell’ultima estrazione ufficiale.",
+          "bullets": [
+            "Selettore di gioco (qui Eurojackpot) e pulsante «Guida» per capire le regole del gioco.",
+            "Ultima estrazione ufficiale con data, i 5 numeri principali e i 2 numeri Euro.",
+            "Jackpot annunciato e data della prossima estrazione."
+          ],
+          "example": "Seleziona Eurojackpot per generare combinazioni nel formato 5 numeri (1–50) + 2 numeri Euro (1–12).",
+          "callout": "Eurojackpot",
+          "caption": "Selettore di gioco, ultima estrazione e jackpot annunciato.",
+          "bodyAndroid": "In alto nel Generatore scegli la lotteria e consulta immediatamente i dettagli dell'ultima estrazione ufficiale."
+        },
+        "configure-options": {
+          "title": "Impostare strategia, profilo e numeri fortunati",
+          "body": "Apri le opzioni (ingranaggio ⚙️) per personalizzare la generazione secondo le tue preferenze:",
+          "bullets": [
+            "Strategia di generazione e pulsante «Guida» dei 12 modelli.",
+            "Opzioni ⚙️: «Profilo e storico» (esclude le combinazioni già estratte) e «Numeri fortunati».",
+            "Numero di combinazioni (qui 5) e pulsante «Genera combinazioni».",
+            "«Inserimento libero» per aggiungere manualmente la tua combinazione."
+          ],
+          "androidTip": "Scorri verso il basso per raggiungere il pulsante di generazione e le combinazioni create.",
+          "windowsTip": "Le opzioni restano visibili a sinistra mentre le combinazioni compaiono in tempo reale a destra.",
+          "callout": "Opzioni e Strategia",
+          "caption": "Configurazione delle opzioni di generazione (ingranaggio aperto)."
+        },
+        "review-grids": {
+          "title": "Gestire le combinazioni generate (convalidate, ridotte o da verificare)",
+          "body": "Il pannello di destra mostra le 5 combinazioni generate e lo stato di avanzamento («3/5 convalidate»):",
+          "bullets": [
+            "Combinazioni #1 e #2 convalidate e chiuse (▼) per risparmiare spazio sullo schermo.",
+            "Combinazione #3 convalidata ed espansa (▲): punteggio profilo, parità, somma, storico e azioni rapide.",
+            "Combinazioni #4 e #5 «Da verificare» (non convalidate) con il pulsante «Convalida».",
+            "Barra azioni globale in basso: «Gioca» (crea un biglietto), «Copia» o «Elimina tutto»."
+          ],
+          "example": "Per una combinazione Eurojackpot controlla a colpo d’occhio che non sia mai uscita identica nello storico.",
+          "callout": "Combinazioni pronte",
+          "caption": "5 combinazioni generate: 2 convalidate e chiuse, 1 convalidata espansa, 2 da verificare.",
+          "bodyAndroid": "Scorri verso il basso per esaminare le 5 combinazioni generate, controllarne il profilo e avviare le azioni:",
+          "bulletsAndroid": [
+            "Pulsante riduci/espandi (▲) su ogni scheda (#2, #3…): ripiega una combinazione per risparmiare spazio sullo schermo.",
+            "Pulsante «Analizza e Modifica»: apre la combinazione direttamente in Verifica con il report storico completo.",
+            "Pulsante «Convalida»: contrassegna le combinazioni scelte (attualmente «Da verificare») prima di creare il biglietto.",
+            "Barra azioni fissa in basso: «Gioca» (crea biglietto), «Copia» o «Elimina tutto»."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "Comprendere le 12 strategie",
+      "summary": "Consulta l’elenco completo delle 12 strategie con le descrizioni esatte: 2 in modalità Free (oltre all’inserimento libero) e 10 in modalità Pro.",
+      "intro": "I 12 modelli di LotoExpert sono metodi matematici o statistici per organizzare la scelta dei numeri — mai previsioni di estrazione. La modalità Free include Casuale, Profilo equilibrato e l’inserimento libero; le altre 10 strategie sono incluse nella modalità Pro (mensile o annuale).",
+      "steps": {
+        "simple-strategies": {
+          "title": "Guida alle strategie e modelli semplici (modalità Free)",
+          "body": "Apri il pulsante «Guida» dal generatore per confrontare i 12 modelli raggruppati per approccio e individuare quelli inclusi nel tuo piano:",
+          "bullets": [
+            "Riquadro «Sistema attualmente selezionato»: mostra in alto il modello applicato in questo momento alle tue combinazioni.",
+            "Promemoria metodologico: poiché ogni estrazione è indipendente, nessuno dei 12 modelli prevede né garantisce vincite.",
+            "Gruppo «Scelta semplice» (modalità Free): Casuale e Profilo equilibrato, accessibili gratuitamente insieme all’inserimento libero.",
+            "Pulsante «Comprendere questo modello» (o icona ℹ️): apre la scheda didattica completa con spiegazione, esempi fittizi e limiti."
+          ],
+          "example": "Su Eurojackpot, «Profilo equilibrato» filtra le combinazioni favorendo ad esempio 3 dispari / 2 pari distribuiti tra 1 e 50.",
+          "callout": "Guida 12 modelli",
+          "caption": "Finestra guida delle strategie con il modello attivo, il promemoria e le scelte semplici."
+        },
+        "history-strategies": {
+          "title": "Consultare la scheda dettagliata di un modello",
+          "body": "Ogni strategia dispone di una scheda esplicativa dedicata prima di applicarla alle tue combinazioni:",
+          "bullets": [
+            "Titolo del modello: identifica la strategia consultata (qui Casuale in modalità Free; i 10 modelli avanzati sono disponibili in modalità Pro).",
+            "«Spiegazione dettagliata»: descrive la regola esatta usata per selezionare o ponderare ogni numero.",
+            "Esempi numerici fittizi (base da 1 a 50, senza numeri Euro né bonus): illustrano concretamente le combinazioni possibili secondo il metodo.",
+            "Ulteriori esempi e limiti: scorri la scheda per consultare casi particolari e limiti del modello."
+          ],
+          "callout": "Scheda didattica",
+          "caption": "Scheda dettagliata di una strategia con spiegazione ed esempi numerici fittizi."
+        }
+      },
+      "catalog": {
+        "title": "Elenco completo delle 12 strategie",
+        "intro": "Ecco i 12 modelli organizzati nei 5 gruppi esatti di LotoExpert, con tutto il contenuto dell’app: descrizione, principio, meccanismo, utilizzo consigliato, spiegazione dettagliata, esempi numerici fittizi e limiti.",
+        "contextNote": "Importante: tutti i numeri sopra sono esempi fittizi di selezione che illustrano la regola (5 numeri principali su 1–50, senza stelle né bonus). Non sono né pronostici né numeri più probabili. Nell'uso reale, i risultati dipendono anche dal gioco scelto, dai preferiti e dalle esclusioni (duplicati o filtro storico).",
+        "labels": {
+          "principle": "Principio",
+          "mechanism": "Meccanismo",
+          "why": "Consigliato per",
+          "understand": "Comprendere questo modello",
+          "howItWorks": "Spiegazione dettagliata",
+          "fictitiousHistory": "Storico fittizio illustrativo (non proviene da estrazioni reali)",
+          "examplesTitle": "Esempi numerici di selezione (da 1 a 50, senza bonus)",
+          "initialPool": "Gruppo iniziale di numeri (pool)",
+          "builtGrids": "Sestine/schedine costruite da questo gruppo",
+          "gridLabel": "Schedina {0}",
+          "limitsTitle": "Limiti del modello"
+        },
+        "groups": [
+          {
+            "name": "Scelta semplice",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Casuale",
+                "tier": "Free",
+                "desc": "Scegli numeri a caso, senza usare le estrazioni passate.",
+                "principle": "Estrae ogni numero in modo rigorosamente uniforme e indipendente, senza usare lo storico.",
+                "mechanism": "Estrae ciascun numero mancante in modo rigorosamente equiprobabile tramite un generatore casuale crittografico, senza ripetizioni nella stessa schedina. Non utilizza alcuna statistica passata e non impone filtri di forma (somma, parità o sequenze). Rispetta solo preferiti ed esclusioni attivi.",
+                "why": "Una generazione neutra e rapida, priva di preferenze statistiche o filtri di forma.",
+                "detailIntro": "Il modello casuale estrae ciascun numero mancante con probabilità uniforme (sorgente casuale crittografica), senza ripetizioni nella stessa schedina. Non usa statistiche passate e non impone schemi particolari. È il riferimento neutro dell'app.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Selezione distribuita per puro caso",
+                    "desc": "Questi 5 numeri (3, 14, 27, 35, 48) illustrano una selezione estratta senza pesi né filtri. Coprono l'intervallo 1–50 solo per caso, senza alcun vincolo.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Coppie consecutive ammesse",
+                    "desc": "In questo esempio (8, 9, 15, 41, 42) compaiono due coppie consecutive (8–9 e 41–42). Il modello casuale non le scarta perché una schedina con numeri adiacenti ha la stessa probabilità.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Possibile raggruppamento in una metà",
+                    "desc": "Qui (1, 12, 19, 24, 30) tutti i numeri sono ≤ 30. Senza filtri alti/bassi né esclusioni, questa configurazione è normale e ha esattamente la stessa probabilità intrinseca di qualsiasi altra schedina valida.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Non evita sequenze né date popolari (1–31), e non diversifica intenzionalmente tra più esecuzioni oltre all'anti-duplicati di sessione (salvo esclusioni o preferiti attivi)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Profilo equilibrato",
+                "tier": "Free",
+                "desc": "Crea griglie con una distribuzione equilibrata.",
+                "principle": "Mantiene solo schedine che superano contemporaneamente 4 criteri di equilibrio specifici del gioco.",
+                "mechanism": "Genera schedine candidate e scarta quelle che non rispettano 4 criteri specifici del gioco: equilibrio pari/dispari, ripartizione bassi/alti attorno al punto medio, somma totale nella fascia centrale e assenza di 3 numeri consecutivi. Usa estrazione uniforme per impostazione predefinita, oppure pesi per frequenza recente se attivi l'opzione dedicata (fino a 50.000 tentativi).",
+                "why": "Scartare combinazioni atipiche (3 consecutivi, somme estreme o tutti pari/dispari) restando su base neutra.",
+                "detailIntro": "Il profilo equilibrato genera schedine candidate (in modo uniforme per impostazione predefinita, oppure ponderate per frequenza recente se attivi l'opzione) e conserva solo quelle che superano insieme le 4 regole specifiche del gioco: equilibrio pari/dispari, ripartizione intorno al punto medio del gioco, somma totale nella fascia centrale e assenza di 3 numeri consecutivi.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Equilibrio 2 dispari / 3 pari e 3 bassi / 2 alti",
+                    "desc": "Verificato su 1–50: 2 dispari (7, 35) e 3 pari (16, 24, 44); 3 bassi ≤ 25 (7, 16, 24) e 2 alti > 25 (35, 44); somma = 126 (in 95–160); nessun 3 numeri consecutivi.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Equilibrio inverso 3 dispari / 2 pari",
+                    "desc": "Verificato: 3 dispari (5, 29, 37) e 2 pari (18, 46); 2 bassi ≤ 25 (5, 18) e 3 alti > 25 (29, 37, 46); somma = 135 (in 95–160); nessun 3 consecutivi.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Somma più bassa ma entro l'intervallo",
+                    "desc": "Verificato: 2 dispari (11, 33) / 3 pari (4, 22, 40); 3 bassi (4, 11, 22) / 2 alti (33, 40); somma = 110 (dentro 95–160); nessun 3 consecutivi.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Scarta la maggior parte delle combinazioni 5/50 (circa 60–65%) perché atipiche su almeno uno dei 4 criteri, ma le schedine conservate hanno esattamente la stessa probabilità individuale di quelle scartate. Si ferma dopo 50.000 tentativi se i vincoli sono incompatibili e lascia intatta una schedina interamente bloccata."
+              }
+            ]
+          },
+          {
+            "name": "Organizzare più griglie",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Diversificare le griglie",
+                "tier": "Pro",
+                "desc": "Varia i numeri tra le tue griglie.",
+                "principle": "Distribuisce i numeri principali su più schedine dando priorità a quelli finora meno usati.",
+                "mechanism": "Conta quante volte ciascun numero principale compare già nel portafoglio e nella serie attuale, completando ogni nuova schedina con i numeri meno usati (spareggio casuale in caso di parità). I numeri bonus restano uniformi; aumenta la varietà dei numeri singoli senza ottimizzare le coppie né aumentare le probabilità di vincita.",
+                "why": "Giocare più schedine insieme massimizzando la varietà dei numeri principali anziché ripetere sempre gli stessi.",
+                "detailIntro": "La diversificazione del portafoglio conta quante volte ciascun numero principale compare già nelle schedine esistenti e in quelle appena generate nel blocco. Per ogni nuova schedina, i numeri sono ordinati per frequenza d'uso crescente (con spareggio casuale) privilegiando quelli mai usati o meno usati.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Due schedine senza numeri in comune",
+                    "desc": "La Schedina 1 [2, 11, 23, 34, 46] usa 5 numeri una volta ciascuno. Per la Schedina 2 [4, 15, 27, 38, 49], 45 numeri hanno ancora 0 utilizzi: zero ripetizioni (0 sovrapposizioni), coprendo 10 numeri distinti su 50.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Estensione a 3 schedine (15 numeri distinti)",
+                    "desc": "Aggiungendo la Schedina 3 [6, 18, 29, 41, 50], si attinge dai 40 numeri ancora inutilizzati. Le 3 schedine sono completamente disgiunte (0 sovrapposizioni tra qualsiasi coppia) e coprono 15 numeri distinti (30% di 1–50).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Quando appare una sovrapposizione (preferito o 2° giro)",
+                    "desc": "Se il preferito 11 è imposto, la Schedina 2 [9, 11, 25, 37, 44] condivide l'11 con la Schedina 1 [2, 11, 23, 34, 46] (1 numero in comune, 9 distinti in totale) diversificando i 4 posti liberi. Allo stesso modo, dopo 10 schedine disgiunte (tutti i 50 numeri usati una volta), un'11ª schedina riutilizza numeri già visti una volta.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Ottimizza solo la varietà di numeri singoli nel portafoglio attuale, non la copertura matematica di coppie o fasce premio specifiche, e non modifica il rendimento atteso a parità di budget né i numeri bonus."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Sistema ridotto verificato",
+                "tier": "Pro",
+                "desc": "Copri un gruppo di numeri con meno griglie.",
+                "principle": "Copre un gruppo esteso di numeri con molte meno schedine rispetto all’integrale, a una condizione esatta sui principali.",
+                "mechanism": "Da un gruppo iniziale allargato di numeri (scelto o formato secondo la modalità preferiti), costruisce un insieme ridotto verificato matematicamente invece di giocare tutte le combinazioni possibili. Condizione esatta: se TUTTI i numeri principali estratti rientrano in questo gruppo, almeno una schedina garantisce il livello scelto (3, 4 o 5 corrispondenze principali). Non copre bonus/stelle né profitto netto.",
+                "why": "Giocare un gruppo ampio di numeri con costo contenuto e garanzia condizionata verificata sui numeri principali.",
+                "detailIntro": "Un sistema ridotto parte da un gruppo iniziale di numeri scelto da te (pool, ad es. 7 o 8 numeri invece di 5). Un sistema integrale giocherebbe tutte le combinazioni da 5 numeri del gruppo. Il sistema ridotto seleziona una lista verificata più corta con una garanzia matematica condizionata sui numeri principali.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Gruppo da 7 numeri, garanzia 4 (3 schedine invece di 21)",
+                    "desc": "Gruppo iniziale: 7 numeri [4, 12, 19, 23, 35, 44, 48] (integrale = 21 schedine). Questo sistema ridotto costruisce esattamente 3 schedine (-85,7%). Condizione esatta: se TUTTI i 5 numeri principali estratti sono in questo gruppo di 7, almeno una delle 3 schedine ottiene almeno 4 corrispondenze principali (es. se escono 12, 19, 23, 44, 48, la Schedina 2 ne indovina 4). Se anche un solo estratto è fuori dal gruppo (es. 50 in 12, 23, 44, 48, 50), la garanzia non si applica (qui al massimo 3 corrispondenze).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Gruppo da 8 numeri, garanzia 3 (2 schedine invece di 56)",
+                    "desc": "Gruppo iniziale: 8 numeri [3, 10, 17, 24, 31, 38, 42, 49] (integrale = 56 schedine). Queste 2 schedine coprono ogni sottoinsieme di 5 vincenti negli 8 numeri con almeno 3 corrispondenze (es. se escono 17, 24, 38, 42, 49, la Schedina 2 ne indovina 3: 38, 42, 49). Costo molto basso, ma solo 2 delle 56 combinazioni possono centrare il 5/5.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Gruppo da 8 numeri, garanzia 4 (5 schedine invece di 56)",
+                    "desc": "Sullo stesso gruppo di 8 numeri, alzare la garanzia da 3 a 4 richiede 5 schedine invece di 2. Se tutti i 5 principali vincenti sono negli 8, almeno una delle 5 schedine raggiunge 4 o 5 corrispondenze. Distinzione cruciale tra corrispondenze, vincita e profitto: ottenere 4 corrispondenze principali non garantisce né numeri bonus né un premio superiore al costo totale delle 5 schedine giocate.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "La garanzia decade se anche un solo numero estratto è fuori dal gruppo iniziale o se elimini/modifichi una schedina. Bonus/stelle non sono mai coperti, il profitto netto non è mai garantito e la copertura del 5/5 è inferiore al sistema integrale.",
+                "link": "../reduced-system/",
+                "linkLabel": "Apri la guida dedicata al sistema ridotto →"
+              }
+            ]
+          },
+          {
+            "name": "Esplorare lo storico",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Frequenti recenti",
+                "tier": "Pro",
+                "desc": "Preferisci numeri frequenti nelle estrazioni recenti.",
+                "principle": "Pondera la scelta verso i numeri apparsi più spesso nella finestra recente selezionata.",
+                "mechanism": "Conta le apparizioni di ogni numero (principali e bonus) nella finestra recente scelta (ultime 20, 50 o 100 estrazioni) e campiona con peso (1 + 2 × frequenza recente). I numeri più frequenti di recente hanno peso maggiore, ma ogni altro numero mantiene almeno peso 1 e resta estraibile in modo probabilistico.",
+                "why": "Esplorare in primo piano i numeri più frequenti nel periodo recente scelto, mantenendo comunque estraibile ogni altro numero.",
+                "detailIntro": "Questo modello conta le apparizioni di ogni numero in una finestra recente (20, 50 o 100 estrazioni) e assegna il peso (1 + 2 × frequenza recente). I numeri recenti più frequenti ricevono un peso maggiore, ma ogni altro numero mantiene almeno peso 1.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Selezione dominata dalle alte frequenze recenti",
+                    "desc": "I numeri 7, 19, 28, 34 e 43 hanno i pesi fittizi più elevati (da 23 fino a 17 contro 3 per un numero con 1 uscita), spiegando questa selezione.",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Numero moderato o raro comunque possibile",
+                    "desc": "La schedina [7, 12, 19, 34, 46] combina frequenti recenti (7, 19, 34) con un numero moderato (12, peso 11) e uno raro (46, peso 5), perché l'estrazione ponderata non esclude alcun numero.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Variazione in base alla finestra scelta",
+                    "desc": "Questa variante ponderata [14, 19, 28, 39, 43] mostra che più esiti restano possibili e che cambiare finestra (20 vs 100 estrazioni) modifica i pesi.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Un'alta frequenza recente descrive solo il periodo passato selezionato; non crea alcuno slancio per estrazioni future indipendenti. Con storico vuoto, tutti i pesi sono uguali.",
+                "fictitiousHistory": "In questo storico fittizio di 50 estrazioni: 7 (11 uscite), 19 (10), 28 (9), 34 (9) e 43 (8) sono i più frequenti; seguono 14 (7) e 39 (6); 12 (5) è moderato; 46 (2) e 5 (1) sono rari."
+              },
+              {
+                "icon": "❄️",
+                "title": "Meno frequenti",
+                "tier": "Pro",
+                "desc": "Preferisci numeri poco frequenti nello storico.",
+                "principle": "Assegna un peso relativo maggiore ai numeri usciti meno volte sull’intero storico caricato.",
+                "mechanism": "Misura le uscite totali di ogni numero sull'intero storico caricato e assegna il peso (1 + frequenza massima − frequenza del numero) sia ai principali sia ai bonus. I numeri storicamente più rari ricevono peso più alto, senza escluderne altri né ipotizzare un futuro recupero.",
+                "why": "Comporre una selezione orientata ai numeri statisticamente meno frequenti sull’intero storico disponibile.",
+                "detailIntro": "Questo modello misura le apparizioni totali di ciascun numero nello storico caricato e assegna il peso (1 + frequenza massima − frequenza del numero). I numeri con meno presenze passate ricevono un peso relativo maggiore.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Concentrazione sui conteggi cumulativi più bassi",
+                    "desc": "I numeri 6, 14, 29, 37 e 48 ricevono i pesi fittizi più alti (da 37 per il 6 fino a 29 per il 48, contro 1 per il 10).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Estrazione ponderata con un numero nella media",
+                    "desc": "In [6, 22, 29, 37, 41], il numero medio 22 (peso 17) compare insieme a quattro poco frequenti, mostrando che la selezione resta probabilistica e non fissa sui 5 più rari.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Altra combinazione a bassa frequenza",
+                    "desc": "La schedina [14, 29, 37, 41, 48] illustra un'altra selezione plausibile dalla stessa classifica delle basse frequenze.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "La rarità passata non crea alcun « debito da colmare » (le estrazioni non hanno memoria). Inoltre, modifiche storiche alle regole che ampliano i numeri disponibili possono far apparire artificialmente rari i numeri alti.",
+                "fictitiousHistory": "In questo storico cumulativo fittizio di 500 estrazioni (massimo 68 uscite per il numero 10): 6 (32 uscite), 14 (35), 29 (37), 37 (39), 48 (40) e 41 (42) sono i meno usciti; 22 (52) è nella media."
+              },
+              {
+                "icon": "⏱",
+                "title": "Assenti da tempo",
+                "tier": "Pro",
+                "desc": "Preferisci numeri che non escono da molte estrazioni.",
+                "principle": "Aumenta il peso di selezione dei numeri assenti da più estrazioni consecutive.",
+                "mechanism": "Conta quante estrazioni consecutive sono trascorse dall'ultima uscita di ciascun numero (0 se estratto all'ultimo concorso) e imposta il peso a (1 + ritardo attuale) per principali e bonus. Le assenze più lunghe ricevono un peso superiore, pur mantenendo identiche probabilità reali all'estrazione.",
+                "why": "Dare priorità ai numeri che mancano da molte estrazioni senza escludere quelli usciti di recente.",
+                "detailIntro": "Il ritardo di un numero conta quante estrazioni consecutive sono trascorse dalla sua ultima uscita (0 se è uscito nell'ultima estrazione). Questo modello imposta il peso a (1 + ritardo attuale), privilegiando le lunghe assenze.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Centrato sulle assenze più lunghe",
+                    "desc": "I numeri 9, 18, 26, 39 e 50 hanno i pesi fittizi più alti (da 32 a 20, contro 1 per il numero 4).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Presenza di un ritardo moderato",
+                    "desc": "Qui [9, 15, 18, 26, 44], il numero 15 (ritardo 6, peso 7) viene estratto insieme ai ritardatari perché ogni numero mantiene peso positivo.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Seconda variante sui lunghi ritardi",
+                    "desc": "La selezione [18, 26, 39, 44, 50] sostituisce il 9 con il 44 (ritardo 15, peso 16), illustrando la varietà possibile nei sorteggi ponderati.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "In estrazioni indipendenti, un numero assente da 30 concorsi non è né « in debito » né più probabile di uno uscito ieri.",
+                "fictitiousHistory": "In questo storico fittizio: i ritardi attuali sono 9 (31 estrazioni assente), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6) e 4 (0 estrazioni, uscito all'ultimo turno)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Mix storico",
+                "tier": "Pro",
+                "desc": "Combina diverse preferenze storiche.",
+                "principle": "Compone ogni schedina in tre fasi combinando frequenze recenti, assenze attuali e casualità uniforme.",
+                "mechanism": "Riempie i posti disponibili della schedina in tre fasi: prima fino a 2 numeri ponderati per frequenza recente, poi fino a 2 ponderati per assenza attuale e infine i posti restanti in modo casuale uniforme (i bonus alternano queste 3 regole). I preferiti già bloccati riducono gli spazi gestiti da queste fasi.",
+                "why": "Ottenere una schedina ibrida che unisce tendenze recenti, ritardi e casualità in una sola combinazione.",
+                "detailIntro": "Invece di una sola regola, il mix storico riempie gli spazi liberi della schedina in tappe: prima fino a 2 numeri ponderati per frequenza recente, poi fino a 2 ponderati per assenza attuale, e infine i posti rimanenti in modo casuale uniforme. I preferiti bloccati riducono gli spazi disponibili per queste fasi.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Mix completo a 3 fasi (2 + 2 + 1)",
+                    "desc": "Con 5 spazi liberi: 7 e 34 provengono dalla fase 1 (frequenza recente), 9 e 26 dalla fase 2 (lunga assenza) e 15 completa il 5° posto in modo uniforme.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Altro mix 2 + 2 + 1",
+                    "desc": "Stessa regola con candidati diversi: 19 e 34 (frequenti recenti), 26 e 50 (lunga assenza) e 41 (casuale uniforme).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Effetto dei preferiti sulla ripartizione",
+                    "desc": "Se 4 e 42 sono già bloccati come preferiti, restano solo 3 spazi: 2 vanno alla frequenza recente (7, 19) e solo 1 all'assenza (28), lasciando 0 posti uniformi.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Non impone regole di parità né di somma centrale come il Profilo equilibrato, e i criteri caldo/ritardatario possono variare in base allo storico e ai preferiti.",
+                "fictitiousHistory": "In questo storico fittizio: frequenti recenti = 7, 19, 34; lunga assenza = 9, 26, 28, 50; esempi neutri = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Coppie storiche",
+                "tier": "Pro",
+                "desc": "Esplora numeri spesso estratti insieme.",
+                "principle": "Pondera ogni numero successivo in base alle co-occorrenze storiche con i numeri già nella schedina.",
+                "mechanism": "Costruisce una matrice di co-occorrenze sull'intero storico caricato: senza numeri già bloccati, la schedina parte casualmente da una delle 10 coppie storicamente più frequenti. Ogni numero successivo riceve il peso (1 + somma delle uscite passate con i numeri già presenti nella schedina), mentre i bonus seguono i pesi recenti.",
+                "why": "Esplorare coppie e abbinamenti di numeri usciti insieme nelle estrazioni passate.",
+                "detailIntro": "Quando parte senza numeri bloccati, questo modello sceglie in modo uniforme tra le 10 coppie più spesso uscite insieme nello storico caricato. Ogni numero successivo è ponderato per (1 + somma delle sue co-occorrenze passate con tutti i numeri già inseriti nella schedina).",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Catena di associazioni dalla coppia (12, 27)",
+                    "desc": "La coppia fittizia (12, 27) avvia la schedina, poi 35, 41 e 48 risultano favoriti dalle forti co-occorrenze cumulative con i numeri già selezionati.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Altra coppia di partenza nella top 10 (5, 21)",
+                    "desc": "Partendo da un'altra coppia fittizia della top 10 (5, 21), l'affinità cumulativa privilegia 14, 33 e 47 nella matrice fittizia.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Numero poco associato comunque selezionabile",
+                    "desc": "In [8, 12, 27, 35, 49], il 49 può comunque uscire nonostante abbinamenti rari perché il termine di base (+1) mantiene positivo ogni peso.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Le co-occorrenze sono conteggi grezzi non corretti per le frequenze individuali o cambi di regolamento. Non indicano alcun legame fisico tra le sfere nelle estrazioni future.",
+                "fictitiousHistory": "In questo storico fittizio di 300 estrazioni: le coppie (12, 27) (18 volte insieme) e (5, 21) (16 volte) sono nella top 10 fittizia. Con (12, 27), 35 (14 co-occorrenze), 41 (12) e 48 (11) compaiono spesso insieme; con (5, 21) guidano 14, 33 e 47; 8 e 49 hanno appena 1 co-occorrenza."
+              }
+            ]
+          },
+          {
+            "name": "Preferenze di distribuzione",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Distribuzione per decine",
+                "tier": "Pro",
+                "desc": "Distribuisci i numeri su diverse decine.",
+                "principle": "Distribuisce i numeri su più decine distinte limitando la ripetizione della stessa cifra finale.",
+                "mechanism": "Estrae schedine uniformi finché non copre almeno 3 decine distinte (4 nello Swiss Loto; su 1–50 il 50 rientra in 41–50) limitando a 2 al massimo i numeri con la stessa cifra finale (0–9). Se nessun candidato soddisfa entrambe le regole entro 1.000 tentativi (o per via dei blocchi), ripiega sul casuale uniforme.",
+                "why": "Evitare grappoli concentrati in un’unica decina o con troppe cifre finali identiche.",
+                "detailIntro": "Questo modello estrae schedine uniformi finché non ne trova una che copra almeno 3 decine distinte (4 nello Swiss Loto; su 1–50 il 50 rientra in 41–50) e con al massimo 2 numeri aventi la stessa cifra finale (0–9). Dopo 1.000 tentativi falliti, ricorre al casuale uniforme.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — 5 decine e 5 finali distinte",
+                    "desc": "Verificato: un numero per ciascuna fascia (3, 14, 26, 38, 49), cioè 5 decine distinte (≥ 3) e nessuna cifra finale ripetuta (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — 5 decine con due finali uguali consentite",
+                    "desc": "In [7, 17, 23, 35, 41] tutte le 5 decine sono rappresentate e due numeri finiscono per 7 (7 e 17), rispettando il limite massimo di 2 finali identiche.",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — 4 decine e una finale ripetuta",
+                    "desc": "In [2, 8, 24, 34, 49] due numeri condividono la decina 1–10 (2, 8), ma restano 4 decine coperte (≥ 3) e la finale 4 compare due volte (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Non controlla la somma totale, la parità pari/dispari né le sequenze consecutive. Se blocchi o preferiti rendono il profilo impossibile entro 1.000 tentativi, ripiega sul casuale uniforme."
+              },
+              {
+                "icon": "👑",
+                "title": "Evitare scelte popolari",
+                "tier": "Pro",
+                "desc": "Evita alcune scelte comuni, come le date.",
+                "principle": "Allontana la selezione dai numeri tipici delle date (1–31) ed esclude sequenze di 3 consecutivi.",
+                "mechanism": "Orienta i pesi lontano dalle date comuni: peso 3,5 sopra 31, peso 1,0 tra 13 e 31 e peso ridotto a 0,45 tra 1 e 12, scartando le sequenze di 3 numeri consecutivi (fino a 500 tentativi). Punta solo in via teorica a condividere meno spesso eventuali premi, senza cambiare le probabilità dell'estrazione.",
+                "why": "Privilegiare numeri alti meno giocati (> 31) per ridurre il rischio teorico di condividere eventuali premi.",
+                "detailIntro": "Molti giocatori scelgono giorni e mesi (1–12 e 1–31). Questo modello assegna peso 3,5 sopra il 31, peso 1,0 tra 13 e 31 e peso 0,45 tra 1 e 12, scartando al contempo le schedine con 3 numeri consecutivi.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Tutti i numeri sopra il 31",
+                    "desc": "Ogni numero (33, 36, 41, 45, 50) supera 31 (peso 3,5), evitando del tutto le date del calendario (1–31) senza 3 consecutivi.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Maggioranza > 31 con un numero intermedio",
+                    "desc": "In [19, 33, 38, 44, 49], quattro numeri sono > 31 insieme al 19 (13–31, peso 1,0), dimostrando che ≤ 31 è sfavorito ma non vietato.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Numero basso occasionale ancora possibile",
+                    "desc": "Qui [11, 25, 34, 40, 47] compare l'11 (peso 0,45) nonostante il peso ridotto, senza 3 consecutivi, mostrando la natura probabilistica del modello.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Non aumenta mai la probabilità di vincita. Mira solo a condividere meno spesso eventuali premi se azzecchi la combinazione vincente."
+              }
+            ]
+          },
+          {
+            "name": "Esplorazione avanzata",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Ritardo vicino alla media",
+                "tier": "Pro",
+                "desc": "Esplora una preferenza sperimentale sui ritardi.",
+                "principle": "Modello esplorativo che favorisce i numeri il cui ritardo attuale è vicino all’intervallo medio passato.",
+                "mechanism": "Modello esplorativo che calcola l'intervallo medio passato di ciascun numero (estrazioni totali ÷ frequenza) e confronta il ritardo attuale con tale media tramite una curva a campana (1 + 3 × exp(−2,5 × (rapporto − 1)²)). Il peso raggiunge il picco di 4 quando il ritardo eguaglia la media e scende verso 1 per assenze molto brevi o molto lunghe.",
+                "why": "Sperimentare una selezione sui ritardi prossimi alla media storica a titolo puramente esplorativo (senza cicli reali).",
+                "detailIntro": "Per ogni numero già uscito nello storico, questo modello calcola il suo intervallo medio (estrazioni totali ÷ frequenza) e confronta il ritardo attuale con tale media. Il peso raggiunge il picco di 4 quando ritardo ≈ media e scende verso 1 per ritardi molto brevi o molto lunghi.",
+                "examples": [
+                  {
+                    "title": "Esempio 1 — Ritardi vicini alla media storica",
+                    "desc": "Tutti e 5 i numeri (8, 16, 25, 36, 44) si trovano attorno a un rapporto 1:1 tra ritardo attuale e intervallo medio fittizio, vicino al peso massimo di 4.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 2 — Numero con ritardo breve ancora selezionabile",
+                    "desc": "In [8, 12, 25, 36, 44], il numero 12 (ritardo 1) resta selezionabile perché il peso minimo non scende mai sotto 1.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Esempio 3 — Differenza rispetto a « Assenti da lungo tempo »",
+                    "desc": "In [16, 25, 31, 36, 44], il numero 31 (ritardo enorme di 29, peso ~1,0) NON è favorito qui a differenza di « Assenti da lungo tempo », poiché il suo ritardo è molto lontano dalla media passata.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Puramente esplorativo: un intervallo medio passato non costituisce un ciclo. I numeri non rientrano secondo un ritmo e conservano probabilità identiche a prescindere dal ritardo.",
+                "fictitiousHistory": "In questo storico fittizio di 500 estrazioni: 8 (media 10,0 / ritardo 10), 16 (9,6 / 10), 25 (10,4 / 9), 36 (10,0 / 11) e 44 (9,8 / 9) hanno un rapporto vicino a 1 (peso ~3,9–4,0); 12 (media 10,0 / ritardo 1, peso ~1,4) è troppo recente e 31 (media 10,0 / ritardo 29, peso ~1,0) supera di molto la media."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Padroneggiare il sistema ridotto verificato",
+      "summary": "Copri un gruppo da 7 a 12 numeri con meno schedine di un sistema integrale, con garanzia condizionata sui numeri principali (modalità Pro).",
+      "intro": "Il Sistema ridotto verificato è uno strumento combinatorio della modalità Pro (mensile o annuale). Costruisce un numero ridotto di combinazioni partendo da un gruppo esteso da 7 a 12 numeri, con una vincita minima garantita solo se i numeri estratti rientrano nel gruppo scelto — senza mai prevedere né promettere vincite.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Attivare il modello e scegliere la garanzia",
+          "body": "Seleziona «Sistema ridotto verificato» nel generatore per aprire il pannello di configurazione dedicato:",
+          "bullets": [
+            "Selettore di strategia: attiva «Sistema ridotto verificato» (incluso nella modalità Pro).",
+            "Badge «OTTIMALE» e principio: il sistema riduce il numero di schedine necessarie verificando la copertura matematica.",
+            "Corrispondenze garantite a condizione: scegli tra Garanzia 4 (se tutti i 5 estratti sono nel gruppo) e Garanzia 3 in base al tuo budget."
+          ],
+          "example": "Con un gruppo di 8 numeri Eurojackpot e Garanzia 4, LotoExpert genera un sistema verificato in sole 5 combinazioni.",
+          "callout": "Garanzia condizionata",
+          "caption": "Selezione della strategia Sistema ridotto verificato e del livello di garanzia desiderato."
+        },
+        "build-pool": {
+          "title": "Comporre il gruppo da 7 a 12 numeri",
+          "body": "Definisci il gruppo iniziale di numeri principali su cui il sistema ridotto calcola la copertura:",
+          "bullets": [
+            "Contatore «Numeri del sistema» (es. 8/12) e pulsante «Cancella» per ripartire da zero.",
+            "Selezione automatica per modello («Casuale» + «Estrai») e dimensione del gruppo tra Min (7) e Max (12).",
+            "Griglia interattiva: tocca i numeri per aggiungerli o rimuoverli manualmente. Per Eurojackpot ricorda di selezionare anche i 2 numeri Euro subito sotto prima di generare."
+          ],
+          "callout": "Gruppo 7–12",
+          "caption": "Costruzione del gruppo Eurojackpot nel pannello Sistema ridotto verificato."
+        },
+        "generate-validate": {
+          "title": "Generare, verificare e giocare le combinazioni ridotte",
+          "body": "Avvia la generazione per ottenere subito l’intero sistema ottimizzato nel pannello di destra:",
+          "bullets": [
+            "Riepilogo del pacchetto: indica quanti numeri distinti sono coperti (su 50) e il grado di sovrapposizione tra le combinazioni.",
+            "Schede con badge «Sistema ridotto verificato»: ogni combinazione mostra punteggio profilo, parità, somma e controllo storico.",
+            "Azioni per combinazione: clicca su «Convalida», «Analizza e Modifica», «Copia» o «Elimina».",
+            "Barra azioni globale in basso: crea un biglietto con «Gioca», copia tutto con «Copia» o azzera con «Elimina tutto»."
+          ],
+          "callout": "Sistema pronto",
+          "caption": "Combinazioni ridotte Eurojackpot generate, pronte da verificare e salvare come biglietto.",
+          "bodyAndroid": "Avvia la generazione e scorri verso il basso per consultare l'intero sistema ridotto verificato:"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Leggere statistiche e grafici",
+      "summary": "Esplora la panoramica, i 9 grafici visivi (2 in modalità Free, 7 in modalità Pro) e la classifica completa sullo storico ufficiale.",
+      "intro": "La schermata Statistiche raccoglie 9 grafici interattivi per osservare la distribuzione reale delle estrazioni passate: 2 sono accessibili in modalità Free (Frequenze e Parità & Decine) e 7 sono compresi nella modalità Pro (mensile o annuale).",
+      "steps": {
+        "choose-scope": {
+          "title": "Scegliere lotteria, sorgente e leggere la panoramica",
+          "body": "In alto imposta il perimetro di analisi prima di consultare gli indicatori principali e la barra dei 9 grafici:",
+          "bullets": [
+            "Selettore lotteria: scegli il gioco (qui Eurojackpot; i 12 numeri Euro sono analizzati dal 25.03.2022).",
+            "Sorgente delle estrazioni: alterna tra «Estrazioni ufficiali» e le tue combinazioni salvate per confrontare le tue abitudini.",
+            "Scheda «Panoramica»: periodo coperto, estrazioni nel database (1.018), somma media (zona Smart) e distribuzione media pari/dispari.",
+            "«Analisi & Grafici Visivi»: le 9 schede grafiche e il pulsante ℹ️ («Comprendere questo grafico») per aprire la guida dedicata."
+          ],
+          "example": "Consulta le 1.018 estrazioni Eurojackpot salvate localmente, con somma media (126,5) calcolata in automatico.",
+          "callout": "Perimetro",
+          "caption": "Selettore Eurojackpot, sorgente delle estrazioni, panoramica e barra dei 9 grafici."
+        },
+        "read-charts": {
+          "title": "Analizzare parità e decine a colpo d’occhio",
+          "body": "La scheda «Parità & Decine» (inclusa in modalità Free) illustra la distribuzione complessiva delle estrazioni storiche:",
+          "bullets": [
+            "Scheda attiva «Parità & Decine»: passa da un grafico all’altro con un clic (2 grafici Free e 7 grafici Pro).",
+            "Donut «Parità»: visualizza la proporzione dei profili pari/dispari (ad es. 3 dispari / 2 pari e 2 dispari / 3 pari dominano chiaramente).",
+            "Barre «Decine»: confronta la percentuale di uscite per fascia (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Ruota il dispositivo in orizzontale per ottenere una visualizzazione grafica più ampia.",
+          "windowsTip": "Sfrutta la larghezza dello schermo per vedere simultaneamente il grafico a ciambella e le barre per decine.",
+          "callout": "Grafici",
+          "caption": "Distribuzione parità (donut) e decine sullo storico Eurojackpot."
+        },
+        "compare-pool": {
+          "title": "Separare numeri principali / numeri Euro e leggere la classifica",
+          "body": "Sotto i grafici, la sezione «Frequenze e classifica» mostra ogni numero con la sua frequenza esatta:",
+          "bullets": [
+            "Selettore «Pool di numeri»: esamina separatamente i numeri principali (1–50) e i numeri Euro Eurojackpot (1–12).",
+            "Intestazione «Frequenze e classifica»: espandibile o comprimibile per concentrarti sulle tabelle dettagliate.",
+            "Classifica dettagliata: ordina per «Più estratti», «Meno estratti» o ritardi con barra visiva, percentuale e numero esatto di uscite (es. 119×)."
+          ],
+          "callout": "Classifica",
+          "caption": "Selettore di pool, tipo di ordinamento e frequenze assolute dettagliate."
+        }
+      },
+      "catalog": {
+        "title": "I 9 grafici di analisi",
+        "intro": "Qui sotto trovi tutti i 9 grafici disponibili in LotoExpert: 2 inclusi in modalità Free e 7 riservati alla modalità Pro (mensile o annuale). Apri la scheda per vedere lo screenshot e la spiegazione completa dell’app.",
+        "contextNote": "Il selettore Numeri / Numeri Euro adatta l’analisi ai numeri complementari (Numeri Complementari / Jolly / Stelle). In Impostazioni puoi anche nascondere o riordinare i grafici mostrati nelle Statistiche.",
+        "labels": {
+          "understand": "Comprendere questo grafico"
+        },
+        "groups": [
+          {
+            "name": "Grafici inclusi in modalità Free (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Istogramma delle Frequenze",
+                "tier": "Free",
+                "desc": "Consultare lo storico delle uscite di ogni numero sul periodo di osservazione prescelto.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Consultare lo storico delle uscite di ogni numero sul periodo di osservazione prescelto."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Barre dorate: I numeri più frequenti («Caldi»).",
+                      "🔵 Barre ciano: I numeri meno frequenti («Freddi»).",
+                      "➖ Linea orizzontale tratteggiata: La media teorica attesa.",
+                      "👆 Tocca una barra per visualizzare il numero esatto di estrazioni e la percentuale."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Alterna tra i filtri (80 estrazioni, 1 anno, tutto lo storico) per distinguere momenti di forma recente da tendenze a lungo termine."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Equilibrio Parità & Decine",
+                "tier": "Free",
+                "desc": "Visualizzare la proporzione storica delle estrazioni in base al profilo pari/dispari e alle fasce di decine.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Visualizzare la proporzione storica delle estrazioni in base al profilo pari/dispari e alle fasce di decine."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Anello / Donut: Percentuali storiche delle combinazioni (es. 3P/2D vs 5P/0D).",
+                      "📊 Istogramma delle decine: Uscite complessive per gruppo di dieci (1-9, 10-19, 20-29...)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Questo grafico dimostra visivamente che le estrazioni estreme (es. tutte pari o tutte nella stessa decina) costituiscono meno del 3% di tutto lo storico."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Grafici avanzati della modalità Pro (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Mappa Termica del Quadro",
+                "tier": "Pro",
+                "desc": "Visualizzare all'istante la «temperatura» statistica dell'intero quadro estrazioni su un'unica matrice.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Visualizzare all'istante la «temperatura» statistica dell'intero quadro estrazioni su un'unica matrice."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟦 Blu ghiaccio: Numeri molto freddi (poche uscite).",
+                      "🟩 Verde / Ciano: Numeri con frequenza media equilibrata.",
+                      "🟧 Ambra arancione: Numeri frequenti e attivi.",
+                      "🟥 Rosso ardente: I numeri più estratti dello storico.",
+                      "🔢 Ciascuna casella: Numero in alto, totale uscite in basso.",
+                      "🟣 Bordo viola: Evidenzia i numeri selezionati."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "La mappa termica permette di individuare subito settori del quadro trascurati o sovrarappresentati."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Somma dei Numeri & Zona d'Equilibrio",
+                "tier": "Pro",
+                "desc": "Osservare l'andamento cronologico della somma delle palline estratte estrazione dopo estrazione.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Osservare l'andamento cronologico della somma delle palline estratte estrazione dopo estrazione."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Curva temporale: La somma di ciascuna delle ultime 80 estrazioni.",
+                      "🟩 Fascia verde centrale: La zona di equilibrio ottimale che concentra circa il 70% delle estrazioni storiche.",
+                      "🔴 Punti fuori fascia: Estrazioni atipiche con somme insolitamente basse o alte."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Nota la forte tendenza della curva a tornare verso la fascia verde centrale: le anomalie di somma raramente si protraggono per più estrazioni consecutive."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Cronologia & Ritardi del Numero",
+                "tier": "Pro",
+                "desc": "Esaminare il ritmo di uscita e gli intervalli di riposo di un numero specifico nel corso del tempo.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Esaminare il ritmo di uscita e gli intervalli di riposo di un numero specifico nel corso del tempo."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📍 Punti di impatto: Ciascuna estrazione precisa in cui il numero è uscito.",
+                      "📏 Barre di intervallo: Il numero di estrazioni a vuoto tra due uscite successive.",
+                      "🏷️ Indicatori: Ritardo attuale, ritardo medio storico e record massimo di assenza."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Permette di verificare se un numero tende a comparire a brevi intervalli («ondate») o secondo cicli di distanziamento più lunghi."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Coppie di Numeri & Co-occorrenze",
+                "tier": "Pro",
+                "desc": "Scoprire quali coppie di numeri sono state estratte insieme più frequentemente nella storia del gioco.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Scoprire quali coppie di numeri sono state estratte insieme più frequentemente nella storia del gioco."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "👥 Classifica ordinata: Le coppie più frequenti mostrate in ordine decrescente.",
+                      "📊 Barre orizzontali: Percentuale di comparsa congiunta sul totale delle estrazioni analizzate.",
+                      "👆 Tocca una coppia per vederne i dettagli statistici."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Sfruttare sinergie ricorrenti è un approccio comune per sviluppare sistemi ridotti e giocate fisse."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Numeri in Ritardo (Ritardo vs Record)",
+                "tier": "Pro",
+                "desc": "Classificare tutti i numeri in base al tempo di assenza attuale rispetto al loro record storico massimo.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Classificare tutti i numeri in base al tempo di assenza attuale rispetto al loro record storico massimo."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Barre verdi: Ritardo standard (uscito di recente).",
+                      "🟠 Barre arancioni: Ritardo moderato (tra il 50% e l'80% del record).",
+                      "🔴 Barre rosse: Ritardo critico (>80% del record storico di assenza).",
+                      "➖ Segno dorato: Il ritardo massimo mai registrato per quella pallina."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "I ritardi passati non garantiscono uscite future, ma monitorare i record storici aiuta a seguire i riallineamenti statistici."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Distribuzione delle Cifre Finali (0 a 9)",
+                "tier": "Pro",
+                "desc": "Osservare la frequenza di ogni cifra finale (unità da 0 a 9) su tutte le estrazioni storiche.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Osservare la frequenza di ogni cifra finale (unità da 0 a 9) su tutte le estrazioni storiche."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Barre viola: Numero effettivo di uscite per ciascuna finale (...0, ...1, ...9).",
+                      "🟢 Segni verdi di riferimento: Il valore teorico calcolato sull'urna (es. su 49 numeri, la finale 0 ha 4 palline = 8,16%, le altre ne hanno 5 = 10,2%).",
+                      "👆 Tocca una barra per confrontare osservazione e teoria."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Evita schedine in cui tutti i numeri terminano con la stessa cifra (es. 3, 13, 23, 33, 43)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Ampiezza dell'Estrazione (Max - Min)",
+                "tier": "Pro",
+                "desc": "Misurare la dispersione numerica complessiva dell'estrazione (differenza tra il numero più alto e quello più basso estratto).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Misurare la dispersione numerica complessiva dell'estrazione (differenza tra il numero più alto e quello più basso estratto)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Curva temporale: L'ampiezza di ogni estrazione nelle ultime 80 date.",
+                      "🟩 Fascia verde: L'intervallo ideale in cui cade la stragrande maggioranza delle estrazioni reali (es. da 28 a 44).",
+                      "⚠️ Picchi estremi: Estrazioni atipiche molto concentrate o all'opposto eccessivamente distanziate."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Assicurati che l'ampiezza della tua selezione rientri nella fascia verde per garantire una dispersione naturale sulla schedina."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Verificare una combinazione",
+      "summary": "Metti alla prova i tuoi numeri rispetto allo storico ufficiale, esplora l’audit visivo e modifica subito una combinazione dal Generatore.",
+      "intro": "Prima o dopo aver giocato, Verifica confronta la tua combinazione con le estrazioni passate e offre un audit visivo interattivo (2 grafici in modalità Free, 7 grafici avanzati in modalità Pro). Puoi aprirlo anche direttamente da qualsiasi combinazione del Generatore.",
+      "steps": {
+        "enter-grid": {
+          "title": "Inserire una combinazione e avviare l’analisi",
+          "body": "Scegli la lotteria poi componi la combinazione completa sulla griglia interattiva:",
+          "bullets": [
+            "Selettore lotteria e griglia interattiva: seleziona Eurojackpot poi i tuoi 5 numeri principali (1–50) e 2 numeri Euro (1–12).",
+            "Pulsante «Verifica cronologia»: attivo non appena la selezione è completa (5/5 e 2/2) per avviare subito il confronto.",
+            "Interruttore «Analisi automatica»: aggiorna rapporto e grafici automaticamente appena la combinazione è completa."
+          ],
+          "example": "Per Eurojackpot scegli 5 numeri tra 1 e 50 e poi 2 numeri Euro tra 1 e 12.",
+          "callout": "Inserimento rapido",
+          "caption": "Selezione completa Eurojackpot (5/5 e 2/2), pulsante di verifica e schede dell’audit visivo."
+        },
+        "past-matches": {
+          "title": "Consultare il rapporto storico completo",
+          "body": "Il pannello «Rapporto storico» controlla immediatamente la tua combinazione su tutte le estrazioni ufficiali salvate:",
+          "bullets": [
+            "Intestazione «Rapporto storico»: espandibile o comprimibile per mantenere chiara la vista durante le modifiche.",
+            "Esito istantaneo: indica se la combinazione di 5 numeri è già uscita e riepiloga le occorrenze su tutte le estrazioni ufficiali archiviate.",
+            "Dettaglio per categoria e date esatte: elenca le corrispondenze passate (5, 4 o 3 numeri, con o senza numeri Euro) con la data di ciascuna estrazione."
+          ],
+          "callout": "Storico",
+          "caption": "Rapporto storico dettagliato con esito globale, occorrenze per categoria e date esatte."
+        },
+        "audit-gauges": {
+          "title": "Esplorare l’audit visivo e sostituire un numero",
+          "body": "L’Audit Visivo & Benchmarking confronta la combinazione con lo storico (Frequenze e Parità in modalità Free; altri 7 grafici in modalità Pro) e consente di sostituire un numero in diretta:",
+          "bullets": [
+            "Selettore «Numeri / Numeri Euro» e ordinamento: esamina i numeri principali o i numeri Euro in ordine numerico o per frequenza decrescente.",
+            "Grafico interattivo: i tuoi 5 numeri sono evidenziati in viola rispetto alla media storica (tocca o trascina per sostituire).",
+            "Pulsante «Sostituisci numero»: applica immediatamente lo scambio scelto nei menu a tendina qui sopra."
+          ],
+          "androidTip": "Scorri verso il basso dopo la griglia per visualizzare l’audit visivo completo.",
+          "windowsTip": "I selettori di sostituzione e il grafico interattivo appaiono fianco a fianco con la combinazione.",
+          "callout": "Audit visivo",
+          "caption": "Grafico di audit delle frequenze con numeri evidenziati e strumento di sostituzione rapida."
+        },
+        "from-generator": {
+          "title": "Aprire una combinazione direttamente dal Generatore",
+          "body": "Per verificare o rifinire una combinazione appena generata senza reinserirla, avvia il Verificatore dalla sua scheda nel Generatore:",
+          "bullets": [
+            "Scheda della combinazione generata (qui #3): individua nel pannello di destra la combinazione da controllare o perfezionare.",
+            "Anteprima storica rapida: mostra subito se la combinazione principale è già uscita e quante volte si sono verificati 5, 4 o 3 numeri.",
+            "Pulsante «Analizza e Modifica»: apre istantaneamente questa combinazione nel Verificatore in una sessione collegata al Generatore."
+          ],
+          "callout": "Dal Generatore",
+          "caption": "Pulsante «Analizza e Modifica» su una combinazione Eurojackpot generata."
+        },
+        "return-to-generator": {
+          "title": "Confermare le modifiche e tornare al Generatore",
+          "body": "Quando apri Verifica dal Generatore, una modalità di modifica protetta ti permette di provare le variazioni prima di applicarle:",
+          "bullets": [
+            "Barra della sessione collegata: ricorda in alto numero e lotteria della combinazione in verifica («#3 • Eurojackpot — Verifica e Modifica dal Generatore»).",
+            "Pulsante «✓ Conferma & Torna»: sostituisce la combinazione nel Generatore con la versione modificata.",
+            "Pulsante «‹ Torna al generatore senza applicare»: annulla le prove in corso e lascia intatta la combinazione originale."
+          ],
+          "callout": "Andata e ritorno",
+          "caption": "Sessione collegata al Generatore con barra superiore, grafico di sostituzione e pulsanti di ritorno."
+        }
+      },
+      "catalog": {
+        "title": "I 9 grafici di verifica visiva",
+        "intro": "Qui sotto trovi tutti i 9 grafici di verifica disponibili nella Verifica: 2 inclusi in modalità Free (Frequenze e Parità) e 7 riservati alla modalità Pro (mensile o annuale). Apri ogni scheda per vedere lo screenshot dedicato e la spiegazione completa dell’app.",
+        "contextNote": "Per impostazione predefinita nella Verifica compaiono 5 grafici di audit. Puoi attivare o nascondere tutti e 9 i grafici in Impostazioni → Lotterie → Grafici di audit.",
+        "labels": {
+          "understand": "Comprendere questo grafico"
+        },
+        "groups": [
+          {
+            "name": "Grafici di verifica inclusi in modalità Free (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Frequenze (1 a N)",
+                "tier": "Free",
+                "desc": "Posizionare i numeri della schedina rispetto allo spettro complessivo delle frequenze del gioco.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Posizionare i numeri della schedina rispetto allo spettro complessivo delle frequenze del gioco."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Barre dorate: Numeri molto frequenti («Caldi»).",
+                      "🔵 Barre ciano: Numeri rari («Freddi»).",
+                      "🟣 Bordo viola fluorescente: Evidenzia i numeri della tua schedina.",
+                      "➖ Linea mediana: La media teorica attesa se tutte le palline uscissero con uguale frequenza."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Le estrazioni reali contengono per lo più una combinazione di numeri frequenti e numeri meno frequenti.",
+                      "⚠️ Le frequenze passate non modificano le probabilità della prossima estrazione."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Donut di Parità",
+                "tier": "Free",
+                "desc": "Verificare il rapporto pari/dispari e la ripartizione per decine della combinazione.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Verificare il rapporto pari/dispari e la ripartizione per decine della combinazione."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Donut di parità: Proporzioni storiche dei profili. Un punto viola posiziona la tua schedina.",
+                      "📊 Barre orizzontali delle decine: Uscite per fasce (1-9, 10-19...). Punti viola indicano i tuoi numeri."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Favorisci schemi bilanciati (2P/3D o 3P/2D) e distribuisci i numeri su almeno 3 o 4 decine."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Grafici di verifica avanzati della modalità Pro (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "Radar di Conformità (6 assi)",
+                "tier": "Pro",
+                "desc": "Valutare l'equilibrio statistico generale della schedina su 6 parametri chiave contemporaneamente (Pari/Dispari, Decine, Somma, Ritardi, Consecutivi e Dispersione).",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Valutare l'equilibrio statistico generale della schedina su 6 parametri chiave contemporaneamente (Pari/Dispari, Decine, Somma, Ritardi, Consecutivi e Dispersione)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟩 Poligono verde scuro sullo sfondo: Il profilo ideale di un'estrazione armonica.",
+                      "🔷 Forma colorata tracciata: La combinazione attuale con i valori misurati su ogni asse.",
+                      "🕸️ Anelli concentrici (25%, 50%, 75%, 100%): La scala di conformità.",
+                      "👆 Tocca qualsiasi asse per visualizzare il confronto preciso tra la tua schedina e il valore consigliato."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Punta a una forma aperta ed equilibrata. Un asse schiacciato verso il centro (0) segnala un forte squilibrio."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Distribuzione delle somme",
+                "tier": "Pro",
+                "desc": "Controllare se la somma totale dei numeri rientra nella campana di Gauss dove cade la maggioranza delle estrazioni.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Controllare se la somma totale dei numeri rientra nella campana di Gauss dove cade la maggioranza delle estrazioni."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Curva a campana grigia: Distribuzione di probabilità di tutte le somme possibili.",
+                      "🟩 Zona verde («Zona ideale»): Fascia di equilibrio che raccoglie circa il 70% delle estrazioni storiche.",
+                      "📍 Cursore verticale: La tua schedina. Verde («Ideale») al centro, rosso («Estremo») fuori fascia."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Rimani all'interno della zona verde. Somme minime o gigantesche hanno una probabilità complessiva piccolissima."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Grafo di Affinità delle Coppie",
+                "tier": "Pro",
+                "desc": "Analizzare la frequenza storica con cui ciascuna coppia di numeri della selezione è stata estratta insieme.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Analizzare la frequenza storica con cui ciascuna coppia di numeri della selezione è stata estratta insieme."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Palline viola: I numeri della schedina disposti in cerchio.",
+                      "🟧 Linee spesse dorate: Coppie con altissima affinità (estratte insieme molto spesso).",
+                      "🟩 Linee verde smeraldo: Coppie con affinità solida e regolare.",
+                      "⚪ Linee grigie discrete: Coppie neutre o inedite nello storico.",
+                      "👆 Tocca una linea per vedere le estrazioni condivise e la percentuale di uscita congiunta."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Una combinazione equilibrata unisce coppie collaudate e abbinamenti freschi."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Barometro Dinamica e Momentum",
+                "tier": "Pro",
+                "desc": "Misurare la forma recente di ogni numero rispetto alla sua media storica complessiva.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Misurare la forma recente di ogni numero rispetto alla sua media storica complessiva."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Barra blu superiore: Frequenza complessiva su tutto lo storico.",
+                      "🟢/🟠 Barra dinamica inferiore: Frequenza recente. Verde («In forma») se accelera, arancione («In calo») se rallenta.",
+                      "🏷️ Stato a destra: Diagnosi rapida («In forma», «Neutro», «In calo»)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Abbina numeri in piena forma recente a numeri stabili per mantenere l'equilibrio."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Misuratore di Ritardi",
+                "tier": "Pro",
+                "desc": "Monitorare il tempo di assenza di ogni numero rispetto ai suoi record storici.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Monitorare il tempo di assenza di ogni numero rispetto ai suoi record storici."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Barra verde: Ritardo standard (uscito di recente).",
+                      "🟠 Barra arancione: Ritardo moderato (sopra la media consueta).",
+                      "🔴 Barra rossa: Ritardo critico (vicino al record di assenza).",
+                      "➖ Indicatore dorato: Il record storico massimo di assenza per quel numero."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Evita schedine composte unicamente da numeri con ritardo critico rosso."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Cronologia Coincidenze Storiche",
+                "tier": "Pro",
+                "desc": "Verificare se la tua combinazione o parti rilevanti (2, 3, 4, 5 numeri vincenti) sono già uscite nel passato.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Verificare se la tua combinazione o parti rilevanti (2, 3, 4, 5 numeri vincenti) sono già uscite nel passato."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📅 Asse cronologico orizzontale: Dalle estrazioni più antiche a sinistra a quelle recenti a destra.",
+                      "🟡 Barre dorate: Estrazioni passate con 5 o 6 numeri condivisi.",
+                      "🔴 Barre rosse: Estrazioni con 4 corrispondenze.",
+                      "🟠 Barre arancioni: Estrazioni con 3 corrispondenze.",
+                      "🔵 Barre ciano: Estrazioni con 2 corrispondenze.",
+                      "👆 Tocca una barra per visualizzare data ed esatti numeri coincidenti."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Una combinazione completa di 5 o 6 numeri non si è quasi mai ripetuta identica nella storia del lotto."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Dispersione Spaziale sulla Schedina",
+                "tier": "Pro",
+                "desc": "Visualizzare la disposizione geometrica dei numeri sulla griglia della schedina fisica.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBIETTIVO",
+                    "paragraphs": [
+                      "Visualizzare la disposizione geometrica dei numeri sulla griglia della schedina fisica."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTI VISIVI",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Caselle viola: I tuoi numeri selezionati sulla schedina.",
+                      "🎯 Bersaglio dorato centrale: Il baricentro geometrico della combinazione.",
+                      "🟡 Cerchio tratteggiato dorato: Il raggio di dispersione complessivo.",
+                      "🏷️ Diagnosi in alto: Valutazione (es. «Dispersione armonica» o «Troppo raggruppato»)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSIGLIO",
+                    "paragraphs": [
+                      "Evita ammassi concentrati in un solo angolo o schemi geometrici evidenti (linee, diagonali)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Seguire biglietti e vincite",
+      "summary": "Salva le combinazioni giocate e monitora puntate, saldo netto, sincronizzazione multi-dispositivo e vincite rilevate.",
+      "intro": "Il modulo Biglietti riunisce le tue giocate, le sincronizza tra i dispositivi (fino a 3 con account connesso) e le confronta automaticamente con i risultati ufficiali disponibili. Per il pagamento di una vincita fa fede esclusivamente la ricevuta ufficiale dell’operatore.",
+      "steps": {
+        "save-ticket": {
+          "title": "Salvare un biglietto dal generatore",
+          "body": "Convalida le combinazioni preferite nel Generatore poi salvale come biglietto per seguire automaticamente l’estrazione corrispondente:",
+          "bullets": [
+            "Contatore di convalida («3/5 convalidate»): mostra in alto a destra quante combinazioni sono pronte da giocare.",
+            "Badge «✓ Convalidata» (e pulsante «Convalida»): seleziona le combinazioni da inserire nel biglietto.",
+            "Barra azione «Gioca»: crea il biglietto associato all’estrazione Eurojackpot corretta e al relativo costo unitario."
+          ],
+          "example": "Aggiungi le tue combinazioni Eurojackpot per l’estrazione di martedì o venerdì in pochi secondi.",
+          "callout": "Pulsante Gioca",
+          "caption": "Convalida e salvataggio delle combinazioni dal Generatore."
+        },
+        "track-status": {
+          "title": "Consultare puntate, saldo netto, avvisi e filtri",
+          "body": "La schermata Biglietti & Vincite riepiloga il monitoraggio del budget e lo stato di sincronizzazione delle tue schedine:",
+          "bullets": [
+            "Intestazione «Biglietti & Vincite»: stato sincronizzazione cloud, pulsante «+ Nuova giocata» e aggiornamento manuale.",
+            "4 indicatori di budget: Puntate totali, Vincite riscosse, Saldo netto e Tasso di rendimento calcolati automaticamente.",
+            "Banner di avviso «2 vincite rilevate»: mette in risalto le vincite da verificare con il badge «Azione richiesta» (avvisi push disponibili in modalità Pro).",
+            "Filtri per gioco / stato e «Chiusura auto»: mostra solo «Tutti i giochi» o «Vincite da confermare» e richiudi in automatico le schede già aperte."
+          ],
+          "callout": "Gestione budget",
+          "caption": "Dashboard Biglietti & Vincite con indicatori, avviso vincita e filtri."
+        },
+        "check-prizes": {
+          "title": "Verificare e confermare una vincita rilevata",
+          "body": "Espandi un biglietto vincente per confrontare ogni numero con l’estrazione ufficiale prima di confermare la vincita dopo aver verificato la ricevuta cartacea o dell’operatore:",
+          "bullets": [
+            "Scheda del biglietto vincente Eurojackpot: data dell’estrazione ufficiale, combinazione estratta e badge «Vincita ufficiale: 19,00 €».",
+            "Combinazione espansa con corrispondenze in verde: numeri principali e numeri Euro vincenti evidenziati e categoria raggiunta («Categoria 9 (3 + 1)»).",
+            "Pulsante «Incassa»: registra la vincita nelle statistiche di budget solo dopo il controllo sulla ricevuta ufficiale.",
+            "Azioni rapide: «Rigioca questa vincita», «Copia», «Elimina» e in basso «Cancella completati» per mantenere ordinato lo storico."
+          ],
+          "callout": "Vincite rilevate",
+          "caption": "Biglietto vincente Eurojackpot espanso con corrispondenze in verde, categoria raggiunta e azioni rapide."
+        }
+      }
+    },
+    "draws": {
+      "title": "Consultare lo storico delle estrazioni",
+      "summary": "Esplora le estrazioni ufficiali salvate localmente, filtra per anno e sincronizza o aggiungi un’estrazione dal menu ⋮.",
+      "intro": "La sezione Estrazioni raccoglie i risultati ufficiali salvati sul dispositivo per una consultazione rapida anche offline, con avviso diretto se uno dei tuoi biglietti risulta vincente.",
+      "steps": {
+        "browse-history": {
+          "title": "Sfogliare gli ultimi risultati ufficiali",
+          "body": "Seleziona la lotteria per vedere le estrazioni più recenti, le eventuali vincite rilevate e gli indicatori di ogni combinazione:",
+          "bullets": [
+            "Contatore delle estrazioni («105 / 1019 estrazioni»): mostra il numero di risultati visualizzati rispetto allo storico locale completo.",
+            "Selettore lotteria (Eurojackpot): cambia gioco e controlla in alto il banner di avviso se ci sono vincite da confermare.",
+            "Scheda «Ultima estrazione»: data, badge «Vincita ottenuta! (19,00 €)» se un biglietto corrisponde, 5 numeri principali e 2 numeri Euro.",
+            "Indicatori «Σ • dispari» e cestino: somma totale, numero di dispari ed eliminazione singola di un’estrazione."
+          ],
+          "example": "Ogni riga Eurojackpot mostra la data, i 5 numeri principali, i 2 numeri Euro e l’icona biglietto quando hai giocato quell’estrazione.",
+          "callout": "Ultima estrazione",
+          "caption": "Storico cronologico Eurojackpot con avviso vincita, somma, parità e azioni."
+        },
+        "filter-period": {
+          "title": "Filtrare per periodo o per anno",
+          "body": "Apri il filtro del periodo per ridurre l’elenco e ritrovare rapidamente un’estrazione precisa:",
+          "bullets": [
+            "Pulsante filtro («Ultimi 365 giorni»): apre la finestra «Anno» per scegliere l’intervallo visualizzato.",
+            "Opzione attiva («Ultimi 365 giorni ✓»): mostra per impostazione predefinita l’ultimo anno scorrevole.",
+            "Selezione per anno (2026, 2025, 2024…): consulta istantaneamente un anno specifico dello storico ufficiale."
+          ],
+          "callout": "Filtro anno",
+          "caption": "Finestra di filtro per periodo scorrevole o per anno specifico."
+        },
+        "sync-manual": {
+          "title": "Sincronizzare, inserire o svuotare le estrazioni",
+          "body": "Il menu opzioni (⋮) in alto a destra raccoglie tutte le azioni di gestione del database locale per la lotteria visualizzata:",
+          "bullets": [
+            "Pulsante opzioni «⋮»: apre il menu contestuale della lotteria attiva (qui Eurojackpot).",
+            "«Inserisci estrazione»: aggiunge manualmente un risultato per testarlo subito offline.",
+            "«Sincronizza» e «Svuota»: scarica gli ultimi risultati ufficiali pubblicati o reimposta il database locale del gioco selezionato."
+          ],
+          "callout": "Menu ⋮",
+          "caption": "Menu opzioni Eurojackpot: Inserisci estrazione, Sincronizza e Svuota."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Account, sincronizzazione e notifiche",
+      "summary": "Sincronizza i biglietti su 3 dispositivi, gestisci gli avvisi facoltativi ed esporta i dati in formato JSON.",
+      "intro": "Un account LotoExpert è completamente facoltativo in modalità Free, ma attiva la sincronizzazione multi-dispositivo (fino a 3 dispositivi Android e Windows), gli avvisi e il monitoraggio cloud delle tue schedine.",
+      "steps": {
+        "create-account": {
+          "title": "Accedere all’account e proteggere la sessione",
+          "body": "Da Impostazioni → Dati collega il tuo account LotoExpert per condividere i biglietti e l’accesso Pro attivo tra Windows e Android:",
+          "bullets": [
+            "Sottoscheda «💾 Dati»: raccoglie account, dispositivi autorizzati, database locale e backup.",
+            "Scheda «Account & Licenza Multi-Dispositivo»: mostra l’indirizzo connesso (esempio@lotoexpert.app), lo stato Pro attivo e i pulsanti «Ripristina acquisti» / «Aggiorna».",
+            "Interruttore «Accesso biometrico»: protegge l’accesso al tuo account tramite impronta o riconoscimento facciale."
+          ],
+          "callout": "Account e Pro",
+          "caption": "Impostazioni → Dati: account connesso, stato Pro e accesso biometrico."
+        },
+        "manage-devices": {
+          "title": "Gestire fino a 3 dispositivi autorizzati",
+          "body": "Il tuo account funziona contemporaneamente su 3 dispositivi (Android e Windows) con controllo remoto di ogni sessione:",
+          "bullets": [
+            "Contatore «Dispositivi autorizzati (2 / 3)»: indica quanti slot del tuo account sono attualmente occupati.",
+            "Elenco dei dispositivi connessi: identifica il dispositivo attuale («PC Windows (esempio)») e consente di disconnettere un altro dispositivo («Smartphone Android (esempio)») in qualsiasi momento.",
+            "Pulsante «Gestisci le notifiche»: apre la schermata dedicata alle preferenze degli avvisi e alla cronologia dell’account."
+          ],
+          "callout": "Max 3 dispositivi",
+          "caption": "Elenco dei dispositivi autorizzati (2 / 3), disconnessione remota e accesso alle notifiche.",
+          "bulletsAndroid": [
+            "Dispositivo corrente («Questo dispositivo»): mostra il tuo smartphone Android e la data dell'ultima sincronizzazione.",
+            "Altro dispositivo connesso («PC Windows (esempio)»): tocca «Scollega» per revocarne l'accesso da remoto.",
+            "Pulsante «Gestisci le notifiche»: apre la schermata dedicata alle preferenze di avviso e alla cronologia dell'account."
+          ]
+        },
+        "notifications": {
+          "title": "Configurare le notifiche e vedere la cronologia",
+          "body": "Tutti gli avvisi sono facoltativi e sincronizzati sull’intero account:",
+          "bullets": [
+            "Nota PC / Android: su Windows le impostazioni valgono per l’intero account, alimentano la cronologia qui sotto e attivano le notifiche push sugli smartphone Android collegati.",
+            "6 categorie attivabili: Sicurezza account, Vincite — Pro, Vincite della community, Super jackpot, Risultati delle estrazioni e Promemoria prima dell’estrazione.",
+            "Pulsante «Salva»: memorizza le scelte (gli avvisi push Android non includono né numeri giocati né indirizzo e-mail)."
+          ],
+          "androidTip": "Le notifiche push Android (FCM) segnalano una vincita rilevata (Pro) o un accesso di sicurezza, senza includere numeri giocati né e-mail nel messaggio.",
+          "windowsTip": "Su Windows la cronologia conserva gli ultimi 50 avvisi degli ultimi 30 giorni, senza mostrare importi di vincita.",
+          "callout": "Notifiche",
+          "caption": "Schermata Notifiche con le 6 categorie di avvisi e la cronologia dell’account.",
+          "bulletsAndroid": [
+            "Stato «Autorizzazione Android: concessa»: conferma che il sistema consente le notifiche push anche ad app chiusa.",
+            "6 categorie attivabili: Sicurezza account, Vincite — Pro, Vincite della community, Super jackpot, Risultati delle estrazioni e Promemoria prima dell'estrazione.",
+            "Pulsante «Salva»: memorizza le tue scelte (le notifiche push Android non includono numeri giocati né indirizzo e-mail)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Importare estrazioni ed esportare un backup JSON",
+          "body": "In fondo alla scheda Dati mantieni il pieno controllo sui file locali e sui backup personali:",
+          "bullets": [
+            "«Importazione manuale (CSV / JSON)»: importa vecchi archivi di estrazioni per singolo gioco grazie alla guida integrata.",
+            "Sezione «Dati e Backup»: salva biglietti e preferiti in un file JSON locale per cambiare dispositivo in tranquillità.",
+            "Pulsanti «Esporta» e «Ripristina»: crea o ricarica il backup JSON in ogni momento (le azioni irreversibili della «Zona di pericolo» restano separate in basso)."
+          ],
+          "windowsTip": "Su Windows le schedine si sincronizzano automaticamente all’avvio dell’app e possono anche essere esportate in JSON.",
+          "callout": "Backup",
+          "caption": "Importazione CSV/JSON, backup e ripristino JSON e zona di pericolo separata."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Modalità Free e Pro (mensile / annuale)",
+      "summary": "Comprendi le differenze tra la modalità gratuita Free e gli abbonamenti Pro mensile o annuale (la prima volta l’annuale può offrire 7 giorni gratuiti).",
+      "intro": "LotoExpert offre una modalità Free gratuita per le funzioni essenziali e una modalità Pro a pagamento con piano mensile o annuale. Il piano annuale può offrire, la prima volta, 7 giorni gratuiti prima dell’avvio automatico dell’abbonamento a pagamento (annullabile prima della fine dei 7 giorni da Google Play Store o Microsoft Store).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Modalità Free vs modalità Pro",
+          "body": "Scegli liberamente tra la modalità Free gratuita e l’accesso Pro in base alle tue esigenze di analisi e monitoraggio:",
+          "bullets": [
+            "Moduli inclusi già in modalità Free: Verifica, Estrazioni ufficiali, Biglietti, Statistiche di base (Frequenze e Parità & Decine) e Audit visivo di base.",
+            "Funzioni avanzate della modalità Pro: le 10 strategie avanzate (incluso il Sistema ridotto verificato), i 7 grafici avanzati in Statistiche e Verifica, oltre agli avvisi push per le vincite.",
+            "Riquadro «Account connesso ★ PRO»: riconosce automaticamente l’accesso Pro attivo sui tuoi dispositivi autorizzati (fino a 3 dispositivi Android e Windows)."
+          ],
+          "callout": "Free & Pro",
+          "caption": "Schermata Home che mostra i moduli Free, il Generatore e il riquadro Account connesso ★ PRO.",
+          "bulletsAndroid": [
+            "Moduli inclusi in Free: Verifica, Estrazioni ufficiali, Biglietti e Statistiche di base (Frequenze e Parità & Decine).",
+            "Funzioni avanzate Pro: le 10 strategie avanzate (incluso il Sistema ridotto verificato), i 7 grafici avanzati in Statistiche e Verifica e gli avvisi push sulle vincite.",
+            "Barra di navigazione inferiore («Altro» → Impostazioni → Dati): controlla lo stato dell'account e l'accesso Pro attivo fino a 3 dispositivi Android e Windows."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Mensile o annuale con 7 giorni gratuiti la prima volta",
+          "body": "Controlla lo stato dell’abbonamento e gestisci i tuoi dispositivi da Impostazioni → Dati:",
+          "bullets": [
+            "Stato «LICENZA PRO ATTIVA»: indica che il tuo piano mensile o annuale è attivo (il piano annuale può proporre, la prima volta, 7 giorni gratuiti prima del passaggio automatico all’abbonamento a pagamento).",
+            "Pulsanti «Ripristina acquisti» e «Aggiorna»: sincronizzano all’istante il tuo diritto Pro da Google Play Store o Microsoft Store.",
+            "«Dispositivi autorizzati (2 / 3)»: usa lo stesso abbonamento su fino a 3 dispositivi Android e Windows; gestione e annullamento si effettuano dal tuo store prima della fine dei 7 giorni."
+          ],
+          "androidTip": "La gestione e la disdetta dell’abbonamento (inclusi i 7 giorni gratuiti) si effettuano direttamente in Google Play Store.",
+          "windowsTip": "La gestione e la disdetta dell’abbonamento (inclusi i 7 giorni gratuiti) si effettuano direttamente in Microsoft Store.",
+          "callout": "Impostazioni",
+          "caption": "Impostazioni → Dati: licenza Pro attiva, ripristino acquisti e dispositivi autorizzati."
+        }
+      },
+      "faq": [
+        {
+          "q": "Devo creare un account per usare LotoExpert?",
+          "a": "No. In modalità Free puoi usare il generatore (Casuale, Profilo equilibrato e inserimento libero), le estrazioni e le statistiche di base in locale senza account. L’account serve solo per la sincronizzazione multi-dispositivo e le funzioni cloud."
+        },
+        {
+          "q": "Come funzionano i 7 giorni gratuiti dell’abbonamento annuale?",
+          "a": "La prima volta che sottoscrivi il piano annuale puoi usufruire di 7 giorni gratuiti. Se non annulli prima della fine dei 7 giorni in Google Play Store o Microsoft Store, l’abbonamento annuale si attiva automaticamente."
+        },
+        {
+          "q": "LotoExpert aumenta le probabilità di vincere?",
+          "a": "No… e Sì. No sul piano strettamente matematico dell’estrazione: ogni estrazione ufficiale è indipendente e puramente casuale; tutte le combinazioni valide mantengono esattamente la stessa probabilità matematica di uscire, senza alcuna previsione né garanzia di vincita. E Sì sulla qualità della tua organizzazione e delle tue combinazioni: grazie a Verifica e all’Audit visivo escludi combinazioni già uscite identiche o profili molto atipici (sequenze, solo pari/dispari, somme estreme); con le Statistiche e Profilo equilibrato allinei le combinazioni alle distribuzioni più frequenti nello storico (parità, decine, dispersione); con «Evitare scelte popolari» e «Diversificare le griglie» eviti schemi troppo giocati (date 1–31, riducendo il rischio teorico di dover condividere una vincita) ed elimini i doppioni tra le tue giocate; con il Sistema ridotto verificato (Pro) copri un gruppo ampliato da 7 a 12 numeri con un budget ridotto, a condizione che i numeri estratti rientrino nel tuo gruppo; infine, la gestione dei biglietti confronta automaticamente i risultati ufficiali per non dimenticare alcuna vincita da controllare sulla ricevuta ufficiale."
+        },
+        {
+          "q": "Posso usare lo stesso abbonamento su Android e Windows?",
+          "a": "Sì, quando sei connesso allo stesso account LotoExpert il tuo accesso Pro attivo viene riconosciuto sui dispositivi autorizzati (fino a 3 dispositivi)."
+        },
+        {
+          "q": "I biglietti salvati sostituiscono la ricevuta ufficiale?",
+          "a": "Mai. LotoExpert è uno strumento di tracciamento personale; per il pagamento di una vincita fa fede esclusivamente la ricevuta rilasciata dall’operatore ufficiale."
+        }
+      ]
+    }
+  }
+}

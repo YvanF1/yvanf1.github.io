@@ -1,0 +1,1986 @@
+{
+  "gameName": "EuroMillions",
+  "ui": {
+    "indexTitle": "Como utilizar o LotoExpert",
+    "indexLead": "Percorra primeiro o assistente de configuração passo a passo e descubra depois cada ecrã da aplicação ilustrado em tema claro (exemplos EuroMillions).",
+    "catOnboardingTitle": "1. Primeiros passos — O assistente de configuração",
+    "catOnboardingDesc": "Um percurso guiado em 7 passos para definir o idioma, o tema claro, a moeda, o EuroMillions como jogo favorito, a sua conta e os seus alertas.",
+    "catPagesTitle": "2. Todas as páginas da aplicação",
+    "catPagesDesc": "Uma ficha clara para cada ecrã do LotoExpert: função, opções principais, dicas práticas e lembretes úteis.",
+    "gameExampleLabel": "Exemplos ilustrados",
+    "platformLabel": "Capturas:",
+    "readGuide": "Ler o guia",
+    "stepLabel": "Passo",
+    "exampleLabel": "Exemplo",
+    "prevLabel": "Guia anterior",
+    "nextLabel": "Guia seguinte",
+    "demoTitle": "Pré-visualização animada da geração",
+    "demoBody": "Do ecrã inicial ao gerador até às apostas prontas a verificar ou guardar num bilhete.",
+    "ctaTitle": "Pronto para experimentar o LotoExpert?",
+    "ctaBody": "Disponível gratuitamente em Android e Windows, com sincronização opcional até 3 dispositivos.",
+    "disclaimer": "Lembrete importante: o LotoExpert é uma ferramenta de análise estatística e organização de apostas. Os sorteios continuam totalmente aleatórios; nenhum método prevê nem garante prémios. Este guia e os resultados apresentados nunca substituem o talão oficial."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Assistente de configuração (7 passos)",
+      "summary": "Siga passo a passo o assistente de configuração: idioma, tema claro, moeda, EuroMillions favorito, conta, alertas e resumo.",
+      "intro": "Na primeira abertura (ou a qualquer momento em Definições → Reiniciar assistente), o assistente de configuração prepara o LotoExpert em 7 passos simples.",
+      "steps": {
+        "wizard-1": {
+          "title": "Idioma e aparência",
+          "body": "Escolha o idioma de apresentação da interface (ou «Sistema») e o tema visual. Para máximo conforto de leitura, utilizamos aqui o tema claro.",
+          "bullets": [
+            "13 idiomas disponíveis imediatamente sem reiniciar.",
+            "Tema claro, escuro ou automático consoante o sistema."
+          ],
+          "example": "Selecione Português e Claro.",
+          "callout": "Passo 1 / 7",
+          "caption": "Assistente de configuração — Idioma da aplicação e tema claro."
+        },
+        "wizard-2": {
+          "title": "Região e moeda",
+          "body": "Selecione a moeda utilizada para apresentar as suas apostas, prémios e balanço financeiro dos seus bilhetes.",
+          "example": "Selecione € Euro (Europa) para acompanhar as suas apostas EuroMillions.",
+          "callout": "Passo 2 / 7",
+          "caption": "Assistente de configuração — Escolha da moeda."
+        },
+        "wizard-3": {
+          "title": "Os Seus Jogos (favorito EuroMillions ★)",
+          "body": "Ative as lotarias que acompanha (pelo menos uma obrigatória) e toque na estrela ★ à direita do seu jogo principal para o abrir por predefinição ao iniciar.",
+          "bullets": [
+            "Os botões «Selecionar tudo» e «Não selecionar nenhum» aceleram a escolha.",
+            "A estrela dourada ★ identifica o seu jogo favorito apresentado na abertura."
+          ],
+          "example": "Ative EuroMillions (5 números 1–50 + 2 estrelas 1–12) e coloque a estrela dourada ★ sobre ele.",
+          "callout": "Passo 3 / 7",
+          "caption": "Assistente de configuração — Seleção de lotarias e jogo favorito EuroMillions ★."
+        },
+        "wizard-4": {
+          "title": "Preferências de utilização",
+          "body": "Ative ou oculte o módulo de gestão de bilhetes e escolha entre o ecrã inicial detalhado ou simplificado (ícones grandes sem descrições).",
+          "callout": "Passo 4 / 7",
+          "caption": "Assistente de configuração — Gestão de bilhetes e estilo do ecrã inicial."
+        },
+        "wizard-5": {
+          "title": "A Sua Conta LotoExpert",
+          "body": "Num primeiro acesso, crie uma conta ou inicie sessão para sincronizar os seus bilhetes e preferências entre dispositivos (até 3 dispositivos autorizados). Após ligar-se, pode também ativar o início biométrico para desbloquear a conta mais rapidamente.",
+          "bullets": [
+            "Sessão confirmada com sincronização na nuvem pronta entre Android e Windows.",
+            "Opção «Início biométrico» ativável em dispositivos compatíveis.",
+            "Criar conta continua opcional para começar em modo Free."
+          ],
+          "androidTip": "Pode ativar o início biométrico por impressão digital ou reconhecimento facial no smartphone.",
+          "windowsTip": "A sua conta autorizada sincroniza automaticamente os seus bilhetes entre Windows e Android.",
+          "callout": "Passo 5 / 7",
+          "caption": "Assistente de configuração — Conta ligada (endereço de exemplo) e início biométrico."
+        },
+        "wizard-6": {
+          "title": "Notificações e Alertas",
+          "body": "Ative as categorias de alertas pretendidas e clique em «Guardar». No PC não são apresentadas notificações do Windows, mas as suas escolhas aplicam-se a toda a conta e ativam alertas nos telemóveis Android ligados.",
+          "bullets": [
+            "Segurança da conta: novo dispositivo e encerramento remoto de sessão.",
+            "Prémios — Pro: alertas para os seus bilhetes sincronizados (confira sempre o talão oficial).",
+            "Lembretes antes do sorteio e Resultados dos sorteios oficiais.",
+            "Grandes jackpots e Prémios da comunidade."
+          ],
+          "callout": "Passo 6 / 7",
+          "caption": "Assistente de configuração — Configuração completa de notificações e alertas.",
+          "bodyAndroid": "Verifique se aparece «Permissão Android: concedida», ative as categorias de alertas pretendidas e toque em «Guardar» para receber notificações push neste telemóvel."
+        },
+        "wizard-7": {
+          "title": "Configuração concluída!",
+          "body": "Reveja o resumo completo das suas escolhas (idioma, tema, moeda, jogos ativos, conta e notificações) e clique em «Começar a analisar» para abrir a aplicação.",
+          "example": "Poderá sempre reiniciar este assistente mais tarde a partir das Definições.",
+          "callout": "Passo 7 / 7",
+          "caption": "Assistente de configuração — Resumo final antes de abrir o LotoExpert."
+        }
+      }
+    },
+    "home": {
+      "title": "Início",
+      "summary": "Compreenda o painel principal, a vista compacta/detalhada e os atalhos rápidos para cada módulo.",
+      "intro": "A página Início centraliza o acesso a todas as ferramentas LotoExpert e mostra rapidamente o estado da sua conta e subscrição.",
+      "steps": {
+        "home-dashboard": {
+          "title": "Todas as ferramentas reunidas num ecrã",
+          "body": "A partir do Início, abra diretamente o Gerador de apostas otimizadas ou aceda ao Verificador de combinações, aos Boletins jogados, aos Sorteios oficiais e às Estatísticas.",
+          "bullets": [
+            "Barra superior Windows: todos os separadores ficam acessíveis num clique.",
+            "Cartão Conta em baixo: apresenta o estado da sessão e o distintivo Pro."
+          ],
+          "androidTip": "As 4 ferramentas principais estão na barra inferior; «Mais» dá acesso a Sorteios, Estatísticas e Definições.",
+          "windowsTip": "A barra horizontal superior reúne Início, Gerador, Verificador, Bilhetes, Sorteios, Estatísticas, Definições e Opinião.",
+          "callout": "Início",
+          "caption": "Página Início em tema claro com atalhos rápidos.",
+          "bulletsAndroid": [
+            "Barra de navegação inferior: acesso direto a Início, Gerador, Verificador, Bilhetes e «Mais» (Sorteios, Estatísticas, Definições).",
+            "Cartão Bilhetes com a etiqueta «2 prémios a verificar»: assinala imediatamente os prémios detetados logo no ecrã inicial."
+          ]
+        },
+        "home-layout": {
+          "title": "Alternar entre início compacto e detalhado",
+          "body": "O seletor no canto superior direito permite alternar entre um visual limpo (imagens grandes e apenas títulos) e uma vista detalhada com descrições.",
+          "callout": "Vista",
+          "caption": "Seletor de esquema da página inicial."
+        }
+      }
+    },
+    "generator": {
+      "title": "Gerar apostas",
+      "summary": "Crie de 1 a 100 apostas escolhendo a sua estratégia, números da sorte e filtros de distribuição.",
+      "intro": "O módulo Gerador permite compor combinações estruturadas em poucos segundos enquanto as compara com o histórico oficial.",
+      "steps": {
+        "select-game": {
+          "title": "Escolher o jogo e consultar o último sorteio",
+          "body": "No canto superior esquerdo do Gerador, selecione a sua lotaria e veja imediatamente os dados do último sorteio oficial.",
+          "bullets": [
+            "Seletor de jogo (aqui EuroMillions) e botão «Guia» para compreender o jogo.",
+            "Último sorteio oficial com a data, os 5 números principais e as 2 estrelas.",
+            "Jackpot anunciado e contagem para o próximo sorteio."
+          ],
+          "example": "Selecione EuroMillions para gerar apostas no formato 5 números (1–50) + 2 estrelas (1–12).",
+          "callout": "EuroMillions",
+          "caption": "Seletor de jogo, último sorteio e jackpot anunciado.",
+          "bodyAndroid": "No topo do Gerador, selecione a sua lotaria e consulte de imediato os detalhes do último sorteio oficial."
+        },
+        "configure-options": {
+          "title": "Ajustar a estratégia, o perfil e os favoritos",
+          "body": "Expanda as opções (roda dentada ⚙️) para personalizar a geração de acordo com as suas preferências:",
+          "bullets": [
+            "Estratégia de geração e botão «Guia» dos 12 modelos.",
+            "Opções ⚙️: «Perfil e histórico» (exclui combinações já sorteadas) e «Números da sorte».",
+            "Número de apostas (aqui 5) e botão «Gerar apostas».",
+            "«Inserção manual» para adicionar manualmente a sua própria combinação."
+          ],
+          "androidTip": "Deslize para baixo para chegar ao botão de geração e às suas apostas geradas.",
+          "windowsTip": "As opções mantêm-se à esquerda enquanto as apostas surgem em tempo real à direita.",
+          "callout": "Opções e Estratégia",
+          "caption": "Configuração das opções de geração (roda dentada aberta)."
+        },
+        "review-grids": {
+          "title": "Gerir as apostas geradas (validadas, recolhidas ou por rever)",
+          "body": "O painel direito apresenta as suas 5 apostas geradas e o estado de progresso («3/5 validada(s)»):",
+          "bullets": [
+            "Apostas #1 e #2 validadas e recolhidas (▼) para poupar espaço no ecrã.",
+            "Aposta #3 validada e expandida (▲): pontuação de perfil, paridade, soma, histórico e ações rápidas.",
+            "Apostas #4 e #5 «Por rever» (não validadas) com o botão «Validar».",
+            "Barra de ações global em baixo: «Jogar» (criar bilhete), «Copiar» ou «Eliminar tudo»."
+          ],
+          "example": "Numa aposta EuroMillions, verifique rapidamente se nunca saiu de forma exata no histórico.",
+          "callout": "Apostas prontas",
+          "caption": "5 apostas geradas: 2 validadas e recolhidas, 1 validada expandida e 2 por rever.",
+          "bodyAndroid": "Desloque para baixo para percorrer as suas 5 apostas geradas, verificar o perfil e executar ações rápidas:",
+          "bulletsAndroid": [
+            "Botão recolher/expandir (▲) em cada cartão (#2, #3…): feche uma aposta para ganhar espaço no ecrã.",
+            "Botão «Analisar e Editar»: abre a aposta diretamente no Verificador com o relatório histórico completo.",
+            "Botão «Validar»: assinala as apostas escolhidas (atualmente «Por rever») antes de criar o seu bilhete.",
+            "Barra de ações fixa em baixo: «Jogar» (criar bilhete), «Copiar» ou «Eliminar tudo»."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "Compreender as 12 estratégias",
+      "summary": "Consulte a lista completa das 12 estratégias com as suas descrições exatas: 2 em modo Free (além da inserção manual) e 10 em modo Pro.",
+      "intro": "Os 12 modelos do LotoExpert são métodos matemáticos ou estatísticos para organizar a escolha de números — nunca previsões de sorteios. O modo Free inclui Aleatório, Perfil equilibrado e inserção manual; as outras 10 estratégias estão incluídas no modo Pro (mensal ou anual).",
+      "steps": {
+        "simple-strategies": {
+          "title": "Guia de estratégias e modelos simples (modo Free)",
+          "body": "Abra o botão «Guia» a partir do gerador para comparar os 12 modelos agrupados por abordagem e identificar os incluídos no seu plano:",
+          "bullets": [
+            "Faixa «Sistema atualmente selecionado»: relembra no topo o modelo atualmente aplicado às suas apostas.",
+            "Lembrete metodológico: sendo cada sorteio independente, nenhum dos 12 modelos prevê nem garante prémios.",
+            "Grupo «Escolha simples» (modo Free): Aleatório e Perfil equilibrado, disponíveis gratuitamente com a inserção manual.",
+            "Botão «Compreender este modelo» (ou ícone ℹ️): abre a ficha pedagógica completa com explicação, exemplos fictícios e limites."
+          ],
+          "example": "No EuroMillions, «Perfil equilibrado» filtra as apostas para favorecer por exemplo 3 ímpares / 2 pares repartidos entre 1 e 50.",
+          "callout": "Guia dos 12 modelos",
+          "caption": "Janela do guia de estratégias mostrando o modelo ativo, o aviso e as escolhas simples."
+        },
+        "history-strategies": {
+          "title": "Consultar a ficha detalhada de um modelo",
+          "body": "Cada estratégia tem a sua própria ficha pedagógica na aplicação antes de a aplicar às suas apostas:",
+          "bullets": [
+            "Título do modelo: identifica a estratégia consultada (aqui Aleatório em modo Free; os 10 modelos avançados estão incluídos no modo Pro).",
+            "«Explicação detalhada»: descreve a regra exata utilizada para selecionar ou ponderar cada número.",
+            "Exemplos numéricos fictícios (base 1 a 50, sem estrelas nem bónus): ilustram combinações possíveis segundo o método.",
+            "Exemplos complementares e limites: desloque para baixo para consultar casos particulares e limitações do modelo."
+          ],
+          "callout": "Ficha pedagógica",
+          "caption": "Ficha detalhada de uma estratégia com explicação e exemplos numéricos fictícios."
+        }
+      },
+      "catalog": {
+        "title": "Lista completa das 12 estratégias",
+        "intro": "Aqui estão os 12 modelos organizados nos 5 grupos exatos do LotoExpert, com todo o conteúdo do programa: descrição, princípio, mecanismo, utilização recomendada, explicação detalhada, exemplos numéricos fictícios e limites.",
+        "contextNote": "Importante: todos os números acima são exemplos fictícios de seleção que ilustram a regra (5 números principais entre 1 e 50, sem estrelas nem extra). Não são prognósticos nem números mais prováveis. Em uso real, os resultados dependem também do jogo escolhido, dos favoritos e das exclusões (duplicados ou filtro histórico).",
+        "labels": {
+          "principle": "Princípio",
+          "mechanism": "Mecanismo",
+          "why": "Recomendado para",
+          "understand": "Compreender este modelo",
+          "howItWorks": "Explicação detalhada",
+          "fictitiousHistory": "Histórico fictício ilustrativo (não provém de sorteios reais)",
+          "examplesTitle": "Exemplos numéricos de seleção (1 a 50, sem extra)",
+          "initialPool": "Grupo inicial de números (pool)",
+          "builtGrids": "Chaves construídas a partir deste grupo",
+          "gridLabel": "Chave {0}",
+          "limitsTitle": "Limites do modelo"
+        },
+        "groups": [
+          {
+            "name": "Escolha simples",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Aleatório",
+                "tier": "Free",
+                "desc": "Escolha números ao acaso, sem usar sorteios anteriores.",
+                "principle": "Sorteia cada número de forma estritamente uniforme e independente, sem utilizar o histórico.",
+                "mechanism": "Sorteia cada número em falta com probabilidade estritamente igual através de um gerador aleatório criptográfico, sem repetição na mesma chave. Não usa estatísticas passadas nem aplica filtros de forma (soma, paridade ou sequências). Respeita apenas favoritos e exclusões ativos.",
+                "why": "Uma geração neutra e rápida, sem tendências estatísticas nem restrições de formato.",
+                "detailIntro": "O modelo aleatório extrai cada número em falta com probabilidade uniforme (fonte aleatória criptográfica), sem repetição na mesma chave. Não utiliza estatísticas passadas nem impõe padrões específicos. É a referência neutra da aplicação.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Seleção repartida por puro acaso",
+                    "desc": "Estes 5 números (3, 14, 27, 35, 48) ilustram uma seleção obtida sem pesos nem filtros. Abrangem de 1 a 50 por mero acaso, sem qualquer restrição.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Pares consecutivos permitidos",
+                    "desc": "Neste exemplo (8, 9, 15, 41, 42) surgem dois pares consecutivos (8–9 e 41–42). O modelo aleatório não os descarta porque uma chave com números contíguos tem igual probabilidade.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Possível concentração numa metade",
+                    "desc": "Aqui (1, 12, 19, 24, 30), todos os números são ≤ 30. Sem filtro altos/baixos nem exclusões, este padrão é normal e tem exatamente a mesma probabilidade intrínseca que qualquer outra chave válida.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Não evita sequências nem datas populares (1–31), e não diversifica intencionalmente entre execuções além da prevenção de duplicados na sessão (salvo exclusões ou favoritos ativos)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Perfil equilibrado",
+                "tier": "Free",
+                "desc": "Crie apostas com uma distribuição equilibrada.",
+                "principle": "Retém apenas chaves aleatórias que respeitam simultaneamente 4 critérios de equilíbrio próprios do jogo.",
+                "mechanism": "Gera chaves candidatas e rejeita as que falham 4 critérios específicos do jogo: equilíbrio par/ímpar, repartição baixos/altos em torno do ponto médio, soma total na faixa central e ausência de 3 números consecutivos. Funciona ao acaso uniforme por defeito, ou com pesos por frequência recente se ativar essa opção (até 50.000 tentativas).",
+                "why": "Evitar chaves atípicas (3 consecutivos, somas extremas ou só pares/ímpares) mantendo uma base neutra.",
+                "detailIntro": "O perfil equilibrado gera chaves candidatas (uniformemente por defeito, ou ponderadas pela frequência recente se ativar essa opção) e conserva apenas as que passam nas 4 regras do jogo em simultâneo: equilíbrio par/ímpar, repartição em torno do ponto médio do jogo, soma total na faixa central e ausência de 3 números consecutivos.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Equilíbrio 2 ímpares / 3 pares e 3 baixos / 2 altos",
+                    "desc": "Verificado em 1–50: 2 ímpares (7, 35) e 3 pares (16, 24, 44); 3 baixos ≤ 25 (7, 16, 24) e 2 altos > 25 (35, 44); soma = 126 (entre 95 e 160); sem 3 números consecutivos.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Equilíbrio inverso 3 ímpares / 2 pares",
+                    "desc": "Verificado: 3 ímpares (5, 29, 37) e 2 pares (18, 46); 2 baixos ≤ 25 (5, 18) e 3 altos > 25 (29, 37, 46); soma = 135 (entre 95 e 160); sem 3 consecutivos.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Soma mais baixa dentro do intervalo",
+                    "desc": "Verificado: 2 ímpares (11, 33) / 3 pares (4, 22, 40); 3 baixos (4, 11, 22) / 2 altos (33, 40); soma = 110 (entre 95 e 160); sem 3 consecutivos.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Rejeita a maioria das combinações 5/50 (cerca de 60–65 %) por serem atípicas em pelo menos 1 dos 4 critérios, mas as chaves mantidas têm exatamente a mesma probabilidade individual das rejeitadas. Para após 50.000 tentativas se as restrições forem incompatíveis e deixa intacta uma chave totalmente bloqueada."
+              }
+            ]
+          },
+          {
+            "name": "Organizar várias apostas",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Diversificar apostas",
+                "tier": "Pro",
+                "desc": "Varie os números entre as suas apostas.",
+                "principle": "Distribui os números principais por várias chaves dando prioridade aos menos usados até ao momento.",
+                "mechanism": "Conta quantas vezes cada número principal já aparece na sua carteira e na série atual, preenchendo cada nova chave primeiro com os números menos usados (desempate aleatório em igualdade). Os números extra mantêm-se uniformes; aumenta a variedade de números simples sem otimizar pares nem aumentar probabilidades de prémio.",
+                "why": "Jogar várias chaves em conjunto maximizando a variedade de números distintos em vez de repetir os mesmos.",
+                "detailIntro": "A diversificação da carteira conta quantas vezes cada número principal já aparece nas chaves existentes e nas já geradas no lote. Para cada nova chave, os números são ordenados por utilização crescente (com desempate aleatório), priorizando os não usados ou menos usados.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Duas chaves sem números repetidos",
+                    "desc": "A Chave 1 [2, 11, 23, 34, 46] usa 5 números uma vez cada. Para a Chave 2 [4, 15, 27, 38, 49], 45 números continuam com 0 utilizações: zero repetições (0 sobreposição), cobrindo 10 números distintos em 50.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Expansão para 3 chaves (15 números distintos)",
+                    "desc": "Ao adicionar a Chave 3 [6, 18, 29, 41, 50], escolhe-se entre os 40 números ainda por usar. As 3 chaves são totalmente disjuntas (0 sobreposição entre qualquer par) e cobrem 15 números distintos (30 % de 1–50).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Quando surge sobreposição (favorito ou 2.ª passagem)",
+                    "desc": "Se o favorito 11 for fixado, a Chave 2 [9, 11, 25, 37, 44] coincide no 11 com a Chave 1 [2, 11, 23, 34, 46] (1 repetição, 9 distintos no total) diversificando os 4 lugares livres. Do mesmo modo, após 10 chaves disjuntas (todos os 50 números usados uma vez), uma 11.ª chave reutiliza números vistos uma vez.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Otimiza apenas a variedade de números individuais na carteira atual, não a cobertura matemática de pares ou escalões de prémio, nem altera o retorno esperado com orçamento igual nem os números extra."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Sistema reduzido verificado",
+                "tier": "Pro",
+                "desc": "Cubra um grupo de números com menos apostas.",
+                "principle": "Cobre um grupo alargado de números com muito menos chaves do que o sistema integral, sob condição exata nos principais.",
+                "mechanism": "A partir de um grupo inicial alargado (escolhido ou formado consoante o seu modo de favoritos), constrói um conjunto reduzido verificado matematicamente em vez de jogar todas as combinações possíveis. Condição exata: se TODOS os números principais sorteados estiverem nesse grupo, pelo menos uma chave garante o nível escolhido (3, 4 ou 5 acertos principais). Não cobre estrelas/extra nem lucro líquido.",
+                "why": "Jogar um grupo alargado de números com orçamento controlado e garantia condicional verificada nos números principais.",
+                "detailIntro": "Um sistema reduzido parte de um grupo inicial de números à sua escolha (pool, por ex. 7 ou 8 números em vez de 5). Um sistema completo jogaria todas as combinações de 5 números desse grupo. O sistema reduzido seleciona uma lista verificada mais curta com uma garantia condicional exata nos números principais.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Grupo de 7 números, garantia 4 (3 chaves em vez de 21)",
+                    "desc": "Grupo inicial: 7 números [4, 12, 19, 23, 35, 44, 48] (completo = 21 chaves). Este sistema reduzido constrói exatamente 3 chaves (-85,7 %). Condição exata: se TODOS os 5 números principais sorteados estiverem neste grupo de 7, pelo menos uma das 3 chaves acerta pelo menos 4 principais (ex.: se saírem 12, 19, 23, 44, 48, a Chave 2 acerta 4). Se um único número sorteado ficar fora do grupo (ex.: 50 em 12, 23, 44, 48, 50), a garantia não se aplica (máximo de 3 acertos aqui).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Grupo de 8 números, garantia 3 (2 chaves em vez de 56)",
+                    "desc": "Grupo inicial: 8 números [3, 10, 17, 24, 31, 38, 42, 49] (completo = 56 chaves). Estas 2 chaves cobrem qualquer subconjunto de 5 vencedores dentro dos 8 com pelo menos 3 acertos (ex.: se saírem 17, 24, 38, 42, 49, a Chave 2 atinge 3: 38, 42, 49). Custo muito baixo, mas só 2 das 56 combinações podem fazer 5/5.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Grupo de 8 números, garantia 4 (5 chaves em vez de 56)",
+                    "desc": "No mesmo grupo de 8 números, subir a garantia de 3 para 4 exige 5 chaves em vez de 2. Se todos os 5 principais vencedores estiverem nos 8, pelo menos uma das 5 chaves obtém 4 ou 5 acertos. Distinção crucial entre acertos, prémio e lucro: acertar 4 principais não garante números extra nem um prémio superior ao custo total das 5 chaves jogadas.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "A garantia cessa se um único número sorteado ficar fora do grupo inicial ou se apagar/editar uma chave. Estrelas/extra nunca estão cobertos, o lucro líquido nunca é garantido e a cobertura de 5/5 é inferior ao sistema completo.",
+                "link": "../reduced-system/",
+                "linkLabel": "Abrir o guia dedicado do sistema reduzido →"
+              }
+            ]
+          },
+          {
+            "name": "Explorar o histórico",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Frequentes recentes",
+                "tier": "Pro",
+                "desc": "Prefira números frequentes nos sorteios recentes.",
+                "principle": "Pondera a seleção de acordo com a frequência recente de cada número na janela escolhida.",
+                "mechanism": "Conta as saídas de cada número (principais e extra) na janela recente selecionada (últimos 20, 50 ou 100 sorteios) e sorteia com peso (1 + 2 × frequência recente). Números recentes mais frequentes recebem maior peso, mantendo cada outro número pelo menos peso 1.",
+                "why": "Explorar em primeiro lugar os números mais frequentes na janela recente escolhida, mantendo todos os restantes selecionáveis.",
+                "detailIntro": "Este modelo conta as saídas de cada número numa janela recente (20, 50 ou 100 sorteios) e atribui o peso (1 + 2 × frequência recente). Números recentes mais frequentes recebem maior peso, mantendo todos os outros pelo menos peso 1.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Seleção dominada pelas altas frequências recentes",
+                    "desc": "Os números 7, 19, 28, 34 e 43 têm os pesos fictícios mais altos (23 até 17 contra 3 para um número com 1 saída), explicando a sua escolha aqui.",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Número moderado ou raro ainda possível",
+                    "desc": "A chave [7, 12, 19, 34, 46] mistura frequentes recentes (7, 19, 34) com um moderado (12, peso 11) e um raro (46, peso 5), porque a amostragem ponderada nunca exclui nenhum número.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Variação consoante o tamanho da janela",
+                    "desc": "Esta variante ponderada [14, 19, 28, 39, 43] mostra que vários resultados continuam possíveis e que alterar a janela (20 vs 100 sorteios) muda os pesos.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Uma frequência recente alta descreve apenas o período passado escolhido; não cria qualquer impulso para sorteios futuros independentes. Sem histórico, todos os pesos são iguais.",
+                "fictitiousHistory": "Neste histórico fictício de 50 sorteios: 7 (11 saídas), 19 (10), 28 (9), 34 (9) e 43 (8) foram os mais frequentes; seguem-se 14 (7) e 39 (6); 12 (5) é moderado; 46 (2) e 5 (1) são raros."
+              },
+              {
+                "icon": "❄️",
+                "title": "Menos frequentes",
+                "tier": "Pro",
+                "desc": "Prefira números pouco frequentes no histórico.",
+                "principle": "Atribui maior peso relativo aos números com menos saídas em todo o histórico carregado.",
+                "mechanism": "Mede o total de saídas de cada número em todo o histórico carregado e define o peso (1 + frequência máxima − frequência do número) para principais e extra. Números historicamente mais raros recebem maior peso relativo, sem nunca excluir outros nem supor compensação futura.",
+                "why": "Compor uma seleção orientada para os números estatisticamente mais raros no histórico disponível.",
+                "detailIntro": "Este modelo mede o total de saídas de cada número no histórico carregado e atribui o peso (1 + frequência máxima − frequência do número). Números com menos aparições passadas recebem maior peso relativo.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Foco nas contagens acumuladas mais baixas",
+                    "desc": "Os números 6, 14, 29, 37 e 48 carregam os maiores pesos fictícios (de 37 para o 6 até 29 para o 48, contra 1 para o 10).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Sorteio ponderado com um número mediano",
+                    "desc": "Em [6, 22, 29, 37, 41], o número médio 22 (peso 17) surge ao lado de quatro pouco frequentes, mostrando que a seleção continua probabilística e não fixa nos 5 mais raros.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Outra combinação de baixa frequência",
+                    "desc": "A chave [14, 29, 37, 41, 48] mostra outra seleção plausível da mesma tabela de baixas frequências.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "A raridade passada não cria qualquer « dívida por compensar » (os sorteios não têm memória). Além disso, mudanças históricas de regras que alargam o universo de números podem fazer os números altos parecer artificialmente raros.",
+                "fictitiousHistory": "Neste histórico acumulado fictício de 500 sorteios (máximo 68 saídas para o 10): 6 (32 saídas), 14 (35), 29 (37), 37 (39), 48 (40) e 41 (42) são os menos sorteados; 22 (52) está na média."
+              },
+              {
+                "icon": "⏱",
+                "title": "Ausentes há mais tempo",
+                "tier": "Pro",
+                "desc": "Prefira números que não saem há muitos sorteios.",
+                "principle": "Aumenta o peso de seleção dos números ausentes há mais sorteios consecutivos.",
+                "mechanism": "Conta quantos sorteios consecutivos decorreram desde a última saída de cada número (0 se saiu no último sorteio) e define o peso como (1 + atraso atual) para principais e extra. Ausências mais longas recebem maior peso, embora cada número conserve exatamente a mesma probabilidade oficial.",
+                "why": "Dar prioridade a números com longas ausências sem excluir os que saíram recentemente.",
+                "detailIntro": "O atraso de um número conta quantos sorteios consecutivos decorreram desde a sua última saída (0 se saiu no último sorteio). Este modelo define o peso como (1 + atraso atual), favorecendo longas ausências.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Centrado nas ausências mais longas",
+                    "desc": "Os números 9, 18, 26, 39 e 50 têm os maiores pesos fictícios (32 a 20, contra 1 para o número 4).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Mistura com um atraso moderado",
+                    "desc": "Aqui [9, 15, 18, 26, 44], o número 15 (atraso 6, peso 7) é sorteado com os mais atrasados porque cada número mantém peso positivo.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Segunda variante de longas ausências",
+                    "desc": "A seleção [18, 26, 39, 44, 50] troca o 9 pelo 44 (atraso 15, peso 16), ilustrando a variedade em sorteios ponderados.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Em sorteios independentes, um número ausente há 30 sorteios não está « atrasado para sair » nem é mais provável do que um sorteado ontem.",
+                "fictitiousHistory": "Neste histórico fictício: os atrasos atuais são 9 (31 sorteios ausente), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6) e 4 (0 sorteios, saiu no último)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Mistura histórica",
+                "tier": "Pro",
+                "desc": "Combine várias preferências históricas.",
+                "principle": "Preenche cada chave por etapas misturando frequências recentes, ausências atuais e acaso uniforme.",
+                "mechanism": "Preenche os lugares livres da chave em três etapas: primeiro até 2 números ponderados pela frequência recente, depois até 2 ponderados pela ausência atual e os restantes ao acaso uniforme (os extra alternam estas 3 regras). Favoritos já bloqueados reduzem os lugares tratados nestas etapas.",
+                "why": "Obter uma chave híbrida que reúne tendências recentes, atrasos e aleatoriedade numa só combinação.",
+                "detailIntro": "Em vez de uma única regra, a mistura histórica preenche os lugares livres da chave por fases: primeiro até 2 números ponderados pela frequência recente, depois até 2 ponderados pela ausência atual e os lugares restantes ao acaso uniforme. Favoritos bloqueados reduzem os lugares disponíveis para estas fases.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Mistura completa de 3 fases (2 + 2 + 1)",
+                    "desc": "Com 5 lugares livres: 7 e 34 vêm da fase 1 (frequência recente), 9 e 26 da fase 2 (longa ausência) e 15 preenche o 5.º lugar uniformemente.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Mistura alternativa 2 + 2 + 1",
+                    "desc": "Mesma regra com outros candidatos: 19 e 34 (frequentes recentes), 26 e 50 (longa ausência) e 41 (aleatório uniforme).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Como os favoritos alteram a mistura",
+                    "desc": "Se 4 e 42 já estiverem fixados como favoritos, restam apenas 3 lugares: 2 vão para frequência recente (7, 19) e apenas 1 para ausência (28), deixando 0 lugares uniformes.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Não impõe regras de paridade nem de soma central como o Perfil equilibrado, e os critérios quente/ausente podem variar conforme o histórico e os favoritos.",
+                "fictitiousHistory": "Neste histórico fictício: frequentes recentes = 7, 19, 34; longa ausência = 9, 26, 28, 50; exemplos neutros = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Pares históricos",
+                "tier": "Pro",
+                "desc": "Explore números que saíram juntos muitas vezes.",
+                "principle": "Pondera cada número seguinte pelas saídas passadas em conjunto com os números já escolhidos na chave.",
+                "mechanism": "Constrói uma matriz de coocorrências em todo o histórico carregado: sem números já bloqueados, a chave arranca ao acaso com um dos 10 pares historicamente mais frequentes. Cada número seguinte recebe peso (1 + soma das saídas passadas em conjunto com os números já escolhidos na chave) e os extra seguem os pesos recentes.",
+                "why": "Explorar pares e combinações de números que apareceram juntos nos sorteios anteriores.",
+                "detailIntro": "Ao começar sem números bloqueados, este modelo escolhe uniformemente entre os 10 pares mais sorteados juntos no histórico carregado. Cada número seguinte é ponderado por (1 + soma das suas coocorrências passadas com todos os números já escolhidos na chave).",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Cadeia de associações a partir do par (12, 27)",
+                    "desc": "O par fictício (12, 27) inicia a chave, seguido por 35, 41 e 48 devido às elevadas coocorrências acumuladas com os números já selecionados.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Outro par inicial do top 10 (5, 21)",
+                    "desc": "Partindo de outro par fictício do top 10 (5, 21), a afinidade acumulada favorece 14, 33 e 47 na matriz fictícia.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Número pouco associado ainda selecionável",
+                    "desc": "Em [8, 12, 27, 35, 49], o 49 continua a poder sair apesar de combinações raras porque o termo base (+1) mantém cada peso positivo.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "As coocorrências são contagens brutas não ajustadas pelas frequências individuais nem por alterações antigas às regras. Não implicam qualquer ligação física entre bolas nos sorteios futuros.",
+                "fictitiousHistory": "Neste histórico fictício de 300 sorteios: os pares (12, 27) (18 vezes juntos) e (5, 21) (16 vezes) estão no top 10 fictício. Com (12, 27), 35 (14 coocorrências), 41 (12) e 48 (11) saem frequentemente juntos; com (5, 21) lideram 14, 33 e 47; 8 e 49 têm apenas 1 coocorrência."
+              }
+            ]
+          },
+          {
+            "name": "Preferências de distribuição",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Distribuição por dezenas",
+                "tier": "Pro",
+                "desc": "Distribua números por várias dezenas.",
+                "principle": "Distribui os números por várias dezenas distintas limitando a repetição do mesmo último dígito.",
+                "mechanism": "Sorteia chaves uniformes até cobrir pelo menos 3 dezenas distintas (4 no Swiss Loto; de 1 a 50, o 50 conta em 41–50) com no máximo 2 números partilhando o mesmo último dígito (0–9). Se nenhuma chave cumprir ambas as regras em 1.000 tentativas (ou por bloqueios), recorre ao aleatório uniforme.",
+                "why": "Evitar agrupamentos numa única dezena ou demasiados números terminados no mesmo algarismo.",
+                "detailIntro": "Este modelo sorteia chaves uniformes até encontrar uma que abranja pelo menos 3 dezenas distintas (4 no Swiss Loto; de 1 a 50, o 50 integra 41–50) e no máximo 2 números com o mesmo algarismo final (0–9). Após 1.000 tentativas falhadas, recorre ao aleatório uniforme.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — 5 dezenas e 5 terminações distintas",
+                    "desc": "Verificado: um número em cada faixa (3, 14, 26, 38, 49), dando 5 dezenas distintas (≥ 3) e nenhuma terminação repetida (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — 5 dezenas com duas terminações iguais permitidas",
+                    "desc": "Em [7, 17, 23, 35, 41], todas as 5 dezenas estão cobertas e dois números terminam em 7 (7 e 17), respeitando o máximo de 2 terminações repetidas.",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — 4 dezenas e uma terminação repetida",
+                    "desc": "Em [2, 8, 24, 34, 49], dois números partilham 1–10 (2, 8), mas 4 dezenas são cobertas (≥ 3) e a terminação 4 aparece duas vezes (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Não verifica a soma total, paridade par/ímpar nem números consecutivos. Se bloqueios ou favoritos tornarem o perfil impossível em 1.000 tentativas, recorre ao aleatório uniforme."
+              },
+              {
+                "icon": "👑",
+                "title": "Evitar escolhas populares",
+                "tier": "Pro",
+                "desc": "Evite algumas escolhas comuns, como datas.",
+                "principle": "Afasta a seleção de números ligados a datas (1–31) e rejeita sequências de 3 consecutivos.",
+                "mechanism": "Pondera para longe de datas comuns de calendário: peso 3,5 acima de 31, peso 1,0 entre 13 e 31, e peso reduzido a 0,45 entre 1 e 12, rejeitando ainda sequências de 3 consecutivos (até 500 tentativas). Visa apenas reduzir o risco hipotético de partilha de prémios, sem alterar as probabilidades do sorteio.",
+                "why": "Privilegiar números altos menos jogados (> 31) para reduzir o risco teórico de partilhar eventuais prémios.",
+                "detailIntro": "Muitos jogadores escolhem aniversários e meses (1–12 e 1–31). Este modelo atribui peso 3,5 acima de 31, 1,0 entre 13 e 31 e 0,45 entre 1 e 12, rejeitando chaves com 3 números consecutivos.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Todos os números acima de 31",
+                    "desc": "Cada número (33, 36, 41, 45, 50) excede 31 (peso 3,5), evitando totalmente datas do calendário (1–31) sem 3 consecutivos.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Maioria > 31 com um número intermédio",
+                    "desc": "Em [19, 33, 38, 44, 49], quatro números são > 31 junto ao 19 (13–31, peso 1,0), mostrando que ≤ 31 tem menor peso mas não é proibido.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Número baixo ocasional ainda possível",
+                    "desc": "Aqui [11, 25, 34, 40, 47] inclui o 11 (peso 0,45) apesar do peso baixo, sem 3 consecutivos, demonstrando que a ponderação é probabilística.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Nunca aumenta as probabilidades de ganhar. Visa apenas partilhar prémios menos vezes caso outros joguem datas — algo não medido em apostas reais e mais limitado em jogos até 40 ou 42."
+              }
+            ]
+          },
+          {
+            "name": "Exploração avançada",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Ausência perto da média",
+                "tier": "Pro",
+                "desc": "Explore uma preferência experimental de ausências.",
+                "principle": "Modelo exploratório que favorece números cujo atraso atual está próximo do seu intervalo médio histórico.",
+                "mechanism": "Modelo exploratório que calcula o intervalo médio passado de cada número (sorteios totais ÷ frequência) e compara o atraso atual com essa média através de uma curva em sino (1 + 3 × exp(−2,5 × (rácio − 1)²)). O peso atinge o pico de 4 quando o atraso iguala a média e cai para 1 em atrasos muito curtos ou muito longos.",
+                "why": "Testar uma preferência em torno da proximidade à média histórica de forma puramente exploratória (sem ciclos reais).",
+                "detailIntro": "Para cada número já sorteado, este modelo calcula o seu intervalo médio (sorteios totais ÷ frequência) e compara o atraso atual com essa média. O peso atinge o pico de 4 quando atraso ≈ média, voltando a descer para 1 em atrasos muito curtos ou muito longos.",
+                "examples": [
+                  {
+                    "title": "Exemplo 1 — Atrasos próximos da média histórica",
+                    "desc": "Todos os 5 números (8, 16, 25, 36, 44) estão próximos de um rácio 1:1 entre atraso atual e intervalo médio fictício, perto do peso máximo de 4.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 2 — Número com atraso curto ainda selecionável",
+                    "desc": "Em [8, 12, 25, 36, 44], o número 12 (atraso 1) continua elegível porque o peso mínimo nunca desce abaixo de 1.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Exemplo 3 — Contraste com « Ausentes há muito tempo »",
+                    "desc": "Em [16, 25, 31, 36, 44], o número 31 (grande atraso 29, peso ~1,0) NÃO é favorecido aqui ao contrário de Ausentes há muito tempo, pois o seu atraso está muito acima da sua média passada.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Puramente exploratório: um intervalo médio passado não é um ciclo. Os números não regressam em ritmo fixo e mantêm probabilidade idêntica independentemente do atraso.",
+                "fictitiousHistory": "Neste histórico fictício de 500 sorteios: 8 (média 10,0 / atraso 10), 16 (9,6 / 10), 25 (10,4 / 9), 36 (10,0 / 11) e 44 (9,8 / 9) rondam o rácio 1 (peso ~3,9–4,0); 12 (média 10,0 / atraso 1, peso ~1,4) é demasiado recente e 31 (média 10,0 / atraso 29, peso ~1,0) ultrapassa muito a sua média."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Dominar o sistema reduzido verificado",
+      "summary": "Cubra um conjunto de 7 a 12 números com menos apostas do que um jogo múltiplo completo, sob condição de garantia nos números principais (modo Pro).",
+      "intro": "O Sistema reduzido verificado é uma ferramenta combinatória do modo Pro (mensal ou anual). Constrói um número reduzido de apostas a partir de um grupo alargado de 7 a 12 números, garantindo um escalão mínimo apenas se os números vencedores constarem do seu conjunto — sem nunca prever nem prometer prémios.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Ativar o modelo e escolher a garantia",
+          "body": "Selecione «Sistema reduzido verificado» no gerador para abrir o painel de configuração dedicado:",
+          "bullets": [
+            "Seletor de estratégia: ative «Sistema reduzido verificado» (incluído no modo Pro).",
+            "Distintivo «ÓTIMO» e princípio: reduz o número de apostas necessárias verificando matematicamente a cobertura.",
+            "Acertos garantidos sob condições: escolha entre Garantia 4 (se 5 premiados entre os seus números) e Garantia 3 conforme o orçamento."
+          ],
+          "example": "Com um conjunto de 8 números EuroMillions e Garantia 4, o LotoExpert gera um sistema verificado em apenas 5 apostas.",
+          "callout": "Garantia condicional",
+          "caption": "Seleção da estratégia Sistema reduzido verificado e do nível de garantia pretendido."
+        },
+        "build-pool": {
+          "title": "Compor o seu conjunto de 7 a 12 números",
+          "body": "Defina o grupo inicial de números principais sobre o qual o sistema reduzido irá calcular a cobertura:",
+          "bullets": [
+            "Contador «Números do sistema» (ex. 8/12) e botão «Limpar» para recomeçar do zero.",
+            "Sorteio automático por modelo («Aleatório» + «Sortear») e ajuste do tamanho do conjunto entre Mín (7) e Máx (12).",
+            "Grelha interativa: toque nos números para os adicionar ou remover manualmente. Para EuroMillions, lembre-se também de escolher as suas 2 estrelas logo abaixo antes de gerar."
+          ],
+          "callout": "Conjunto de 7 a 12",
+          "caption": "Construção de um conjunto de 8 números EuroMillions no painel Sistema reduzido verificado."
+        },
+        "generate-validate": {
+          "title": "Gerar, rever e jogar as suas apostas reduzidas",
+          "body": "Inicie a geração para obter de imediato todo o sistema otimizado no painel direito:",
+          "bullets": [
+            "Resumo do conjunto: indica quantos números distintos são cobertos (aqui 8 em 50) e a taxa de sobreposição entre apostas.",
+            "Cartões com etiqueta «Sistema reduzido verificado»: cada aposta mostra a pontuação de perfil, paridade, soma e controlo histórico.",
+            "Ações por aposta: clique em «Validar», «Analisar e Editar», «Copiar» ou «Eliminar».",
+            "Barra global em baixo: crie um bilhete com «Jogar», copie tudo com «Copiar» ou reinicie com «Eliminar tudo»."
+          ],
+          "callout": "Sistema pronto",
+          "caption": "5 apostas reduzidas EuroMillions geradas, prontas a rever e guardar num bilhete.",
+          "bodyAndroid": "Inicie a geração e desloque para baixo para ver o sistema reduzido verificado completo:"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Ler estatísticas e gráficos",
+      "summary": "Explore a visão geral, os 9 gráficos visuais (2 em modo Free, 7 em modo Pro) e a classificação completa sobre o histórico oficial.",
+      "intro": "O ecrã Estatísticas reúne 9 gráficos interativos para observar a distribuição real dos sorteios passados: 2 estão acessíveis em modo Free (Frequências e Paridade e Dezenas) e 7 estão incluídos no modo Pro (mensal ou anual).",
+      "steps": {
+        "choose-scope": {
+          "title": "Escolher a lotaria, a origem e ler a visão geral",
+          "body": "No topo do ecrã, defina o âmbito da análise antes de consultar os indicadores principais e a barra dos 9 gráficos:",
+          "bullets": [
+            "Seletor de lotaria: escolha o jogo (aqui EuroMillions; as estrelas são analisadas desde 27.09.2016 com 12 estrelas).",
+            "Origem dos sorteios: alterne entre «Sorteios oficiais» e as suas próprias apostas guardadas para comparar hábitos.",
+            "Cartão «Visão geral»: período abrangido, total de sorteios na base (2 009), soma média (zona Smart) e distribuição média pares/ímpares.",
+            "«Análises e Gráficos Visuais»: os 9 separadores de gráficos e o botão ℹ️ («Compreender este gráfico») para ler a ajuda."
+          ],
+          "example": "Consulte os 2 009 sorteios EuroMillions guardados localmente, com a soma média (127,7) calculada automaticamente.",
+          "callout": "Âmbito",
+          "caption": "Seletor EuroMillions, origem dos sorteios, visão geral e barra de 9 gráficos."
+        },
+        "read-charts": {
+          "title": "Analisar paridade e dezenas num relance",
+          "body": "O separador «Paridade e Dezenas» (incluído em modo Free) ilustra a distribuição global dos sorteios históricos:",
+          "bullets": [
+            "Separador ativo «Paridade e Dezenas»: mude de gráfico com um clique (2 gráficos Free e 7 gráficos Pro).",
+            "Gráfico circular «Paridade»: mostra a proporção dos perfis pares/ímpares (por ex. 3I/2P e 2I/3P dominam claramente).",
+            "Barras «Dezenas»: compara a percentagem acumulada por intervalo (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Rode o dispositivo para a horizontal para obter uma vista gráfica alargada.",
+          "windowsTip": "Aproveite a largura do ecrã para mostrar simultaneamente o gráfico circular e as barras por dezenas.",
+          "callout": "Gráficos",
+          "caption": "Distribuição de paridade (circular) e dezenas no histórico EuroMillions."
+        },
+        "compare-pool": {
+          "title": "Separar números principais / estrelas e ler a classificação",
+          "body": "Abaixo dos gráficos, a secção «Frequências e classificação» detalha cada número com a sua frequência exata:",
+          "bullets": [
+            "Seletor «Conjunto de números»: examine em separado os números principais (1–50) e as estrelas EuroMillions (1–12).",
+            "Cabeçalho «Frequências e classificação»: expansível/recolhível para focar as tabelas detalhadas.",
+            "Classificação detalhada: ordene por «Mais sorteados», «Menos sorteados» ou atrasos com barra visual, percentagem e contagem exata (ex. 231×)."
+          ],
+          "callout": "Classificação",
+          "caption": "Seletor de conjunto, tipo de ordenação e frequências absolutas detalhadas."
+        }
+      },
+      "catalog": {
+        "title": "Os 9 gráficos de análise",
+        "intro": "Aqui estão os 9 gráficos disponíveis no LotoExpert: 2 incluídos no modo Free e 7 reservados ao modo Pro (mensal ou anual). Clique para abrir a ajuda completa da aplicação e a captura.",
+        "contextNote": "O seletor Números / Estrelas adapta a análise aos números complementares (Frequência de Números Complementares / Estrelas). Em Definições também pode ocultar ou reordenar os gráficos apresentados em Estatísticas.",
+        "labels": {
+          "understand": "Compreender este gráfico"
+        },
+        "groups": [
+          {
+            "name": "Gráficos incluídos no modo Free (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Histograma de frequências",
+                "tier": "Free",
+                "desc": "Consultar a contagem de saídas de cada número no período de análise escolhido.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Consultar a contagem de saídas de cada número no período de análise escolhido."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Barras douradas: Os números mais frequentes («Quentes»).",
+                      "🔵 Barras ciano: Os números menos frequentes («Frios»).",
+                      "➖ Linha tracejada: A média teórica esperada.",
+                      "👆 Toque numa barra para ver o número exato de sorteios e a respetiva percentagem."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Alterne entre os filtros (80 sorteos, 1 ano, todo o histórico) para distinguir boa forma recente de tendências longas."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Equilíbrio Paridade e Distribuição das Dezenas",
+                "tier": "Free",
+                "desc": "Visualizar a proporção histórica dos sorteios por perfil de paridade e grupos de dezenas.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Visualizar a proporção histórica dos sorteios por perfil de paridade e grupos de dezenas."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Anel / Donut: Percentagens históricas das famílias (ex. 3P/2I vs 5P/0I).",
+                      "📊 Histograma de dezenas: Saídas acumuladas por grupo de dez (1-9, 10-19, 20-29...)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Este gráfico demonstra visualmente que sorteios extremos (ex. todos pares ou todos na mesma dezena) representam menos de 3 % de todo o histórico."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Gráficos avançados do modo Pro (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Mapa Térmico da Tômbola",
+                "tier": "Pro",
+                "desc": "Visualizar num ápice a «temperatura» estatística de toda a tômbola numa única matriz.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Visualizar num ápice a «temperatura» estatística de toda a tômbola numa única matriz."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟦 Azul-gelo: Números muito frios (poucas saídas).",
+                      "🟩 Verde / Ciano: Números com frequência média equilibrada.",
+                      "🟧 Laranja-âmbar: Números frequentes e ativos.",
+                      "🟥 Vermelho vivo: Os números mais sorteados do histórico.",
+                      "🔢 Cada quadrícula: Número em cima, total de saídas em baixo.",
+                      "🟣 Moldura violeta: Destaca os números da sua aposta."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "O mapa térmico é ideal para identificar rapidamente setores inteiros esquecidos ou sobredimensionados."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Soma dos sorteios e Zona de equilíbrio",
+                "tier": "Pro",
+                "desc": "Observar a evolução cronológica da soma das bolas saída a saída.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Observar a evolução cronológica da soma das bolas saída a saída."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Curva temporal: A soma de cada um dos últimos 80 sorteios.",
+                      "🟩 Faixa verde central: A zona de equilíbrio ideal que concentra perto de 70 % dos sorteios históricos.",
+                      "🔴 Pontos fora da faixa: Sorteios invulgares com somas muito baixas ou muito altas."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEJO",
+                    "paragraphs": [
+                      "Repare como a curva regressa sempre à faixa central verde: anomalias de soma raramente persistem em sorteios consecutivos."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Cronologia e Intervalos do Número",
+                "tier": "Pro",
+                "desc": "Examinar o ritmo de saída e os intervalos de repouso de um determinado número ao longo do tempo.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Examinar o ritmo de saída e os intervalos de repouso de um determinado número ao longo do tempo."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📍 Pontos de impacto: Cada sorteio preciso em que a bola saiu.",
+                      "📏 Barras de intervalo: Número de sorteios sem saída entre duas aparições consecutivas.",
+                      "🏷️ Indicadores: Atraso em curso, média histórica e maior ausência registada."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Permite verificar se um número tende a sair em sequências curtas («rajadas») ou segundo ciclos de intervalo mais longos."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Pares e saídas conjuntas",
+                "tier": "Pro",
+                "desc": "Descobrir que pares de números saíram juntos com mais frequência na história da lotaria.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Descobrir que pares de números saíram juntos com mais frequência na história da lotaria."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "👥 Lista ordenada: As duplas mais frequentes por ordem decrescente de saídas.",
+                      "📊 Barras horizontais: Percentagem de saídas conjuntas face ao total analisado.",
+                      "👆 Toque numa dupla para ver as respetivas estatísticas."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Identificar sinergias repetidas é um método comum para conceber desdobramentos e apostas permanentes."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Intervalos e Atrasos atuais",
+                "tier": "Pro",
+                "desc": "Ordenar todos os números segundo o seu tempo de ausência atual face ao seu recorde histórico.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Ordenar todos os números segundo o seu tempo de ausência atual face ao seu recorde histórico."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Barras verdes: Intervalo padrão (saída recente).",
+                      "🟠 Barras laranjas: Atraso moderado (entre 50 % e 80 % do recorde).",
+                      "🔴 Barras vermelhas: Atraso crítico (> 80 % do recorde de ausência).",
+                      "➖ Marcação dourada: O maior atraso jamais registado para essa bola."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Ausências passadas não garantem saídas futuras, mas seguir recordes ajuda a acompanhar equilíbrios de longo prazo."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Distribuição de Terminações (0 a 9)",
+                "tier": "Pro",
+                "desc": "Analisar a frequência de cada algarismo final (unidades de 0 a 9) em todos os sorteios.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Analisar a frequência de cada algarismo final (unidades de 0 a 9) em todos os sorteios."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Barras violetas: Número real de saídas de cada terminação (...0, ...1, ...9).",
+                      "🟢 Traços verdes de referência: O valor teórico segundo a tômbola (ex. em 49 bolas, a terminação 0 tem 4 bolas = 8,16 %, as outras têm 5 = 10,2 %).",
+                      "👆 Toque numa barra para comparar observação e teoria."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Evite apostas onde todos os números terminam no mesmo algarismo (ex. 3, 13, 23, 33, 43)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Amplitude do Sorteio (Máx - Mín)",
+                "tier": "Pro",
+                "desc": "Medir a dispersão numérica total do sorteio (diferença entre o número mais alto e o mais baixo sorteado).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Medir a dispersão numérica total do sorteio (diferença entre o número mais alto e o mais baixo sorteado)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Curva temporal: A amplitude de cada sorteio nos últimos 80 eventos.",
+                      "🟩 Faixa verde: Intervalo ótimo onde cai a maioria dos sorteios reais (ex. 28 a 44).",
+                      "⚠️ Picos extremos: Sorteios muito concentrados numa metade ou demasiado afastados."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Certifique-se de que a amplitude da sua aposta cai na faixa verde para uma dispersão equilibrada no boletim."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Verificar uma combinação",
+      "summary": "Teste os seus números face ao histórico oficial, explore a auditoria visual e edite diretamente uma aposta enviada do Gerador.",
+      "intro": "Antes ou depois de jogar, o Verificador compara a sua combinação com os sorteios anteriores e oferece uma auditoria visual interativa (2 gráficos em modo Free, 7 gráficos avançados em modo Pro). Também o pode abrir diretamente a partir de qualquer aposta do Gerador.",
+      "steps": {
+        "enter-grid": {
+          "title": "Introduzir uma aposta e iniciar a análise",
+          "body": "Escolha a lotaria e componha a sua combinação completa na grelha interativa:",
+          "bullets": [
+            "Seletor de lotaria e grelha interativa: escolha EuroMillions, depois 5 números principais (1–50) e 2 estrelas (1–12).",
+            "Botão «Verificar o histórico»: ativo assim que a seleção estiver completa (5/5 e 2/2) para lançar a comparação.",
+            "Interruptor «Análise automática»: atualiza o relatório e os gráficos assim que a combinação estiver completa."
+          ],
+          "example": "Para EuroMillions, escolha 5 números entre 1 e 50 e 2 estrelas entre 1 e 12.",
+          "callout": "Introdução rápida",
+          "caption": "Seleção completa EuroMillions (5/5 e 2/2), botão de verificação e separadores de auditoria visual."
+        },
+        "past-matches": {
+          "title": "Consultar o relatório histórico completo",
+          "body": "O painel «Relatório histórico» verifica imediatamente a sua aposta em todos os sorteios oficiais guardados:",
+          "bullets": [
+            "Cabeçalho «Relatório histórico»: expansível ou recolhível para manter uma vista limpa enquanto edita.",
+            "Veredito imediato: indica se a combinação de 5 números já saiu e resume as ocorrências nos 2 009 sorteios oficiais.",
+            "Detalhe por escalão e datas exatas: lista correspondências passadas (5, 4 ou 3 números, com ou sem estrelas) e mostra a data de cada sorteio."
+          ],
+          "callout": "Histórico",
+          "caption": "Relatório histórico detalhado com veredito global, escalões e datas exatas."
+        },
+        "audit-gauges": {
+          "title": "Explorar a auditoria visual e ajustar um número",
+          "body": "A Auditoria Visual e Benchmarking Estatístico compara a sua aposta ao histórico (Frequências e Paridade em modo Free; 7 gráficos adicionais em modo Pro) e permite trocar um número na hora:",
+          "bullets": [
+            "Seletor «Números / Estrelas» e ordenação: examine números principais ou estrelas por ordem numérica ou frequência decrescente.",
+            "Gráfico interativo: os seus 5 números surgem destacados a roxo face à média histórica (arraste ou toque para trocar).",
+            "Botão «Substituir número»: aplica de imediato a troca escolhida nos seletores acima."
+          ],
+          "androidTip": "Deslize para baixo após a grelha para visualizar a auditoria visual completa.",
+          "windowsTip": "Os seletores de substituição e o gráfico interativo aparecem lado a lado com a sua combinação.",
+          "callout": "Auditoria visual",
+          "caption": "Gráfico de auditoria de frequências com números destacados e ferramenta de substituição rápida."
+        },
+        "from-generator": {
+          "title": "Abrir uma aposta diretamente a partir do Gerador",
+          "body": "Para rever ou afinar uma aposta recém-gerada sem a voltar a digitar, abra o Verificador a partir do cartão dela no Gerador:",
+          "bullets": [
+            "Cartão da aposta gerada (aqui #3): identifique a aposta a rever ou ajustar no painel direito.",
+            "Pré-visualização histórica rápida: indica logo se a combinação principal já saiu e quantas correspondências de 5, 4 ou 3 números existem.",
+            "Botão «Analisar e Editar»: abre imediatamente essa aposta no Verificador em sessão ligada ao Gerador."
+          ],
+          "callout": "A partir do Gerador",
+          "caption": "Botão «Analisar e Editar» numa aposta EuroMillions gerada."
+        },
+        "return-to-generator": {
+          "title": "Validar as alterações e regressar ao Gerador",
+          "body": "Quando o Verificador é aberto a partir do Gerador, um modo de edição seguro permite testar ajustes antes de os aplicar:",
+          "bullets": [
+            "Faixa de sessão ligada: relembra no topo o número e a lotaria em edição («#1 • EuroMillions — Verificação e Edição a partir do Gerador»).",
+            "Botão «✓ Validar e Regressar»: substitui a aposta no Gerador pela combinação modificada.",
+            "Botão «‹ Regressar ao gerador sem aplicar»: descarta os testes atuais e mantém a aposta original intacta."
+          ],
+          "callout": "Ida e volta",
+          "caption": "Sessão ligada ao Gerador com faixa superior, gráfico de troca e botões de regresso."
+        }
+      },
+      "catalog": {
+        "title": "Os 9 gráficos de auditoria visual",
+        "intro": "Aqui estão os 9 gráficos de auditoria disponíveis no Verificador: 2 incluídos no modo Free (Frequências e Paridade) e 7 reservados ao modo Pro (mensal ou anual). Abra cada ficha para ver a captura dedicada e a explicação completa da aplicação.",
+        "contextNote": "Por predefinição, são apresentados 5 gráficos de auditoria no Verificador. Pode ativar ou ocultar os 9 gráficos a qualquer momento em Definições → Lotarias → Gráficos de auditoria.",
+        "labels": {
+          "understand": "Compreender este gráfico"
+        },
+        "groups": [
+          {
+            "name": "Gráficos de auditoria incluídos no modo Free (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Frequências (1 a N)",
+                "tier": "Free",
+                "desc": "Posicionar os números da sua aposta no espectro geral de saídas da lotaria.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Posicionar os números da sua aposta no espectro geral de saídas da lotaria."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Barras douradas: Números muito frequentes («Quentes»).",
+                      "🔵 Barras ciano: Números pouco frequentes («Frios»).",
+                      "🟣 Contorno violeta néon: Destaca os números da sua seleção.",
+                      "➖ Linha média: A média teórica esperada se todas as bolas saíssem por igual."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Os sorteios reais costumam misturar números regulares e números mais discretos.",
+                      "⚠️ As frequências passadas não alteram as probabilidades do próximo sorteio."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Distribuição de Paridade e Dezenas",
+                "tier": "Free",
+                "desc": "Analisar o equilíbrio entre pares/ímpares e a distribuição por grupos de dez da sua aposta.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Analisar o equilíbrio entre pares/ímpares e a distribuição por grupos de dez da sua aposta."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Anel / Donut de paridade: Proporções históricas. Um ponto violeta posiciona a sua aposta.",
+                      "📊 Barras horizontais de dezenas: Saídas por faixas (1-9, 10-19...). Pontos violetas indicam os seus números."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Privilegie padrões equilibrados (2P/3I ou 3P/2I) e distribua os números por pelo menos 3 ou 4 dezenas."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Gráficos de auditoria avançados do modo Pro (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "Radar de Conformidade (6 eixos)",
+                "tier": "Pro",
+                "desc": "Avaliar o equilíbrio estatístico geral da sua combinação em 6 critérios fundamentais em simultâneo (Pares/Ímpares, Dezenas, Soma, Atrasos, Séries e Dispersão).",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Avaliar o equilíbrio estatístico geral da sua combinação em 6 critérios fundamentais em simultâneo (Pares/Ímpares, Dezenas, Soma, Atrasos, Séries e Dispersão)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟩 Polígono verde-escuro de fundo: O perfil ideal de um sorteio harmonioso.",
+                      "🔷 Forma colorida traçada: A sua seleção atual com os valores obtidos em cada eixo.",
+                      "🕸️ Anéis concêntricos (25 %, 50 %, 75 %, 100 %): A escala de conformidade.",
+                      "👆 Toque em qualquer eixo para ver a comparação numérica entre a sua aposta e o valor recomendado."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Procure uma forma aberta e equilibrada. Um eixo recolhido para o centro (0) revela um desequilíbrio acentuado."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Distribuição das somas",
+                "tier": "Pro",
+                "desc": "Verificar se a soma dos seus números respeita a curva de Gauss onde cai a maioria dos sorteios.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Verificar se a soma dos seus números respeita a curva de Gauss onde cai a maioria dos sorteios."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Curva em sino cinzenta: Distribuição matemática de todas as somas possíveis.",
+                      "🟩 Zona verde («Zona ideal»): Intervalo onde cai cerca de 70 % dos sorteios históricos.",
+                      "📍 Marcador vertical: A sua aposta. Verde («Ideal») no centro, vermelho («Extremo») fora da curva."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Mantenha-se no centro da zona verde. Somas minúsculas ou gigantescas têm uma probabilidade combinada ínfima."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Gráfico de Afinidade de Duplas",
+                "tier": "Pro",
+                "desc": "Analisar a frequência histórica com que cada par de números apareceu em conjunto num mesmo sorteio.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Analisar a frequência histórica com que cada par de números apareceu em conjunto num mesmo sorteio."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Bolas violetas: Os seus números dispostos em círculo.",
+                      "🟧 Linhas grossas douradas: Duplas com afinidade muito alta (sorteadas juntas com grande frequência).",
+                      "🟩 Linhas verde-esmeralda: Duplas com afinidade sólida e regular.",
+                      "⚪ Linhas cinzentas discretas: Duplas neutras ou inéditas.",
+                      "👆 Toque numa linha para consultar os sorteios partilhados e a respetiva percentagem."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Uma combinação equilibrada conjuga duplas consagradas com combinações novas."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Barómetro de Dinâmica (Momento)",
+                "tier": "Pro",
+                "desc": "Avaliar o ritmo recente de cada número face à sua média histórica global.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Avaliar o ritmo recente de cada número face à sua média histórica global."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Barra azul superior: Frequência global em todo o histórico.",
+                      "🟢/🟠 Barra dinâmica inferior: Frequência nos sorteios recentes. Verde («Em alta») se acelerar, laranja («Em baixa») se abrandar.",
+                      "🏷️ Estado à direita: Diagnóstico rápido («Em alta», «Neutro», «Em baixa»)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Associe números em excelente momento recente a números estáveis para garantir o equilíbrio."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Indicador de Intervalos e Atrasos",
+                "tier": "Pro",
+                "desc": "Acompanhar o tempo de ausência de cada número face aos seus recordes históricos.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Acompanhar o tempo de ausência de cada número face aos seus recordes históricos."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Barra verde: Intervalo padrão (saída recente).",
+                      "🟠 Barra laranja: Atraso moderado (acima da média habitual).",
+                      "🔴 Barra vermelha: Atraso crítico (perto do recorde de ausência).",
+                      "➖ Marcação dourada: O recorde absoluto de sorteios sem sair."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Evite combinações compostas exclusivamente por números em alerta vermelho de atraso."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Cronologia de Coincidências (Prémios pasados)",
+                "tier": "Pro",
+                "desc": "Verificar se a sua combinação ou partes dela (2, 3, 4, 5 acertos) já saíram em sorteios anteriores.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Verificar se a sua combinação ou partes dela (2, 3, 4, 5 acertos) já saíram em sorteios anteriores."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📅 Eixo cronológico horizontal: Dos sorteios mais antigos à esquerda aos mais recentes à direita.",
+                      "🟡 Barras douradas: Sorteios com 5 ou 6 números coincidentes.",
+                      "🔴 Barras vermelhas: Sorteios com 4 acertos.",
+                      "🟠 Barras laranjas: Sorteios com 3 acertos.",
+                      "🔵 Barras ciano: Sorteios com 2 acertos.",
+                      "👆 Toque numa barra para ver a data e os números que coincidiram."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSEJO",
+                    "paragraphs": [
+                      "Uma combinação completa de 5 ou 6 números quase nunca se repetiu de forma idêntica na história."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Análise Espacial de Dispersão",
+                "tier": "Pro",
+                "desc": "Visualizar a distribuição geométrica dos seus números na aposta física do boletim.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 OBJETIVO",
+                    "paragraphs": [
+                      "Visualizar a distribuição geométrica dos seus números na aposta física do boletim."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 ELEMENTOS VISUAIS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Quadrículas violetas: Os seus números assinalados no boletim.",
+                      "🎯 Alvo dourado central: O baricentro geométrico (centro de gravidade) da sua seleção.",
+                      "🟡 Círculo pontilhado dourado: O raio de dispersão global dos números.",
+                      "🏷️ Diagnóstico no topo: Avaliação (ex. «Distribuição harmoniosa» ou «Demasiado agrupado»)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 CONSELHO",
+                    "paragraphs": [
+                      "Evite concentrar números num único canto ou traçar figuras óbvias (linhas, diagonais)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Acompanhar os seus bilhetes e prémios",
+      "summary": "Registe as apostas jogadas, acompanhe os montantes apostados, o balanço líquido, a sincronização entre dispositivos e os prémios detetados.",
+      "intro": "O módulo Bilhetes centraliza os seus boletins jogados, sincroniza-os entre dispositivos (até 3 com conta ligada) e compara-os automaticamente com os resultados oficiais disponíveis. Apenas o talão oficial do operador é válido para pagamento de prémios.",
+      "steps": {
+        "save-ticket": {
+          "title": "Guardar um bilhete a partir do Gerador",
+          "body": "Valide as suas apostas favoritas no Gerador e guarde-as como bilhete para acompanhar automaticamente o sorteio associado:",
+          "bullets": [
+            "Contador de validação («3/5 validada(s)»): confirma no canto superior direito quantas apostas estão prontas a jogar.",
+            "Distintivo «✓ Validada» (e botão «Validar»): seleciona as apostas que pretende integrar no bilhete.",
+            "Botão «Jogar» na barra de ações: cria o bilhete associado ao sorteio EuroMillions correto e ao respetivo custo unitário."
+          ],
+          "example": "Adicione as suas apostas EuroMillions para o sorteio de terça ou sexta em poucos segundos.",
+          "callout": "Botão Jogar",
+          "caption": "Validação e registo de apostas a partir do Gerador."
+        },
+        "track-status": {
+          "title": "Consultar apostas, balanço líquido, alertas e filtros",
+          "body": "O ecrã Bilhetes & Prémios resume todo o acompanhamento orçamental e o estado de sincronização dos seus boletins:",
+          "bullets": [
+            "Cabeçalho «Bilhetes & Prémios»: estado da sincronização na nuvem, botão «+ Novo bilhete» e atualização manual.",
+            "4 indicadores orçamentais: Total apostado, Prémios recebidos, Balanço líquido e Taxa de retorno calculados automaticamente.",
+            "Banner de alerta «2 prémios detetados»: destaca prémios por rever com o distintivo «Ação necessária» (alertas push no modo Pro).",
+            "Filtros por jogo / estado e «Fecho automático»: veja apenas «Todos os jogos» ou «Prémios por validar» e recolha cartões abertos."
+          ],
+          "callout": "Controlo orçamental",
+          "caption": "Painel Bilhetes & Prémios com indicadores, alerta de prémio e filtros."
+        },
+        "check-prizes": {
+          "title": "Rever e validar um prémio detetado",
+          "body": "Expanda um bilhete premiado para comparar cada número com o sorteio oficial antes de confirmar o prémio após verificação no talão físico ou do operador:",
+          "bullets": [
+            "Cartão do bilhete premiado EuroMillions: data do sorteio oficial, combinação sorteada e etiqueta «Prémio oficial: 10,80 €».",
+            "Aposta expandida com acertos a verde: números e estrelas premiados em destaque e escalão atingido («Escalão 9 (3 + 1★)»).",
+            "Botão «Receber»: regista o prémio nas suas estatísticas orçamentais apenas depois de verificar o talão oficial.",
+            "Ações rápidas: «Repetir este prémio», «Copiar», «Eliminar» e «Limpar concluídos» em baixo para manter o histórico limpo."
+          ],
+          "callout": "Prémios detetados",
+          "caption": "Bilhete EuroMillions premiado expandido com acertos a verde, escalão e ações rápidas."
+        }
+      }
+    },
+    "draws": {
+      "title": "Consultar o histórico de sorteios",
+      "summary": "Explore os sorteios oficiais guardados localmente, filtre por ano e sincronize ou registe um sorteio no menu ⋮.",
+      "intro": "A secção Sorteios reúne os resultados oficiais armazenados no dispositivo para consulta rápida mesmo offline, com alerta direto se algum bilhete tiver prémio.",
+      "steps": {
+        "browse-history": {
+          "title": "Percorrer os últimos resultados oficiais",
+          "body": "Selecione a sua lotaria para ver os sorteios mais recentes, eventuais prémios detetados e indicadores de cada combinação:",
+          "bullets": [
+            "Contador de sorteios («105 / 2009 sorteios»): indica quantos resultados são exibidos face ao histórico local completo.",
+            "Seletor de lotaria (EuroMillions): troque de jogo e veja acima o aviso se houver prémios por validar.",
+            "Cartão «Último sorteio»: data, distintivo «Prémio ganho! (10,80 €)» se houver bilhete premiado, 5 números principais e 2 estrelas.",
+            "Indicadores «Σ • ímpares» e caixote do lixo: soma total, número de ímpares e eliminação individual de um sorteio."
+          ],
+          "example": "Cada linha EuroMillions apresenta a data, os 5 números principais, as 2 estrelas e o ícone de bilhete quando jogou nesse sorteio.",
+          "callout": "Último sorteio",
+          "caption": "Histórico cronológico EuroMillions com alerta de prémio, soma, paridade e ações."
+        },
+        "filter-period": {
+          "title": "Filtrar por período ou por ano",
+          "body": "Abra o filtro de período para reduzir a lista e encontrar rapidamente um sorteio específico:",
+          "bullets": [
+            "Botão de filtro («Últimos 365 dias»): abre a janela «Ano» para escolher o intervalo apresentado.",
+            "Opção ativa («Últimos 365 dias ✓»): apresenta por predefinição o último ano móvel.",
+            "Seleção por ano (2026, 2025, 2024…): percorra de imediato um ano específico do histórico oficial."
+          ],
+          "callout": "Filtro ano",
+          "caption": "Janela de filtragem por período móvel ou por ano específico."
+        },
+        "sync-manual": {
+          "title": "Sincronizar, registar ou purgar sorteios",
+          "body": "O menu de opções (⋮) no canto superior direito reúne todas as ações de gestão da base local para a lotaria ativa:",
+          "bullets": [
+            "Botão de opções «⋮»: abre o menu contextual do jogo ativo (aqui EuroMillions).",
+            "«Registar sorteio»: adiciona manualmente um resultado para o testar de imediato offline.",
+            "«Sincronizar» e «Purgar»: obtém os últimos resultados oficiais publicados ou reinicia a base local do jogo selecionado."
+          ],
+          "callout": "Menu ⋮",
+          "caption": "Menu de opções EuroMillions: Registar sorteio, Sincronizar e Purgar."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Conta, sincronização e notificações",
+      "summary": "Sincronize os seus bilhetes até 3 dispositivos, gira alertas opcionais e guarde uma cópia de segurança em JSON.",
+      "intro": "Uma conta LotoExpert é totalmente opcional em modo Free, mas ativa a sincronização multidispositivo (até 3 dispositivos Android e Windows), o acompanhamento na nuvem e os alertas opcionais.",
+      "steps": {
+        "create-account": {
+          "title": "Aceder à conta e proteger a sessão",
+          "body": "A partir de Definições → Dados, ligue a sua conta LotoExpert para partilhar bilhetes e acesso Pro ativo entre Windows e Android:",
+          "bullets": [
+            "Subseparador «💾 Dados»: centraliza a conta, os dispositivos autorizados, a base local e as cópias de segurança.",
+            "Cartão «Conta e Licença multidispositivo»: mostra o seu endereço ligado (exemplo@lotoexpert.app), o estado Pro ativo e os botões «Restaurar compras» / «Atualizar».",
+            "Interruptor «Início biométrico»: protege o acesso à conta por impressão digital ou reconhecimento facial."
+          ],
+          "callout": "Conta e Pro",
+          "caption": "Definições → Dados: conta ligada, estado Pro e início biométrico."
+        },
+        "manage-devices": {
+          "title": "Gerir até 3 dispositivos autorizados",
+          "body": "A sua conta funciona em simultâneo até 3 dispositivos (Android e Windows) com controlo remoto de cada sessão:",
+          "bullets": [
+            "Contador «Dispositivos autorizados (2 / 3)»: indica quantas vagas estão ocupadas atualmente na conta.",
+            "Lista de dispositivos ligados: identifica o equipamento atual («PC Windows (exemplo)») e permite terminar sessão noutro («Smartphone Android (exemplo)») a qualquer momento.",
+            "Botão «Gerir notificações»: abre o ecrã dedicado às preferências de alertas e ao histórico da conta."
+          ],
+          "callout": "Máx. 3 dispositivos",
+          "caption": "Lista de dispositivos autorizados (2 / 3), saída remota e acesso às notificações.",
+          "bulletsAndroid": [
+            "Dispositivo atual («Este dispositivo»): mostra o seu telemóvel Android e a data da última sincronização.",
+            "Outro dispositivo ligado («PC Windows (exemplo)»): toque em «Desconectar» para revogar o acesso remotamente.",
+            "Botão «Gerir notificações»: abre o ecrã dedicado às preferências de alertas e ao histórico da conta."
+          ]
+        },
+        "notifications": {
+          "title": "Configurar notificações e consultar o histórico",
+          "body": "Os alertas são totalmente opcionais e sincronizados em toda a conta:",
+          "bullets": [
+            "Nota PC / Android: no Windows, as definições aplicam-se a toda a conta, alimentam o histórico abaixo e ativam notificações push nos telemóveis Android ligados.",
+            "6 categorias ativáveis: Segurança da conta, Prémios — Pro, Prémios da comunidade, Grandes jackpots, Resultados dos sorteios e Lembretes antes do sorteio.",
+            "Botão «Guardar»: grava as suas escolhas (os alertas push Android nunca incluem números jogados nem endereço de e-mail)."
+          ],
+          "androidTip": "As notificações push Android (FCM) avisam de um prémio detetado (Pro) ou de um início de segurança, sem incluir números jogados nem e-mail na mensagem.",
+          "windowsTip": "No Windows, o histórico conserva os últimos 50 alertas dos últimos 30 dias, sem apresentar valores de prémios.",
+          "callout": "Notificações",
+          "caption": "Ecrã Notificações com as 6 categorias de alerta e o histórico da conta.",
+          "bulletsAndroid": [
+            "Estado «Permissão Android: concedida»: confirma que o sistema autoriza alertas push mesmo com a aplicação fechada.",
+            "6 categorias de alertas ativáveis: Segurança da conta, Prémios — Pro, Prémios da comunidade, Grandes jackpots, Resultados dos sorteios e Lembretes antes do sorteio.",
+            "Botão «Guardar»: guarda as suas escolhas (os alertas push Android nunca incluem números jogados nem o seu e-mail)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Importar sorteios e exportar uma cópia JSON",
+          "body": "No fundo do separador Dados, mantém o controlo total sobre os seus ficheiros locais e cópias pessoais:",
+          "bullets": [
+            "«Importação manual (CSV / JSON)»: importe arquivos antigos de sorteios por jogo com o guia de formato integrado.",
+            "Secção «Dados e Cópia de segurança»: guarde bilhetes e favoritos num ficheiro JSON local para mudar de dispositivo com tranquilidade.",
+            "Botões «Exportar» e «Restaurar»: crie ou recarregue a sua cópia JSON a qualquer momento (as ações irreversíveis da «Zona de perigo» permanecem separadas em baixo)."
+          ],
+          "windowsTip": "No Windows, os seus bilhetes sincronizam automaticamente ao abrir a aplicação e também podem ser exportados em JSON.",
+          "callout": "Cópias de segurança",
+          "caption": "Importação CSV/JSON, cópia e restauro JSON e zona de perigo separada."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Modo Free e Pro (mensal / anual)",
+      "summary": "Compreenda as diferenças entre o modo Free e as subscrições Pro mensal ou anual (7 dias grátis na primeira vez na anual).",
+      "intro": "O LotoExpert oferece um modo Free gratuito para as funções essenciais e um modo pago Pro em plano mensal ou anual. O plano anual pode incluir, na primeira vez, 7 dias grátis antes da subscrição automática (cancelável antes do fim dos 7 dias na Google Play Store ou Microsoft Store).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Modo Free vs modo Pro",
+          "body": "Escolha livremente entre o modo Free gratuito e o acesso Pro consoante as suas necessidades de análise e acompanhamento:",
+          "bullets": [
+            "Módulos incluídos no modo Free: Verificador de combinações, Sorteios oficiais, Bilhetes, Estatísticas básicas (Frequências e Paridade e Dezenas) e Auditoria visual básica.",
+            "Funcionalidades avançadas do modo Pro: as 10 estratégias avançadas (incluindo o Sistema reduzido verificado), os 7 gráficos avançados em Estatísticas e Verificador e os alertas push de prémios.",
+            "Faixa «Conta ligada ★ PRO»: reconhece automaticamente o seu acesso Pro ativo nos seus dispositivos autorizados (até 3 dispositivos Android e Windows)."
+          ],
+          "callout": "Free e Pro",
+          "caption": "Ecrã inicial ilustrando os módulos Free, o Gerador e a faixa Conta ligada ★ PRO.",
+          "bulletsAndroid": [
+            "Módulos incluídos no modo Free: Verificador, Sorteios oficiais, Bilhetes e Estatísticas básicas (Frequências e Paridade e Dezenas).",
+            "Funcionalidades avançadas Pro: as 10 estratégias avançadas (incluindo o Sistema reduzido verificado), os 7 gráficos avançados em Estatísticas e Verificador e alertas push de prémios.",
+            "Barra de navegação inferior («Mais» → Definições → Dados): consulte o estado da conta e o acesso Pro ativo até 3 dispositivos Android e Windows."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Mensal ou anual com 7 dias grátis na primeira vez",
+          "body": "Consulte o estado da subscrição e gira os seus dispositivos a partir de Definições → Dados:",
+          "bullets": [
+            "Estado «LICENÇA PRO ATIVA»: indica que o seu plano mensal ou anual está ativo (o plano anual pode oferecer, na primeira vez, 7 dias grátis antes de passar automaticamente para subscrição paga).",
+            "Botões «Restaurar compras» e «Atualizar»: sincronizam de imediato o seu acesso Pro a partir da Google Play Store ou Microsoft Store.",
+            "«Dispositivos autorizados (2 / 3)»: utilize a mesma subscrição até 3 dispositivos Android e Windows; a gestão e o cancelamento fazem-se na loja antes do fim dos 7 dias."
+          ],
+          "androidTip": "A gestão e o cancelamento da subscrição (incluindo durante os 7 dias grátis) fazem-se diretamente na Google Play Store.",
+          "windowsTip": "A gestão e o cancelamento da subscrição (incluindo durante os 7 dias grátis) fazem-se diretamente na Microsoft Store.",
+          "callout": "Definições",
+          "caption": "Definições → Dados: licença Pro ativa, restaurar compras e dispositivos autorizados."
+        }
+      },
+      "faq": [
+        {
+          "q": "É necessário criar uma conta para utilizar o LotoExpert?",
+          "a": "Não. No modo Free pode usar o gerador (Aleatório, Perfil equilibrado e inserção manual), os sorteios e as estatísticas básicas localmente sem conta. A conta só é necessária para a sincronização multidispositivo e as funcionalidades na nuvem."
+        },
+        {
+          "q": "Como funcionam os 7 dias grátis do plano anual?",
+          "a": "Na primeira vez que subscreve o plano anual, pode beneficiar de 7 dias grátis. Se não cancelar antes do fim dos 7 dias na Google Play Store ou Microsoft Store, a subscrição anual inicia-se automaticamente."
+        },
+        {
+          "q": "O LotoExpert aumenta as hipóteses de ganhar?",
+          "a": "Não… e Sim. Não do ponto de vista estritamente matemático do sorteio: cada sorteio oficial é independente e puramente aleatório; todas as combinações válidas mantêm exatamente a mesma probabilidade matemática de sair, sem qualquer previsão nem garantia de prémio. E Sim na qualidade da sua organização e das suas apostas: graças ao Verificador e à Auditoria visual evita combinações já sorteadas de forma idêntica ou perfis muito atípicos (sequências, tudo pares/ímpares, somas extremas); com as Estatísticas e o Perfil equilibrado alinha as apostas com as distribuições mais frequentemente observadas no histórico (paridade, dezenas, dispersão); graças a Evitar escolhas populares e Diversificar apostas evita padrões demasiado jogados (datas 1–31, reduzindo o risco teórico de partilha de prémio) e elimina duplicações entre as suas apostas; com o Sistema reduzido verificado (Pro) cobre um conjunto alargado de 7 a 12 números com menor orçamento, sob condição de os números vencedores figurarem no seu conjunto; por fim, o acompanhamento de bilhetes verifica automaticamente os resultados oficiais para nunca esquecer um prémio a confirmar no talão oficial."
+        },
+        {
+          "q": "Posso usar a mesma subscrição em Android e Windows?",
+          "a": "Sim. Quando inicia sessão com a mesma conta LotoExpert, o seu acesso Pro ativo é reconhecido nos seus dispositivos autorizados (até 3 dispositivos)."
+        },
+        {
+          "q": "Os bilhetes guardados substituem o talão oficial?",
+          "a": "Nunca. O LotoExpert é uma ferramenta de acompanhamento pessoal; apenas o talão emitido pelo operador oficial faz fé para o pagamento de um prémio."
+        }
+      ]
+    }
+  }
+}

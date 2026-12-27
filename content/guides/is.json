@@ -1,0 +1,1965 @@
+{
+  "gameName": "Eurojackpot",
+  "ui": {
+    "indexTitle": "Hvernig á að nota LotoExpert",
+    "indexLead": "Farðu fyrst í gegnum uppsetningarhjálpina skref fyrir skref og kynntu þér síðan hverja síðu forritsins í ljósu þema (Eurojackpot dæmi).",
+    "catOnboardingTitle": "1. Byrjaðu — Uppsetningarhjálpin",
+    "catOnboardingDesc": "Leiðsögn í 7 skrefum til að stilla tungumál, ljóst þema, gjaldmiðil, Eurojackpot sem uppáhaldsleik, reikning og tilkynningar.",
+    "catPagesTitle": "2. Allar síður forritsins",
+    "catPagesDesc": "Skýrt yfirlit yfir hvern skjá í LotoExpert: hlutverk, helstu valkosti, ráð og gagnlegar áminningar.",
+    "gameExampleLabel": "Sýnidæmi",
+    "platformLabel": "Skjámyndir:",
+    "readGuide": "Lesa leiðarvísi",
+    "stepLabel": "Skref",
+    "exampleLabel": "Dæmi",
+    "prevLabel": "Fyrri leiðarvísir",
+    "nextLabel": "Næsti leiðarvísir",
+    "demoTitle": "Hreyfimynd af miðagerð",
+    "demoBody": "Frá heimaskjánum yfir í miðagerðina þar til raðirnar eru tilbúnar til skoðunar eða vistunar sem miði.",
+    "ctaTitle": "Tilbúinn að prófa LotoExpert?",
+    "ctaBody": "Í boði ókeypis á Android og Windows með valfrjálsri samstillingu á allt að 3 tækjum.",
+    "disclaimer": "Mikilvæg áminning: LotoExpert er tól til tölfræðigreiningar og skipulagningar á röðum. Útdrættir eru algjörlega tilviljunarkenndir; engin aðferð spáir fyrir um eða tryggir vinning. Þessi leiðarvísir og birtar niðurstöður koma aldrei í stað opinberrar kvittunar."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Uppsetningarhjálp (7 skref)",
+      "summary": "Fylgdu uppsetningarhjálpinni skref fyrir skref: tungumál, ljóst þema, gjaldmiðill, uppáhalds Eurojackpot, reikningur, tilkynningar og samantekt.",
+      "intro": "Við fyrstu ræsingu (eða hvenær sem er úr Stillingar → Restart Wizard) undirbýr uppsetningarhjálpin LotoExpert í 7 einföldum skrefum.",
+      "steps": {
+        "wizard-1": {
+          "title": "Tungumál & útlit",
+          "body": "Veldu birtingartungumál viðmótsins (eða „Sjálfgefið kerfis“) og sjónrænt þema. Til að hámarka læsileika notum við hér ljóst þema.",
+          "bullets": [
+            "13 tungumál í boði strax án þess að endurræsa.",
+            "Ljóst, dökkt eða sjálfvirkt þema eftir kerfisstillingum."
+          ],
+          "example": "Veldu Íslenska og Ljóst.",
+          "callout": "Skref 1 / 7",
+          "caption": "Uppsetningarhjálp — Tungumál forritsins og ljóst þema."
+        },
+        "wizard-2": {
+          "title": "Svæði & Gjaldmiðill",
+          "body": "Veldu gjaldmiðilinn sem notaður er til að sýna útlögð veðmál, vinninga og fjárhagsyfirlit miða þinna.",
+          "example": "Veldu € Euro (Europe) til að fylgja Eurojackpot röðunum þínum.",
+          "callout": "Skref 2 / 7",
+          "caption": "Uppsetningarhjálp — Val á gjaldmiðli."
+        },
+        "wizard-3": {
+          "title": "Leikirnir þínir (uppáhalds Eurojackpot ★)",
+          "body": "Virkjaðu lottóleikina sem þú fylgist með (að minnsta kosti einn nauðsynlegur) og pikkaðu síðan á stjörnuna ★ hægra megin við aðalleikinn þinn til að opna hann sjálfgefið við ræsingu.",
+          "bullets": [
+            "Hnapparnir „Veldu allt“ og „Veldu ekkert“ flýta fyrir valinu.",
+            "Gullstjarnan ★ merkir uppáhaldsleikinn þinn sem birtist við opnun."
+          ],
+          "example": "Virkjaðu Eurojackpot (5 tölur 1–50 + 2 EuroTölur 1–12) og settu gullstjörnuna ★ á hann.",
+          "callout": "Skref 3 / 7",
+          "caption": "Uppsetningarhjálp — Val á lottóleikjum og uppáhalds Eurojackpot ★."
+        },
+        "wizard-4": {
+          "title": "Notkunarstillingar",
+          "body": "Virkjaðu eða feldu miðastjórnunareininguna og veldu á milli ítarlegrar eða einfaldaðrar heimasíðu (stór tákn án lýsinga).",
+          "callout": "Skref 4 / 7",
+          "caption": "Uppsetningarhjálp — Miðastjórnun og stíll heimasíðu."
+        },
+        "wizard-5": {
+          "title": "LotoExpert reikningurinn þinn",
+          "body": "Við fyrstu innskráningu skaltu stofna reikning eða skrá þig inn til að samstilla miða og kjörstillingar á milli tækja (allt að 3 viðurkennd tæki). Þegar þú ert skráður inn geturðu einnig virkjað lífkenna-innskráningu til að opna reikninginn hraðar.",
+          "bullets": [
+            "Staðfest innskráning með skýjasamstillingu tilbúinni milli Android og Windows.",
+            "Hægt er að virkja „Líffræðileg tölfræði innskráning“ á samhæfum tækjum.",
+            "Það er valfrjálst að stofna reikning til að byrja í Free ham."
+          ],
+          "androidTip": "Á snjallsíma geturðu virkjað lífkenna-innskráningu með fingrafari eða andlitsgreiningu.",
+          "windowsTip": "Viðurkenndur reikningur þinn samstillir miðana sjálfkrafa milli Windows og Android.",
+          "callout": "Skref 5 / 7",
+          "caption": "Uppsetningarhjálp — Tengdur reikningur (dæmanetfang) og lífkenna-innskráning."
+        },
+        "wizard-6": {
+          "title": "Tilkynningar og Viðvaranir",
+          "body": "Virkjaðu þá tilkynningaflokka sem þú vilt og smelltu á „Vista“. Á tölvu birtast engar Windows-tilkynningar en stillingarnar gilda fyrir allan reikninginn og senda tilkynningar í tengda Android-síma.",
+          "bullets": [
+            "Öryggi reiknings: nýtt tæki og fjarútskráning.",
+            "Verðlaunatilkynningar - Pro: tilkynningar fyrir samstillta miða (athugaðu alltaf opinberu kvittunina).",
+            "Áminningar fyrir útdrátt og Niðurstöður útdráttar.",
+            "Stórir pottar og Vinningar samfélagsins."
+          ],
+          "callout": "Skref 6 / 7",
+          "caption": "Uppsetningarhjálp — Heildarstilling á tilkynningum og viðvörunum.",
+          "bodyAndroid": "Gakktu úr skugga um að «Android leyfi: veitt» birtist, virkjaðu þá tilkynningaflokka sem þú vilt og ýttu á «Vista» til að fá tilkynningar í þennan síma."
+        },
+        "wizard-7": {
+          "title": "Uppsetningu lokið!",
+          "body": "Farðu yfir heildarsamantekt á valinu þínu (tungumál, þema, gjaldmiðill, virkir leikir, reikningur og tilkynningar) og smelltu síðan á „Byrjaðu að greina“ til að opna forritið.",
+          "example": "Þú getur alltaf keyrt þessa hjálp aftur síðar úr Stillingar.",
+          "callout": "Skref 7 / 7",
+          "caption": "Uppsetningarhjálp — Lokasamantekt áður en LotoExpert opnast."
+        }
+      }
+    },
+    "home": {
+      "title": "Heim",
+      "summary": "Kynntu þér aðalstjórnborðið, þjappaða og ítarlega sýn og skjótan aðgang að hverri einingu.",
+      "intro": "Heimasíðan safnar saman aðgangi að öllum verkfærum LotoExpert og sýnir í fljótu bragði stöðu reikningsins og áskriftarinnar.",
+      "steps": {
+        "home-dashboard": {
+          "title": "Öll verkfæri á einum skjá",
+          "body": "Frá Heimasíðunni geturðu opnað Miðagerðina beint eða farið í Athuga, Miða, opinbera Útdrætti og Tölfræði.",
+          "bullets": [
+            "Efri stika í Windows: allir flipar eru aðgengilegir með einum smelli.",
+            "Reikningskort neðst: sýnir innskráningarstöðu og Pro merkið þitt."
+          ],
+          "androidTip": "4 aðalverkfærin eru í neðri stikunni; „Meira“ opnar Útdrætti, Tölfræði og Stillingar.",
+          "windowsTip": "Efri lárétta stikan inniheldur Heim, Miðagerð, Athuga, Miðar, Útdrættir, Tölfræði, Stillingar og Ábendingar.",
+          "callout": "Heim",
+          "caption": "Heimasíðan í ljósu þema með flýtileiðum.",
+          "bulletsAndroid": [
+            "Neðri valslá: beinur aðgangur að Heim, Miðagerð, Athuga, Miðar og «Meira» (Útdrættir, Tölfræði, Stillingar).",
+            "Miðar-spjald með merkinu «2 vinningar til að athuga»: sýnir strax greinda vinninga á upphafsskjánum."
+          ]
+        },
+        "home-layout": {
+          "title": "Skipta á milli þjappaðrar og ítarlegrar heimasíðu",
+          "body": "Valrofinn efst til hægri gerir þér kleift að skipta á milli einfaldrar sýnar (stórar myndir og titlar eingöngu) og ítarlegrar sýnar með lýsingum.",
+          "callout": "Sýn",
+          "caption": "Útlitsskiptir heimasíðunnar."
+        }
+      }
+    },
+    "generator": {
+      "title": "Búa til raðir",
+      "summary": "Búðu til 1 til 100 raðir með því að velja aðferð, happatölur og dreifingarsíur.",
+      "intro": "Miðagerðin gerir þér kleift að setja saman skipulagðar samsetningar á nokkrum sekúndum og bera þær saman við opinbera sögu.",
+      "steps": {
+        "select-game": {
+          "title": "Velja leik og skoða síðasta útdrátt",
+          "body": "Efst til vinstri í Miðagerðinni velurðu lottóleikinn og sérð strax upplýsingar um síðasta opinbera útdrátt.",
+          "bullets": [
+            "Leikjaval (hér Eurojackpot) og hnappurinn „Leiðsögumaður“ til að skilja leikinn.",
+            "Síðasti opinberi útdráttur með dagsetningu, 5 aðalnúmerum og 2 EuroTölum.",
+            "Auglýstur pottur og tími næsta útdráttar."
+          ],
+          "example": "Veldu Eurojackpot til að búa til raðir með 5 tölum (1–50) + 2 EuroTölum (1–12).",
+          "callout": "Eurojackpot",
+          "caption": "Leikjaval, síðasti útdráttur og auglýstur pottur.",
+          "bodyAndroid": "Efst í Miðagerðinni velurðu happdrættið og sérð strax upplýsingar um nýjasta opinbera útdráttinn."
+        },
+        "configure-options": {
+          "title": "Stilla aðferð, prófíl og uppáhaldstölur",
+          "body": "Opnaðu valkostina (tannhjól ⚙️) til að sérsníða gerð raða eftir þínum óskum:",
+          "bullets": [
+            "Aðferð við gerð og hnappurinn „Leiðsögumaður“ fyrir öll 12 líkönin.",
+            "Valkostir ⚙️: „Prófíll og saga“ (útilokar samsetningar sem hafa þegar komið upp) og „Happatölur“.",
+            "Fjöldi raða (hér 5) og hnappurinn „Búa til raðir“.",
+            "„Ókeypis inntak“ (handvirk færsla) til að bæta við eigin samsetningu."
+          ],
+          "androidTip": "Skrunaðu niður til að ná í takkann fyrir miðagerð og raðirnar sem urðu til.",
+          "windowsTip": "Valkostirnir birtast áfram til vinstri á meðan raðirnar koma upp í rauntíma til hægri.",
+          "callout": "Valkostir & Aðferð",
+          "caption": "Stilling valkosta fyrir miðagerð (tannhjól opið)."
+        },
+        "review-grids": {
+          "title": "Sýsla með raðirnar (staðfestar, samanbrotnar eða til skoðunar)",
+          "body": "Hægri dálkurinn sýnir 5 tilbúnar raðir og stöðu þeirra (t.d. „3/5 staðfestar“):",
+          "bullets": [
+            "Raðir #1 og #2 staðfestar og samanbrotnar (▼) til að spara pláss á skjánum.",
+            "Röð #3 staðfest og opin (▲): prófílskor, jöfnuður, summa, saga og flýtiaðgerðir.",
+            "Raðir #4 og #5 „Til að endurskoða“ (óstaðfestar) með hnappinum „Staðfesta“.",
+            "Aðgerðastika neðst: „Spilaðu“ (búa til miða), „Afrita“ eða „Eyða öllum“."
+          ],
+          "example": "Fyrir Eurojackpot röð sérðu í fljótu bragði hvort nákvæmlega sú samsetning hafi nokkru sinni komið upp í sögunni.",
+          "callout": "Raðir tilbúnar",
+          "caption": "5 búnar raðir: 2 staðfestar og samanbrotnar, 1 staðfest opin, 2 til skoðunar.",
+          "bodyAndroid": "Skrunaðu niður til að skoða 5 búnar raðir, athuga snið þeirra og framkvæma aðgerðir:",
+          "bulletsAndroid": [
+            "Fella saman/opna hnappur (▲) á hverju spjaldi (#2, #3…): fellir saman röð til að spara pláss á skjánum.",
+            "Hnappurinn «Greindu og breyttu»: opnar röðina beint í Athuga með fullri söguskýrslu.",
+            "Hnappurinn «Staðfesta»: merkir þær raðir sem þú vilt halda (nú «Til að endurskoða») áður en þú býrð til miða.",
+            "Föst aðgerðaslá neðst: «Spila» (búa til miða), «Afrita» eða «Hreinsaðu allt»."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "Skilja 12 aðferðirnar",
+      "summary": "Skoðaðu heildarlista yfir 12 aðferðir með nákvæmum lýsingum: 2 í Free ham (auk handvirkrar færslu) og 10 í Pro ham.",
+      "intro": "12 líkön LotoExpert eru stærðfræðilegar eða tölfræðilegar aðferðir til að skipuleggja talnaval — aldrei spár um útdrátt. Free hamurinn inniheldur Handahófi, Jafnvægi og handvirka færslu; hinar 10 aðferðirnar fylgja Pro hamnum (mánaðarlegum eða árlegum).",
+      "steps": {
+        "simple-strategies": {
+          "title": "Leiðarvísir um aðferðir og einföld líkön (Free hamur)",
+          "body": "Opnaðu hnappinn „Leiðsögumaður“ úr miðagerðinni til að bera saman 12 líkön eftir nálgun og sjá hvað fylgir áskriftinni þinni:",
+          "bullets": [
+            "Borðinn „Núverandi valið kerfi“: minnir efst á hvaða líkan er notað á raðirnar þínar.",
+            "Aðferðafræðileg áminning: þar sem hver útdráttur er óháður spáir ekkert af líkönunum 12 fyrir um eða tryggir vinning.",
+            "Flokkurinn „Einfalt val“ (Free hamur): Handahófi og Jafnvægi, í boði ókeypis ásamt handvirkri færslu.",
+            "Hnappurinn „Skildu þetta líkan“ (eða táknið ℹ️): opnar ítarlegt yfirlit með útskýringu, dæmum og takmörkunum."
+          ],
+          "example": "Í Eurojackpot síar „Jafnvægi“ raðir til að styðja til dæmis við 3 oddatölur / 2 sléttar tölur sem dreifast milli 1 og 50.",
+          "callout": "12 líkön",
+          "caption": "Gluggi með leiðarvísi um aðferðir sem sýnir virkt líkan, áminningu og einfalt val."
+        },
+        "history-strategies": {
+          "title": "Skoða ítarlegt spjald fyrir líkan",
+          "body": "Hver aðferð hefur sitt eigið fræðsluspjald í forritinu áður en þú notar hana á raðirnar þínar:",
+          "bullets": [
+            "Titill líkans: sýnir þá aðferð sem verið er að skoða (hér Handahófi í Free ham; 10 háþróuð líkön eru í Pro ham).",
+            "„Ítarleg skýring“: lýsir nákvæmlega þeirri reglu sem notuð er til að velja eða vigta hverja tölu.",
+            "Skálduð töludæmi (grunnur 1 til 50, án EuroTala og bónusa): sýna á skýran hátt mögulegar samsetningar.",
+            "Viðbótardæmi og takmarkanir: skrunaðu niður til að skoða sérstök tilvik og takmarkanir líkansins."
+          ],
+          "callout": "Fræðsluspjald",
+          "caption": "Ítarlegt spjald um aðferð með útskýringu og skálduðum töludæmum."
+        }
+      },
+      "catalog": {
+        "title": "Heildarlisti yfir 12 aðferðirnar",
+        "intro": "Hér eru allar 12 aðferðirnar í nákvæmlega 5 hópum LotoExpert með öllu efni appsins: lýsing, regla, virkni, ráðlögð notkun, ítarleg skýring, skálduð talnadæmi og takmarkanir.",
+        "contextNote": "Mikilvægt: allar tölur hér að ofan eru uppdiktuð valdæmi sem sýna regluna (5 aðaltölur af 1–50, án stjarna eða bónus). Þær eru hvorki spár né tölur líklegri til að draga. Í raunverulegri notkun eru niðurstöður einnig háðar valnum leik, eftirlæti þínu og útilokunum (afrit eða sögusía).",
+        "labels": {
+          "principle": "Meginregla",
+          "mechanism": "Vélbúnaður",
+          "why": "Mælt með fyrir",
+          "understand": "Skildu þetta líkan",
+          "howItWorks": "Ítarleg skýring",
+          "fictitiousHistory": "Uppdiktuð lýsandi saga (ekki úr raunverulegum útdráttum)",
+          "examplesTitle": "Dæmi um talnaval (1 til 50, enginn bónus)",
+          "initialPool": "Upphafsnúmerahópur (laug)",
+          "builtGrids": "Grid byggt upp úr þessum hópi",
+          "gridLabel": "Grid {0}",
+          "limitsTitle": "Módelmörk"
+        },
+        "groups": [
+          {
+            "name": "Einfalt val",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Handahófi",
+                "tier": "Free",
+                "desc": "Veldu tölur af handahófi, án þess að nota fyrri drátt.",
+                "principle": "Teiknaðu hverja tölu nákvæmlega jafnt og sjálfstætt, án þess að nota fyrri dráttarsögu.",
+                "mechanism": "Velur hverja tölu með nákvæmlega jöfnum líkum með dulkóðuðum slembitöluvalshluta án endurtekningar innan sömu raðar. Notar enga fyrri tölfræði eða formsíur. Aðeins virku happatölurnar þínar og útilokanir eru virtar.",
+                "why": "Hröð, algjörlega hlutlaus kerfismyndun án tölfræðilegrar hlutdrægni eða mynsturþvingunar.",
+                "detailIntro": "Slembilíkanið dregur hverja tölu sem vantar með samræmdum líkum (dulkóðuð tilviljunarkennd uppspretta), án endurtekningar innan rists. Það notar enga fyrri tölfræði og framfylgir engu sérstöku mynstri. Það er hlutlaus grunnlína í appinu.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 - Dreifðu vali náttúrulega",
+                    "desc": "Þessar 5 tölur (3, 14, 27, 35, 48) sýna úrval valið án lóða eða sía. Þeir gerast á bilinu 1 til 50 fyrir algjöra tilviljun, ekki af þvingun.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Pör í röð leyfð",
+                    "desc": "Í þessu dæmi (8, 9, 15, 41, 42) birtast tvö pör í röð (8–9 og 41–42). Handahófslíkanið hafnar þeim ekki vegna þess að rist með aðliggjandi tölum er jafn líklegt.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Möguleg þyrping í einum helmingi",
+                    "desc": "Hér (1, 12, 19, 24, 30) eru allar tölur ≤ 30. Án lága/háa síu eða útilokunar er þetta mynstur eðlilegt og hefur nákvæmlega sömu innri líkur og hvert annað gilt rist.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Forðist ekki raðir eða vinsælar dagsetningar (1–31) og gerir ekki vísvitandi fjölbreytni í aðskildum keyrslum umfram að koma í veg fyrir tvítekna lotu (nema útilokanir eða eftirlæti séu virkjuð)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Jafnvægi",
+                "tier": "Free",
+                "desc": "Búðu til rist með jafnvægi í skipulagi.",
+                "principle": "Haltu aðeins slembiraðaðri töflum sem standast 4 töluleg jafnvægisskilyrði sem eru sérsniðin að völdum leik.",
+                "mechanism": "Myndar frambjóðendanet og hafnar öllum misheppnuðum 4 leiksértækum jafnvægisskilyrðum: odda/jöfnu jöfnuði, lág/há skipting um miðpunkt, heildarsumma innan miðlínunnar og engar 3 tölur í röð. Notar sjálfgefið samræmda sýnatöku, eða nýleg tíðnivigt ef það er virkt (allt að 50.000 tilraunir).",
+                "why": "Að sía út óhefðbundin rist (keyrsla af 3 tölum í röð, öfgaupphæðir eða ójafna/jöfn skiptingar) á hlutlausum grunni.",
+                "detailIntro": "Jafnvægi sniðið býr til frambjóðendanet (jafnvel sjálfgefið, eða vegið með nýlegri tíðni ef þú virkjar þann valkost) og heldur aðeins þeim sem standast allar 4 leiksértækar reglurnar samtímis: odda/jafnvægi jafnvægi, lágt/hátt skipt um miðpunkt leiksins, heildarsumma innan miðlínunnar og engar 3 tölur í röð.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 — 2 odda / 3 jöfn og 3 lág / 2 há jafnvægi",
+                    "desc": "Merkt á 1–50: 2 odda (7, 35) og 3 jöfn (16, 24, 44); 3 lág ≤ 25 (7, 16, 24) og 2 há > 25 (35, 44); summa = 126 (innan 95–160); engin 3 tölur í röð.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Snúið 3 odda / 2 jöfn jafnvægi",
+                    "desc": "Merkt: 3 odda (5, 29, 37) og 2 jöfn (18, 46); 2 lág ≤ 25 (5, 18) og 3 há > 25 (29, 37, 46); summa = 135 (innan 95–160); engin 3 tölur í röð.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Lægri summa enn innan marka",
+                    "desc": "Merkt: 2 stakt (11, 33) / 3 slétt (4, 22, 40); 3 lágir (4, 11, 22) / 2 háir (33, 40); summa = 110 (innan 95–160); engin 3 tölur í röð.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Hafnar meirihluta 5/50 aðalsetta (um 60–65%) vegna þess að þau falla utan að minnsta kosti einu af 4 viðmiðunum, en samt sem áður hafa geymdar töflur nákvæmlega sömu einstaklingslíkur og þau sem hafnað eru. Stöðvar eftir 50.000 tilraunir ef takmarkanir eru ósamrýmanlegar og skilur fulllæst handvirkt rist eftir óbreytt."
+              }
+            ]
+          },
+          {
+            "name": "Skipuleggðu mörg rist",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Fjölbreytni eignasafns",
+                "tier": "Pro",
+                "desc": "Breyttu tölum þvert á ristina þína.",
+                "principle": "Dreifðu aðalnúmerum á mörg net með því að forgangsraða þeim tölum sem minnst hafa verið notaðar hingað til í eignasafninu þínu.",
+                "mechanism": "Telur hversu oft hvert aðalnúmer birtist nú þegar í safninu þínu og núverandi lotu, fyllir síðan út hvert nýtt rist sem byrjar á minnst notuðu tölunum (tilviljunarkennd útdrættir í jöfnum fjölda). Bónustölur haldast einsleitar; þetta dreifir stökum tölum yfir mörg rist án þess að hagræða pör eða breyta jafnteflisstuðlum.",
+                "why": "Að spila mörg rist saman á meðan hámarka mismunandi aðalnúmerafjölbreytni í stað þess að endurtaka sömu tölurnar.",
+                "detailIntro": "Fjölbreytileiki eignasafns telur hversu oft hvert aðalnúmer birtist þegar í núverandi safnnetum og netum sem hafa verið mynduð hingað til í lotunni. Fyrir hvert nýtt hnitanet er tölum raðað eftir hækkandi notkunartölu (með tilviljunarkenndri útdrættir) þannig að ónotaðar eða minnst notaðar tölur koma fyrst.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 — Tvö rist með núll skörun",
+                    "desc": "Tafla 1 [2, 11, 23, 34, 46] notar 5 tölur einu sinni hver. Fyrir töflu 2 [4, 15, 27, 38, 49] hafa 45 tölur enn 0 notkun: núll tölur eru endurteknar (0 skarast) og ná yfir 10 aðgreindar tölur af 50.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Stækka í 3 rist (15 aðgreindar tölur)",
+                    "desc": "Með því að bæta við töflu 3 [6, 18, 29, 41, 50] er dregið úr 40 ónotuðu tölunum sem eftir eru. Öll 3 ristirnar eru algjörlega sundurlausar (0 skarast á milli hvaða pars sem er) og ná yfir 15 aðskildar tölur (30% af 1–50).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 - Þegar skörun á sér stað (uppáhalds eða 2. passa)",
+                    "desc": "Ef eftirlætisnúmer 11 er sett á skarast töflu 2 [9, 11, 25, 37, 44] á 11 með töflu 1 [2, 11, 23, 34, 46] (1 skörun, alls 9 aðgreindar tölur) á meðan hægt er að auka fjölbreytni í þeim 4 rifunum sem eftir eru. Sömuleiðis, eftir að 10 sundurlausar töflur ná yfir allar 50 tölurnar einu sinni, endurnotar 11. töfluna tölur sem hafa sést einu sinni.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Fínstillir fjölbreytni í einni tölu eingöngu í núverandi eignasafni, ekki stærðfræðilegri umfjöllun um pör eða ákveðin verðlaunaþrep, og breytir ekki væntri ávöxtun fyrir jöfn fjárhagsáætlun eða bónustölur."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Staðfest minnkað kerfi",
+                "tier": "Pro",
+                "desc": "Hyljið númeralaug með færri ristum.",
+                "principle": "Hyljið stærri hóp af tölum með mun færri ristum en fullt hjól, undir nákvæmu aðalnúmeraskilyrði.",
+                "mechanism": "Byrjað er á stærri upphafsfjölda af tölum (valið eða byggt í samræmi við uppáhaldshaminn þinn), smíðar staðfest þekjusett með mun færri ristum en að spila allar samsetningar. Nákvæmt skilyrði: Ef ALLAR dregnar aðaltölur falla inni í þeirri laug, nær að minnsta kosti eitt rist markmiðsfjölda samsvörunar (3, 4 eða 5 aðaltölur). Nær hvorki bónus/stjörnur né hreinan hagnað.",
+                "why": "Spila stækkað laug á stýrðu fjárhagsáætlun með stærðfræðilega staðfestri skilyrtri aðalnúmeraábyrgð.",
+                "detailIntro": "Minnkað kerfi byrjar á upphafshópi af tölum sem þú velur (safn, t.d. 7 eða 8 tölur í stað 5). Fullt hjól myndi spila hverja 5-talna samsetningu í þeim potti. Minnkað kerfi velur staðfestan styttri lista yfir rist með nákvæmri skilyrtri ábyrgð á aðalnúmerum.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 — 7-talna laug, ábyrgð 4 (3 rist í stað 21)",
+                    "desc": "Upphafslaug: 7 tölur [4, 12, 19, 23, 35, 44, 48] (fullt hjól = 21 rist). Þetta minnkaða kerfi byggir nákvæmlega 3 rist (85,7% færri rist). Nákvæmt skilyrði: Ef ALLAR 5 dregnar aðaltölurnar eru inni í þessum 7-talna hópi, samsvarar að minnsta kosti eitt af 3 töflunum að minnsta kosti 4 aðaltölum (t.d. ef 12, 19, 23, 44, 48 eru dregin, töflu 2 samsvarar 4). Ef jafnvel einn sigurvegari dettur fyrir utan pottinn (t.d. 50 í 12, 23, 44, 48, 50) gildir ábyrgðin ekki (hámark 3 leikir hér).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — 8-talna laug, ábyrgð 3 (2 rist í stað 56)",
+                    "desc": "Upphafslaug: 8 tölur [3, 10, 17, 24, 31, 38, 42, 49] (fullt hjól = 56 rist). Þessar 2 töflur ná yfir hvert 5 vinningshafa undirsett af 8 tölunum með að minnsta kosti 3 aðalleikjum (t.d. ef 17, 24, 38, 42, 49 eru dregnir, fær töflu 2 3 leiki: 38, 42, 49). Mjög lítill kostnaður, en aðeins 2 af 56 samsetningum geta náð 5/5.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — 8-talna laug, ábyrgð 4 (5 rist í stað 56)",
+                    "desc": "Á sama 8-talna laug þarf að hækka ábyrgðina úr 3 í 4 5 rist í stað 2. Ef allar 5 vinningstölurnar eru í 8, nær að minnsta kosti eitt af 5 ristunum 4 eða 5 samsvörun. Mikilvægur greinarmunur á leikjum, verðlaunum og hagnaði: Að ná 4 aðalleikjum tryggir hvorki bónusleik né verðlaun sem eru hærri en heildarkostnaður þeirra 5 spiluðu ristanna.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "Ábyrgðin bregst ef jafnvel eitt vinningsnúmer er utan upphafspottsins eða ef þú eyðir eða breytir töflu. Bónus/stjörnur eru aldrei tryggðir, hreinn hagnaður er aldrei tryggður og vinningur er lægri en fullt hjól.",
+                "link": "../reduced-system/",
+                "linkLabel": "Opna sérstaka leiðbeiningu um minnkað kerfi →"
+              }
+            ]
+          },
+          {
+            "name": "Skoða fyrri drátt",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Nýlegar tíðar tölur",
+                "tier": "Pro",
+                "desc": "Ívilnunartölur eru tíðar í nýlegum útdrættum.",
+                "principle": "Val á þyngd númera upp í samræmi við nýlega útlitstíðni hvers númers yfir valinn rúllandi glugga.",
+                "mechanism": "Telur birtingar hvers aðal- og bónusnúmers yfir valinn nýlegan glugga (20, 50 eða 100 útdrættir), síðan sýni með þyngd (1 + 2 × nýleg tíðni). Tíðari nýlegar tölur fá hærra vægi en önnur hver tala heldur að minnsta kosti þyngd 1 og er áfram valhæf.",
+                "why": "Skoðaðu þær tölur sem oftast eru teiknaðar í nýlegum glugga sem þú valdir, á sama tíma og þú getur valið hverja tölu.",
+                "detailIntro": "Þetta líkan telur útlit fyrir hverja tölu yfir nýlegum glugga (20, 50 eða 100 útdrættir) og úthlutar þyngd (1 + 2 × nýleg tíðni). Tíðari nýlegar tölur fá hærri valþyngd en önnur hver tala heldur að minnsta kosti þyngd 1.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 — Val einkennist af nýlegri hátíðni",
+                    "desc": "Númer 7, 19, 28, 34 og 43 eru með hæstu skálduðu þyngdirnar (23 niður í 17 á móti 3 fyrir 1 högg tölu), útskýrir val þeirra hér.",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Miðlungs eða sjaldgæfur fjöldi enn mögulegt",
+                    "desc": "Grid [7, 12, 19, 34, 46] blandar heitu vali (7, 19, 34) við miðlungs (12, þyngd 11) og sjaldgæft (46, þyngd 5) vegna þess að vegin sýnataka útilokar aldrei neina tölu.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Tilbrigði við gluggastærð",
+                    "desc": "Þetta vegið val [14, 19, 28, 39, 43] sýnir að margar niðurstöður eru enn mögulegar og að breyta glugganum (20 á móti 100 útdrættir) breytir þyngd.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Há nýleg tíðni lýsir aðeins völdum fyrri glugga; það skapar engan skriðþunga fyrir óháð útdrættir í framtíðinni. Með tómri sögu eru öll þyngd jöfn.",
+                "fictitiousHistory": "Í þessari skálduðu sögu um 50 útdrættir: 7 (11 högg), 19 (10), 28 (9), 34 (9) og 43 (8) birtust oftast; 14 (7) og 39 (6) fylgja; 12 (5) er í meðallagi; 46 (2) og 5 (1) eru sjaldgæfar."
+              },
+              {
+                "icon": "❄️",
+                "title": "Sjaldgæfari tölur",
+                "tier": "Pro",
+                "desc": "Ívilnunartölur sjaldnar í fyrri dráttum.",
+                "principle": "Gefðu tölum með færri heildarútlit hærra hlutfallslegt valvægi yfir allan hlaðna ferilinn.",
+                "mechanism": "Mælir heildarútlit hvers númers yfir allan hlaðna ferilinn og stillir þyngd (1 + hámarkstíðni − númeratíðni) fyrir bæði aðal- og bónustölur. Sögulega sjaldgæfari tölur fá hærri sýnatökuþyngd, án þess að útiloka neina tölu eða gefa til kynna að þeir nái í framtíðardrætti.",
+                "why": "Að byggja upp val sem hallaði í átt að tölum sem birtust sjaldnast í öllum hlaðna sögunni.",
+                "detailIntro": "Þetta líkan mælir heildarútlit hvers númers í gegnum hlaðna söguna og úthlutar þyngd (1 + hámarkstíðni − númeratíðni). Tölur með færri fyrri útlit fá hærra hlutfallslegt vægi.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 — Einbeittu þér að lægstu uppsöfnuðu fjöldanum",
+                    "desc": "Tölur 6, 14, 29, 37 og 48 bera hæstu skálduðu þyngdirnar (frá 37 fyrir 6 niður í 29 fyrir 48, á móti 1 fyrir 10).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Vegin útdráttur að meðaltali",
+                    "desc": "Í [6, 22, 29, 37, 41] birtist meðaltíðni 22 (þyngd 17) ásamt fjórum sjaldgæfum tölum, sem sýnir að val er áfram líklegt frekar en fast við 5 neðstu tölurnar.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Önnur lág-tíðni samsetning",
+                    "desc": "Grid [14, 29, 37, 41, 48] sýnir annað líklegt vegið val úr sömu lágtíðni röðun.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Sjaldgæf fortíð skapar engan „halla til að ná“ (útdrættir hafa ekkert minni). Sögulegar reglubreytingar sem stækka tölusafnið geta einnig gert það að verkum að hærri tölur líta út fyrir að vera tilbúnar sjaldgæfar.",
+                "fictitiousHistory": "Í þessari skálduðu 500 útdrættir uppsafnaða sögu (hámark 68 högg fyrir númer 10): 6 (32 högg), 14 (35), 29 (37), 37 (39), 48 (40) og 41 (42) eru minnst útdrættir; 22 (52) er meðaltal."
+              },
+              {
+                "icon": "⏱",
+                "title": "Lengi fjarverandi tölur",
+                "tier": "Pro",
+                "desc": "Ívilnunartölur eru ekki til í mörgum útdráttum.",
+                "principle": "Auka valþyngd þeirra tölur sem hafa náð flestum samdrættum án þess að birtast.",
+                "mechanism": "Telur hversu mörg samfelld útdrættir hafa liðið frá því að hver tala birtist síðast (0 ef dregið var í síðasta útdrætti) og setur þyngd (1 + núverandi bil) fyrir bæði aðal- og bónustölur. Lengri fjarvistir hafa meira vægi í vegnu jafnteflinu, þó að allar tölur haldi sömu sannar líkur.",
+                "why": "Auðkenna fyrst tölur sem hafa verið lengi fjarverandi án þess að útiloka tölur sem teknar hafa verið nýlega.",
+                "detailIntro": "Tölubil telur hversu mörg útdrættir í röð hafa liðið síðan hún kom síðast (0 ef dregið var í síðasta útdrættir). Þetta líkan setur vægi á (1 + núverandi bil) og er ívilnandi við tölur sem hafa verið lengi fjarverandi.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 — Miðað við lengstu fjarvistir",
+                    "desc": "Tölur 9, 18, 26, 39 og 50 hafa hæstu skálduðu þyngdirnar (32 niður í 20, á móti 1 fyrir númer 4).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Blöndun í hóflegu bili",
+                    "desc": "Hér [9, 15, 18, 26, 44], er númer 15 (bil 6, þyngd 7) dregin við hlið tímasettra vala vegna þess að hver tala heldur jákvæðri þyngd.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Annað langvarandi afbrigði",
+                    "desc": "Val [18, 26, 39, 44, 50] skiptir 9 út fyrir 44 (bil 15, þyngd 16), sem sýnir fjölbreytni í vegnum dráttum.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Í óháðum útdráttum er tala fjarverandi fyrir 30 útdrættir hvorki „tímabært“ né líklegri til að birtast en eitt dregið í gær.",
+                "fictitiousHistory": "Í þessari tilbúnu sögu: núverandi bilar eru 9 (31 útdrættir fjarverandi), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6) og 4 (0 útdrættir, útdrættir síðast)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Söguleg blanda",
+                "tier": "Pro",
+                "desc": "Sameina nokkrar sögulegar óskir.",
+                "principle": "Fylltu hvert rist smám saman með því að blanda saman þremur viðmiðum: nýlegri tíðni, núverandi fjarveru og samræmdu slembivali.",
+                "mechanism": "Fyllir eftir opna rist rifa í þremur skrefum: fyrst allt að 2 tölur vegnar með nýlegri tíðni, síðan allt að 2 vegnar með núverandi fjarveru, og eftirstandandi rifa jafnt af handahófi (bónuspásar skiptast á þessar 3 reglur). Læstir uppáhöld draga úr opnum raufum sem þessi stig eru meðhöndluð.",
+                "why": "Að fá blendingsnet sem blandar nýlegri tíðniþróun, löngum fjarverum og einsleitu handahófi í einni samsetningu.",
+                "detailIntro": "Í stað einni reglu fyllir Söguleg blanda opnar töflurafsar í áföngum: fyrst allt að 2 tölur vegnar með nýlegri tíðni, síðan allt að 2 vegnar með núverandi fjarveru, og eftirstöðvar af handahófi. Læstir eftirlæti draga úr opnum raufum sem eru í boði fyrir þessa áfanga.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 - Full 3-fasa blanda (2 + 2 + 1)",
+                    "desc": "Með 5 opnum raufum: 7 og 34 koma úr áfanga 1 (nýlega tíð), 9 og 26 úr áfanga 2 (langt fjarverandi) og 15 fylla rauf 5 jafnt.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Til skiptis 2 + 2 + 1 blanda",
+                    "desc": "Sama regla með mismunandi frambjóðendur: 19 og 34 (nýlega tíð), 26 og 50 (langt fjarverandi) og 41 (samræmt tilviljun).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Hvernig eftirlæti breyta blöndunni",
+                    "desc": "Ef 4 og 42 eru þegar læstir sem uppáhald, þá eru aðeins 3 pláss eftir: 2 fara á nýlega tíðni (7, 19) og bara 1 í fjarveru (28) og skilja eftir 0 einsleitar pláss.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Framfylgir ekki reglum um ójafna/jafna eða miðlæga summu eins og Jafnt snið, og viðmið fyrir heit/tímabært geta skarast eftir sögu og eftirlæti.",
+                "fictitiousHistory": "Í þessari uppdiktuðu sögu: nýleg tíð = 7, 19, 34; lengi fjarverandi = 9, 26, 28, 50; hlutlaus dæmi = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Söguleg pör",
+                "tier": "Pro",
+                "desc": "Skoðaðu tölur sem oft eru dregnar saman.",
+                "principle": "Vigtið hverja næstu tölu eftir því hversu oft hún kom fyrir með tölum sem þegar eru settar á ristina í gegnum hlaðna sögu.",
+                "mechanism": "Byggir upp paraða samtilvikafylki úr hlaðinni sögu: þegar byrjað er án læstra númera, seðlar ristina jafnt frá efstu 10 algengustu sögulegu pörunum. Hver næsta rifa notar þyngd (1 + summa af fyrri samviðburðum með tölum sem þegar eru í ristinni), en bónustölur fylgja nýlegum tíðnivogum.",
+                "why": "Skoða söguleg pör og talnasamsetningar sem birtust saman í fyrri dráttum.",
+                "detailIntro": "Þegar byrjað er með engar læstar tölur velur þetta líkan jafnt úr efstu 10 pörunum sem oftast eru dregin saman í hlaðinni sögu. Hver síðari tala er vegin með (1 + summa af fyrri samviðburðum hennar með hverri tölu sem þegar hefur verið valin í töflunni).",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 - Sambandskeðja frá pari (12, 27)",
+                    "desc": "Hugmyndað par (12, 27) byrjar töfluna, fylgt eftir af 35, 41 og 48 vegna mikillar uppsafnaðs samfalla með tölum sem þegar eru í töflunni.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 - Annað topp-10 fræpar (5, 21)",
+                    "desc": "Byrjað er á öðru efstu 10 skálduðu pari (5, 21), uppsöfnuð sækni styður 14, 33 og 47 frá skálduðu samviðkoma fylkinu.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Tala með litla sækni enn hægt að velja",
+                    "desc": "Í [8, 12, 27, 35, 49] er enn hægt að draga 49 þrátt fyrir sjaldgæfar pörun vegna þess að (+1) grunnliður heldur hverri þyngd jákvæðri.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Meðtilvik eru hráar tölur sem ekki eru leiðréttar fyrir einstakar tíðnir eða fyrri reglubreytingar. Þær gefa ekki til kynna nein líkamleg tengsl á milli bolta í komandi útdrættir.",
+                "fictitiousHistory": "Í þessari uppdiktuðu 300 jafnteflissögu: pör (12, 27) (18 sinnum saman) og (5, 21) (16 sinnum) eru í skálduðu efstu 10. Með (12, 27), 35 (14 samkomur), 41 (12) og 48 (11) pör; með (5, 21), 14, 33 og 47 blý; 8 og 49 hafa bara 1 samkomu."
+              }
+            ]
+          },
+          {
+            "name": "Skipulagsstillingar",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Dreifist yfir áratugi",
+                "tier": "Pro",
+                "desc": "Dreifðu tölum yfir nokkra tugi hópa.",
+                "principle": "Dreifðu tölum yfir marga tugi hópa og settu þak á hversu margir deila sama lokastaf.",
+                "mechanism": "Útdrættir samræmdar töflur þar til hann finnur einn sem spannar að minnsta kosti 3 aðskilda tugihópa (4 í svissnesku lotu; á 1–50 tilheyrir 50 41–50) á sama tíma og endurteknar lokatölur (0–9) eru háðar við 2 á hverju rist. Ef enginn frambjóðandi uppfyllir báðar takmarkanir innan 1.000 tilrauna (eða vegna læsinga), fellur aftur í einsleitt handahóf.",
+                "why": "Forðastu þétta talnaklasa innan eins áratugs eða enda á sama einingastaf.",
+                "detailIntro": "Þetta líkan útdrættir samræmdar töflur þar til það finnur einn sem spannar að minnsta kosti 3 aðskilda tugihópa (4 í svissnesku lotu; á 1–50 er 50 flokkað í 41–50) með að hámarki 2 tölur sem deila sömu lokatölu (0–9). Eftir 1.000 misheppnaðar tilraunir dettur það aftur í einsleitt handahófsval.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 — 5 tugir hópar og 5 aðgreindar endir",
+                    "desc": "Staðfest: eitt val í hverju bandi (3, 14, 26, 38, 49) sem gefur 5 aðskilda hópa (≥ 3) og enga endurtekna lokastafi (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — 5 tugir hópar með tveimur samsvarandi endingum leyfðir",
+                    "desc": "Í [7, 17, 23, 35, 41] er farið yfir alla 5 tughópana og tvær tölur enda á 7 (7 og 17), sem uppfyllir hámarkið 2 endurteknar endingar.",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — 4 tugir hópar og endurtekin endir",
+                    "desc": "Í [2, 8, 24, 34, 49] deila tvær tölur 1–10 (2, 8), en samt er fjallað um 4 hópa (≥ 3) og ending 4 birtist tvisvar (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Athugar ekki heildarupphæð, odda/jafnvægi eða samfelldar keyrslur. Ef læsingar eða uppáhald gera sniðið ómögulegt innan 1.000 tilrauna, fellur það aftur í einsleitt handahóf."
+              },
+              {
+                "icon": "👑",
+                "title": "Forðastu vinsæla valkosti",
+                "tier": "Pro",
+                "desc": "Forðastu nokkrar algengar ákvarðanir, svo sem dagsetningar.",
+                "principle": "Stýrðu vali frá algengum dagsetningartölum (1–31) og hafnaðu röðum af 3 tölum í röð.",
+                "mechanism": "Notar valþyngd fjarri algengum dagatalsdagsetningum: þyngd 3,5 fyrir ofan 31, 1,0 fyrir 13–31 og 0,45 fyrir 1–12, en hafnar röð af 3 tölum í röð (allt að 500 tilraunir). Stefnir aðeins að því að draga úr hugsanlegri verðlaunaskiptingu ef aðrir spila dagsetningar, án þess að breyta útdrættir.",
+                "why": "Að styðja sjaldnar valdar háar tölur (> 31) til að draga úr fræðilegri verðlaunaskiptingu ef samsetningin þín vinnur.",
+                "detailIntro": "Margir leikmenn velja afmæli og mánuði (1–12 og 1–31). Þetta líkan gefur þyngd 3,5 yfir 31, 1,0 fyrir 13–31 og 0,45 fyrir 1–12, en hafnar ristum sem innihalda 3 tölur í röð.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 — Allir valir fyrir ofan 31",
+                    "desc": "Sérhver tala (33, 36, 41, 45, 50) fer yfir 31 (þyngd 3,5) og forðast algjörlega dagatalsdagsetningar (1–31) án 3 tölur í röð.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Meirihluti > 31 með einni miðlínutölu",
+                    "desc": "Í [19, 33, 38, 44, 49] eru fjórar tölur > 31 við hlið 19 (13–31, þyngd 1,0), sem sýnir að ≤ 31 er þyngd niður frekar en bönnuð.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Einstaka sinnum lág tala enn möguleg",
+                    "desc": "Hér birtist [11, 25, 34, 40, 47], 11 (þyngd 0,45) þrátt fyrir lága þyngd, án 3 tölur í röð, sem sýnir að þyngd sé líkleg.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Eykur aldrei jafnteflislíkur. Stefnir aðeins að því að hugsanlega deila verðlaunum sjaldnar ef leikmenn eru hlynntir dagsetningum — ómældar miðað við raunverulega miðasölu og þrengri í leikjum sem eru háðir 40 eða 42."
+              }
+            ]
+          },
+          {
+            "name": "Ítarleg könnun",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Bil nálægt meðaltali",
+                "tier": "Pro",
+                "desc": "Kannaðu val á tilraunabili.",
+                "principle": "Könnunarlíkan sem styður tölur þar sem núverandi fjarvera er nálægt sögulegu meðalbili þeirra.",
+                "mechanism": "Könnunarlíkan sem reiknar sögulegt meðaltal hverrar tölu (samtals dregur ÷ tíðni) og ber núverandi bil þess saman við það meðaltal með bjöllukúrfu (1 + 3 × exp(−2,5 × (hlutfall - 1)²)). Þyngd toppar við 4 þegar bilið samsvarar meðalbilinu, lækkar í átt að 1 fyrir mjög stuttar eða mjög langar fjarverur.",
+                "why": "Prófa tilraunabil til meðaltals vals eingöngu til könnunar (raunveruleg útdrættir fylgja ekki lotum).",
+                "detailIntro": "Fyrir hverja áður teiknaða tölu reiknar þetta líkan meðalbil þess (heild dregur ÷ tíðni) og ber núverandi bil þess saman við það meðaltal. Þyngdartoppar við 4 þegar bil ≈ þýðir bil, lækkar aftur í átt að 1 fyrir mjög stutt eða mjög langt bil.",
+                "examples": [
+                  {
+                    "title": "Dæmi 1 - Bil nálægt sögulegu meðaltali",
+                    "desc": "Allar 5 tölurnar (8, 16, 25, 36, 44) eru nálægt 1:1 hlutfalli milli núverandi bils og ímyndaðs meðalbils, nálægt hámarksþyngd 4.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 2 — Númer með stuttum bili enn hægt að velja",
+                    "desc": "Í [8, 12, 25, 36, 44] er númer 12 (bil 1) áfram valanlegt vegna þess að lágmarksþyngd fer aldrei niður fyrir 1.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Dæmi 3 — Andstæða við «Löng fjarverandi»",
+                    "desc": "Í [16, 25, 31, 36, 44] er númer 31 (mikið bil 29, þyngd ~1,0) EKKI aukið hér ólíkt Long-absent, vegna þess að bilið er langt yfir fyrra meðaltali.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Alveg rannsakandi: fyrri meðalbil er ekki hringrás. Tölur skila sér ekki á áætlun og halda sömu líkur óháð bili.",
+                "fictitiousHistory": "Í þessari tilbúnu sögu um 500 útdrættir: 8 (meðaltal 10,0 / bil 10), 16 (9,6 / 10), 25 (10,4 / 9), 36 (10,0 / 11) og 44 (9,8 / 9) sitja nálægt hlutfalli 1 (þyngd ~3,9-4,0); 12 (meðaltal 10,0 / bil 1, þyngd ~1,4) er of nýlegt og 31 (meðal 10,0 / bil 29, þyngd ~1,0) er langt fram yfir meðaltal þess."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Ná tökum á staðfestu minnkuðu kerfi",
+      "summary": "Náðu yfir safn 7 til 12 talna með færri röðum en í fullri samsetningu, með skilyrtri ábyrgð á aðalnúmerum (Pro hamur).",
+      "intro": "Staðfest minnkað kerfi er samsetningartól í Pro ham (mánaðarlegum eða árlegum). Það býr til færri raðir úr stækkuðu safni 7 til 12 talna með lágmarksábyrgð eingöngu ef vinningstölurnar eru í völdu safni þínu — án þess nokkru sinni að spá fyrir um eða lofa vinningi.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Virkja líkanið og velja ábyrgð",
+          "body": "Veldu „Staðfest minnkað kerfi“ í miðagerðinni til að opna sérstakan stillingaglugga:",
+          "bullets": [
+            "Aðferðaval: virkjaðu „Staðfest minnkað kerfi“ (innifalið í Pro ham).",
+            "Merkið „BESTUR“ og grundvallarreglan: kerfið fækkar nauðsynlegum röðum á meðan það staðfestir stærðfræðilega þekju.",
+            "Skilyrt mótsábyrgð: veldu á milli Ábyrgð 4 (ef allar 5 vinningstölurnar eru í potti) og Ábyrgð 3 eftir fjárhagsáætlun."
+          ],
+          "example": "Með 8 Eurojackpot tölum og Ábyrgð 4 býr LotoExpert til staðfest kerfi í aðeins 5 röðum.",
+          "callout": "Skilyrt ábyrgð",
+          "caption": "Val á aðferðinni Staðfest minnkað kerfi og æskilegu ábyrgðarstigi."
+        },
+        "build-pool": {
+          "title": "Setja saman safn af 7 til 12 tölum",
+          "body": "Skilgreindu upphafshóp aðalnúmera sem minnkaða kerfið reiknar þekjuna út frá:",
+          "bullets": [
+            "Teljari „Kerfisnúmer“ (t.d. 8/12) og hnappurinn „Hreinsa“ til að byrja upp á nýtt.",
+            "Sjálfvirkt val eftir líkani („Tilviljun“ + „Dregið“) og stilling á stærð safns milli Min (7) og Max (12).",
+            "Gagnvirkt rist: pikkaðu á tölur til að bæta við eða fjarlægja handvirkt. Fyrir Eurojackpot skaltu líka muna að velja þínar 2 EuroTölur rétt neðan við áður en þú býrð til raðir."
+          ],
+          "callout": "Safn 7 til 12",
+          "caption": "Samsetning á 8 Eurojackpot tölum í glugganum Staðfest minnkað kerfi."
+        },
+        "generate-validate": {
+          "title": "Búa til, skoða og spila minnkuðu raðirnar",
+          "body": "Byrjaðu gerðina til að fá allt bestaða kerfið samstundis í hægri dálknum:",
+          "bullets": [
+            "Samantekt körfu: sýnir fjölda ólíkra talna sem eru tryggðar (hér 8 af 50) og skörun milli raða.",
+            "Raðaspjöld merkt „Staðfest minnkað kerfi“: hver röð sýnir prófílskor, jöfnuð, summu og söguskoðun.",
+            "Aðgerðir á röð: smelltu á „Staðfesta“, „Greindu og breyttu“, „Afrita“ eða „Eyða“.",
+            "Aðgerðastika neðst: búðu til miða með „Spilaðu“, afritaðu allt með „Afrita“ eða núllstilltu með „Eyða öllum“."
+          ],
+          "callout": "Kerfi tilbúið",
+          "caption": "5 minnkaðar Eurojackpot raðir tilbúnar til skoðunar og vistunar í miða.",
+          "bodyAndroid": "Ræstu miðagerðina og skrunaðu niður til að skoða allt staðfesta minnkaða kerfið:"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Lesa tölfræði og myndrit",
+      "summary": "Skoðaðu yfirlitið, 9 sjónræn myndrit (2 í Free ham, 7 í Pro ham) og heildarröðun byggða á opinberri sögu.",
+      "intro": "Tölfræðiskjárinn safnar saman 9 gagnvirkum myndritum til að fylgjast með raunverulegri dreifingu fyrri útdrátta: 2 eru aðgengileg í Free ham (Tíðni og Jafna og tugir) og 7 eru innifalin í Pro ham (mánaðarlegum eða árlegum).",
+      "steps": {
+        "choose-scope": {
+          "title": "Velja lottó, uppruna og lesa yfirlitið",
+          "body": "Efst á skjánum stillir þú umfang greiningarinnar áður en þú skoðar lykiltölur og stiku þeirra 9 myndrita:",
+          "bullets": [
+            "Lottóval: veldu leikinn þinn (hér Eurojackpot; tölfræði fyrir 12 EuroTölur nær frá 25.03.2022).",
+            "Uppruni útdrátta: skiptu milli „Opinber útdrættir“ og eigin vistaðra raða til að bera saman venjur þínar.",
+            "Spjaldið „Yfirlit“: tímabil, heildarfjöldi vistaðra útdrátta, meðalsumma (Smart svæði) og meðahlutfall sléttra/oddatala.",
+            "„Sjónræn myndrit og greining“: 9 flipar myndrita og hnappurinn ℹ️ („Skildu þetta graf“) fyrir nánari leiðbeiningar."
+          ],
+          "example": "Skoðaðu alla staðbundið vistaða Eurojackpot útdrætti ásamt sjálfkrafa reiknaðri meðalsummu.",
+          "callout": "Umfang",
+          "caption": "Val á Eurojackpot, uppruni útdrátta, yfirlit og stika 9 myndrita."
+        },
+        "read-charts": {
+          "title": "Greina jöfnuð og tugi í fljótu bragði",
+          "body": "Flipinn „Jafna og tugir“ (innifalinn í Free ham) sýnir heildardreifingu fyrri útdrátta:",
+          "bullets": [
+            "Virki flipinn „Jafna og tugir“: skiptu á milli myndrita með einum smelli (2 Free myndrit og 7 Pro myndrit).",
+            "Kleinuhringurinn „Jöfnuður“: sýnir hlutfall sléttra og oddatala (t.d. eru 3O/2S og 2O/3S áberandi í sögunni).",
+            "Súlurnar „Áratugir“: bera saman uppsafnað hlutfall útdrátta eftir tugum (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Snúðu tækinu lárétt til að fá breiðari myndritasýn.",
+          "windowsTip": "Nýttu skjábreiddina til að sýna samtímis kleinuhringinn og súlurnar eftir tugum.",
+          "callout": "Myndrit",
+          "caption": "Dreifing jafnaðar (kleinuhringur) og tuga í sögu Eurojackpot."
+        },
+        "compare-pool": {
+          "title": "Aðskilja aðalnúmer / EuroTölur og lesa röðun",
+          "body": "Fyrir neðan myndritin sýnir hlutinn „Tíðni og röðun“ hverja tölu með nákvæmri tíðni:",
+          "bullets": [
+            "Valrofinn „Talnalaug“: skoðaðu aðalnúmer (1–50) og EuroTölur í Eurojackpot (1–12) hvort í sínu lagi.",
+            "Hausinn „Tíðni og röðun“: hægt að opna og loka til að einbeita sér að ítarlegum töflum.",
+            "Ítarleg röðun: raðaðu eftir „Flestir teiknaðir“ (oftast dregnar), „Minnst dregið“ eða biðtíma með sjónrænni súlu, hlutfalli og nákvæmum fjölda."
+          ],
+          "callout": "Röðun",
+          "caption": "Val á talnalaug, röðunartegund og nákvæm heildartíðni."
+        }
+      },
+      "catalog": {
+        "title": "Greiningargröfin 9",
+        "intro": "Hér að neðan eru öll 9 gröfin í LotoExpert: 2 í Free-ham og 7 í Pro-ham (mánaðarlega eða árlega). Opnaðu spjaldið til að sjá ítarlega skýringu og skjámynd úr appinu.",
+        "contextNote": "Valið Tölur / Evrutölur aðlagar greininguna að aukatölum (Bónusnúmer / tækifæri / stjörnur). Í Stillingum geturðu einnig falið eða endurraðað gröfunum í Tölfræði.",
+        "labels": {
+          "understand": "Skildu þetta graf"
+        },
+        "groups": [
+          {
+            "name": "Gröf innifalin í Free-ham (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Númeratíðnisögurit",
+                "tier": "Free",
+                "desc": "Farðu yfir fjölda drátta fyrir hverja einstaka bolta yfir valinn athugunarglugga.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Farðu yfir fjölda drátta fyrir hverja einstaka bolta yfir valinn athugunarglugga."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞTÍÐIR",
+                    "paragraphs": [
+                      ". 👆 Snertu hvaða stiku sem er til að sjá nákvæma fjölda teikninga og prósentu."
+                    ],
+                    "bullets": [
+                      "🟡 Gullstangir: Algengustu tölur (\"Heit\").",
+                      "🔵 Blár slár: Sjaldgæfustu tölur (\"Köld lína\"):"
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Skiptu á athugunarsíur (80 dráttarsíur, 1 ár, öll saga) til að greina skammtímaþróun frá langtímagrunnlínum."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Jöfnuður og áratugajafnvægi",
+                "tier": "Free",
+                "desc": "Sjáðu heildarhlutfall teikninga eftir jöfnunarmynstri (odda/jöfnu) og áratugarsneiðum.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Sjáðu heildarhlutfall teikninga eftir jöfnunarmynstri (odda/jöfnu) og áratugarsneiðum."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Kleinuhringur: Sögulegar prósentur af jöfnunarskiptingum (t.d. 3 Odd / 2 Jafnt / 2 Jafnt 0 á móti 5 Jafnt / Jafnt. rúmmál eftir tíu manna hópum (1-9, 10-19, 20-29...)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Þessi mynd sýnir að öfgadráttardráttur (t.d. allar sléttar tölur eða allar tölur á sama áratug) eru minna en 3% af sögunni."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ítarleg gröf í Pro-ham (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Hitakort happdrættisnets",
+                "tier": "Pro",
+                "desc": "Mæla samstundis tölfræðilega hitastig allra lottótrommunnar á einni sjónrænu fylki.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Mæla samstundis tölfræðilega hitastig allra lottótrommunnar á einni sjónrænu fylki."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞTÍÐIR",
+                    "paragraphs": [
+                      "jafnvæg meðaltalstíðni og appelsínugul• tíðni. tölur."
+                    ],
+                    "bullets": [
+                      "Ísblár: Kaldar tölur (sjaldan dregnar).",
+                      "🟩 Grænt / bláleitt: Tíð",
+                      "Eldrautt: Tölur af bestu frammistöðu.",
+                      "🔢 Hvert hólf: Tala efst, heildarfjöldi teikninga neðst.",
+                      "🟣 Fjólublá rammi: Lýsir á valdar töflunúmer."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Hitakortið er fljótlegasta tólið til að koma auga á vanrækta hluta eða oftilgreinda hluta."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Útdráttarsummur og jafnvægissvæði",
+                "tier": "Pro",
+                "desc": "Fylgstu með tímaröðinni þróun dráttarheilda atburðar eftir atburði.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Fylgstu með tímaröðinni þróun dráttarheilda atburðar eftir atburði."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÁNLÝNIR ÞÆTTIR",
+                    "paragraphs": [
+                      "🔴 Óviðjafnanlegir punktar: Óvenjuleg útdrættir með óvenju lágum eða háum upphæðum."
+                    ],
+                    "bullets": [
+                      "📈 Tímalínuferill: Summa talna fyrir síðustu 80 teikningarnar.",
+                      "🟩 Græn miðlína: Hin fullkomna jafnvægisbelti sem inniheldur 0% af jafnvægissvæðinu."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Taktu eftir því hversu sterkt ferillinn dregur aftur í átt að grænu bandinu: summafrávik eru sjaldan viðvarandi í samfelldum útdráttum."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Tímalína númera og millibil",
+                "tier": "Pro",
+                "desc": "Skoðaðu teiknihrynjandi og hvíldarbil tiltekins númers með tímanum.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Skoðaðu teiknihrynjandi og hvíldarbil tiltekins númers með tímanum."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📍 Áhrifapunktar: Hvert tiltekið útdrættir þar sem talan birtist.",
+                      "📏 Millibilsstikur: Fjöldi teikninga sem ekki hefur tekist á milli samfelldra útlita. sögulegt bil og met fjarveru."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Aðgreindu hvort tala hefur tilhneigingu til að birtast í þéttum þyrpingum (\"bursts\") eða fylgja lengri bilslotum."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Númerapör og samkomur",
+                "tier": "Pro",
+                "desc": "Uppgötvaðu hvaða tölupör hafa verið dregin saman oftast í gegnum lottósöguna.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Uppgötvaðu hvaða tölupör hafa verið dregin saman oftast í gegnum lottósöguna."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÁNLEGA ÞÁTTIR",
+                    "paragraphs": [
+                      "dráttarhlutfall",
+                      ". 👆 Snertu hvaða par sem er til að fá nákvæma sameiginlega tölfræði."
+                    ],
+                    "bullets": [
+                      "👥 Röðlisti: Efstu pör flokkuð í lækkandi röð algengra drátta.",
+                      "📊 Láréttar stikur á móti heildarhlutfalli"
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Að nýta endurteknar pörun er sannað aðferð til að hanna minni hjól og viðvarandi rist."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Tímasettar tölur (núverandi bil á móti meti)",
+                "tier": "Pro",
+                "desc": "Raðaðu hverri tölu í leiknum eftir núverandi fjarvistartíma samanborið við metbil allra tíma.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Raðaðu hverri tölu í leiknum eftir núverandi fjarvistartíma samanborið við metbil allra tíma."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÁNLEGA ÞÁTTIR",
+                    "paragraphs": [
+                      "af rauðu striki• 80%). Mikilvæg töf (>80% af fjarveru allra tímameta)."
+                    ],
+                    "bullets": [
+                      "🟢 Grænar stikur: Staðlað bil (dregin nýlega).",
+                      "🟠 Appelsínugular strikar: Hófleg seinkun (50%",
+                      "➖ Gullviðmiðunarmerki: Hámarksfjarvist allra tíma skráð fyrir þann bolta."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Fyrri tafir tryggja ekki útdrættir í framtíðinni, en að fylgjast með metabilum hjálpar til við að sjá fyrir tölfræðilega afturför til meðaltalsins."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Dreifing lokatalna (0 til 9)",
+                "tier": "Pro",
+                "desc": "Fylgstu með dreifingu síðustu tölustafa (einingar 0 til 9) yfir allar sögulegar útdrættir.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Fylgstu með dreifingu síðustu tölustafa (einingar 0 til 9) yfir allar sögulegar útdrættir."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Fjólubláar súlur: Raunveruleg söguleg tala fyrir hvern endastaf (🎯, ...1, ...9).",
+                      "tík tilvísunarstærð byggt á d. (t.d. í 1-49, endar á 0 hefur 4 kúlur = 8,16%, aðrir eru með 5 = 10,2%).",
+                      "👆 Snertu hvaða stiku sem er til að bera saman athugun við fræðilega viðmiðið."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Forðastu hnitanet þar sem allar tölur hafa sama lokastafina 3, 3, 3, 3, 3, 3)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Útdrættir (hámark - mín)",
+                "tier": "Pro",
+                "desc": "Mæla heildar tölulega dreifingu hvers dráttar (mismunur á hæstu og lægstu bolta sem dregin er).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Mæla heildar tölulega dreifingu hvers dráttar (mismunur á hæstu og lægstu bolta sem dregin er)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÁNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Tímalínuferill: Dreifður yfir síðustu 80 teikningarnar.",
+                      "🟩 Grænt band: Mælt er með 8 náttúrulegu sviðum til 2 (td. 44).",
+                      "⚠️ Háir/lágir toppar: Ódæmigerðar dráttarhópar í einum helmingi eða dreifðar út í öfgamörk."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Að halda dreifingu ristarinnar innan græna bandsins tryggir náttúrulega dreifingu yfir allan miðann."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Athuga samsetningu",
+      "summary": "Prófaðu tölurnar þínar miðað við opinbera sögu, skoðaðu sjónræna úttekt og breyttu röð beint úr Miðagerðinni.",
+      "intro": "Fyrir eða eftir spilun ber Athugun saman samsetninguna þína við fyrri útdrætti og býður upp á gagnvirka sjónræna úttekt (2 myndrit í Free ham, 7 háþróuð myndrit í Pro ham). Þú getur einnig opnað hana beint frá hvaða röð sem er í Miðagerðinni.",
+      "steps": {
+        "enter-grid": {
+          "title": "Slá inn röð og hefja greiningu",
+          "body": "Veldu lottóleikinn þinn og settu síðan saman fullbúna samsetningu á gagnvirka ristinu:",
+          "bullets": [
+            "Lottóval og gagnvirkt rist: veldu Eurojackpot og síðan 5 aðalnúmer (1–50) og 2 EuroTölur (1–12).",
+            "Hnappurinn „Athugaðu feril“: virk um leið og valið er fullbúið (5/5 og 2/2) til að hefja samanburðinn samstundis.",
+            "Rofinn „Sjálfvirk greining“: uppfærir skýrsluna og myndritin strax þegar röðin er fullkláruð."
+          ],
+          "example": "Fyrir Eurojackpot velurðu 5 tölur á bilinu 1 til 50 og síðan 2 EuroTölur á bilinu 1 til 12.",
+          "callout": "Flýtifylling",
+          "caption": "Fullbúið Eurojackpot val (5/5 og 2/2), skoðunarhnappur og flipar fyrir sjónræna úttekt."
+        },
+        "past-matches": {
+          "title": "Skoða heildar sögulega skýrslu",
+          "body": "Spjaldið „Söguleg skýrsla“ athugar röðina þína samstundis á móti öllum vistuðum opinberum útdráttum:",
+          "bullets": [
+            "Hausinn „Söguleg skýrsla“: hægt að opna eða loka til að halda skýrri sýn við breytingar.",
+            "Niðurstaða samstundis: sýnir hvort samsetning 5 aðalnúmera hafi áður komið upp og tekur saman tilvik í vistuðum opinberum útdráttum.",
+            "Sundurliðun eftir röðum og nákvæmum dagsetningum: telur fyrri samsvörun (5, 4 eða 3 tölur, með eða án EuroTala) og birtir dagsetningu hvers viðkomandi útdráttar."
+          ],
+          "callout": "Saga",
+          "caption": "Ítarleg söguleg skýrsla með heildarniðurstöðu, samsvörun eftir röðum og nákvæmum dagsetningum."
+        },
+        "audit-gauges": {
+          "title": "Kanna sjónræna úttekt og skipta út tölu",
+          "body": "Sjónræn úttekt og samanburður ber röðina þína saman við söguna (Tíðni og Jöfnuður í Free ham; 7 myndrit til viðbótar í Pro ham) og gerir þér kleift að skipta út tölu samstundis:",
+          "bullets": [
+            "Rofinn „Aðalnúmer / EuroTölur“ og röðun: skoðaðu aðalnúmer eða EuroTölur í talnaröð eða eftir lækkandi tíðni.",
+            "Gagnvirkt myndrit: 5 tölurnar þínar birtast fjólubláar miðað við sögulegt meðaltal (dragðu eða pikkaðu til að víxla).",
+            "Hnappurinn „Skiptu um þetta númer“: framkvæmir strax skiptin sem valin eru í fellivalmyndunum að ofan."
+          ],
+          "androidTip": "Skrunaðu niður fyrir ristið til að sjá alla sjónrænu úttektina.",
+          "windowsTip": "Skiptivalmyndirnar og gagnvirka myndritið birtast hlið við hlið með samsetningunni þinni.",
+          "callout": "Sjónræn úttekt",
+          "caption": "Úttektarmyndrit tíðni með áherslutölum og flýtiverkfæri til að skipta út tölu."
+        },
+        "from-generator": {
+          "title": "Opna röð beint úr Miðagerðinni",
+          "body": "Til að athuga eða fínpússa nýgerða röð án þess að slá hana aftur inn skaltu opna Athugun beint af spjaldinu hennar í Miðagerðinni:",
+          "bullets": [
+            "Spjald fyrir búna röð (hér #3): finndu röðina sem á að skoða eða laga í hægri dálknum.",
+            "Flýtisaga: sýnir þegar hvort aðalsamsetningin hafi komið upp og fjölda samsvarana fyrir 5, 4 eða 3 tölur.",
+            "Hnappurinn „Greindu og breyttu“: opnar þessa röð strax í Athugun í tengdri lotu við Miðagerðina."
+          ],
+          "callout": "Úr Miðagerð",
+          "caption": "Hnappurinn „Greindu og breyttu“ á nýgerðri Eurojackpot röð."
+        },
+        "return-to-generator": {
+          "title": "Staðfesta breytingar og fara aftur í Miðagerðina",
+          "body": "Þegar Athugun er opnuð úr Miðagerðinni leyfir öruggur breytingahamur þér að prófa breytingar áður en þeim er beitt:",
+          "bullets": [
+            "Borði tengdrar lotu: minnir efst á númer og lottó raðarinnar í skoðun (t.d. „#1 • Eurojackpot — Athugun og breyting úr Miðagerð“).",
+            "Hnappurinn „✓ Staðfesta og skila“: skiptir út röðinni í Miðagerðinni fyrir breyttu samsetninguna þína.",
+            "Hnappurinn „‹ Farðu aftur í rafal án þess að sækja um“: hættir við tilraunir og heldur upprunalegu röðinni óbreyttri."
+          ],
+          "callout": "Fram og til baka",
+          "caption": "Lota tengd við Miðagerðina með efri borða, víxlmyndriti og bakhnöppum."
+        }
+      },
+      "catalog": {
+        "title": "Sjónrænu yfirlitgröfin 9",
+        "intro": "Hér að neðan eru öll 9 yfirlitgröfin í Athugun: 2 í Free-ham (Tíðni og Jöfn/Odda) og 7 í Pro-ham (mánaðarlega eða árlega). Opnaðu spjaldið til að sjá sérstaka skjámynd og ítarlega skýringu úr appinu.",
+        "contextNote": "Sjálfgefið birtast 5 yfirlitgröf í Athugun. Þú getur kveikt eða slökkt á öllum 9 gröfunum undir Stillingar → Lottó → Endurskoðunargröf.",
+        "labels": {
+          "understand": "Skildu þetta graf"
+        },
+        "groups": [
+          {
+            "name": "Yfirlitgröf innifalin í Free-ham (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Tíðni (1 til N)",
+                "tier": "Free",
+                "desc": "Staðsettu völdum tölum þínum miðað við heildartíðndidreifingu leiksins.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Staðsettu völdum tölum þínum miðað við heildartíðndidreifingu leiksins."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Gullstangir: Hátíðnitölur (\"Heit\").",
+                      "🔵 Blár stöngir: Lágtíðnitölur 🎯 🎯 háfjólublár útlína (\"Neyr: Hár fjólublár\"). tölur í núverandi vali þínu.",
+                      "➖ Miðlína: Fræðilegt vænt meðaltal ef allir boltar voru dregnir jafnt."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Náttúruleg vinningsdrættir innihalda venjulega heilbrigða blöndu af tíðum og sjaldgæfari tölum.",
+                      "⚠️ Tíðni fyrri tíma breyta ekki líkunum á næsta útdrættir."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Parity kleinuhringur",
+                "tier": "Free",
+                "desc": "Athugaðu jöfnuðu/jafnvægi og tölulegan áratug sem dreift er yfir samsetninguna þína.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Athugaðu jöfnuðu/jafnvægi og tölulegan áratug sem dreift er yfir samsetninguna þína."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Jafnhringur hringur: Söguleg dreifing odda/jafnra skiptinga. Fjólubláur punktur merkir hnitanetið þitt.",
+                      "📊 Láréttar áratugastikur: Skipt eftir tíu manna hópum (1-9, 10-19, 20-29...). Fjólubláir punktar sýna hversu margar tölur þínar taka upp á hverjum áratug."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Fyrstu jöfnum skiptingum (2 jöfn / 3 jöfn eða 3 jöfn / 2 jöfn) og dreifðu tölunum þínum yfir að minnsta kosti 3 til 4 mismunandi áratugi."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ítarleg yfirlitgröf í Pro-ham (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "6-ása tölfræðiratsjá",
+                "tier": "Pro",
+                "desc": "Mettu heildarjafnvægi vals þíns á 6 lykilþáttum.",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Mettu heildarjafnvægi vals þíns á 6 lykilþáttum."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Dreifing fjárhæða",
+                "tier": "Pro",
+                "desc": "Gakktu úr skugga um að heildarsumma talna þinna falli innan Gauss-bjöllukúrfunnar þar sem flest vinningsdrættir eiga sér stað.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Gakktu úr skugga um að heildarsumma talna þinna falli innan Gauss-bjöllukúrfunnar þar sem flest vinningsdrættir eiga sér stað."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Grár bjöllukúrfa: Venjuleg líkindadreifing allra mögulegra summa.",
+                      "🟩 af sögulegum vinningsdrættum.",
+                      "📍 Lóðrétt merki: töfluna þína. Grænt (\"Tilvalið\") innan svæðisins, rautt (\"Extreme\") fyrir utan."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Vertu inni í græna bjöllukúrfunni. Töflur með örsmáar upphæðir (t.d. 1-2-3-4-5) eða stórar upphæðir hafa litlar samanlagðar líkur."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Paraðu affinity Network",
+                "tier": "Pro",
+                "desc": "Greindu sögulega samveru milli hvers talnapars í valinu þínu.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Greindu sögulega samveru milli hvers talnapars í valinu þínu."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÁNLÝNIR ÞÆTTI",
+                    "paragraphs": [
+                      ". 🟩 Smaragd grænar línur: Solid, regluleg pör sem koma fyrir samhliða."
+                    ],
+                    "bullets": [
+                      "🟣 Fjólubláir hringir: Tölurnar þínar raðast í hring.",
+                      "🟧 Þykkar gulllínur dragast mjög oft saman",
+                      "⚪ Lítil gráar línur: Hlutlausar eða enn óséðar pör.",
+                      "👆 Snertu hvaða línu sem er til að sýna nákvæman fjölda sameiginlegra drátta og hlutfallshlutfall sameiginlegra viðburða."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "A vísitölu yfir sterka samsetningu."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Kvikleiki og nýlegt skrið",
+                "tier": "Pro",
+                "desc": "Mæla nýlega teikningatíðni fyrir hverja tölu samanborið við langtímasögulega grunnlínu hennar.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Mæla nýlega teikningatíðni fyrir hverja tölu samanborið við langtímasögulega grunnlínu hennar."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÁNLÝNIR ÞÆTTIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Bláa súlan: Heildartíðni sögulegrar teikninga.",
+                      "🟢/🟠 Neðri tíðnistika: Nýleg tíðnistika. Grænt gefur til kynna hraða hraða (\"Heitt / Vinsælt\"), appelsínugult gefur til kynna kælivirkni (\"Köld / Töf\").",
+                      "🏷️ Rétt stöðumerki: Fljótleg greining (\"Trending\", \"Hlutlaus\", \"Köld\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Sameinaðu tölur með sterkum nýlegum frammistöðu til að koma í veg fyrir kalda og stöðuga frammistöðu."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Númeratöfunarmælir",
+                "tier": "Pro",
+                "desc": "Fylgjast með hversu lengi hvert valið númer hefur verið fjarverandi miðað við sögulegar fjarvistarvenjur þess.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Fylgjast með hversu lengi hvert valið númer hefur verið fjarverandi miðað við sögulegar fjarvistarvenjur þess."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÁNLÝNIR ÞÁTTIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Græn stika: Staðlað bil (nýlega dregið eða innan dæmigerðrar lotu).",
+                      "🟠 Appelsínugulur stika: Miðlungs venjuleg töf ca• meira en C). töf (nálægst eða fer yfir fjarveru sögulegra meta).",
+                      "➖ Merki með gylltum strikum: Sögulegt metbil fyrir þessa tölu."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Forðastu að byggja rist eingöngu úr mikilvægum rauðum tafir: samtímis brottfarir meta eru tölfræðilega mjög sjaldgæfar."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Tímalína sögulegra hits",
+                "tier": "Pro",
+                "desc": "Athugaðu hvort samsetningin þín eða mikilvæg undirmengi (2, 3, 4, 5 samsvarandi tölur) hafi birst í fyrri dráttum.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Athugaðu hvort samsetningin þín eða mikilvæg undirmengi (2, 3, 4, 5 samsvarandi tölur) hafi birst í fyrri dráttum."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [
+                      "nákvæmlega. 5 eða 6-talna gullpottsamsetning hefur nánast aldrei endurtekið sig eins í þjóðarlottósögunni."
+                    ],
+                    "bullets": [
+                      "📅 Lárétt tímalína: Frá elstu dráttum vinstra megin til nýjustu til hægri.",
+                      "t dráttarnúmer: 5 hringur (nánast fullkomin samsvörun).",
+                      "🔴 Rauðar stikur: Fyrri útdrættir sem deila fjórum tölum.",
+                      "🟠 Appelsínugular stikur: Fyrri útdrættir sem deila þremur tölum.",
+                      "🔵 Blár stikur: Fyrri útdrættir sem deila tveimur tölum.",
+                      "👆 Snertu hvaða stiku sem er til að sjá útdráttardagsetninguna💡n"
+                    ]
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Staðbundin dreifing miða",
+                "tier": "Pro",
+                "desc": "Sjáðu geometrísk útlit númeranna þinna beint á líkamlega happdrættisspilunarseðlinum.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 TILGANGUR",
+                    "paragraphs": [
+                      "Sjáðu geometrísk útlit númeranna þinna beint á líkamlega happdrættisspilunarseðlinum."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 SJÓNLEIKAR ÞJÓÐIR",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Fjólubláir reiti: Valdu tölurnar þínar merktar á spilunarseðlinum.",
+                      "🎯 Gullkúla í miðju: Geometrísk þyngdarmiðja.• Gullmiðja. strikaður hringur: Heildardreifingarradíus yfir miðann.",
+                      "🏷️ Efsta greiningarmerki: Skipulagsmat (t.d. \"Balanced Layout\" eða \"Overclustered\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 ÁBENDING",
+                    "paragraphs": [
+                      "Forðastu þétta þyrpinga í einu horni eða augljósar rúmfræðilegar stærðir með almennum skáum (línur, skáhallar)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Fylgjast með miðum og vinningum",
+      "summary": "Vistaðu spiluðu raðirnar þínar, fylgstu með útlögðum upphæðum, hreinni stöðu, samstillingu milli tækja og fundnum vinningum.",
+      "intro": "Miðar safna saman spiluðu miðunum þínum, samstilla þá milli tækja (allt að 3 með tengdum reikningi) og bera þá sjálfkrafa saman við opinberar niðurstöður. Aðeins opinber kvittun rekstraraðila gildir fyrir útborgun vinnings.",
+      "steps": {
+        "save-ticket": {
+          "title": "Vista miða úr miðagerðinni",
+          "body": "Staðfestu uppáhalds raðirnar þínar í Miðagerðinni og vistaðu þær síðan sem miða til að fylgjast sjálfkrafa með viðkomandi útdrætti:",
+          "bullets": [
+            "Staðfestingarteljari (t.d. „3/5 staðfestar“): sýnir efst til hægri hversu margar raðir eru tilbúnar til spilunar.",
+            "Merkið „✓ Staðfest“ (og hnappurinn „Staðfesta“): velur þær raðir sem þú vilt setja í miðann þinn.",
+            "Aðgerðin „Spilaðu“ í neðri stikunni: býr til miða tengdan réttum Eurojackpot útdrætti og einingaverði."
+          ],
+          "example": "Bættu Eurojackpot röðunum þínum við þriðjudags- eða föstudagsútdráttinn á nokkrum sekúndum.",
+          "callout": "Spilaðu hnappur",
+          "caption": "Staðfesting og vistun raða úr Miðagerðinni."
+        },
+        "track-status": {
+          "title": "Skoða útgjöld, hreina stöðu, tilkynningar og síur",
+          "body": "Skjárinn „Mínir miðar“ tekur saman allt fjárhagsyfirlit og samstillingarstöðu miðanna þinna:",
+          "bullets": [
+            "Hausinn „Mínir miðar“: staða skýjasamstillingar, hnappurinn „+ Nýr miði“ og handvirk uppfærsla.",
+            "4 fjárhagsvísar: Samtals veðjað, Innleystir vinningar, Hrein staða og Skilahlutfall reiknast sjálfkrafa.",
+            "Viðvörunarborði (t.d. „2 vinningar fundust“): varpar ljósi á vinninga til athugunar með merkinu „Aðgerða krafist“ (tilkynningar eru í boði í Pro ham).",
+            "Síur eftir leik / stöðu og „Sjálfvirkt hrun“: sýndu aðeins „Allir leikir“ eða „Ósóttir vinningar“ og lokaðu opnum spjöldum."
+          ],
+          "callout": "Fjárhagsyfirlit",
+          "caption": "Stjórnborð fyrir Mínir miðar með vísum, vinningsviðvörun og síum."
+        },
+        "check-prizes": {
+          "title": "Athuga og staðfesta fundinn vinning",
+          "body": "Opnaðu vinningsmiða til að bera hverja tölu saman við opinbera útdráttinn áður en þú staðfestir vinninginn samkvæmt pappírs- eða rafrænni kvittun rekstraraðila:",
+          "bullets": [
+            "Vinningsmiðaspjald fyrir Eurojackpot: dagsetning opinbers útdráttar, útdregin samsetning og merkið „Opinber vinningur: 19,00 €“.",
+            "Opin röð með samsvörun í grænu: vinningstölur og EuroTölur auðkenndar og vinningsflokkur birtur („Flokkur 9 (3 + 1 EuroTala)“).",
+            "Hnappurinn „Innleysa“: skráir vinninginn í fjárhagstölfræðina þína aðeins eftir athugun á opinberri kvittun.",
+            "Flýtiaðgerðir: „Spilaðu vinningstölur aftur“, „Afrita“, „Eyða“ og „Hreinsa lokið“ neðst til að halda sögunni hreinni."
+          ],
+          "callout": "Fundnir vinningar",
+          "caption": "Opinn Eurojackpot vinningsmiði með grænni samsvörun, vinningsflokki og flýtiaðgerðum."
+        }
+      }
+    },
+    "draws": {
+      "title": "Skoða sögu útdrátta",
+      "summary": "Skoðaðu opinbera útdrætti vistaða staðbundið, síaðu eftir ári og samstilltu eða bættu við útdrætti úr valmyndinni ⋮.",
+      "intro": "Hlutinn Útdrættir safnar saman opinberum niðurstöðum á tækinu þínu til skjótrar skoðunar jafnvel án nettengingar, með beinni viðvörun ef einhver miðanna þinna inniheldur vinning.",
+      "steps": {
+        "browse-history": {
+          "title": "Skoða nýjustu opinberu niðurstöður",
+          "body": "Veldu lottóleikinn þinn til að sjá nýjustu útdrætti, mögulega fundna vinninga og vísa fyrir hverja samsetningu:",
+          "bullets": [
+            "Teljari útdrátta: sýnir fjölda birtu niðurstaðna af allri staðbundið vistaðri sögu.",
+            "Lottóval (Eurojackpot): skiptu um leik og athugaðu efri borðann ef vinningar bíða staðfestingar.",
+            "Spjaldið „Nýjasta útdrátturinn“: dagsetning, vinningsmerki (t.d. „19,00 €“) ef miði stemmir, 5 aðalnúmer og 2 EuroTölur.",
+            "Vísarnir „Σ • oddatölur“ og ruslatunna: heildarsumma, fjöldi oddatala og eyðing staks útdráttar."
+          ],
+          "example": "Hver Eurojackpot lína sýnir dagsetningu, 5 aðalnúmer, 2 EuroTölur og miðatákn þegar þú spilaðir þann útdrátt.",
+          "callout": "Nýjasta útdrátturinn",
+          "caption": "Tímaröð Eurojackpot með vinningsviðvörun, summu, jöfnuði og aðgerðum."
+        },
+        "filter-period": {
+          "title": "Sía eftir tímabili eða ári",
+          "body": "Opnaðu tímabilssíuna til að þrengja listann og finna fljótt ákveðinn útdrátt:",
+          "bullets": [
+            "Síuhnappurinn („Síðustu 365 dagar“): opnar gluggann „Ár“ til að velja birt tímabil.",
+            "Virkur valkostur („Síðustu 365 dagar ✓“): sýnir sjálfgefið síðasta ár.",
+            "Val eftir ári (2026, 2025, 2024…): farðu samstundis yfir tiltekið ár í opinberri sögu."
+          ],
+          "callout": "Árssía",
+          "caption": "Síugluggi eftir tímabili eða ákveðnu ári."
+        },
+        "sync-manual": {
+          "title": "Samstilla, slá inn eða hreinsa útdrætti",
+          "body": "Valkostavalmyndin (⋮) efst til hægri inniheldur allar aðgerðir til að stjórna staðbundnum gagnagrunni valins lottós:",
+          "bullets": [
+            "Valkostahnappurinn „⋮“: opnar samhengisvalmynd virka lottósins (hér Eurojackpot).",
+            "„Bættu við útdrættir“: bætir handvirkt við niðurstöðu ef þú vilt prófa hana strax án nettengingar.",
+            "„Samstilla“ og „Hreinsun“: sækir nýjustu birtu opinberu niðurstöðurnar eða endurstillir staðbundinn gagnagrunn valins leiks."
+          ],
+          "callout": "Valmynd ⋮",
+          "caption": "Valkostavalmynd Eurojackpot: Bættu við útdrættir, Samstilla og Hreinsun."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Reikningur, samstilling og tilkynningar",
+      "summary": "Samstilltu miðana þína á allt að 3 tækjum, stjórnaðu valfrjálsum tilkynningum og taktu öryggisafrit í JSON.",
+      "intro": "LotoExpert reikningur er algjörlega valfrjáls í Free ham, en hann virkjar samstillingu milli tækja (allt að 3 Android og Windows tæki) auk tilkynninga og skýjavöktunar á miðum þínum.",
+      "steps": {
+        "create-account": {
+          "title": "Fara í reikninginn og vernda lotuna",
+          "body": "Úr Stillingar → Gögn tengir þú LotoExpert reikninginn þinn til að deila miðum og virkum Pro aðgangi milli Windows og Android:",
+          "bullets": [
+            "Undirflipinn „💾 Gögn“: safnar saman reikningi, viðurkenndum tækjum, staðbundnum gagnagrunni og öryggisafritum.",
+            "Spjaldið „Reiknings- og fjöltækjaleyfi“: sýnir tengt netfang (daemi@lotoexpert.app), virka Pro stöðu og hnappana „Endurheimtu innkaup“ / „Endurnýjaðu“.",
+            "Rofinn „Líffræðileg tölfræði innskráning“: verndar aðgang að reikningnum með fingrafari eða andlitsgreiningu."
+          ],
+          "callout": "Reikningur & Pro",
+          "caption": "Stillingar → Gögn: tengdur reikningur, Pro staða og lífkenna-innskráning."
+        },
+        "manage-devices": {
+          "title": "Stjórna allt að 3 viðurkenndum tækjum",
+          "body": "Reikningurinn þinn virkar samtímis á allt að 3 tækjum (Android og Windows) með fjarstýringu á hverri lotu:",
+          "bullets": [
+            "Teljarinn „Viðurkennd tæki (2 / 3)“: sýnir hversu mörg tæki nota pláss á reikningnum þínum.",
+            "Listi yfir tengd tæki: auðkennir núverandi tæki („Þetta tæki“ — t.d. Windows PC) og gerir kleift að fjarlægja annað tæki („Fjarlægja“, t.d. Android snjallsíma) hvenær sem er.",
+            "Hnappurinn „Stjórna tilkynningum“: opnar skjáinn fyrir tilkynningastillingar og reikningssögu."
+          ],
+          "callout": "Hámark 3 tæki",
+          "caption": "Listi yfir viðurkennd tæki (2 / 3), fjarútskráning og aðgangur að tilkynningum.",
+          "bulletsAndroid": [
+            "Núverandi tæki («Þetta tæki»): sýnir Android-símann þinn og dagsetningu síðustu samstillingar.",
+            "Annað tengt tæki («Windows-tolva (daemi)»): ýttu á «Fjarlægja» til að afturkalla aðgang þess.",
+            "Hnappurinn «Stjórna tilkynningum»: opnar skjáinn fyrir tilkynningastillingar og aðgangssögu."
+          ]
+        },
+        "notifications": {
+          "title": "Stilla tilkynningar og skoða söguna",
+          "body": "Tilkynningar eru algjörlega valfrjálsar og samstilltar fyrir allan reikninginn:",
+          "bullets": [
+            "Athugasemd PC / Android: í Windows gilda stillingarnar fyrir allan reikninginn, fylla út söguna hér að neðan og senda push-tilkynningar á tengda Android-síma.",
+            "6 tilkynningaflokkar: Öryggi reiknings, Verðlaunatilkynningar - Pro, Vinningar samfélagsins, Stórir pottar, Niðurstöður útdráttar og Áminningar fyrir útdrátt.",
+            "Hnappurinn „Vista“: vistar val þitt (push-tilkynningar á Android innihalda hvorki spilaðar tölur né netfang)."
+          ],
+          "androidTip": "Push-tilkynningar á Android (FCM) vara við fundnum vinningi (Pro) eða öryggisinnskráningu án þess að birta spilaðar tölur eða netfang.",
+          "windowsTip": "Á Windows geymir sagan síðustu 50 tilkynningar síðustu 30 daga án þess að birta vinningsupphæð.",
+          "callout": "Tilkynningar",
+          "caption": "Skjárinn Tilkynningar með 6 tilkynningaflokkum og sögu reikningsins.",
+          "bulletsAndroid": [
+            "Staða «Android leyfi: veitt»: staðfestir að kerfið leyfi tilkynningar jafnvel þegar forritið er lokað.",
+            "6 valanlegir flokkar: Öryggi reiknings, Verðlaunatilkynningar - Pro, Vinningar samfélagsins, Stórir pottar, Niðurstöður útdráttar og Áminningar fyrir útdrátt.",
+            "Hnappurinn «Vista»: vistar stillingarnar þínar (Android-tilkynningar innihalda aldrei spilaðar tölur né netfang)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Flytja inn útdrætti og flytja út JSON öryggisafrit",
+          "body": "Neðst í flipanum Gögn heldur þú fullri stjórn á staðbundnum skrám og persónulegum öryggisafritum:",
+          "bullets": [
+            "„Handvirkur innflutningur (CSV / JSON)“: fluttu inn eldri útdráttarskrár eftir leik með innbyggðum leiðbeiningum.",
+            "Hlutinn „Gögn og öryggisafrit“: vistaðu miða og uppáhaldstölur í staðbundna JSON skrá fyrir örugg tækjaskipti.",
+            "Hnapparnir „Útflutningur“ og „Endurheimta“: búðu til eða hladdu JSON öryggisafriti hvenær sem er (óafturkræfar aðgerðir í „Hættusvæði“ eru aðskildar neðst)."
+          ],
+          "windowsTip": "Á Windows samstillast miðarnir þínir sjálfkrafa við opnun forritsins og einnig er hægt að flytja þá út í JSON.",
+          "callout": "Öryggisafrit",
+          "caption": "CSV/JSON innflutningur, JSON öryggisafrit og endurheimt auk aðskilins hættusvæðis."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Free og Pro hamur (mánaðarlegur / árlegur)",
+      "summary": "Skildu muninn á Free hamnum og mánaðarlegri eða árlegri Pro áskrift (með 7 ókeypis dögum í fyrsta sinn í árlegri áskrift).",
+      "intro": "LotoExpert býður upp á ókeypis Free ham fyrir grunnaðgerðir og greiddan Pro ham í mánaðarlegri eða árlegri áskrift. Árlega áskriftin getur í fyrsta sinn innifalið 7 ókeypis daga áður en sjálfvirk greidd áskrift hefst (hægt að segja upp áður en 7 dögunum lýkur í Google Play Store eða Microsoft Store).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Free hamur vs Pro hamur",
+          "body": "Veldu frjálst á milli ókeypis Free hams og Pro aðgangs eftir þörfum þínum fyrir greiningu og eftirlit:",
+          "bullets": [
+            "Einingar sem fylgja í Free ham: Athugun, opinberir Útdrættir, Miðar, grunn Tölfræði (Tíðni og Jafna og tugir) og grunn sjónræn úttekt.",
+            "Ítarlegir eiginleikar Pro hams: 10 háþróaðar aðferðir (þar á meðal Staðfest minnkað kerfi), 7 háþróuð myndrit í Tölfræði og Athugun og push-tilkynningar um vinninga.",
+            "Merkið „★ PRO“ á reikningskortinu: þekkir sjálfkrafa virkan Pro aðgang á viðurkenndum tækjum (allt að 3 Android og Windows tæki)."
+          ],
+          "callout": "Free & Pro",
+          "caption": "Heimasíðan sem sýnir Free einingarnar, Miðagerðina og stöðu tengds reiknings ★ PRO.",
+          "bulletsAndroid": [
+            "Innifalið í Free: Athuga, opinberir útdrættir, miðar og grunntölfræði (Tíðni og Jafna og tugir).",
+            "Ítarlegir Pro-eiginleikar: 10 ítarlegar aðferðir (þar á meðal Staðfest minnkað kerfi), 7 ítarleg gröf í Tölfræði og Athuga og tilkynningar um vinninga.",
+            "Neðri valslá («Meira» → Stillingar → Gögn): skoðaðu stöðu reiknings og virkan Pro-aðgang á allt að 3 Android- og Windows-tækjum."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Mánaðarleg eða árleg áskrift með 7 ókeypis dögum í fyrsta sinn",
+          "body": "Finndu stöðu áskriftarinnar og stjórnaðu tækjum þínum úr Stillingar → Gögn:",
+          "bullets": [
+            "Staðan „PRO LEYFI VIRKT“: sýnir að mánaðarlega eða árlega áskriftin þín er virk (árlega áskriftin getur í fyrsta sinn boðið upp á 7 ókeypis daga áður en greidd áskrift hefst sjálfkrafa).",
+            "Hnapparnir „Endurheimtu innkaup“ og „Endurnýjaðu“: samstilla Pro réttindi þín strax frá Google Play Store eða Microsoft Store.",
+            "„Viðurkennd tæki (2 / 3)“: notaðu sömu áskriftina á allt að 3 Android og Windows tækjum; stjórnun og uppsögn fara fram í versluninni þinni áður en 7 dögunum lýkur."
+          ],
+          "androidTip": "Stjórnun og uppsögn áskriftar (einnig á meðan 7 ókeypis dagar standa yfir) fer fram beint í Google Play Store.",
+          "windowsTip": "Stjórnun og uppsögn áskriftar (einnig á meðan 7 ókeypis dagar standa yfir) fer fram beint í Microsoft Store.",
+          "callout": "Stillingar",
+          "caption": "Stillingar → Gögn: virkt Pro leyfi, endurheimt kaupa og viðurkennd tæki."
+        }
+      },
+      "faq": [
+        {
+          "q": "Þarf ég að stofna reikning til að nota LotoExpert?",
+          "a": "Nei. Í Free ham geturðu notað miðagerðina (Handahófi, Jafnvægi og handvirka færslu), útdrætti og grunn tölfræði staðbundið án reiknings. Reikningur er aðeins nauðsynlegur fyrir samstillingu milli tækja og skýjaeiginleika."
+        },
+        {
+          "q": "Hvernig virka 7 ókeypis dagar í árlegu áskriftinni?",
+          "a": "Í fyrsta sinn sem þú gerist áskrifandi að árlegu áskriftinni geturðu fengið 7 ókeypis daga. Ef þú segir ekki upp áður en 7 dögunum lýkur í Google Play Store eða Microsoft Store hefst árlega áskriftin sjálfkrafa."
+        },
+        {
+          "q": "Eykur LotoExpert líkurnar á að vinna?",
+          "a": "Nei… og Já. Nei út frá ströngum stærðfræðilegum lögmálum útdráttarins: hver opinber útdráttur er óháður og algjörlega tilviljunarkenndur; allar gildar samsetningar hafa nákvæmlega sömu stærðfræðilegu líkur á að koma upp, án nokkurrar spár eða ábyrgðar á vinningi. Og Já hvað varðar gæði skipulagsins og raðanna þinna: með Athugun og sjónrænni úttekt útilokarðu samsetningar sem þegar hafa komið upp eins eða mjög óvenjulega prófíla (raðir í beinu framhaldi, bara sléttar/oddatölur, öfgasummur); með Tölfræði og Jafnvægi stillirðu raðirnar þínar að þeirri dreifingu sem oftast sést í sögunni (jöfnuður, tugir, dreifing); með aðferðunum Forðastu vinsæla valkosti og Fjölbreytni eignasafns forðastu of spiluð mynstur (dagsetningar 1–31, sem dregur úr fræðilegri hættu á að deila vinningi) og eyðir tvítekningum milli raða; með Staðfestu minnkuðu kerfi (Pro) nærðu yfir stækkað safn 7 til 12 talna með minni kostnaði að því gefnu að vinningstölurnar séu í safninu þínu; og að lokum athugar miðaeftirlitið sjálfkrafa opinberar niðurstöður svo þú gleymir aldrei vinningi sem á að staðfesta á opinberri kvittun."
+        },
+        {
+          "q": "Get ég notað sömu áskriftina á Android og Windows?",
+          "a": "Já, þegar þú ert skráður inn á sama LotoExpert reikning er virkur Pro aðgangur þinn þekktur á öllum viðurkenndum tækjum þínum (allt að 3 tækjum)."
+        },
+        {
+          "q": "Koma vistaðir miðar í stað opinberrar kvittunar?",
+          "a": "Aldrei. LotoExpert er tól til persónulegs eftirlits; aðeins kvittunin frá opinbera rekstraraðilanum gildir fyrir útborgun vinnings."
+        }
+      ]
+    }
+  }
+}

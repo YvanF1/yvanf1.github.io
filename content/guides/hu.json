@@ -1,0 +1,1970 @@
+{
+  "gameName": "Eurojackpot",
+  "ui": {
+    "indexTitle": "A LotoExpert használata",
+    "indexLead": "Először járja végig lépésről lépésre a telepítő varázslót, majd ismerje meg az alkalmazás minden oldalát világos témában illusztrálva (Eurojackpot példák).",
+    "catOnboardingTitle": "1. Első lépések — A telepítő varázsló",
+    "catOnboardingDesc": "7 lépéses irányított beállítás a nyelv, a világos téma, a pénznem, a kedvenc Eurojackpot játék, a fiók és az értesítések beállításához.",
+    "catPagesTitle": "2. Az alkalmazás összes oldala",
+    "catPagesDesc": "Áttekinthető útmutató a LotoExpert minden képernyőjéhez: funkciók, főbb beállítások, tippek és hasznos emlékeztetők.",
+    "gameExampleLabel": "Illusztrált példák",
+    "platformLabel": "Képernyőképek:",
+    "readGuide": "Útmutató megnyitása",
+    "stepLabel": "Lépés",
+    "exampleLabel": "Példa",
+    "prevLabel": "Előző útmutató",
+    "nextLabel": "Következő útmutató",
+    "demoTitle": "A generálás animált előnézete",
+    "demoBody": "A főoldaltól a generátoron át az ellenőrzésre vagy szelvényként történő mentésre kész mezőkig.",
+    "ctaTitle": "Készen áll a LotoExpert kipróbálására?",
+    "ctaBody": "Ingyenesen elérhető Androidon és Windowson, opcionális szinkronizálással akár 3 eszközön.",
+    "disclaimer": "Fontos emlékeztető: A LotoExpert egy statisztikai elemző és mezőszervező eszköz. A sorsolások teljesen véletlenszerűek; semmilyen módszer nem jósolja meg és nem garantálja a nyereményt. Ez az útmutató és a megjelenített eredmények soha nem helyettesítik a hivatalos szelvényigazolást."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Telepítő varázsló (7 lépés)",
+      "summary": "Kövesse lépésről lépésre a telepítő varázslót: nyelv, világos téma, pénznem, kedvenc Eurojackpot, fiók, értesítések és összegzés.",
+      "intro": "Az első indításkor (vagy bármikor a Beállítások → Varázsló újraindítása menüpontból) a telepítő varázsló 7 egyszerű lépésben készíti elő a LotoExpert alkalmazást.",
+      "steps": {
+        "wizard-1": {
+          "title": "Nyelv és megjelenés",
+          "body": "Válassza ki a felület nyelvét (vagy a „Rendszer alapértelmezett” opciót) és a vizuális témát. A maximális olvashatóság érdekében itt a világos témát használjuk.",
+          "bullets": [
+            "13 nyelv érhető el azonnal, újraindítás nélkül.",
+            "Világos, sötét vagy a rendszerhez igazodó automatikus téma."
+          ],
+          "example": "Válassza a Magyar és Világos beállítást.",
+          "callout": "1 / 7. lépés",
+          "caption": "Telepítő varázsló — Az alkalmazás nyelve és világos téma."
+        },
+        "wizard-2": {
+          "title": "Régió és pénznem",
+          "body": "Válassza ki a tétjei, nyereményei és szelvényei pénzügyi összesítésének megjelenítéséhez használt pénznemet.",
+          "example": "Válassza a € Euro (Europe) pénznemet az Eurojackpot mezőihez.",
+          "callout": "2 / 7. lépés",
+          "caption": "Telepítő varázsló — A pénznem kiválasztása."
+        },
+        "wizard-3": {
+          "title": "Az Ön játékai (kedvenc Eurojackpot ★)",
+          "body": "Engedélyezze a követett lottójátékokat (legalább egyet kötelező), majd érintse meg a csillagot ★ a fő játéka mellett jobbra, hogy indításkor alapértelmezés szerint az nyíljon meg.",
+          "bullets": [
+            "A „Válassza ki az összeset” és „Válasszon egyet sem” gombokkal gyorsan módosíthatja a kijelölést.",
+            "Az arany csillag ★ jelzi az indításkor megnyíló kedvenc játékát."
+          ],
+          "example": "Engedélyezze az Eurojackpot játékot (5 szám 1–50 + 2 EuroSzám 1–12), és állítsa rá az arany csillagot ★.",
+          "callout": "3 / 7. lépés",
+          "caption": "Telepítő varázsló — Lottójátékok kiválasztása és kedvenc Eurojackpot ★."
+        },
+        "wizard-4": {
+          "title": "Használati beállítások",
+          "body": "Engedélyezze vagy rejtse el a szelvénykezelő modult, és válasszon a részletes vagy az egyszerűsített főoldal (nagy ikonok leírás nélkül) között.",
+          "callout": "4 / 7. lépés",
+          "caption": "Telepítő varázsló — Szelvénykezelés és a főoldal stílusa."
+        },
+        "wizard-5": {
+          "title": "Az Ön LotoExpert fiókja",
+          "body": "Első használatkor hozzon létre fiókot vagy jelentkezzen be, hogy szinkronizálhassa szelvényeit és beállításait eszközei között (legfeljebb 3 engedélyezett eszköz). Bejelentkezés után a biometrikus bejelentkezést is bekapcsolhatja a gyorsabb feloldás érdekében.",
+          "bullets": [
+            "Megerősített bejelentkezés Android és Windows közötti felhőszinkronizálásra készen.",
+            "A „Biometrikus bejelentkezés” opció kompatibilis eszközökön bekapcsolható.",
+            "A fiók létrehozása opcionális a Free mód használatának megkezdéséhez."
+          ],
+          "androidTip": "Okostelefonon ujjlenyomattal vagy arcfelismeréssel is engedélyezheti a biometrikus bejelentkezést.",
+          "windowsTip": "Engedélyezett fiókja automatikusan szinkronizálja szelvényeit Windows és Android között.",
+          "callout": "5 / 7. lépés",
+          "caption": "Telepítő varázsló — Csatlakoztatott fiók (példacím) és biometrikus bejelentkezés."
+        },
+        "wizard-6": {
+          "title": "Értesítések és Figyelmeztetések",
+          "body": "Kapcsolja be a kívánt értesítési kategóriákat, majd kattintson a „Mentés” gombra. PC-n nem jelennek meg Windows-értesítések, de beállításai a teljes fiókra érvényesek, és elindítják az értesítéseket a csatlakoztatott Android-telefonjain.",
+          "bullets": [
+            "Fiókbiztonság: új eszköz és távoli kijelentkeztetés.",
+            "Nyereményértesítések – Pro: értesítések a szinkronizált szelvényeiről (mindig ellenőrizze a hivatalos szelvényt).",
+            "Sorsolás előtti emlékeztetők és Sorsolási eredmények.",
+            "Hatalmas jackpotok és Közösségi nyeremények."
+          ],
+          "callout": "6 / 7. lépés",
+          "caption": "Telepítő varázsló — Az értesítések és riasztások teljes beállítása.",
+          "bodyAndroid": "Ellenőrizze, hogy megjelenik-e az «Android engedély: megadva» felirat, kapcsolja be a kívánt értesítési kategóriákat, majd koppintson a «Mentés» gombra a push értesítések engedélyezéséhez ezen a telefonon."
+        },
+        "wizard-7": {
+          "title": "A beállítás kész!",
+          "body": "Ellenőrizze választásainak teljes összegzését (nyelv, téma, pénznem, aktív játékok, fiók és értesítések), majd kattintson a „Kezdje el az elemzést” gombra az alkalmazás megnyitásához.",
+          "example": "Ezt a varázslót később bármikor újraindíthatja a Beállítások menüből.",
+          "callout": "7 / 7. lépés",
+          "caption": "Telepítő varázsló — Végső összegzés a LotoExpert megnyitása előtt."
+        }
+      }
+    },
+    "home": {
+      "title": "Főoldal",
+      "summary": "Ismerje meg a fő irányítópultot, a kompakt és részletes nézetet, valamint az egyes modulok gyors elérését.",
+      "intro": "A Főoldal egy helyen biztosít hozzáférést a LotoExpert összes eszközéhez, és egy pillantással megmutatja fiókja és előfizetése állapotát.",
+      "steps": {
+        "home-dashboard": {
+          "title": "Minden eszköz egyetlen képernyőn",
+          "body": "A Főoldalról közvetlenül elindíthatja az optimalizált mezőgenerátort, vagy megnyithatja az Ellenőrzőt, a Szelvényeit, a hivatalos Sorsolásokat és a Statisztikákat.",
+          "bullets": [
+            "Felső Windows-sáv: minden fül egyetlen kattintással elérhető.",
+            "Alsó fiókkártya: megjeleníti a bejelentkezési állapotot és a Pro jelvényt."
+          ],
+          "androidTip": "A 4 fő eszköz az alsó sávban található; a „Több” menüben érhetők el a Sorsolások, Statisztikák és Beállítások.",
+          "windowsTip": "A felső vízszintes sáv tartalmazza a Főoldal, Generátor, Ellenőrző, Szelvények, Sorsolások, Statisztikák, Beállítások és Visszajelzés füleket.",
+          "callout": "Főoldal",
+          "caption": "A Főoldal világos témában a gyors hozzáférési gombokkal.",
+          "bulletsAndroid": [
+            "Alsó navigációs sáv: közvetlen elérés a Főoldal, Generátor, Ellenőrző, Szelvények és «Több» (Sorsolások, Statisztikák, Beállítások) nézetekhez.",
+            "Szelvények kártya «2 ellenőrizendő nyeremény» jelvénnyel: rögtön a kezdőképernyőn jelzi az észlelt nyereményeket."
+          ]
+        },
+        "home-layout": {
+          "title": "Váltás kompakt és részletes nézet között",
+          "body": "A jobb felső sarokban lévő kapcsolóval válthat a letisztult megjelenítés (nagy képek, csak címek) és a leírásokat tartalmazó részletes nézet között.",
+          "callout": "Nézet",
+          "caption": "A főoldal elrendezésválasztója."
+        }
+      }
+    },
+    "generator": {
+      "title": "Mezők generálása",
+      "summary": "Hozzon létre 1–100 mezőt a stratégia, a szerencseszámok és az eloszlási szűrők kiválasztásával.",
+      "intro": "A Generátor modullal másodpercek alatt állíthat össze strukturált kombinációkat, és közvetlenül összehasonlíthatja őket a hivatalos előzményekkel.",
+      "steps": {
+        "select-game": {
+          "title": "Játék kiválasztása és a legutóbbi sorsolás megtekintése",
+          "body": "A Generátor bal felső részén válassza ki a lottójátékot, és azonnal tekintse meg a legutóbbi hivatalos sorsolás adatait.",
+          "bullets": [
+            "Játékválasztó (itt Eurojackpot) és „Útmutató” gomb a játék szabályainak megismeréséhez.",
+            "Utolsó hivatalos sorsolás dátummal, 5 fő számmal és 2 EuroSzámmal.",
+            "Bejelentett jackpot és a következő sorsolás időpontja."
+          ],
+          "example": "Válassza az Eurojackpot játékot 5 szám (1–50) + 2 EuroSzám (1–12) formátumú mezők generálásához.",
+          "callout": "Eurojackpot",
+          "caption": "Játékválasztó, utolsó sorsolás és meghirdetett jackpot.",
+          "bodyAndroid": "A Generátor tetején válassza ki a lottójátékot, és azonnal tekintse meg a legutóbbi hivatalos sorsolás adatait."
+        },
+        "configure-options": {
+          "title": "Stratégia, profil és kedvencek beállítása",
+          "body": "Nyissa ki a beállításokat (fogaskerék ⚙️) a generálás személyre szabásához:",
+          "bullets": [
+            "Generálási stratégia és „Útmutató” gomb a 12 modellhez.",
+            "Beállítások ⚙️: „Profil és előzmények” (kizárja a már kihúzott kombinációkat) és „Szerencseszámok”.",
+            "Mezők száma (itt 5) és „Mezők generálása” gomb.",
+            "„Ingyenes bemenet” (kézi bevitel) saját kombináció manuális hozzáadásához."
+          ],
+          "androidTip": "Görgessen lefelé a generálás gomb és a legenerált mezők eléréséhez.",
+          "windowsTip": "A beállítások bal oldalon maradnak, miközben a mezői élőben megjelennek jobb oldalon.",
+          "callout": "Beállítások és stratégia",
+          "caption": "A generálási beállítások konfigurálása (nyitott fogaskerék)."
+        },
+        "review-grids": {
+          "title": "Generált mezők kezelése (érvényesített, összecsukott vagy áttekintendő)",
+          "body": "A jobb oldali panel megjeleníti az 5 legenerált mezőt és állapotukat (pl. „3/5 érvényesítve”):",
+          "bullets": [
+            "Az 1. és 2. mező érvényesítve és összecsukva (▼) a helytakarékosság érdekében.",
+            "A 3. mező érvényesítve és kibontva (▲): profilpontszám, paritás, összeg, előzmények és gyors műveletek.",
+            "A 4. és 5. mező „Áttekintéshez” (még nem érvényesített) az „Érvényesítse” gombbal.",
+            "Alsó globális műveletsáv: „Játssz” (szelvény létrehozása), „Másolás” vagy „Az összes törlése”."
+          ],
+          "example": "Egy Eurojackpot mezőnél egy pillantással ellenőrizheti, hogy az adott kombináció pontosan így még soha nem jelent meg az előzményekben.",
+          "callout": "Kész mezők",
+          "caption": "5 generált mező: 2 érvényesített és összecsukott, 1 érvényesített kibontott, 2 áttekintésre vár.",
+          "bodyAndroid": "Görgessen lefelé az 5 generált mező áttekintéséhez, profiljuk ellenőrzéséhez és a műveletek indításához:",
+          "bulletsAndroid": [
+            "Összecsukás/kibontás gomb (▲) minden kártyán (#2, #3…): összecsuk egy mezőt a helytakarékos nézethez.",
+            "«Elemzés és szerkesztés» gomb: közvetlenül az Ellenőrzőben nyitja meg a mezőt a teljes előzményjelentéssel.",
+            "«Érvényesítse» gomb: megjelöli a megtartani kívánt mezőket (jelenleg «Áttekintéshez») a szelvény létrehozása előtt.",
+            "Rögzített alsó műveletsáv: «Megjátszás» (szelvény létrehozása), «Másolás» vagy «Minden törlése»."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "A 12 stratégia megértése",
+      "summary": "Tekintse meg a 12 stratégia teljes listáját és pontos leírását: 2 a Free módban (a kézi bevitel mellett) és 10 a Pro módban.",
+      "intro": "A LotoExpert 12 modellje matematikai vagy statisztikai módszer a számválasztás rendszerezésére — soha nem sorsolás-előrejelzés. A Free mód tartalmazza a Véletlenszerű, a Kiegyensúlyozott profil és a kézi bevitel lehetőséget; a többi 10 stratégia a Pro mód (havi vagy éves) része.",
+      "steps": {
+        "simple-strategies": {
+          "title": "Stratégiai útmutató és egyszerű modellek (Free mód)",
+          "body": "Kattintson az „Útmutató” gombra a generátorban, hogy összehasonlítsa a megközelítés szerint csoportosított 12 modellt, és lássa, melyek tartoznak az előfizetéséhez:",
+          "bullets": [
+            "„Jelenleg kiválasztott rendszer” sáv: felül emlékeztet a mezőire jelenleg alkalmazott modellre.",
+            "Módszertani emlékeztető: mivel minden sorsolás független, a 12 modell egyike sem jósolja meg és nem garantálja a nyereményt.",
+            "„Egyszerű választások” csoport (Free mód): Véletlenszerű és Kiegyensúlyozott profil, ingyenesen elérhető a kézi bevitellel együtt.",
+            "„Értsd meg ezt a modellt” gomb (vagy ℹ️ ikon): megnyitja a teljes tájékoztatót magyarázattal, fiktív példákkal és korlátokkal."
+          ],
+          "example": "Eurojackpot esetén a „Kiegyensúlyozott profil” például 3 páratlan / 2 páros, 1 és 50 között eloszló mezőket részesít előnyben.",
+          "callout": "12 modell útmutatója",
+          "caption": "Stratégiai útmutató ablak az aktív modellel, az emlékeztetővel és az egyszerű választásokkal."
+        },
+        "history-strategies": {
+          "title": "Egy modell részletes leírásának megtekintése",
+          "body": "Minden stratégia saját bemutató kártyával rendelkezik az alkalmazásban, mielőtt alkalmazná a mezőire:",
+          "bullets": [
+            "Modell címe: az éppen megtekintett stratégiát jelöli (itt Véletlenszerű Free módban; a 10 haladó modell Pro módban érhető el).",
+            "„Részletes magyarázat”: ismerteti az egyes számok kiválasztásához vagy súlyozásához használt pontos szabályt.",
+            "Fiktív számpéldák (1–50 alapon, EuroSzámok és bónusz nélkül): szemléletesen mutatják a módszer szerinti lehetséges kombinációkat.",
+            "További példák és korlátok: görgessen lejjebb a speciális esetek és a modell korlátainak megismeréséhez."
+          ],
+          "callout": "Oktatókártya",
+          "caption": "Egy stratégia részletes kártyája magyarázattal és fiktív számpéldákkal."
+        }
+      },
+      "catalog": {
+        "title": "A 12 stratégia teljes listája",
+        "intro": "Íme a 12 modell a LotoExpert pontosan 5 csoportjában, a program teljes tartalmával: leírás, elv, mechanizmus, ajánlott használat, részletes magyarázat, fiktív számpéldák és korlátok.",
+        "contextNote": "Fontos: az összes fenti szám fiktív kiválasztási példa, amely a szabályt illusztrálja (5 fő szám 1–50-ből, csillagok és bónusz nélkül). Sem előrejelzések, sem számok nem valószínűbbek. A valós használat során az eredmények a választott játéktól, a kedvenceitől és a kizárásoktól is függenek (másolatok vagy előzményszűrő).",
+        "labels": {
+          "principle": "Alapelv",
+          "mechanism": "Mechanizmus",
+          "why": "Ajánlott",
+          "understand": "Értsd meg ezt a modellt",
+          "howItWorks": "Részletes magyarázat",
+          "fictitiousHistory": "Fiktív szemléltető történelem (nem valódi sorsolásból)",
+          "examplesTitle": "Példák numerikus kiválasztásra (1-től 50-ig, bónusz nélkül)",
+          "initialPool": "Kezdeti számcsoport (pool)",
+          "builtGrids": "Ebből a csoportból épült mezők",
+          "gridLabel": "Mező {0}",
+          "limitsTitle": "Modellkorlátok"
+        },
+        "groups": [
+          {
+            "name": "Egyszerű választások",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Véletlenszerű",
+                "tier": "Free",
+                "desc": "Véletlenszerűen válasszon számokat, a korábbi húzások használata nélkül.",
+                "principle": "Rajzoljon minden számot szigorúan egységesen és függetlenül, a korábbi húzási előzmények használata nélkül.",
+                "mechanism": "Minden hiányzó számot szigorúan egyenlő valószínűséggel rajzol meg egy kriptográfiai véletlen generátor segítségével, ismétlés nélkül a mezőn belül. Nem használ múltbeli statisztikákat, és nem alkalmaz alakszűrőt (összeg, paritás vagy egymást követő futtatások). Csak az Ön aktív kedvenceit és kizárásait tartják tiszteletben.",
+                "why": "Gyors, teljesen semleges rácsgenerálás statisztikai torzítás vagy minta megkötés nélkül.",
+                "detailIntro": "A véletlenszerű modell minden hiányzó számot egyenletes valószínűséggel rajzol (kriptográfiai véletlen forrás), ismétlés nélkül egy mezőn belül. Nem használ múltbeli statisztikákat, és nem kényszerít ki konkrét mintát. Ez a semleges alapvonal az alkalmazásban.",
+                "examples": [
+                  {
+                    "title": "1. példa – Természetesen elterjedt szelekció",
+                    "desc": "Ez az 5 szám (3, 14, 27, 35, 48) egy súlyok és szűrők nélkül kiválasztott válogatást illusztrál. 1-től 50-ig terjednek véletlenül, nem kényszerből.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Egymást követő párok megengedettek",
+                    "desc": "Ebben a példában (8, 9, 15, 41, 42) két egymást követő pár jelenik meg (8–9 és 41–42). A véletlenszerű modell nem utasítja el őket, mert a szomszédos számokat tartalmazó mező ugyanolyan valószínű.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Lehetséges klaszterezés az egyik felében",
+                    "desc": "Itt (1, 12, 19, 24, 30) minden szám ≤ 30. Alacsony/magas szűrő vagy kizárások nélkül ez a minta normális, és pontosan ugyanaz a belső valószínűsége, mint bármely más érvényes rácsnak.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Nem kerüli el a sorozatokat vagy a népszerű dátumokat (1–31), és szándékosan nem diverzifikálja a különálló futtatásokat a munkamenet ismétlődésének megakadályozásán túl (kivéve, ha a kizárások vagy a kedvencek engedélyezve vannak)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Kiegyensúlyozott profil",
+                "tier": "Free",
+                "desc": "Hozzon létre mezőket kiegyensúlyozott elrendezéssel.",
+                "principle": "Csak olyan véletlenszerű mezőket tartson meg, amelyek megfelelnek a kiválasztott játékra szabott 4 számszerű egyensúlyi kritériumnak.",
+                "mechanism": "Jelölt mezőket hoz létre, és elutasítja a meghibásodott 4 játékspecifikus egyensúlyi feltételt: páratlan/páros paritás, alacsony/magas felosztás a középpont körül, teljes összeg a középső sávon belül, és nincs 3 egymást követő szám. Alapértelmezés szerint egységes mintavételezést használ, vagy a legutóbbi gyakoriság súlyozását, ha engedélyezve van (legfeljebb 50 000 próbálkozás).",
+                "why": "Az atipikus mezők kiszűrése (3 egymást követő szám, szélsőséges összegek vagy páratlan/páros felosztások) semleges alapon.",
+                "detailIntro": "A kiegyensúlyozott profil jelöltrácsokat generál (alapértelmezés szerint egységesen, vagy a legutóbbi gyakoriság szerint súlyozva, ha engedélyezi ezt az opciót), és csak azokat tartja meg, amelyek egyszerre teljesítik mind a 4 játékspecifikus szabályt: páratlan/páros egyensúly, alacsony/magas felosztás a játék fele körül, teljes összeg a középső sávon belül, és nincs 3 egymást követő szám.",
+                "examples": [
+                  {
+                    "title": "1. példa – 2 páratlan / 3 páros és 3 alacsony / 2 magas egyensúly",
+                    "desc": "1–50 között ellenőrizve: 2 páratlan (7, 35) és 3 páros (16, 24, 44); 3 alacsony ≤ 25 (7, 16, 24) és 2 magas > 25 (35, 44); összeg = 126 (95–160 között); nincs 3 egymást követő szám.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Fordított 3 páratlan / 2 páros egyensúly",
+                    "desc": "Ellenőrizve: 3 páratlan (5, 29, 37) és 2 páros (18, 46); 2 alacsony ≤ 25 (5, 18) és 3 magas > 25 (29, 37, 46); összeg = 135 (95–160 között); nincs 3 egymást követő szám.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Alsó összeg még a tartományon belül",
+                    "desc": "Ellenőrizve: 2 páratlan (11, 33) / 3 páros (4, 22, 40); 3 alacsony (4, 11, 22) / 2 magas (33, 40); összeg = 110 (belül 95–160); nincs 3 egymást követő szám.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Az 5/50 főhalmazok többségét (körülbelül 60-65%) elutasítja, mert a 4 kritérium közül legalább egyen kívül esik, de a megtartott mezők egyéni valószínűsége pontosan ugyanaz, mint az elutasítottaké. 50 000 próbálkozás után leáll, ha a megszorítások nem kompatibilisek, és a teljesen zárolt manuális mezőt változatlanul hagyja."
+              }
+            ]
+          },
+          {
+            "name": "Több mező szervezése",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Portfólió sokszínűsége",
+                "tier": "Pro",
+                "desc": "Változtassa meg a számokat a mezőkön.",
+                "principle": "Ossza el a fő számokat több mező között úgy, hogy előnyben részesíti a portfóliójában eddig legkevésbé használt számokat.",
+                "mechanism": "Megszámolja, hogy az egyes fő számok hányszor jelennek meg már a portfóliójában és az aktuális kötegben, majd minden új mezőt kitölt a legkevésbé használt számokkal kezdve (véletlenszerű sorsolás, egyenlő számokkal). A bónuszszámok egységesek maradnak; ez egyetlen számot szétoszt több mező között anélkül, hogy optimalizálná a párokat vagy megváltoztatná a sorsolási esélyeket.",
+                "why": "Több mező együttes lejátszása, miközben maximalizálja a különböző főszámok változatosságát, ahelyett, hogy ugyanazokat a számokat ismételné.",
+                "detailIntro": "A portfólió diverzitása azt számolja, hogy az egyes fő számok hányszor jelennek meg már a meglévő portfóliórácsokon és a kötegben eddig létrehozott mezőkön. Minden új rácsnál a számok növekvő használati szám szerint vannak rendezve (véletlenszerű döntetlennel), így a fel nem használt vagy legkevésbé használt számok állnak az első helyen.",
+                "examples": [
+                  {
+                    "title": "1. példa – Két mező nulla átfedéssel",
+                    "desc": "Az 1. mező [2, 11, 23, 34, 46] egyenként 5 számot használ. A 2. mező [4, 15, 27, 38, 49] esetében a 45 számnak még mindig 0 felhasználása van: nulla szám ismétlődik (0 átfedés), 50-ből 10 különböző számot lefedve.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Bővítés 3 rácsra (15 különböző szám)",
+                    "desc": "A 3. mező hozzáadása [6, 18, 29, 41, 50] a fennmaradó 40 nem használt számból húz. Mind a 3 mező teljesen diszjunkt (0 átfedés bármely pár között), és 15 különböző számot fed le (1–50 30%-a).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Ha átfedés történik (kedvenc vagy 2. menet)",
+                    "desc": "Ha a 11-es kedvenc szám be van írva, a 2. mező [9, 11, 25, 37, 44] átfedi a 11-et az 1. mezővel [2, 11, 23, 34, 46] (1 átfedés, összesen 9 különböző szám), miközben diverzifikálja a fennmaradó 4 helyet. Hasonlóképpen, miután 10 diszjunkt mező egyszer lefedi mind az 50 számot, a 11. mező újra felhasználja az egyszer látott számokat.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Csak az aktuális portfólió egyszámos változatát optimalizálja, a párok vagy meghatározott nyereményszintek matematikai lefedettségét nem, és nem változtatja meg az egyenlő költségvetés vagy bónuszszámok várható megtérülését."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Ellenőrzött csökkentett rendszer",
+                "tier": "Pro",
+                "desc": "Fedjen le egy számkészletet kevesebb mezővel.",
+                "principle": "Fedjen le egy nagyobb számcsoportot sokkal kevesebb mezővel, mint egy teljes kerék, pontos főszám feltétel mellett.",
+                "mechanism": "Egy nagyobb kezdeti számkészletből kiindulva (amelyet a kedvencek módjának megfelelően választanak ki vagy építenek fel), egy ellenőrzött fedőkészletet hoz létre, sokkal kevesebb rácsozattal, mint az összes kombináció lejátszásakor. Pontos feltétel: ha az ÖSSZES kihúzott főszám ebbe a készletbe esik, legalább egy mező eléri a célszámot (3, 4 vagy 5 fő szám). Nem fedezi sem a bónuszt/csillagokat, sem a nettó nyereséget.",
+                "why": "Kibővített pool játéka ellenőrzött költségvetés mellett, matematikailag ellenőrzött feltételes főszám garanciával.",
+                "detailIntro": "A csökkentett rendszer az Ön által kiválasztott kezdeti számcsoportból indul ki (egy készlet, például 5 helyett 7 vagy 8 szám). A teljes kerék minden 5 szám kombinációt játszana ebben a készletben. A csökkentett rendszer egy ellenőrzött rövidebb rácslistát választ ki, pontos feltételes garanciával a főszámokra.",
+                "examples": [
+                  {
+                    "title": "1. példa – 7-számú pool, 4-es garancia (3 mező 21 helyett)",
+                    "desc": "Kezdeti készlet: 7 szám [4, 12, 19, 23, 35, 44, 48] (teljes kerék = 21 mező). Ez a csökkentett rendszer pontosan 3 mezőt épít (85,7%-kal kevesebb mezőt). Pontos feltétel: ha MINDEN 5 kihúzott főszám ebben a 7 számból álló készletben van, akkor a 3 mező közül legalább egy egyezik legalább 4 fő számmal (pl. ha 12, 19, 23, 44, 48 húzott, a 2. mező 4-et egyezik). Ha akár csak egy nyertes is kiesik a medencén kívül (pl. 50 a 12-ből, 23-ból, 44-ből, 48-ból, 50-ből), a garancia nem érvényes (itt max. 3 meccs).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "2. példa – 8 számból álló készlet, 3. garancia (56 helyett 2 mező)",
+                    "desc": "Kezdeti készlet: 8 szám [3, 10, 17, 24, 31, 38, 42, 49] (teljes kerék = 56 mező). Ez a 2 mező lefedi a 8 szám minden 5-győztes részhalmazát, legalább 3 fő mérkőzéssel (pl. ha 17, 24, 38, 42, 49-et húznak, a 2. mező 3 mérkőzést kap: 38, 42, 49). Nagyon alacsony költség, de az 56 kombinációból csak 2 érheti el az 5/5-öt.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "3. példa – 8 számból álló készlet, 4. garancia (56 helyett 5 mező)",
+                    "desc": "Ugyanabban a 8-as számban a garancia 3-ról 4-re emeléséhez 5 rácsra van szükség 2 helyett. Ha mind az 5 nyerő főszám a 8-ban van, akkor az 5 mező közül legalább egy 4 vagy 5 meccset ér el. Döntő különbség a meccsek, a nyeremény és a nyereség között: 4 fő meccs eltalálása nem garantál sem bónuszmeccset, sem olyan nyereményt, amely meghaladja az 5 lejátszott mező összköltségét.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "A garancia meghiúsul, ha akár egy nyerőszám is kívül esik a kezdeti készletén, vagy ha töröl vagy szerkeszt egy mezőt. A bónuszokat/sztárokat soha nem fedezik, a nettó nyereséget soha nem garantálják, és a jackpot fedezete alacsonyabb, mint egy teljes kerék esetén.",
+                "link": "../reduced-system/",
+                "linkLabel": "A csökkentett rendszer külön útmutatójának megnyitása →"
+              }
+            ]
+          },
+          {
+            "name": "Fedezze fel a múltbeli húzásokat",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Legutóbbi gyakori számok",
+                "tier": "Pro",
+                "desc": "A legutóbbi sorsolásokon gyakoriak a kedvenc számok.",
+                "principle": "Súlyszám-választás felfelé az egyes számok legutóbbi megjelenési gyakorisága szerint a kiválasztott gördülő ablakban.",
+                "mechanism": "Megszámolja az egyes fő- és bónuszszámok megjelenését a legutóbbi kiválasztott ablakban (20, 50 vagy 100 húzás), majd a mintákat súllyal (1 + 2 × legutóbbi gyakoriság). A gyakoribb számok nagyobb súlyt kapnak, míg minden második szám megtartja legalább az 1-es súlyt, és valószínűségileg kiválasztható marad.",
+                "why": "Fedezze fel a leggyakrabban húzott számokat a legutóbbi kiválasztott ablakban, miközben minden szám kiválasztható marad.",
+                "detailIntro": "Ez a modell számol minden egyes szám megjelenését egy legutóbbi ablakban (20, 50 vagy 100 húzás), és hozzárendeli a súlyt (1 + 2 × legutóbbi gyakoriság). A gyakrabban előforduló újabb számok nagyobb kiválasztási súlyt kapnak, míg minden más szám megtartja legalább az 1-es súlyt.",
+                "examples": [
+                  {
+                    "title": "1. példa – A legutóbbi magas frekvenciák által dominált kiválasztás",
+                    "desc": "A 7-es, 19-es, 28-as, 34-es és 43-as számok rendelkeznek a legmagasabb fiktív súllyal (23-tól 17-től 3-ig egy találatos szám esetén), és itt megmagyarázza a választásukat.",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Mérsékelt vagy ritka szám továbbra is lehetséges",
+                    "desc": "A [7, 12, 19, 34, 46] mező a hot pickeket (7, 19, 34) keveri a mérsékelt (12, 11 súlyú) és a ritka (46, 5 súlyú) értékekkel, mert a súlyozott mintavétel soha nem zár ki egyetlen számot sem.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Változás az ablak méretével",
+                    "desc": "Ez az alternatív súlyozott választás [14, 19, 28, 39, 43] azt mutatja, hogy több kimenetel is lehetséges, és az ablak megváltoztatása (20 vs 100 húzás) megváltoztatja a súlyokat.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "A magas legutóbbi gyakoriság csak a kiválasztott múltbeli ablakot írja le; nem ad lendületet a jövőbeni független sorsolásokhoz. Üres előzmény esetén minden súly egyenlő.",
+                "fictitiousHistory": "Ebben a fiktív, 50 döntetlenből álló történetben: 7 (11 találat), 19 (10), 28 (9), 34 (9) és 43 (8) jelent meg a legtöbbször; 14. (7) és 39. (6) bekezdése következik; 12 (5) mérsékelt; 46 (2) és 5 (1) ritka."
+              },
+              {
+                "icon": "❄️",
+                "title": "Ritkábban előforduló számok",
+                "tier": "Pro",
+                "desc": "A korábbi sorsolásokon ritkábban részesítse előnyben a számokat.",
+                "principle": "Adjon nagyobb relatív kijelölési súlyt azoknak a számoknak, amelyeknél kevesebb a teljes betöltési előzmény.",
+                "mechanism": "Méri az egyes számok teljes megjelenését a teljes betöltött előzményben, és beállítja a súlyt (1 + max frekvencia − szám gyakorisága) mind a fő, mind a bónusz számokhoz. A történelmileg ritkább számok nagyobb mintavételi súlyt kapnak anélkül, hogy bármilyen számot kizárnának, vagy a jövőbeni sorsolások során felzárkóznának.",
+                "why": "A kijelölés olyan számok felé billen, amelyek a legritkábban jelentek meg a teljes betöltött történelem során.",
+                "detailIntro": "Ez a modell méri az egyes számok teljes megjelenését a betöltött előzményekben, és hozzárendeli a súlyt (1 + maximális gyakoriság - szám gyakorisága). A kevesebb múltbeli megjelenésű számok nagyobb relatív súlyt kapnak.",
+                "examples": [
+                  {
+                    "title": "1. példa – Összpontosítson a legalacsonyabb kumulatív számokra",
+                    "desc": "A 6-os, 14-es, 29-es, 37-es és 48-as számok viselik a legnagyobb fiktív súlyt (37-től 6-ig 29-ig 48-hoz, vs 1-hez a 10-hez).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Súlyozott sorsolás átlagos számmal",
+                    "desc": "A [6, 22, 29, 37, 41]-ben a 22-es átlagfrekvencia (17-es súly) négy ritka szám mellett jelenik meg, ami azt mutatja, hogy a kiválasztás valószínűségi marad, nem pedig az alsó 5-höz rögzítve.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Egy másik alacsony frekvenciájú kombináció",
+                    "desc": "A [14, 29, 37, 41, 48] mező egy másik elfogadható súlyozott válogatást mutat ugyanabból az alacsony frekvenciájú rangsorból.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "A múltbeli ritkaság nem hoz létre „felzárkózási hiányt” (a döntetleneknek nincs emlékezete). A számkészletet kibővítő történelmi szabálymódosítások mesterségesen ritkábbá tehetik a magasabb számokat.",
+                "fictitiousHistory": "Ebben a fiktív, 500 döntetlenből álló összesített történetben (maximum 68 találat a 10-es számhoz): 6 (32 találat), 14 (35), 29 (37), 37 (39), 48 (40) és 41 (42) a legkevesebb sorsolás; 22 (52) az átlagos."
+              },
+              {
+                "icon": "⏱",
+                "title": "Régóta hiányzó számok",
+                "tier": "Pro",
+                "desc": "Sok sorsolásnál hiányoznak a favorit számok.",
+                "principle": "Növelje azoknak a számoknak a kijelölési súlyát, amelyek a legtöbbet egymás után húzták anélkül, hogy megjelentek volna.",
+                "mechanism": "Megszámolja, hogy hány egymást követő húzás telt el az egyes számok legutóbbi megjelenése óta (0, ha a legutóbbi sorsoláskor húzták), és beállítja a súlyt (1 + aktuális különbség) mind a fő, mind a bónuszszámok számára. A hosszabb távollétek nagyobb súllyal bírnak a súlyozott sorsolásban, bár minden szám ugyanazt a valós szorzót tartja.",
+                "why": "A régóta hiányzó számok kiemelése először a nemrégiben kihúzott számok kizárása nélkül.",
+                "detailIntro": "Egy szám különbsége azt számolja, hogy hány egymást követő húzás telt el az utolsó megjelenése óta (0, ha a legutóbbi sorsoláson sorsolás történt). Ez a modell a súlyt (1 + áramhézag) állítja be, előnyben részesítve a régóta hiányzó számokat.",
+                "examples": [
+                  {
+                    "title": "1. példa – A leghosszabb távollétek középpontjában",
+                    "desc": "A 9-es, 18-as, 26-os, 39-es és 50-es számoknak van a legnagyobb fiktív súlya (32-től 20-ig, szemben a 4-es 1-gyel).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Keverés közepes résben",
+                    "desc": "Itt [9, 15, 18, 26, 44] a 15-ös számot (6-os rés, 7-es súly) húzzák a lejárt választások mellé, mert minden szám pozitív súlyt tart.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Második hosszú távollétes változat",
+                    "desc": "A [18, 26, 39, 44, 50] válogatás 9-et 44-re cserél (rés 15, súly 16), a súlyozott húzások változatosságát szemlélteti.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Független sorsolásnál egy 30 sorsolás óta hiányzó szám nem „késett”, és nem valószínűbb, hogy megjelenik, mint egy tegnap sorsolt szám.",
+                "fictitiousHistory": "Ebben a fiktív történetben: a jelenlegi különbségek 9 (31 sorsolás hiányzik), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6) és 4 (0 sorsolás, legutóbb sorsolás)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Történelmi keverék",
+                "tier": "Pro",
+                "desc": "Kombináljon több történelmi preferenciát.",
+                "principle": "Az egyes mezőket fokozatosan töltse ki három kritérium keverésével: legutóbbi gyakoriság, jelenlegi hiányzás és egységes véletlenszerű kiválasztás.",
+                "mechanism": "Három lépésben tölti ki a fennmaradó nyitott rácshelyeket: először legfeljebb 2 számmal súlyozva a legutóbbi gyakorisággal, majd legfeljebb 2-vel az aktuális távolléttel súlyozva, és a fennmaradó helyeket egyenletesen véletlenszerűen (a bónuszhelyek váltják fel ezt a 3 szabályt). A zárolt kedvencek csökkentik az ezen szakaszok által kezelt nyitott helyek számát.",
+                "why": "Olyan hibrid mező beszerzése, amely egyetlen kombinációban ötvözi a közelmúlt gyakorisági trendjeit, a hosszú távolléteket és az egyenletes véletlenszerűséget.",
+                "detailIntro": "Egy szabály helyett a Történeti mix szakaszosan tölti ki a nyitott rácshelyeket: először legfeljebb 2 számot a legutóbbi gyakorisággal súlyozva, majd legfeljebb 2-t az aktuális távollét alapján, a fennmaradó helyeket pedig egyenletesen véletlenszerűen. A zárolt kedvencek csökkentik az ezekhez a fázisokhoz elérhető nyitott helyek számát.",
+                "examples": [
+                  {
+                    "title": "1. példa – Teljes 3 fázisú keverék (2 + 2 + 1)",
+                    "desc": "5 nyitott résszel: 7 és 34 az 1. fázisból (a közelmúltban gyakori), 9 és 26 a 2. fázisból (hosszú ideig hiányzik), 15 pedig egyenletesen tölti ki az 5. nyílást.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Alternatív 2 + 2 + 1 keverék",
+                    "desc": "Ugyanaz a szabály különböző jelöltekkel: 19 és 34 (a közelmúltban gyakori), 26 és 50 (hosszú távollét) és 41 (egyenletes véletlenszerű).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Hogyan változtatják meg a kedvencek a keveréket",
+                    "desc": "Ha a 4-es és a 42-es már kedvencként zárolva van, csak 3 hely marad: 2 a legutóbbi frekvenciára (7, 19) és csak 1 a távollétre (28), így 0 egységes hely marad.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Nem kényszeríti ki a páratlan/páros vagy központi összegű szabályokat, mint például a Kiegyensúlyozott profil, és a forró/késés feltételei átfedhetnek az előzményektől és a kedvencektől függően.",
+                "fictitiousHistory": "Ebben a fiktív történetben: közelmúltbeli gyakori = 7, 19, 34; régóta hiányzik = 9, 26, 28, 50; semleges példák = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Történelmi párok",
+                "tier": "Pro",
+                "desc": "Fedezze fel a gyakran összevont számokat.",
+                "principle": "Súlyozzon minden következő számot aszerint, hogy milyen gyakran fordult elő a mezőben már elhelyezett számokkal a betöltött előzmények során.",
+                "mechanism": "Páronkénti együttállási mátrixot épít a betöltött előzményekből: zárolt számok nélküli induláskor a mezőt egységesen a 10 leggyakrabban előforduló előzménypárból veszi ki. Minden következő hely súlyozást használ (1 + a múltbeli együttes előfordulások összege a mezőben már szereplő számokkal), míg a bónuszszámok a legutóbbi gyakorisági súlyokat követik.",
+                "why": "Történelmi párok és számkombinációk felfedezése, amelyek együtt szerepeltek a múltbeli húzások során.",
+                "detailIntro": "Ha nem zárolt számokkal indul, ez a modell egyenletesen válogat a 10 legjobb pár közül, amelyeket leggyakrabban vontak össze a betöltött történelem során. Minden következő szám súlyozásra kerül (1 + a mezőben már kiválasztott összes számmal a múltbeli együttes előfordulások összege).",
+                "examples": [
+                  {
+                    "title": "1. példa – Asszociációs lánc a (12, 27) párból",
+                    "desc": "A fiktív pár (12, 27) elindítja a mezőt, majd a 35, 41 és 48 következik, mivel a nagy kumulatív együttállások már a mezőben vannak.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Egy másik top 10 magpár (5, 21)",
+                    "desc": "Egy másik top 10 fiktív párból (5, 21) kiindulva a kumulatív affinitás a 14, 33 és 47-et részesíti előnyben a fiktív együttes előfordulási mátrixból.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Az alacsony affinitású szám továbbra is választható",
+                    "desc": "A [8, 12, 27, 35, 49]-ben a 49 a ritka párosítások ellenére is meghúzható, mert a (+1) alaptag minden súlyt pozitívan tart.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Az együttes előfordulások nyers számok, amelyeket nem korrigálunk az egyes gyakoriságokhoz vagy a korábbi szabálymódosításokhoz. Nem utalnak semmilyen fizikai kapcsolatra a labdák között a jövőbeli húzások során.",
+                "fictitiousHistory": "Ebben a fiktív, 300 sorsolásos történetben: a (12, 27) (18-szor együtt) és (5,21) (16-szor) párok a fiktív top 10-ben vannak. A (12, 27), 35 (14 együttes előfordulás), 41 (12) és 48 (11) pár gyakran; (5, 21), 14, 33 és 47 vezetéssel; A 8-as és a 49-es csak 1 alkalommal fordul elő."
+              }
+            ]
+          },
+          {
+            "name": "Elrendezési beállítások",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Elterjedt évtizedekre",
+                "tier": "Pro",
+                "desc": "Oszd szét a számokat több tíz csoport között.",
+                "principle": "Ossza meg a számokat több tízes csoport között, miközben meghatározza, hogy hányan osztoznak ugyanazon a számjegyen.",
+                "mechanism": "Egyenletes mezőket rajzol mindaddig, amíg meg nem talál egy legalább 3 különálló tízes csoportot felölelőt (4 a Swiss Loto-ban; 1–50-nél az 50 a 41–50-hez tartozik), miközben az ismétlődő záró számjegyeket (0–9) rácsonként 2-re korlátozza. Ha 1000 próbálkozáson belül egyik jelölt sem teljesíti mindkét feltételt (vagy zárolások miatt), akkor az egységes véletlenre esik vissza.",
+                "why": "Kerülje el az egy évtizeden belüli szűk számcsoportokat vagy az azonos egységszámjegyre végződő számokat.",
+                "detailIntro": "Ez a modell egységes mezőket rajzol mindaddig, amíg meg nem talál egy legalább 3 különböző tízes csoportot felölelőt (4 a Swiss Loto-ban; 1–50-nél az 50 41–50-re van csoportosítva), és legfeljebb 2 szám ugyanazt a végjegyet (0–9) osztja meg. 1000 sikertelen próbálkozás után visszatér az egységes véletlenszerű kiválasztáshoz.",
+                "examples": [
+                  {
+                    "title": "1. példa – 5 tízes csoport és 5 különálló végződés",
+                    "desc": "Ellenőrzött: egy választás minden sávban (3, 14, 26, 38, 49), amely 5 különálló csoportot (≥ 3) ad, és nincs ismétlődő végjegy (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – 5 tízes csoport két egyező végződéssel",
+                    "desc": "A [7, 17, 23, 35, 41]-ben mind az 5 tízes csoport le van fedve, és két szám 7-re (7 és 17) végződik, ami megfelel a maximum 2 ismétlődő végződésnek.",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – 4 tízes csoport és ismételt befejezés",
+                    "desc": "A [2, 8, 24, 34, 49]-ben két szám osztozik 1-től 10-ig (2, 8), mégis 4 csoport van lefedve (≥ 3), és a 4-es végződés kétszer jelenik meg (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Nem ellenőrzi a teljes összeget, a páratlan/páratlan egyenleget vagy az egymást követő futásokat. Ha zárolások vagy kedvencek ellehetetlenítik a profilt 1000 próbálkozáson belül, akkor az egységes véletlenszerűvé válik."
+              },
+              {
+                "icon": "👑",
+                "title": "Kerülje a népszerű választásokat",
+                "tier": "Pro",
+                "desc": "Kerüljön néhány általános választást, például a dátumokat.",
+                "principle": "Kerülje el a kijelölést az általános naptári dátumszámoktól (1–31), és utasítsa el a 3 egymást követő szám sorozatát.",
+                "mechanism": "A gyakori naptári dátumoktól eltérő kiválasztási súlyokat alkalmaz: 3,5 súly 31 felett, 1,0 13–31 és 0,45 1–12 között, miközben elutasítja a 3 egymást követő számból álló sorozatokat (legfeljebb 500 próbálkozás). Csak az a cél, hogy csökkentse a potenciális nyereménymegosztást, ha mások játszanak a dátumokon, a sorsolási esélyek megváltoztatása nélkül.",
+                "why": "A ritkábban kiválasztott magas számok (> 31) előnyben részesítése, hogy csökkentse az elméleti nyereményosztást, ha a kombináció nyer.",
+                "detailIntro": "Sok játékos születésnapot és hónapot választ (1–12 és 1–31). Ez a modell 3,5-ös súlyt rendel 31 felett, 1,0-t a 13–31-hez és 0,45-öt 1–12-hez, miközben elutasítja a 3 egymást követő számot tartalmazó mezőket.",
+                "examples": [
+                  {
+                    "title": "1. példa – Minden 31 feletti választás",
+                    "desc": "Minden szám (33, 36, 41, 45, 50) meghaladja a 31-et (súly 3,5), teljesen elkerülve a naptári dátumokat (1-31), és nincs 3 egymást követő szám.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – Többség > 31 egy középkategóriás számmal",
+                    "desc": "A [19, 33, 38, 44, 49]-ben négy szám > 31 a 19 mellett (13-31, súly 1,0), ami azt mutatja, hogy a ≤ 31 lefelé súlyozott, nem pedig tiltott.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – Alkalmanként alacsony szám továbbra is lehetséges",
+                    "desc": "Itt a [11, 25, 34, 40, 47], 11 (súly 0,45) jelenik meg kis súlya ellenére, 3 egymást követő szám nélkül, a súlyozás valószínűségi mutatója.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Soha nem növeli a sorsolás szorzót. Célja csak a nyeremények ritkábban történő megosztása, ha a játékosok a dátumokat részesítik előnyben – nem mérik a valós jegyeladásokhoz, és szűkebbek a 40 vagy 42 fős játékokban."
+              }
+            ]
+          },
+          {
+            "name": "Haladó feltárás",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Kimaradás közel az átlaghoz",
+                "tier": "Pro",
+                "desc": "Fedezze fel a kísérleti rés preferenciáját.",
+                "principle": "Feltáró modell, amely azokat a számokat részesíti előnyben, amelyek jelenlegi hiánya közel van a történelmi átlagintervallumhoz.",
+                "mechanism": "Feltáró modell, amely kiszámítja az egyes számok történelmi átlagintervallumát (összes húzás ÷ gyakoriság), és összehasonlítja a jelenlegi különbséget az átlaggal egy haranggörbével (1 + 3 × exp(−2,5 × (arány − 1)²)). A súly csúcspontja 4, ha a különbség megfelel az átlagos intervallumnak, és 1 felé csökken nagyon rövid vagy nagyon hosszú távollét esetén.",
+                "why": "Kísérleti rés-átlag preferencia tesztelése pusztán feltárás céljából (a valódi húzások nem követik a ciklusokat).",
+                "detailIntro": "Ez a modell minden korábban megrajzolt számhoz kiszámítja az átlagos intervallumot (összes húzás ÷ gyakorisága), és összehasonlítja az aktuális rést az átlaggal. A súly csúcspontja 4, ha a rés ≈ átlagos intervallum, és nagyon rövid vagy nagyon hosszú hézagok esetén 1 felé csökken.",
+                "examples": [
+                  {
+                    "title": "1. példa – Hiányosságok a történelmi átlag közelében",
+                    "desc": "Mind az 5 szám (8, 16, 25, 36, 44) az aktuális különbség és a fiktív átlagintervallum közötti 1:1 arány közelében van, a 4-es csúcssúly közelében.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "2. példa – A rövid résszám még választható",
+                    "desc": "A [8, 12, 25, 36, 44]-ben a 12-es szám (rés 1) választható marad, mert a minimális súly soha nem csökken 1 alá.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "3. példa – kontraszt a «hosszú ideig hiányzó» szóval",
+                    "desc": "A [16, 25, 31, 36, 44]-ben a 31-es szám (hatalmas rés 29, súlya ~1,0) itt NINCS erősítve, ellentétben a hosszú távolléttel, mert a különbség messze meghaladja a múltbeli átlagot.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Pusztán felfedező jellegű: egy múltbeli átlagos intervallum nem ciklus. A számok nem térnek vissza az ütemterv szerint, és a különbségtől függetlenül ugyanazokat az esélyeket tartják.",
+                "fictitiousHistory": "Ebben a fiktív 500-as sorsolásos történetben: 8 (átlag 10,0 / rés 10), 16 (9,6 / 10), 25 (10,4 / 9), 36 (10,0 / 11) és 44 (9,8 / 9) az 1-es arány közelében (súly ~ 3,9–4); A 12 (átl. 10,0 / rés 1, súlya ~1,4) túl friss, a 31 (átl. 10,0 / rés 29, súly ~ 1,0) pedig messze meghaladja az átlagot."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Az ellenőrzött csökkentett rendszer használata",
+      "summary": "Fedjen le egy 7–12 számból álló készletet kevesebb mezővel, mint egy teljes rendszer esetén, feltételes főszám-garanciával (Pro mód).",
+      "intro": "Az Ellenőrzött csökkentett rendszer a Pro mód (havi vagy éves) kombinatorikai eszköze. Egy 7–12 számból álló bővített csoportból csökkentett számú mezőt hoz létre, amely csak akkor garantál minimális nyerőosztályt, ha a nyerőszámok az Ön választott számkészletében szerepelnek — soha nem jósolja meg és nem ígéri a nyereményt.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Modell aktiválása és garancia kiválasztása",
+          "body": "Válassza az „Ellenőrzött csökkentett rendszer” stratégiát a generátorban a dedikált beállítópanel megnyitásához:",
+          "bullets": [
+            "Stratégiaválasztó: aktiválja az „Ellenőrzött csökkentett rendszer” opciót (a Pro mód része).",
+            "„OPTIMÁLIS” jelvény és alapelv: a rendszer csökkenti a szükséges mezők számát, miközben ellenőrzi a matematikai lefedettséget.",
+            "Feltételes meccsgarancia: költségvetése szerint válasszon a 4. garancia (ha mind az 5 nyerőszám benne van) és a 3. garancia között."
+          ],
+          "example": "Egy 8 számból álló Eurojackpot készlettel és a 4. garanciával a LotoExpert mindössze 5 mezős ellenőrzött rendszert készít.",
+          "callout": "Feltételes garancia",
+          "caption": "Az Ellenőrzött csökkentett rendszer stratégia és a kívánt garanciaszint kiválasztása."
+        },
+        "build-pool": {
+          "title": "7–12 számból álló készlet összeállítása",
+          "body": "Adja meg a fő számok kiinduló csoportját, amelyre a csökkentett rendszer kiszámítja a lefedettséget:",
+          "bullets": [
+            "„Rendszerszámok” számláló (pl. 8/12) és „Törlés” gomb az üres újrakezdéshez.",
+            "Automatikus választás modell szerint („Véletlen” + „Sorsolás”) és a készletméret beállítása Min (7) és Max (12) között.",
+            "Interaktív rács: érintse meg a számokat a kézi hozzáadáshoz vagy eltávolításhoz. Eurojackpot esetén generálás előtt ne felejtse el közvetlenül alatta a 2 EuroSzámot is kiválasztani."
+          ],
+          "callout": "7–12 szám",
+          "caption": "Egy 8 számból álló Eurojackpot készlet összeállítása az Ellenőrzött csökkentett rendszer panelen."
+        },
+        "generate-validate": {
+          "title": "Csökkentett mezők generálása, ellenőrzése és megjátszása",
+          "body": "Indítsa el a generálást, hogy azonnal megkapja a teljes optimalizált rendszert a jobb oldali panelen:",
+          "bullets": [
+            "Kosárösszesítő: mutatja a lefedett különböző számok darabszámát (itt 8 az 50-ből) és a mezők közötti átfedés arányát.",
+            "„Ellenőrzött csökkentett rendszer” jelvényes kártyák: minden mező megjeleníti a profilpontszámot, paritást, összeget és előzményellenőrzést.",
+            "Mezőműveletek: kattintson az „Érvényesítse”, „Elemzés és szerkesztés”, „Másolás” vagy „Törlés” gombra.",
+            "Alsó globális műveletsáv: hozzon létre szelvényt a „Játssz” gombbal, másoljon mindent a „Másolás” gombbal, vagy indítsa újra az „Az összes törlése” gombbal."
+          ],
+          "callout": "Kész rendszer",
+          "caption": "5 generált csökkentett Eurojackpot mező ellenőrzésre és szelvényként való mentésre készen.",
+          "bodyAndroid": "Indítsa el a generálást, majd görgessen lefelé a teljes ellenőrzött csökkentett rendszer megtekintéséhez:"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Statisztikák és diagramok értelmezése",
+      "summary": "Fedezze fel az áttekintést, a 9 vizuális diagramot (2 Free módban, 7 Pro módban) és a teljes rangsort a hivatalos előzmények alapján.",
+      "intro": "A Statisztikák képernyő 9 interaktív diagramot gyűjt össze a múltbeli sorsolások tényleges eloszlásának megfigyeléséhez: 2 elérhető Free módban (Frekvenciák és Paritás és tízesek), 7 pedig a Pro mód (havi vagy éves) része.",
+      "steps": {
+        "choose-scope": {
+          "title": "Lottó, forrás kiválasztása és az áttekintés olvasása",
+          "body": "A képernyő tetején állítsa be az elemzés körét, mielőtt áttekintené a kulcsmutatókat és a 9 diagram sávját:",
+          "bullets": [
+            "Lottóválasztó: válassza ki a játékát (itt Eurojackpot; a 12 EuroSzám statisztikái 2022.03.25. óta szerepelnek).",
+            "Sorsolási forrás: váltson a „Hivatalos sorsolás” és a saját mentett mezői között szokásai összehasonlításához.",
+            "„Áttekintés” kártya: vizsgált időszak, eltárolt sorsolások száma, átlagos összeg (Smart zóna) és átlagos páros/páratlan megoszlás.",
+            "„Vizuális diagramok és elemzések”: a 9 diagramfül és az ℹ️ gomb („Értsd meg ezt a diagramot”) a részletes súgóhoz."
+          ],
+          "example": "Tekintse meg az összes helyben tárolt Eurojackpot sorsolást az automatikusan kiszámított átlagos összeggel.",
+          "callout": "Elemzési kör",
+          "caption": "Eurojackpot választó, sorsolási forrás, áttekintés és a 9 diagram sávja."
+        },
+        "read-charts": {
+          "title": "Paritás és tízesek elemzése egy pillantással",
+          "body": "A „Paritás és tízesek” fül (Free módban is elérhető) a múltbeli sorsolások globális eloszlását mutatja:",
+          "bullets": [
+            "Aktív „Paritás és tízesek” fül: egy kattintással válthat a diagramok között (2 Free diagram és 7 Pro diagram).",
+            "„Paritás” fánkdiagram: megjeleníti a páros/páratlan profilok arányát (pl. a 3 páratlan / 2 páros és 2 páratlan / 3 páros arányok dominálnak).",
+            "„Évtizedek” oszlopdiagram: összehasonlítja a kihúzások kumulált százalékát tízes sávonként (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Fordítsa el készülékét fekvő módba a szélesebb diagramnézethez.",
+          "windowsTip": "Használja ki a képernyő szélességét a fánkdiagram és a tízes oszlopok egyidejű megjelenítéséhez.",
+          "callout": "Diagramok",
+          "caption": "Paritáseloszlás (fánkdiagram) és tízes sávok az Eurojackpot előzményeiben."
+        },
+        "compare-pool": {
+          "title": "Fő számok / EuroSzámok szétválasztása és rangsor olvasása",
+          "body": "A diagramok alatt a „Gyakoriságok és rangsor” szakasz minden számot pontos gyakoriságával mutat be:",
+          "bullets": [
+            "„Számkészlet” választó: vizsgálja külön a fő számokat (1–50) és az Eurojackpot EuroSzámokat (1–12).",
+            "„Gyakoriságok és rangsor” fejléc: összecsukható vagy kibontható a részletes táblázatokra koncentráláshoz.",
+            "Részletes rangsor: rendezzen „A legtöbbet kihúzott”, „A legkevésbé kihúzott” vagy késés szerint vizuális sávval, százalékkal és pontos darabszámmal."
+          ],
+          "callout": "Rangsor",
+          "caption": "Számkészlet-választó, rangsortípus és részletes abszolút gyakoriságok."
+        }
+      },
+      "catalog": {
+        "title": "A 9 elemző diagram",
+        "intro": "Alább mind a 9 diagramot megtalálod a LotoExpertben: 2 a Free módban, 7 pedig a Pro módban (havi vagy éves). Nyisd le a kártyát az alkalmazás teljes súgójához és képernyőképéhez.",
+        "contextNote": "A Számok / Euroszámok választó a kiegészítő számokra igazítja az elemzést (Bónusz számok / esély / csillagok). A Beállításokban el is rejtheted vagy átrendezheted a Statisztikák diagramjait.",
+        "labels": {
+          "understand": "Értsd meg ezt a diagramot"
+        },
+        "groups": [
+          {
+            "name": "A Free módban elérhető diagramok (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Számgyakorisági hisztogram",
+                "tier": "Free",
+                "desc": "A kiválasztott megfigyelési ablakban minden egyes labdánál a sorsolások száma felülvizsgálható.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "A kiválasztott megfigyelési ablakban minden egyes labdánál a sorsolások száma felülvizsgálható."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Aranyrudak: Leggyakrabban előforduló számok (\"Forró\").",
+                      "🔵 Cián sávok: A legkevésbé gyakori számok (\"Hideg ➢\"). 👆 Érintse meg bármelyik sávot a pontos húzások számának és százalékos arányának megtekintéséhez."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Kapcsolja át a megfigyelési szűrőket (80 húzás, 1 év, minden előzmény), hogy megkülönböztesse a rövid távú trendeket a hosszú távú alapvonalaktól."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Paritás és évtizedek mérlege",
+                "tier": "Free",
+                "desc": "A húzások általános arányának megjelenítése paritásminta (páratlan/páratlan) és évtizedes szeletek szerint.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "A húzások általános arányának megjelenítése paritásminta (páratlan/páratlan) és évtizedes szeletek szerint."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Fánkgyűrű: A paritásfelosztások történelmi százalékos aránya (pl. 3 páratlan / 2 páros / 2 páros / 0 • d 5). hisztogram: Összesített mennyiség tízes csoportok szerint (1-9, 10-19, 20-29...)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Ez a diagram azt mutatja, hogy a szélsőséges húzások (pl. minden páros szám vagy minden szám ugyanabban az évtizedben) a történelem kevesebb mint 3%-át képviselik."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Speciális diagramok a Pro módban (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Lottó mező hőtérkép",
+                "tier": "Pro",
+                "desc": "A teljes lottódob statisztikai hőmérsékletének azonnali mérése egyetlen vizuális mátrixon.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "A teljes lottódob statisztikai hőmérsékletének azonnali mérése egyetlen vizuális mátrixon."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟦 Jégkék: Hideg számok (ritkán húzva).",
+                      "Zöld/cián: Kiegyensúlyozott átlagos aktív frekvencia.",
+                      "A gyakrabban előforduló átlagos frekvencia. számok.",
+                      "🟥 Tűzpiros: A legjobban teljesítő számok.",
+                      "🔢 Minden cella: szám felül, teljes húzásszám alul.",
+                      "🟣 Lila szegély: kiemeli a kiválasztott rácsszámokat."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "A hőtérkép a leggyorsabb eszköz az elhanyagolt vagy túlreprezentált részek észlelésére."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Sorsolás összegek és egyensúlyi zóna",
+                "tier": "Pro",
+                "desc": "Eseményenként figyelje meg a sorsolási összegek időrendi alakulását.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Eseményenként figyelje meg a sorsolási összegek időrendi alakulását."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Idővonal görbe: Az utolsó 80 húzás számainak összege.",
+                      "Zöld középső sáv: Az ideális egyensúlyi zóna, amely közel 7%-ot tartalmaz. Kiugró pontok: Kivételes húzások szokatlanul alacsony vagy magas összegekkel."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Figyelje meg, milyen erősen húzódik vissza a görbe a zöld sáv felé: az összegzési anomáliák ritkán maradnak fenn az egymást követő húzások során."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Szám idővonal és intervallumok",
+                "tier": "Pro",
+                "desc": "Egy adott szám rajzolási ritmusának és pihenőintervallumának vizsgálata az idő függvényében.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Egy adott szám rajzolási ritmusának és pihenőintervallumának vizsgálata az idő függvényében."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📍 Hatáspontok: Minden egyes sorsolás, ahol a szám megjelent.",
+                      "📏 Intervallumsávok: Elmulasztott húzások száma az egymást követő megjelenések között.",
+                      "garantált. rés és rekordhiány."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Határozza meg, hogy egy szám hajlamos-e szűk klaszterekben (\"burst\") megjelenni, vagy hosszabb térközi ciklusokat követ."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Számpárok és együttes előfordulások",
+                "tier": "Pro",
+                "desc": "Fedezze fel, mely számpárokat húzták össze leggyakrabban a lottó történetében.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Fedezze fel, mely számpárokat húzták össze leggyakrabban a lottó történetében."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "👥 Rangsorolt lista: A legjobb párok a gyakori húzások csökkenő sorrendjében.",
+                      "📊 Vízszintes sorsolási százalékok aránya a teljes sávhoz képest. 👆 Érintse meg bármelyik párt a részletes illesztési statisztikák megtekintéséhez."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Az ismétlődő párosítások kihasználása bevált módszer a csökkentett kerekek és a tartós mezők tervezésére."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Késedelmes számok (jelenlegi hiány és rekord)",
+                "tier": "Pro",
+                "desc": "Rangsoroljon minden számot a játékban az aktuális hiányzási időtartama alapján a mindenkori rekordhoz képest.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Rangsoroljon minden számot a játékban az aktuális hiányzási időtartama alapján a mindenkori rekordhoz képest."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [
+                      ": 8%-os hiányzás). Kritikus késleltetés (a minden idők rekordhiányának 80%-a)."
+                    ],
+                    "bullets": [
+                      "🟢 Zöld sávok: Szabványos különbség (nemrég rajzolták).",
+                      "🟠 Narancssárga sávok: Mérsékelt késleltetés (50%-ról piros",
+                      "➖ Arany referenciajelző: Az adott labdához rögzített minden idők maximális hiányzása."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "A múltbeli késések nem garantálják a jövőbeli döntetlent, de a rekordrések nyomon követése segít előre jelezni a statisztikai átlaghoz való visszatérést."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Záró számjegyek elosztása (0-9)",
+                "tier": "Pro",
+                "desc": "Figyelje meg az utolsó számjegyek (0 és 9 közötti egységek) eloszlását az összes történeti húzás között.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Figyelje meg az utolsó számjegyek (0 és 9 közötti egységek) eloszlását az összes történeti húzás között."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Lila sávok: Az egyes záró számjegyek (...0, ...1, ...9) tényleges történelmi száma (pl. 1-49-ben a 0 végződése 4 golyóval = 8,16%, másoké 5 = 10,2%).",
+                      "👆 Érintse meg bármelyik sávot a megfigyelés és az elméleti viszonyítási pont összehasonlításához."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Kerülje azokat a mezőket, amelyekben minden szám ugyanazon a számjegyen végződik, 3,3,3,3,3,3 43)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Rajzszórás (max - min)",
+                "tier": "Pro",
+                "desc": "Mérje meg az egyes húzások teljes numerikus szóródását (különbség a legmagasabb és a legalacsonyabb húzott labda között).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Mérje meg az egyes húzások teljes numerikus szóródását (különbség a legmagasabb és a legalacsonyabb húzott labda között)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Idővonal görbe: Eloszlás az utolsó 80 húzásra.",
+                      "🟩 Zöld sáv. A legtermészetesebb tartomány 2-ig terjed. 44).",
+                      "⚠️ Magas/alacsony tüskék: Az atipikus húzások az egyik felében csoportosulnak, vagy szélsőséges határokig terjednek."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Ha a mezőt a zöld sávon belül tartja, az garantálja a természetes eloszlást a teljes csúszás során."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Kombináció ellenőrzése",
+      "summary": "Tesztelje számait a hivatalos előzmények alapján, fedezze fel a vizuális auditot, és módosítson közvetlenül egy Generátorból származó mezőt.",
+      "intro": "Játék előtt vagy után az Ellenőrző összehasonlítja kombinációját a korábbi sorsolásokkal, és interaktív vizuális auditot kínál (2 diagram Free módban, 7 haladó diagram Pro módban). Közvetlenül a Generátor bármely mezőjéből is megnyithatja.",
+      "steps": {
+        "enter-grid": {
+          "title": "Mező megadása és az elemzés indítása",
+          "body": "Válassza ki a lottójátékot, majd állítsa össze teljes kombinációját az interaktív rácson:",
+          "bullets": [
+            "Lottóválasztó és interaktív rács: válassza az Eurojackpot játékot, majd az 5 fő számot (1–50) és 2 EuroSzámot (1–12).",
+            "„Ellenőrizze az előzményeket” gomb: a teljes kijelölés (5/5 és 2/2) után aktiválódik az azonnali összehasonlításhoz.",
+            "„Automatikus elemzés” kapcsoló: frissíti a jelentést és a diagramokat, amint elkészült a mező."
+          ],
+          "example": "Eurojackpot esetén válasszon 5 számot 1 és 50 között, majd 2 EuroSzámot 1 és 12 között.",
+          "callout": "Gyors bevitel",
+          "caption": "Teljes Eurojackpot kijelölés (5/5 és 2/2), ellenőrzés gomb és vizuális audit fülek."
+        },
+        "past-matches": {
+          "title": "A részletes történelmi jelentés megtekintése",
+          "body": "A „Történelmi jelentés” panel azonnal ellenőrzi mezőjét az összes tárolt hivatalos sorsolással szemben:",
+          "bullets": [
+            "„Történelmi jelentés” fejléc: kibontható vagy összecsukható a módosítások alatti áttekinthetőségért.",
+            "Azonnali eredmény: jelzi, hogy az 5 fő szám kombinációja kihúzásra került-e már, és összegzi az előfordulásokat a tárolt hivatalos sorsolásokban.",
+            "Bontás találati szint és pontos dátum szerint: felsorolja a múltbeli egyezéseket (5, 4 vagy 3 szám, EuroSzámmal vagy anélkül) és az érintett sorsolások dátumát."
+          ],
+          "callout": "Előzmények",
+          "caption": "Részletes történelmi jelentés összegzéssel, találati szintekkel és pontos dátumokkal."
+        },
+        "audit-gauges": {
+          "title": "Vizuális audit felfedezése és egy szám cseréje",
+          "body": "A Vizuális audit és összehasonlítás a múltbeli adatokhoz viszonyítja mezőjét (Frekvenciák és Paritás Free módban; 7 további diagram Pro módban), és lehetővé teszi egy szám élő cseréjét:",
+          "bullets": [
+            "„Fő számok / EuroSzámok” kapcsoló és rendezés: tekintse meg a fő számokat vagy az EuroSzámokat számsorrendben vagy csökkenő gyakoriság szerint.",
+            "Interaktív diagram: az 5 száma lilával kiemelve jelenik meg a történelmi átlaghoz képest (húzással vagy érintéssel cserélhetők).",
+            "„Cserélje ki ezt a számot” gomb: azonnal alkalmazza a fenti legördülő menükben választott cserét."
+          ],
+          "androidTip": "A teljes vizuális audit megtekintéséhez görgessen a rács alá.",
+          "windowsTip": "A csereválasztók és az interaktív diagram egymás mellett jelennek meg a kombinációjával.",
+          "callout": "Vizuális audit",
+          "caption": "Gyakorisági audit diagram kiemelt számokkal és gyorscsere eszközzel."
+        },
+        "from-generator": {
+          "title": "Mező megnyitása közvetlenül a Generátorból",
+          "body": "Ha újrabeírás nélkül szeretne ellenőrizni vagy finomhangolni egy frissen generált mezőt, indítsa el az Ellenőrzőt a Generátorbeli kártyájáról:",
+          "bullets": [
+            "Generált mező kártyája (itt a 3.): válassza ki a jobb oldali panelen az ellenőrizni vagy finomítani kívánt mezőt.",
+            "Gyors előzménynézet: máris mutatja, hogy a fő kombináció szerepelt-e korábban, valamint az 5, 4 vagy 3 találatos egyezések számát.",
+            "„Elemzés és szerkesztés” gomb: azonnal megnyitja a mezőt az Ellenőrzőben a Generátorhoz kapcsolt munkamenetben."
+          ],
+          "callout": "A Generátorból",
+          "caption": "„Elemzés és szerkesztés” gomb egy generált Eurojackpot mezőn."
+        },
+        "return-to-generator": {
+          "title": "Módosítások jóváhagyása és visszatérés a Generátorba",
+          "body": "Ha az Ellenőrzőt a Generátorból nyitotta meg, biztonságos szerkesztési mód engedi kipróbálni a módosításokat az alkalmazás előtt:",
+          "bullets": [
+            "Kapcsolt munkamenet sáv: felül emlékeztet az ellenőrzött mező sorszámára és lottójára (pl. „#1 • Eurojackpot — Ellenőrzés és szerkesztés a Generátorból”).",
+            "„✓ Megerősítés és visszaküldés” gomb: lecseréli a Generátorban lévő mezőt a módosított kombinációra.",
+            "„‹ Alkalmazás nélkül térjen vissza a generátorhoz” gomb: elveti a módosításokat, és érintetlenül hagyja az eredeti mezőt."
+          ],
+          "callout": "Oda-vissza",
+          "caption": "Generátorhoz kapcsolt munkamenet felső sávval, cserediagrammal és visszatérés gombokkal."
+        }
+      },
+      "catalog": {
+        "title": "A 9 vizuális ellenőrző diagram",
+        "intro": "Alább mind a 9 ellenőrző diagramot megtalálod az Ellenőrzőben: 2 a Free módban (Gyakoriságok és Paritás), 7 pedig a Pro módban (havi vagy éves). Nyisd le a kártyát a külön képernyőképhez és a teljes magyarázathoz.",
+        "contextNote": "Alapértelmezés szerint 5 ellenőrző diagram látható az Ellenőrzőben. Mind a 9 diagramot bármikor be- vagy kikapcsolhatod a Beállítások → Lottók → Auditdiagramok menüben.",
+        "labels": {
+          "understand": "Értsd meg ezt a diagramot"
+        },
+        "groups": [
+          {
+            "name": "A Free módban elérhető ellenőrző diagramok (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Frekvenciák (1-től N-ig)",
+                "tier": "Free",
+                "desc": "Pozicionálja a kiválasztott számokat a játék általános gyakorisági eloszlásához.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Pozicionálja a kiválasztott számokat a játék általános gyakorisági eloszlásához."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Aranyrudak: Magas frekvenciájú számok (\"Forró\").",
+                      "🔵 Cián sávok: Alacsony frekvenciájú számok (\"Hideg\").",
+                      "Világítsd ki a lila számokat a vonalon. kiválasztás.",
+                      "➖ Középvonal: Elméleti várható átlag, ha minden labdát egyenlően húztak volna."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "A természetes nyerő húzások általában a gyakori és ritkábban előforduló számok egészséges keverékét tartalmazzák.",
+                      "⚠️ A múltbeli gyakoriságok nem változtatják meg a következő sorsolás valószínűségét."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Paritásos fánk",
+                "tier": "Free",
+                "desc": "Ellenőrizze a páratlan/páros paritást és a numerikus évtized eloszlását a kombinációban.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Ellenőrizze a páratlan/páros paritást és a numerikus évtized eloszlását a kombinációban."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Paritásos fánkgyűrű: A páratlan/páros felosztások történeti eloszlása. Lila pont jelöli a rácsodat.",
+                      "📊 Vízszintes dekádsávok: tízfős csoportok szerinti bontás (1-9, 10-19, 20-29...). A lila kockák azt mutatják, hogy a számok közül hányat foglalnak el minden évtizedben."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Kedvezd a kiegyensúlyozott felosztásokat (2 páros / 3 páratlan vagy 3 páros / 2 páratlan), és oszd el a számokat legalább 3-4 különböző évtizedben."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Speciális ellenőrző diagramok a Pro módban (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "6 tengelyes statisztikai radar",
+                "tier": "Pro",
+                "desc": "A mező általános statisztikai egyenlegének felmérése 6 kulcsfontosságú mérőszámon egyszerre (páratlan/páros, évtizedek, összeg, hézagok, egymást követő futások és szóródás).",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "A mező általános statisztikai egyenlegének felmérése 6 kulcsfontosságú mérőszámon egyszerre (páratlan/páros, évtizedek, összeg, hézagok, egymást követő futások és szóródás)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [
+                      "💡Kerekített, nyitott alakzathoz",
+                      "👆. A középpont felé összeeső tengely (0) jelentős egyensúlyhiányt jelez (pl. minden páros szám vagy több egymást követő szám)."
+                    ],
+                    "bullets": [
+                      "🟩 A történelmi sokszög optimális kiegyensúlyozott profilja. Ábrázolt színes alakzat: Az Ön jelenlegi kijelölése, minden tengely pontozása.",
+                      "🕸️ Koncentrikus hálógyűrűk (25%, 50%, 75%, 100%): Megfelelőségi skála.",
+                      "👆 Érintse meg bármelyik tengelyt, hogy felfedje azokat a pontos mutatókat, amelyek összehasonlítják a mezőt az ajánlott viszonyítási alappal."
+                    ]
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Az összegek felosztása",
+                "tier": "Pro",
+                "desc": "Győződjön meg arról, hogy a számok összege a Gauss-féle haranggörbén belülre esik, ahol a legtöbb nyerő húzás történik.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Győződjön meg arról, hogy a számok összege a Gauss-féle haranggörbén belülre esik, ahol a legtöbb nyerő húzás történik."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Szürke haranggörbe: Az összes lehetséges összeg normális valószínűségi eloszlása.",
+                      "\"Állított zöld terület\": A történelmi nyerő húzások ~70%-a.",
+                      "📍 Függőleges jelölő: Az Ön rácsja. Zöld (\"Ideális\") a zónán belül, piros (\"Extrém\") kívül."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Maradjon a zöld haranggörbén belül. Az apró összegeket (pl. 1-2-3-4-5) vagy hatalmas összegeket tartalmazó mezők kombinált valószínűsége minimális."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Párosítsa az Affinity Networket",
+                "tier": "Pro",
+                "desc": "Elemezze a kiválasztott számpárok történelmi együttállását.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Elemezze a kiválasztott számpárok történelmi együttállását."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Lila körök: Az Ön rácsszámai körgyűrűben vannak elrendezve.",
+                      "Vastag arany vonalak: nagyon gyakori affinitás (nagy affinitás). 🟩 Smaragdzöld vonalak: Folyamatos, szabályosan előforduló párok.",
+                      "⚪ Finom szürke vonalak: Semleges vagy még nem látott párok.",
+                      "👆 Érintsen meg egy vonalat a megosztott húzások pontos számának és a közös előfordulások százalékos arányának megjelenítéséhez."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Egyetlen páros kombinációval bizonyítva a párosító egyenleget."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Dinamika és legutóbbi lendület",
+                "tier": "Pro",
+                "desc": "Mérje meg az egyes számok közelmúltbeli rajzolási gyakoriságát a hosszú távú előzmény alapvonalához képest.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Mérje meg az egyes számok közelmúltbeli rajzolási gyakoriságát a hosszú távú előzmény alapvonalához képest."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Felső kék sáv: Általános előzményrajzi gyakoriság.",
+                      "🟢/🟠 Alsó dinamikus sáv: Legutóbbi gyakoriság. A zöld a gyorsuló lendületet jelöli (\"Meleg / Felkapott\"), a narancssárga a hűtési tevékenységet (\"Hideg / Lags\").",
+                      "🏷️ Jobb állapotjelvény: Gyors diagnosztika (\"Trending\", \"Semleges\", \"Hideg\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Az erős közelmúltbeli ütések elkerülése érdekében."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Számkésleltetési barométer",
+                "tier": "Pro",
+                "desc": "Nyomon követheti, hogy az egyes kiválasztott számok mennyi ideig hiányoztak a korábbi hiányzási szokásaihoz képest.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Nyomon követheti, hogy az egyes kiválasztott számok mennyi ideig hiányoztak a korábbi hiányzási szokásaihoz képest."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [
+                      "normál késleltetés (túllépés). késleltetés (közelít vagy meghaladja a történelmi rekordok hiányát)."
+                    ],
+                    "bullets": [
+                      "🟢 Zöld sáv: Normál hézag (nemrég rajzolva vagy a tipikus cikluson belül).",
+                      "Narancssárga sáv: Mérsékelt piros sáv",
+                      "➖ Arany szaggatott jelző: minden idők rekordhiánya ennél a számnál."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Kerülje a kritikus piros késleltetési számokból álló mező felépítését: statisztikailag nagyon ritkák az egyidejű rekordok."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Történelmi slágerek idővonala",
+                "tier": "Pro",
+                "desc": "Ellenőrizze, hogy az Ön kombinációja vagy jelentős részhalmazai (2, 3, 4, 5 egyező szám) megjelentek-e a múltbeli sorsolások során.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Ellenőrizze, hogy az Ön kombinációja vagy jelentős részhalmazai (2, 3, 4, 5 egyező szám) megjelentek-e a múltbeli sorsolások során."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VIZUÁLIS ELEMEK",
+                    "paragraphs": [
+                      ":👆 A 6 számból álló jackpot kombináció szinte soha nem ismétlődött meg ugyanúgy a nemzeti lottó történetében."
+                    ],
+                    "bullets": [
+                      "📅 Vízszintes idővonal: A bal oldalon lévő legrégebbi húzástól a jobb oldalon lévő legfrissebb sorsolásig.",
+                      "Aranysávok: 5 vagy 6. (majdnem tökéletes egyezés).",
+                      "🔴 Piros sávok: A múltbeli sorsolások 4 számot osztanak meg.",
+                      "🟠 Narancssárga sávok: A múltbeli sorsolások 3 számot osztanak meg.",
+                      "🔵 Cián sávok: A múltbeli sorsolások 2 számot osztanak meg.",
+                      "👆 Érintsen meg egy sávot a sorsolás dátumának és a pontos egyező IP-címének megtekintéséhez."
+                    ]
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Szelvény térbeli eloszlása",
+                "tier": "Pro",
+                "desc": "Jelenítse meg a számok geometriai elrendezését közvetlenül a sorsolási játékszelvényen.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 CÉL",
+                    "paragraphs": [
+                      "Jelenítse meg a számok geometriai elrendezését közvetlenül a sorsolási játékszelvényen."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 LÁTÁSELEMEK",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Lila cellák: A kiválasztott számok a játékszelvényen.",
+                      "🎯 Center gold bullseye: Az arany telitalálat középpontja: az arany súlypontjának geometriai kijelölése.•b. szaggatott kör: A teljes eloszlási sugár a csúszáson.",
+                      "🏷️ Legjobb diagnosztikai jelvény: Elrendezés értékelése (pl. \"Kiegyensúlyozott elrendezés\" vagy \"Túlfürtözött\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Kerülje el a sűrű klasztereket egyetlen sarokban vagy a nyilvánvaló, geometriai átlós vonalak gyakori geometriai alakzatait."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Szelvények és nyeremények követése",
+      "summary": "Mentse el megjátszott mezőit, kövesse tétjeit, nettó egyenlegét, többeszközös szinkronizálását és az észlelt nyereményeket.",
+      "intro": "A Szelvények modul egy helyen kezeli a megjátszott szelvényeit, szinkronizálja őket eszközei között (bejelentkezett fiókkal akár 3 eszközön), és automatikusan összehasonlítja az elérhető hivatalos eredményekkel. Kifizetésnél kizárólag a hivatalos üzemeltetői szelvényigazolás irányadó.",
+      "steps": {
+        "save-ticket": {
+          "title": "Szelvény mentése a generátorból",
+          "body": "Érvényesítse kedvenc mezőit a Generátorban, majd mentse őket szelvényként a hozzá tartozó sorsolás automatikus követéséhez:",
+          "bullets": [
+            "Érvényesítési számláló (pl. „3/5 érvényesítve”): jobb felül ellenőrzi, hány mező áll készen a játékra.",
+            "„✓ Érvényesített” jelvény (és „Érvényesítse” gomb): kiválasztja a szelvénybe foglalni kívánt mezőket.",
+            "Alsó „Játssz” gomb: létrehozza a megfelelő Eurojackpot sorsoláshoz és egységárhoz kapcsolt szelvényt."
+          ],
+          "example": "Adja hozzá Eurojackpot mezőit a keddi vagy pénteki sorsoláshoz néhány másodperc alatt.",
+          "callout": "Játssz gomb",
+          "caption": "Mezők érvényesítése és mentése a Generátorból."
+        },
+        "track-status": {
+          "title": "Tétek, nettó egyenleg, riasztások és szűrők áttekintése",
+          "body": "A „Szelvényeim” képernyő összefoglalja teljes költségvetési követését és szelvényei szinkronizálási állapotát:",
+          "bullets": [
+            "„Szelvényeim” fejléc: felhőszinkronizálás állapota, „+ Új szelvény” gomb és kézi frissítés.",
+            "4 költségvetési mutató: Összes megtét, Felvett nyeremények, Nettó egyenleg és Megtérülési arány automatikusan kiszámítva.",
+            "Figyelmeztető sáv (pl. „2 nyeremény észlelve”): kiemeli az ellenőrizendő nyereményeket „Intézkedés szükséges” jelvénnyel (push értesítések Pro módban érhetők el).",
+            "Szűrők játék / állapot szerint és „Automatikus összecsukás”: csak „Minden játék” vagy „Beváltandó nyeremények” megjelenítése, valamint a már nyitott kártyák összecsukása."
+          ],
+          "callout": "Költségvetés",
+          "caption": "Szelvényeim irányítópult mutatókkal, nyereményjelzéssel és szűrőkkel."
+        },
+        "check-prizes": {
+          "title": "Észlelt nyeremény ellenőrzése és jóváhagyása",
+          "body": "Bontsa ki a nyertes szelvényt, hogy minden számot összehasonlítson a hivatalos sorsolással, mielőtt papíralapú vagy üzemeltetői igazolásán ellenőrizve jóváhagyja a nyereményt:",
+          "bullets": [
+            "Nyertes Eurojackpot szelvénykártya: hivatalos sorsolási dátum, kihúzott kombináció és „Hivatalos nyeremény: 19,00 €” jelvény.",
+            "Kibontott mező zöld egyezésekkel: kiemelt nyerő fő számok és EuroSzámok, valamint az elért nyerőosztály („9. osztály (3 + 1 EuroSzám)”).",
+            "„Beváltás” gomb: csak a hivatalos igazolás ellenőrzése után rögzíti a nyereményt a költségvetési statisztikákba.",
+            "Gyors műveletek: „Játszd újra a nyerőszámokat”, „Másolás”, „Törlés” és „Befejezettek törlése” alul a tiszta előzményekért."
+          ],
+          "callout": "Észlelt nyeremények",
+          "caption": "Kibontott nyertes Eurojackpot szelvény zöld egyezésekkel, elért osztállyal és gyors műveletekkel."
+        }
+      }
+    },
+    "draws": {
+      "title": "Sorsolási előzmények megtekintése",
+      "summary": "Böngésszen a helyben tárolt hivatalos sorsolások között, szűrjön év szerint, és szinkronizáljon vagy adjon hozzá sorsolást a ⋮ menüből.",
+      "intro": "A Sorsolások szakasz az eszközén tárolt hivatalos eredményeket gyűjti össze a gyors, akár offline eléréshez, közvetlen jelzéssel, ha valamelyik szelvénye nyereményt tartalmaz.",
+      "steps": {
+        "browse-history": {
+          "title": "A legújabb hivatalos eredmények böngészése",
+          "body": "Válassza ki lottójátékát a legfrissebb sorsolások, esetleges észlelt nyeremények és az egyes kombinációk mutatóinak megjelenítéséhez:",
+          "bullets": [
+            "Sorsolásszámláló: mutatja a helyben tárolt teljes előzményből jelenleg megjelenített találatok számát.",
+            "Lottóválasztó (Eurojackpot): váltson játékot, és figyelje a felső jelzősávot, ha jóváhagyandó nyeremények vannak.",
+            "„Legújabb sorsolás” kártya: dátum, nyereményjelvény (pl. „19,00 €”) egyező szelvény esetén, 5 fő szám és 2 EuroSzám.",
+            "„Σ • páratlan” mutatók és kuka: teljes összeg, páratlan számok darabszáma és egyedi sorsolás törlése."
+          ],
+          "example": "Minden Eurojackpot sor tartalmazza a dátumot, az 5 fő számot, a 2 EuroSzámot és a szelvényikont, ha játszott az adott sorsoláson.",
+          "callout": "Legújabb sorsolás",
+          "caption": "Időrendi Eurojackpot előzmények nyereményjelzéssel, összeggel, paritással és műveletekkel."
+        },
+        "filter-period": {
+          "title": "Szűrés időszak vagy év szerint",
+          "body": "Nyissa meg az időszakszűrőt a lista szűkítéséhez és egy konkrét sorsolás gyors megtalálásához:",
+          "bullets": [
+            "Szűrőgomb („Az elmúlt 365 nap”): megnyitja az „év” ablakot a megjelenített tartomány kiválasztásához.",
+            "Aktív opció („Az elmúlt 365 nap ✓”): alapértelmezés szerint az elmúlt gördülő évet jeleníti meg.",
+            "Választás év szerint (2026, 2025, 2024…): azonnal áttekintheti a hivatalos előzmények adott évét."
+          ],
+          "callout": "Évszűrő",
+          "caption": "Szűrőablak gördülő időszak vagy konkrét év szerint."
+        },
+        "sync-manual": {
+          "title": "Sorsolások szinkronizálása, hozzáadása vagy törlése",
+          "body": "A jobb felső sarokban lévő lehetőségek menü (⋮) tartalmazza a megjelenített lottó helyi adatbázisának minden kezelési műveletét:",
+          "bullets": [
+            "„⋮” opciógomb: megnyitja az aktív lottó (itt Eurojackpot) helyi menüjét.",
+            "„Sorsolás hozzáadása”: manuálisan rögzít egy eredményt, ha azonnal offline szeretné tesztelni.",
+            "„Szinkronizálás” és „Tisztítás”: letölti a legfrissebb közzétett hivatalos eredményeket, vagy alaphelyzetbe állítja a kiválasztott játék helyi adatbázisát."
+          ],
+          "callout": "⋮ menü",
+          "caption": "Eurojackpot opciók menü: Sorsolás hozzáadása, Szinkronizálás és Tisztítás."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Fiók, szinkronizálás és értesítések",
+      "summary": "Szinkronizálja szelvényeit akár 3 eszközön, kezelje az opcionális értesítéseket, és készítsen JSON biztonsági mentést.",
+      "intro": "A LotoExpert fiók Free módban teljesen opcionális, de aktiválja a többeszközös szinkronizálást (legfeljebb 3 Android és Windows eszközön), valamint az értesítéseket és a szelvények felhőalapú követését.",
+      "steps": {
+        "create-account": {
+          "title": "Fiók elérése és a munkamenet biztonsága",
+          "body": "A Beállítások → Adatok menüben csatlakoztassa LotoExpert fiókját szelvényei és aktív Pro hozzáférése Windows és Android közötti megosztásához:",
+          "bullets": [
+            "„💾 Adatok” alfül: egy helyen kezeli a fiókot, az engedélyezett eszközöket, a helyi adatbázist és a biztonsági mentéseket.",
+            "„Fiók és többeszközös licenc” kártya: mutatja a bejelentkezett címet (pelda@lotoexpert.app), az aktív Pro állapotot, valamint a „Vásárlások visszaállítása” / „Frissítés” gombokat.",
+            "„Biometrikus bejelentkezés” kapcsoló: ujjlenyomattal vagy arcfelismeréssel védi a fiókhoz való hozzáférést."
+          ],
+          "callout": "Fiók és Pro",
+          "caption": "Beállítások → Adatok: csatlakoztatott fiók, Pro állapot és biometrikus bejelentkezés."
+        },
+        "manage-devices": {
+          "title": "Legfeljebb 3 engedélyezett eszköz kezelése",
+          "body": "Fiókja egyszerre legfeljebb 3 eszközön (Android és Windows) használható, minden munkamenet távoli kezelésével:",
+          "bullets": [
+            "„Engedélyezett eszközök (2 / 3)” számláló: jelzi, hány eszköz foglal el jelenleg helyet a fiókjában.",
+            "Csatlakoztatott eszközök listája: azonosítja az aktuális eszközt („Ez a készülék” — pl. Windows PC), és bármikor lehetővé teszi egy másik eszköz eltávolítását („Távolítsa el”, pl. Android okostelefon).",
+            "„Értesítések kezelése” gomb: megnyitja az értesítési beállítások és a fiókelőzmények képernyőjét."
+          ],
+          "callout": "Max. 3 eszköz",
+          "caption": "Engedélyezett eszközök listája (2 / 3), távoli kijelentkeztetés és értesítések elérése.",
+          "bulletsAndroid": [
+            "Jelenlegi eszköz («Ez a készülék»): megjeleníti Android telefonját és az utolsó szinkronizálás dátumát.",
+            "Másik csatlakoztatott eszköz («Windows PC (pelda)»): koppintson a «Távolítsa el» gombra a távoli hozzáférés visszavonásához.",
+            "«Értesítések kezelése» gomb: megnyitja az értesítési beállítások és a fiókelőzmények oldalát."
+          ]
+        },
+        "notifications": {
+          "title": "Értesítések beállítása és előzmények megtekintése",
+          "body": "Az értesítések teljesen opcionálisak, és a teljes fiókra szinkronizálódnak:",
+          "bullets": [
+            "PC / Android megjegyzés: Windowson a beállítások a teljes fiókra vonatkoznak, frissítik az alábbi előzményeket, és push értesítéseket indítanak a csatlakoztatott Android-telefonjain.",
+            "6 engedélyezhető kategória: Fiókbiztonság, Nyereményértesítések – Pro, Közösségi nyeremények, Hatalmas jackpotok, Sorsolási eredmények és Sorsolás előtti emlékeztetők.",
+            "„Mentés” gomb: elmenti választásait (az Android push értesítések nem tartalmaznak sem megjátszott számokat, sem e-mail-címet)."
+          ],
+          "androidTip": "Az Android push értesítések (FCM) jelzik az észlelt nyereményt (Pro) vagy a biztonsági bejelentkezést anélkül, hogy megjátszott számokat vagy e-mail-címet tartalmaznának.",
+          "windowsTip": "Windowson az előzmények az elmúlt 30 nap utolsó 50 értesítését őrzik meg nyereményösszeg megjelenítése nélkül.",
+          "callout": "Értesítések",
+          "caption": "Értesítések képernyő a 6 értesítési kategóriával és a fiókelőzményekkel.",
+          "bulletsAndroid": [
+            "«Android engedély: megadva» állapot: megerősíti, hogy a rendszer zárt alkalmazásnál is engedélyezi a push értesítéseket.",
+            "6 bekapcsolható kategória: Fiókbiztonság, Nyereményértesítések – Pro, Közösségi nyeremények, Hatalmas jackpotok, Sorsolási eredmények és Sorsolás előtti emlékeztetők.",
+            "«Mentés» gomb: elmenti a beállításokat (az Android push üzenetek soha nem tartalmaznak megjátszott számokat vagy e-mail-címet)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Sorsolások importálása és JSON biztonsági mentés exportálása",
+          "body": "Az Adatok fül alján teljes irányítást tart helyi fájljai és személyes biztonsági mentései felett:",
+          "bullets": [
+            "„Kézi importálás (CSV/JSON)”: importáljon régebbi sorsolási archívumokat játékonként a beépített útmutatóval.",
+            "„Adatok és biztonsági mentés” szakasz: mentse szelvényeit és kedvenceit helyi JSON fájlba a gondtalan eszközváltáshoz.",
+            "„Exportálás” és „Visszaállítás” gombok: bármikor létrehozhatja vagy visszatöltheti JSON biztonsági mentését (a „Veszélyzóna” visszafordíthatatlan műveletei alul elkülönítve maradnak)."
+          ],
+          "windowsTip": "Windowson szelvényei automatikusan szinkronizálódnak az alkalmazás megnyitásakor, és JSON formátumban is exportálhatók.",
+          "callout": "Mentések",
+          "caption": "CSV/JSON importálás, JSON biztonsági mentés és visszaállítás, valamint elkülönített veszélyzóna."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Free és Pro mód (havi / éves)",
+      "summary": "Ismerje meg a Free mód és a havi vagy éves Pro előfizetések különbségeit (az évesnél első alkalommal 7 ingyenes nap lehetőséggel).",
+      "intro": "A LotoExpert ingyenes Free módot kínál az alapvető funkciókhoz, valamint fizetős Pro módot havi vagy éves előfizetéssel. Az éves előfizetés első alkalommal 7 ingyenes napot tartalmazhat az automatikus előfizetés indulása előtt (a 7 nap lejárta előtt lemondható a Google Play Store-ban vagy a Microsoft Store-ban).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Free mód vs Pro mód",
+          "body": "Válasszon szabadon az ingyenes Free mód és a Pro hozzáférés között elemzési és nyomon követési igényei szerint:",
+          "bullets": [
+            "A Free módban már elérhető modulok: Ellenőrző, hivatalos Sorsolások, Szelvények, alap Statisztikák (Frekvenciák és Paritás és tízesek) és alap vizuális audit.",
+            "A Pro mód haladó funkciói: a 10 haladó stratégia (köztük az Ellenőrzött csökkentett rendszer), a 7 haladó diagram a Statisztikákban és az Ellenőrzőben, valamint a push nyereményértesítések.",
+            "„★ PRO” jelvény a fiókkártyán: automatikusan felismeri aktív Pro hozzáférését az engedélyezett eszközein (legfeljebb 3 Android és Windows eszköz)."
+          ],
+          "callout": "Free és Pro",
+          "caption": "Főoldal a Free modulokkal, a Generátorral és a csatlakoztatott fiók ★ PRO állapotával.",
+          "bulletsAndroid": [
+            "A Free módban elérhető modulok: Ellenőrző, hivatalos sorsolások, szelvények és alapstatisztikák (Frekvenciák és Paritás és tízesek).",
+            "Haladó Pro funkciók: a 10 haladó stratégia (beleértve az Ellenőrzött csökkentett rendszert), a 7 haladó grafikon a Statisztikák és az Ellenőrző modulban, valamint a nyeremény push értesítések.",
+            "Alsó navigációs sáv («Több» → Beállítások → Adatok): ellenőrizze fiókja állapotát és aktív Pro hozzáférését akár 3 Android és Windows eszközön."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Havi vagy éves előfizetés első alkalommal 7 ingyenes nappal",
+          "body": "Előfizetése állapotát és eszközei kezelését a Beállítások → Adatok menüben találja:",
+          "bullets": [
+            "„PRO LICENC AKTÍV” állapot: jelzi, hogy havi vagy éves csomagja aktív (az éves előfizetés első alkalommal 7 ingyenes napot kínálhat a fizetős előfizetésre való automatikus váltás előtt).",
+            "„Vásárlások visszaállítása” és „Frissítés” gombok: azonnal szinkronizálják Pro jogosultságát a Google Play Store-ból vagy a Microsoft Store-ból.",
+            "„Engedélyezett eszközök (2 / 3)”: használja ugyanazt az előfizetést akár 3 Android és Windows eszközön; a kezelés és lemondás a 7 nap lejárta előtt közvetlenül az áruházban történik."
+          ],
+          "androidTip": "Az előfizetés kezelése és lemondása (a 7 ingyenes nap alatt is) közvetlenül a Google Play Store-ban történik.",
+          "windowsTip": "Az előfizetés kezelése és lemondása (a 7 ingyenes nap alatt is) közvetlenül a Microsoft Store-ban történik.",
+          "callout": "Beállítások",
+          "caption": "Beállítások → Adatok: aktív Pro licenc, vásárlások visszaállítása és engedélyezett eszközök."
+        }
+      },
+      "faq": [
+        {
+          "q": "Kell fiókot létrehoznom a LotoExpert használatához?",
+          "a": "Nem. Free módban fiók nélkül, helyben használhatja a generátort (Véletlenszerű, Kiegyensúlyozott profil és kézi bevitel), a sorsolásokat és az alapvető statisztikákat. A fiókra csak a többeszközös szinkronizáláshoz és a felhőfunkciókhoz van szükség."
+        },
+        {
+          "q": "Hogyan működik az éves előfizetés 7 ingyenes napja?",
+          "a": "Az éves csomag első előfizetésekor 7 ingyenes napot vehet igénybe. Ha a 7 nap lejárta előtt nem mondja le a Google Play Store-ban vagy a Microsoft Store-ban, az éves előfizetés automatikusan elindul."
+        },
+        {
+          "q": "Növeli a LotoExpert a nyerési esélyeket?",
+          "a": "Nem… és Igen. Nem magának a sorsolásnak a szigorúan matematikai értelmében: minden hivatalos sorsolás független és teljesen véletlenszerű; minden érvényes kombinációnak pontosan ugyanakkora a matematikai valószínűsége, bármiféle előrejelzés vagy nyereménygarancia nélkül. És Igen a szervezés és a mezők minősége szempontjából: az Ellenőrző és a vizuális audit segítségével kiszűrheti a pontosan ugyanígy már kihúzott kombinációkat vagy a nagyon szokatlan profilokat (sorozatok, csupa páros/páratlan, szélsőséges összegek); a Statisztikákkal és a Kiegyensúlyozott profillal a múltban leggyakrabban megfigyelt eloszlásokhoz (paritás, tízesek, szórás) igazíthatja mezőit; a Kerülje a népszerű választásokat és a Portfólió sokszínűsége stratégiákkal elkerülheti a túl gyakran játszott mintákat (1–31 dátumok, csökkentve a nyeremény megosztásának elméleti kockázatát), és megszüntetheti a mezők közötti duplikációkat; az Ellenőrzött csökkentett rendszerrel (Pro) kisebb költségvetéssel fedhet le egy bővített, 7–12 számból álló készletet, feltéve hogy a nyerőszámok a készletben szerepelnek; végül a szelvénykövetés automatikusan ellenőrzi a hivatalos eredményeket, hogy soha ne felejtsen el egyetlen, a hivatalos igazoláson ellenőrizendő nyereményt sem."
+        },
+        {
+          "q": "Használhatom ugyanazt az előfizetést Androidon és Windowson?",
+          "a": "Igen, ha ugyanabba a LotoExpert fiókba jelentkezik be, aktív Pro hozzáférését a rendszer minden engedélyezett eszközén (legfeljebb 3 eszközön) felismeri."
+        },
+        {
+          "q": "A mentett szelvények helyettesítik a hivatalos igazolást?",
+          "a": "Soha. A LotoExpert személyes nyomon követési eszköz; a nyeremény kifizetéséhez kizárólag a hivatalos üzemeltető által kiállított szelvényigazolás az irányadó."
+        }
+      ]
+    }
+  }
+}

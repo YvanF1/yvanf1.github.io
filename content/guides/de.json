@@ -1,0 +1,1986 @@
+{
+  "gameName": "Eurojackpot",
+  "ui": {
+    "indexTitle": "So nutzen Sie LotoExpert",
+    "indexLead": "Gehen Sie zuerst den Einrichtungsassistenten Schritt für Schritt durch und entdecken Sie anschließend jede Seite der App im hellen Design (Eurojackpot-Beispiele).",
+    "catOnboardingTitle": "1. Gut starten — Der Einrichtungsassistent",
+    "catOnboardingDesc": "Ein geführter Ablauf in 7 Schritten für Sprache, helles Design, Währung, Eurojackpot als Favorit, Konto und Benachrichtigungen.",
+    "catPagesTitle": "2. Alle Seiten der App",
+    "catPagesDesc": "Eine übersichtliche Anleitung für jeden Bereich von LotoExpert: Funktion, wichtigste Optionen, Tipps und nützliche Hinweise.",
+    "gameExampleLabel": "Illustrierte Beispiele",
+    "platformLabel": "Screenshots:",
+    "readGuide": "Anleitung lesen",
+    "stepLabel": "Schritt",
+    "exampleLabel": "Beispiel",
+    "prevLabel": "Vorherige Anleitung",
+    "nextLabel": "Nächste Anleitung",
+    "demoTitle": "Animierte Vorschau der Generierung",
+    "demoBody": "Von der Startseite über den Generator bis zu den fertigen Zahlenreihen zum Prüfen oder Speichern als Spielschein.",
+    "ctaTitle": "Bereit, LotoExpert auszuprobieren?",
+    "ctaBody": "Kostenlos für Android und Windows verfügbar, mit optionaler Synchronisierung auf bis zu 3 Geräten.",
+    "disclaimer": "Wichtiger Hinweis: LotoExpert ist ein Werkzeug zur statistischen Analyse und Organisation von Spielreihen. Ziehungen bleiben vollständig zufällig; keine Methode sagt Gewinne voraus oder garantiert sie. Diese Anleitung und die angezeigten Ergebnisse ersetzen niemals die offizielle Spielquittung."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Einrichtungsassistent (7 Schritte)",
+      "summary": "Folgen Sie dem Einrichtungsassistenten Schritt für Schritt: Sprache, helles Design, Währung, Eurojackpot als Favorit, Konto, Alarme und Zusammenfassung.",
+      "intro": "Beim ersten Start (oder jederzeit über Einstellungen → Assistent neu starten) richtet der Einrichtungsassistent LotoExpert in 7 einfachen Schritten ein.",
+      "steps": {
+        "wizard-1": {
+          "title": "Sprache & Erscheinungsbild",
+          "body": "Wählen Sie die Anzeigesprache der Oberfläche (oder „System“) und das gewünschte Design. Für optimale Lesbarkeit nutzen wir hier das helle Design.",
+          "bullets": [
+            "13 Sprachen sofort ohne Neustart verfügbar.",
+            "Helles, dunkles oder automatisches System-Design."
+          ],
+          "example": "Wählen Sie Deutsch und Hell.",
+          "callout": "Schritt 1 / 7",
+          "caption": "Einrichtungsassistent — App-Sprache und helles Design."
+        },
+        "wizard-2": {
+          "title": "Region & Währung",
+          "body": "Wählen Sie die Währung, in der Ihre Einsätze, Gewinne und die Finanzbilanz Ihrer Spielscheine angezeigt werden.",
+          "example": "Wählen Sie € Euro (Europa) für Ihre Eurojackpot-Reihen.",
+          "callout": "Schritt 2 / 7",
+          "caption": "Einrichtungsassistent — Auswahl der Währung."
+        },
+        "wizard-3": {
+          "title": "Ihre Spiele (Favorit Eurojackpot ★)",
+          "body": "Aktivieren Sie die Lotterien, die Sie verfolgen (mindestens eine ist erforderlich), und tippen Sie dann auf das Symbol ★ rechts neben Ihrem Hauptspiel, um es beim Start standardmäßig zu öffnen.",
+          "bullets": [
+            "Die Schaltflächen „Alle auswählen“ und „Keine auswählen“ beschleunigen die Auswahl.",
+            "Das goldene Symbol ★ kennzeichnet Ihr Favoritenspiel beim App-Start."
+          ],
+          "example": "Aktivieren Sie Eurojackpot (5 Zahlen 1–50 + 2 Eurozahlen 1–12) und markieren Sie es mit dem goldenen ★.",
+          "callout": "Schritt 3 / 7",
+          "caption": "Einrichtungsassistent — Auswahl der Lotterien und Favoritenspiel Eurojackpot ★."
+        },
+        "wizard-4": {
+          "title": "Nutzungseinstellungen",
+          "body": "Aktivieren oder blenden Sie das Modul „Spielscheine verwalten“ aus und wählen Sie zwischen der ausführlichen oder der vereinfachten Startseite (große Symbole ohne Beschreibungen).",
+          "callout": "Schritt 4 / 7",
+          "caption": "Einrichtungsassistent — Spielscheinverwaltung und Stil der Startseite."
+        },
+        "wizard-5": {
+          "title": "Ihr LotoExpert-Konto",
+          "body": "Erstellen Sie bei der ersten Nutzung ein Konto oder melden Sie sich an, um Ihre Spielscheine und Einstellungen zwischen Ihren Geräten zu synchronisieren (bis zu 3 autorisierte Geräte). Nach der Anmeldung können Sie zudem die biometrische Anmeldung aktivieren, um Ihr Konto schneller zu entsperren.",
+          "bullets": [
+            "Bestätigte Anmeldung mit aktiver Cloud-Synchronisierung zwischen Android und Windows.",
+            "Option „Biometrische Anmeldung“ auf kompatiblen Geräten aktivierbar.",
+            "Ein Konto bleibt für den Start im Free-Modus optional."
+          ],
+          "androidTip": "Auf dem Smartphone können Sie die biometrische Anmeldung per Fingerabdruck oder Gesichtserkennung aktivieren.",
+          "windowsTip": "Ihr autorisiertes Konto synchronisiert Ihre Spielscheine automatisch zwischen Windows und Android.",
+          "callout": "Schritt 5 / 7",
+          "caption": "Einrichtungsassistent — Verbundenes Konto (Beispieladresse) und biometrische Anmeldung."
+        },
+        "wizard-6": {
+          "title": "Benachrichtigungen & Alarme",
+          "body": "Aktivieren Sie die gewünschten Benachrichtigungskategorien und klicken Sie auf „Speichern“. Auf dem PC werden keine Windows-Benachrichtigungen eingeblendet, aber Ihre Auswahl gilt für das gesamte Konto und löst die Alarme auf Ihren verbundenen Android-Smartphones aus.",
+          "bullets": [
+            "Kontosicherheit: neues Gerät und Abmeldung aus der Ferne.",
+            "Gewinnmeldungen — Pro: Meldungen für Ihre synchronisierten Tipps (prüfen Sie immer die offizielle Spielquittung).",
+            "Erinnerungen vor der Ziehung und Ziehungsergebnisse.",
+            "Riesen-Jackpots und Community-Gewinne."
+          ],
+          "callout": "Schritt 6 / 7",
+          "caption": "Einrichtungsassistent — Vollständige Einrichtung der Benachrichtigungen und Alarme.",
+          "bodyAndroid": "Prüfen Sie, ob «Android-Berechtigung: erteilt» angezeigt wird, aktivieren Sie die gewünschten Benachrichtigungskategorien und tippen Sie auf «Speichern», um Push-Benachrichtigungen auf diesem Telefon zu erhalten."
+        },
+        "wizard-7": {
+          "title": "Einrichtung abgeschlossen!",
+          "body": "Prüfen Sie die vollständige Zusammenfassung Ihrer Auswahl (Sprache, Design, Währung, aktive Spiele, Konto und Benachrichtigungen) und klicken Sie auf „Analyse starten“, um die App zu öffnen.",
+          "example": "Sie können diesen Assistenten später jederzeit über Einstellungen erneut starten.",
+          "callout": "Schritt 7 / 7",
+          "caption": "Einrichtungsassistent — Abschließende Zusammenfassung vor dem Öffnen von LotoExpert."
+        }
+      }
+    },
+    "home": {
+      "title": "Start",
+      "summary": "Lernen Sie das Haupt-Dashboard, die kompakte bzw. ausführliche Ansicht und den Schnellzugriff auf jedes Modul kennen.",
+      "intro": "Die Startseite bündelt den Zugriff auf alle Werkzeuge von LotoExpert und zeigt auf einen Blick den Status Ihres Kontos und Ihres Abonnements.",
+      "steps": {
+        "home-dashboard": {
+          "title": "Alle Werkzeuge auf einem Bildschirm",
+          "body": "Starten Sie direkt von der Startseite den Generator für optimierte Zahlenreihen oder öffnen Sie die Gewinnprüfung, Ihre gespielten Scheine, die offiziellen Ziehungen und die Statistiken.",
+          "bullets": [
+            "Obere Leiste unter Windows: Alle Reiter bleiben mit einem Klick erreichbar.",
+            "Kontokarte unten: Zeigt Ihren Anmeldestatus und Ihr Pro-Badge an."
+          ],
+          "androidTip": "Die 4 Hauptwerkzeuge befinden sich in der unteren Leiste; „Mehr“ öffnet Ziehungen, Statistiken und Einstellungen.",
+          "windowsTip": "Die obere horizontale Leiste umfasst Start, Generator, Gewinnprüfung, Tickets, Ziehungen, Statistiken, Einstellungen und Feedback.",
+          "callout": "Start",
+          "caption": "Startseite im hellen Design mit Schnellzugriffen.",
+          "bulletsAndroid": [
+            "Untere Navigationsleiste: direkter Zugriff auf Start, Generator, Gewinnprüfung, Tickets und «Mehr» (Ziehungen, Statistiken, Einstellungen).",
+            "Ticket-Karte mit dem Hinweis «2 Gewinne zu prüfen»: zeigt erkannte Gewinne sofort auf dem Startbildschirm an."
+          ]
+        },
+        "home-layout": {
+          "title": "Zwischen kompakter und ausführlicher Startseite wechseln",
+          "body": "Der Umschalter oben rechts wechselt zwischen einer aufgeräumten Darstellung (große Bilder und nur Titel) und einer ausführlichen Ansicht mit Beschreibungen.",
+          "callout": "Ansicht",
+          "caption": "Umschalter für das Layout der Startseite."
+        }
+      }
+    },
+    "generator": {
+      "title": "Zahlenreihen generieren",
+      "summary": "Erstellen Sie 1 bis 100 Reihen mit Ihrer bevorzugten Strategie, Ihren Glückszahlen und Verteilungsfiltern.",
+      "intro": "Mit dem Raster-Generator erstellen Sie in wenigen Sekunden strukturierte Kombinationen und vergleichen sie direkt mit der offiziellen Ziehungshistorie.",
+      "steps": {
+        "select-game": {
+          "title": "Spiel wählen und letzte Ziehung ansehen",
+          "body": "Wählen Sie oben links im Generator Ihre Lotterie aus und sehen Sie sofort die Daten der letzten offiziellen Ziehung.",
+          "bullets": [
+            "Spielauswahl (hier Eurojackpot) und Schaltfläche „Anleitung“ zur Erklärung des Spiels.",
+            "Letzte offizielle Ziehung mit Datum, den 5 Hauptzahlen und den 2 Eurozahlen.",
+            "Angekündigter Jackpot und Termin der nächsten Ziehung."
+          ],
+          "example": "Wählen Sie Eurojackpot für Reihen im Format 5 Zahlen (1–50) + 2 Eurozahlen (1–12).",
+          "callout": "Eurojackpot",
+          "caption": "Spielauswahl, letzte Ziehung und angekündigter Jackpot.",
+          "bodyAndroid": "Wählen Sie oben im Generator Ihre Lotterie aus und sehen Sie sofort alle Angaben zur letzten offiziellen Ziehung."
+        },
+        "configure-options": {
+          "title": "Strategie, Profil und Glückszahlen einstellen",
+          "body": "Öffnen Sie die Optionen (Zahnrad ⚙️), um die Generierung nach Ihren Vorlieben anzupassen:",
+          "bullets": [
+            "Generierungsstrategie und Schaltfläche „Anleitung“ für die 12 Modelle.",
+            "Optionen ⚙️: „Profil und Historie“ (schließt bereits gezogene Kombinationen aus) und „Glückszahlen“.",
+            "Anzahl der Reihen (hier 5) und Schaltfläche „Raster generieren“.",
+            "„Freie Eingabe“, um Ihre eigene Kombination manuell hinzuzufügen."
+          ],
+          "androidTip": "Scrollen Sie nach unten, um die Generieren-Schaltfläche und Ihre erzeugten Reihen zu erreichen.",
+          "windowsTip": "Die Optionen bleiben links sichtbar, während Ihre Reihen rechts live erscheinen.",
+          "callout": "Optionen & Strategie",
+          "caption": "Konfiguration der Generierungsoptionen (geöffnetes Zahnrad)."
+        },
+        "review-grids": {
+          "title": "Generierte Reihen verwalten (bestätigt, eingeklappt oder zu prüfen)",
+          "body": "Der rechte Bereich zeigt Ihre 5 generierten Reihen und den Fortschritt („3/5 bestätigt“):",
+          "bullets": [
+            "Reihen #1 und #2 bestätigt und eingeklappt (▼), um Platz auf dem Bildschirm zu sparen.",
+            "Reihe #3 bestätigt und ausgeklappt (▲): Profilwert, Parität, Summe, Historie und Schnellaktionen.",
+            "Reihen #4 und #5 „Zu prüfen“ (noch nicht bestätigt) mit der Schaltfläche „Bestätigen“.",
+            "Globale Aktionsleiste unten: „Spielen“ (Schein erstellen), „Kopieren“ oder „Alles löschen“."
+          ],
+          "example": "Prüfen Sie bei einer Eurojackpot-Reihe auf einen Blick, ob die Hauptkombination jemals exakt so gezogen wurde.",
+          "callout": "Reihen bereit",
+          "caption": "5 generierte Reihen: 2 bestätigt und eingeklappt, 1 bestätigt ausgeklappt, 2 zu prüfen.",
+          "bodyAndroid": "Scrollen Sie nach unten, um Ihre 5 generierten Tipps zu prüfen und Aktionen direkt auszuführen:",
+          "bulletsAndroid": [
+            "Ein-/Ausklapp-Schaltfläche (▲) auf jeder Karte (#2, #3…): klappt einen Tipp ein, um Platz auf dem Bildschirm zu sparen.",
+            "Schaltfläche «Analysieren & Bearbeiten»: öffnet den Tipp direkt in der Gewinnprüfung mit vollständigem historischen Bericht.",
+            "Schaltfläche «Bestätigen»: markiert ausgewählte Tipps (aktuell «Zu prüfen») vor dem Erstellen Ihres Tickets.",
+            "Fixierte Aktionsleiste unten: «Spielen» (Ticket anlegen), «Kopieren» oder «Alles löschen»."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "Die 12 Strategien verstehen",
+      "summary": "Entdecken Sie alle 12 Strategien mit genauen Beschreibungen: 2 im Free-Modus (zusätzlich zur freien Eingabe) und 10 im Pro-Modus.",
+      "intro": "Die 12 Modelle von LotoExpert sind mathematische oder statistische Methoden zur Strukturierung Ihrer Zahlenauswahl — niemals Ziehungsvorhersagen. Der Free-Modus enthält Zufall, Ausgewogenes Profil und die freie Eingabe; die anderen 10 Strategien sind im Pro-Modus (monatlich oder jährlich) enthalten.",
+      "steps": {
+        "simple-strategies": {
+          "title": "Strategie-Leitfaden & einfache Modelle (Free-Modus)",
+          "body": "Öffnen Sie im Generator die Schaltfläche „Anleitung“, um die 12 Modelle nach Ansatz zu vergleichen und die in Ihrem Tarif enthaltenen Modelle zu erkennen:",
+          "bullets": [
+            "Hinweis „Aktuell ausgewähltes System“: Zeigt oben das derzeit auf Ihre Reihen angewendete Modell.",
+            "Methodischer Hinweis: Da jede Ziehung unabhängig ist, sagt keines der 12 Modelle Gewinne voraus oder garantiert sie.",
+            "Gruppe „Einfach wählen“ (Free-Modus): Zufall und Ausgewogenes Profil, kostenlos zusammen mit der freien Eingabe nutzbar.",
+            "Schaltfläche „Modell verstehen“ (oder Symbol ℹ️): Öffnet die vollständige Erklärungskarte mit Beschreibung, fiktiven Beispielen und Grenzen."
+          ],
+          "example": "Bei Eurojackpot filtert „Ausgewogenes Profil“ die Reihen so, dass zum Beispiel 3 ungerade / 2 gerade Zahlen zwischen 1 und 50 bevorzugt werden.",
+          "callout": "12-Modelle-Leitfaden",
+          "caption": "Strategie-Leitfaden mit aktivem Modell, Hinweis und den einfachen Auswahlmodellen."
+        },
+        "history-strategies": {
+          "title": "Die Detailansicht eines Modells lesen",
+          "body": "Jede Strategie besitzt in der App eine eigene Erklärungskarte, bevor Sie sie auf Ihre Reihen anwenden:",
+          "bullets": [
+            "Modelltitel: Kennzeichnet die betrachtete Strategie (hier Zufall im Free-Modus; die 10 erweiterten Modelle sind im Pro-Modus verfügbar).",
+            "„Ausführliche Erklärung“: Beschreibt die genaue Regel zum Auswählen oder Gewichten jeder Zahl.",
+            "Fiktive Zahlenbeispiele (Basis 1 bis 50, ohne Eurozahlen oder Bonus): Veranschaulichen mögliche Kombinationen nach dieser Methode.",
+            "Weitere Beispiele und Grenzen: Scrollen Sie nach unten, um Sonderfälle und Einschränkungen des Modells nachzulesen."
+          ],
+          "callout": "Erklärungskarte",
+          "caption": "Detailansicht einer Strategie mit ausführlicher Erklärung und fiktiven Zahlenbeispielen."
+        }
+      },
+      "catalog": {
+        "title": "Vollständige Liste der 12 Strategien",
+        "intro": "Hier findest du alle 12 Modelle in den exakt 5 Gruppen von LotoExpert mit dem vollständigen Programminhalt: Beschreibung, Prinzip, Mechanismus, empfohlene Nutzung, ausführliche Erklärung, fiktive Zahlenbeispiele und Grenzen.",
+        "contextNote": "Hinweis: Alle obigen Zahlen sind fiktive Auswahlbeispiele zur Erklärung der Regel (Basis 5 Hauptzahlen aus 1–50 ohne Sterne oder Zusatzzahlen) – keine Prognosen und keine wahrscheinlicheren Zahlen. In der Praxis hängen Ergebnisse auch vom Spiel, Ihren Favoriten und Ausschlüssen (Duplikate oder Historienfilter) ab.",
+        "labels": {
+          "principle": "Prinzip",
+          "mechanism": "Mechanismus",
+          "why": "Empfohlen für",
+          "understand": "Modell verstehen",
+          "howItWorks": "Ausführliche Erklärung",
+          "fictitiousHistory": "Fiktive Beispiel-Historie (nicht aus echten Ziehungen)",
+          "examplesTitle": "Zahlenbeispiele (1 bis 50, ohne Bonus)",
+          "initialPool": "Ausgangsgruppe (Zahlenpool)",
+          "builtGrids": "Daraus gebildete Tipps",
+          "gridLabel": "Tipp {0}",
+          "limitsTitle": "Grenzen des Modells"
+        },
+        "groups": [
+          {
+            "name": "Einfach wählen",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Zufall",
+                "tier": "Free",
+                "desc": "Wählen Sie Zahlen zufällig, ohne frühere Ziehungen.",
+                "principle": "Zieht jede Zahl strikt gleichverteilt und unabhängig ohne Nutzung vergangener Ziehungen.",
+                "mechanism": "Zieht jede fehlende Zahl strikt gleichwahrscheinlich mithilfe eines kryptografischen Zufallszahlengenerators, ohne Wiederholung im selben Tipp. Nutzt keine Vergangenheit und erzwingt keinen Formfilter (Summe, Parität oder Folgen). Nur aktive Favoriten und Ausschlüsse werden beachtet.",
+                "why": "Eine schnelle, völlig neutrale Zufallsauswahl ohne statistische Vorlieben oder Formvorgaben.",
+                "detailIntro": "Das Zufallsmodell zieht jede fehlende Zahl mit gleicher Wahrscheinlichkeit (kryptografischer Zufallszahlengenerator), ohne Wiederholung innerhalb eines Tipps. Es nutzt keine Vergangenheit und erzwingt kein Muster – die neutrale Referenz.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Spontan verteilte Auswahl",
+                    "desc": "Diese 5 Zahlen (3, 14, 27, 35, 48) wurden ohne Gewichte oder Filter gezogen. Dass sie sich über 1–50 verteilen, ist reiner Zufall.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Aufeinanderfolgende Paare erlaubt",
+                    "desc": "In diesem Beispiel (8, 9, 15, 41, 42) treten zwei direkte Nachbarpaare auf (8–9 und 41–42). Der reine Zufall schließt sie nicht aus, da jede Kombination gleich wahrscheinlich ist.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Mögliche Häufung in einer Hälfte",
+                    "desc": "Hier (1, 12, 19, 24, 30) liegen alle Zahlen ≤ 30. Ohne Tief/Hoch-Filter ist das völlig normal und hat exakt dieselbe Wahrscheinlichkeit wie jeder andere gültige Tipp.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Meidet weder Zahlenfolgen noch beliebte Datumszahlen (1–31) und streut verschiedene Läufe außer der Sitzungs-Duplikatsperre nicht gezielt (sofern keine Ausschlüsse oder Favoriten aktiv sind)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Ausgewogenes Profil",
+                "tier": "Free",
+                "desc": "Erstellen Sie Tipps mit ausgewogener Verteilung.",
+                "principle": "Akzeptiert nur Tipps, die gleichzeitig 4 spielspezifische Gleichgewichtskriterien erfüllen.",
+                "mechanism": "Erzeugt Kandidaten und verwirft Tipps, die mindestens eines von 4 spielspezifischen Kriterien verfehlen: Gerade/Ungerade-Balance, Tief/Hoch-Teilung um die Mitte, Gesamtsumme im Kernbereich und keine 3 aufeinanderfolgenden Zahlen. Standardmäßig gleichverteilt, oder mit Häufigkeits-Gewichtung bei aktivierter Option (bis zu 50 000 Versuche).",
+                "why": "Untypische Tipps (3er-Folgen, extreme Summen oder nur gerade/ungerade) auf neutraler Basis aussortieren.",
+                "detailIntro": "Das ausgewogene Profil erzeugt Kandidaten (standardmäßig gleichverteilt, optional nach jüngster Häufigkeit gewichtet) und behält nur Tipps, die gleichzeitig alle 4 Spielregeln erfüllen: Gerade/Ungerade, Tief/Hoch um die Spielmitte, Gesamtsumme im Kernbereich und keine 3 aufeinanderfolgenden Zahlen.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Balance 2 ungerade / 3 gerade & 3 tief / 2 hoch",
+                    "desc": "Geprüft auf 1–50: 2 ungerade (7, 35) und 3 gerade (16, 24, 44); 3 tiefe ≤ 25 (7, 16, 24) und 2 hohe > 25 (35, 44); Summe = 126 (im Bereich 95–160); keine 3er-Folge.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Umgekehrte Balance 3 ungerade / 2 gerade",
+                    "desc": "Geprüft: 3 ungerade (5, 29, 37) und 2 gerade (18, 46); 2 tiefe ≤ 25 (5, 18) und 3 hohe > 25 (29, 37, 46); Summe = 135 (in 95–160); keine 3er-Folge.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Tiefere Summe noch im Normbereich",
+                    "desc": "Geprüft: 2 ungerade (11, 33) / 3 gerade (4, 22, 40); 3 tiefe (4, 11, 22) / 2 hohe (33, 40); Summe = 110 (zwischen 95 und 160); keine 3er-Folge.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Schließt einen Großteil der 5/50-Kombinationen (ca. 60–65 %) aus, doch die behaltenen Tipps haben exakt dieselbe Einzelwahrscheinlichkeit wie verworfene. Bricht nach 50 000 Versuchen ab, falls Vorgaben unvereinbar sind, und belässt voll fixierte Tipps unverändert."
+              }
+            ]
+          },
+          {
+            "name": "Mehrere Tipps organisieren",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Vielfalt im Tippschein",
+                "tier": "Pro",
+                "desc": "Verteilen Sie verschiedene Zahlen auf Ihre Tipps.",
+                "principle": "Verteilt Hauptzahlen über mehrere Tipps, indem bisher am seltensten genutzte Zahlen Vorrang erhalten.",
+                "mechanism": "Zählt, wie oft jede Hauptzahl bereits in Ihrem Paket und der laufenden Serie vorkommt, und besetzt jeden neuen Tipp bevorzugt mit den am seltensten genutzten Zahlen (Zufalls-Losentscheid bei Gleichstand). Zusatzzahlen bleiben gleichverteilt; erhöht die Zahl-Vielfalt über mehrere Tipps ohne Paar-Optimierung oder höhere Gewinnchance.",
+                "why": "Mehrere Tipps gleichzeitig mit möglichst hoher Vielfalt unterschiedlicher Hauptzahlen spielen.",
+                "detailIntro": "Diese Methode zählt, wie oft jede Hauptzahl in vorhandenen und neu erzeugten Tipps vorkommt. Jeder neue Tipp sortiert freie Zahlen aufsteigend nach Einsatzhäufigkeit (mit Zufall bei Gleichstand), um ungenutzte Zahlen vorzuziehen.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Zwei Tipps ohne jede Überschneidung",
+                    "desc": "Tipp 1 [2, 11, 23, 34, 46] nutzt 5 Zahlen je einmal. Für Tipp 2 [4, 15, 27, 38, 49] stehen 45 ungenutzte Zahlen bereit: 0 Überschneidungen, 10 verschiedene Zahlen abgedeckt.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Ausbau auf 3 Tipps (15 verschiedene Zahlen)",
+                    "desc": "Tipp 3 [6, 18, 29, 41, 50] wählt aus den 40 noch ungenutzten Zahlen. Alle 3 Tipps sind völlig disjunkt (0 Überschneidungen) und decken 15 verschiedene Zahlen ab (30 % von 1–50).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Wann Überschneidungen auftreten (Favorit oder 2. Runde)",
+                    "desc": "Ist Favorit 11 vorgegeben, teilt Tipp 2 [9, 11, 25, 37, 44] die 11 mit Tipp 1 [2, 11, 23, 34, 46] (1 Überschneidung, insgesamt 9 verschiedene Zahlen) und variiert die 4 übrigen Plätze. Nach 10 disjunkten Tipps (alle 50 Zahlen genutzt) nutzt ein 11. Tipp wieder einmalig gezogene Zahlen.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Erhöht nur die Vielfalt einzelner Zahlen im laufenden Paket, beweist keine optimale Paar- oder Rangabdeckung und erhöht bei gleichem Einsatz nicht den mathematischen Erwartungswert."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Geprüftes Teilsystem",
+                "tier": "Pro",
+                "desc": "Decken Sie einen Zahlenpool mit weniger Tipps ab.",
+                "principle": "Deckt einen größeren Zahlenpool mit deutlich weniger Tipps ab als ein Vollsystem — unter exakter Hauptzahl-Bedingung.",
+                "mechanism": "Bildet aus einer größeren Ausgangsgruppe (gewählt oder gemäß Favoriten-Modus zusammengestellt) eine mathematisch geprüfte verkürzte Tipp-Auswahl statt aller Voll-Kombinationen. Genaue Bedingung: Liegen ALLE gezogenen Hauptzahlen in diesem Pool, erreicht mindestens ein Tipp das gewählte Garantie-Niveau (3, 4 oder 5 Haupttreffer). Deckt weder Zusatzzahlen noch Nettogewinn ab.",
+                "why": "Einen größeren Zahlenpool mit geringerem Einsatz und mathematisch geprüfter bedingter Mindesttreffer-Garantie spielen.",
+                "detailIntro": "Ein gekürztes System startet mit einer größeren Ausgangsgruppe (Pool, z. B. 7 oder 8 statt 5 Zahlen). Ein Vollsystem spielt alle 5er-Kombinationen; das Teilsystem wählt eine geprüfte kürzere Liste mit exakter bedingter Hauptzahlen-Garantie.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — 7er-Pool, Garantie 4 (3 Tipps statt 21)",
+                    "desc": "Ausgangsgruppe: 7 Zahlen [4, 12, 19, 23, 35, 44, 48] (Vollsystem = 21 Tipps). Dieses Teilsystem bildet genau 3 Tipps (85,7 % weniger). Genaue Bedingung: Liegen ALLE 5 gezogenen Hauptzahlen in diesen 7 Zahlen, erreicht mindestens ein Tipp ≥ 4 Treffer (z. B. bei 12, 19, 23, 44, 48 trifft Tipp 2 viermal). Fehlt auch nur eine Zahl im Pool (z. B. 50 bei 12, 23, 44, 48, 50), gilt die Garantie nicht (hier max. 3 Treffer).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — 8er-Pool, Garantie 3 (2 Tipps statt 56)",
+                    "desc": "Ausgangsgruppe: 8 Zahlen [3, 10, 17, 24, 31, 38, 42, 49] (Vollsystem = 56 Tipps). Diese 2 Tipps garantieren bei 5 Gewinnzahlen im Pool mindestens 3 Treffer in einem Tipp (z. B. bei 17, 24, 38, 42, 49 trifft Tipp 2 dreimal: 38, 42, 49). Sehr geringer Einsatz, aber nur 2 von 56 Fällen treffen 5/5.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — 8er-Pool, Garantie 4 (5 Tipps statt 56)",
+                    "desc": "Für Garantie 4 auf demselben 8er-Pool braucht es 5 Tipps statt 2. Liegen alle 5 Hauptzahlen in den 8, hat mindestens ein Tipp 4 oder 5 Richtige. Wichtig zum Unterschied zwischen Treffern, Gewinn und Überschuss: 4 Haupttreffer garantieren weder Zusatzzahlen noch dass der Gewinn die Kosten der 5 Tipps übersteigt.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "Die Garantie entfällt, sobald eine Gewinnzahl außerhalb des Pools liegt oder ein Tipp gelöscht/geändert wird. Zusatzzahlen und Nettogewinn sind nie garantiert; die Jackpot-Abdeckung sinkt gegenüber dem Vollsystem.",
+                "link": "../reduced-system/",
+                "linkLabel": "Zum eigenen Teilsystem-Leitfaden →"
+              }
+            ]
+          },
+          {
+            "name": "Vergangene Ziehungen erkunden",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Zuletzt häufig",
+                "tier": "Pro",
+                "desc": "Bevorzugen Sie zuletzt häufig gezogene Zahlen.",
+                "principle": "Gewichtet Zahlen je nach ihrer jüngsten Ziehungshäufigkeit im gewählten Zeitraum höher.",
+                "mechanism": "Zählt die Treffer jeder Haupt- und Zusatzzahl im gewählten aktuellen Fenster (20, 50 oder 100 letzte Ziehungen) und zieht anschließend mit Gewicht (1 + 2 × jüngste Häufigkeit). Zuletzt häufige Zahlen erhalten mehr Gewicht, doch jede andere Zahl behält mindestens Gewicht 1.",
+                "why": "Zuletzt häufig erschienene Zahlen im gewählten Zeitraum hervorheben, ohne andere Zahlen auszuschließen.",
+                "detailIntro": "Dieses Modell zählt die Treffer jeder Zahl in einem jüngsten Fenster (20, 50 oder 100 Ziehungen) und vergibt das Gewicht (1 + 2 × jüngste Häufigkeit). Jede andere Zahl behält mindestens das Gewicht 1.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Stark durch jüngste Häufigkeit geprägt",
+                    "desc": "7, 19, 28, 34 und 43 haben hier die höchsten fiktiven Gewichte (23 bis 17 gegenüber 3 bei einmal gezogenen Zahlen).",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Mittlere oder seltene Zahl bleibt möglich",
+                    "desc": "Tipp [7, 12, 19, 34, 46] kombiniert häufige Zahlen (7, 19, 34) mit 12 (Gewicht 11) und 46 (Gewicht 5), da keine Zahl ausgeschlossen wird.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Variation je nach Zeitfenster",
+                    "desc": "Die Variante [14, 19, 28, 39, 43] zeigt, dass verschiedene Ergebnisse möglich sind und das Fenster (20 vs. 100) die Gewichte verschiebt.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Jüngste Häufigkeit beschreibt nur das gewählte Rückblickfenster und erzeugt keinen Vorteil bei unabhängigen künftigen Ziehungen. Bei leerer Historie sind alle Gewichte gleich.",
+                "fictitiousHistory": "In dieser fiktiven 50-Ziehungen-Historie: 7 (11-mal), 19 (10), 28 (9), 34 (9) und 43 (8) erschienen am häufigsten; 14 (7) und 39 (6) folgen; 12 (5) ist mittel; 46 (2) und 5 (1) sind selten."
+              },
+              {
+                "icon": "❄️",
+                "title": "Selten gezogen",
+                "tier": "Pro",
+                "desc": "Bevorzugen Sie bisher selten gezogene Zahlen.",
+                "principle": "Gibt Zahlen mit geringerer Gesamtzahl an Treffern über die geladene Historie mehr Auswahlgewicht.",
+                "mechanism": "Misst die Gesamtzahl der Ziehungen jeder Zahl über die gesamte geladene Historie und setzt das Gewicht auf (1 + Maximalhäufigkeit − Häufigkeit der Zahl) für Haupt- und Zusatzzahlen. Historisch seltenere Zahlen erhalten höheres Auswahlgewicht, ohne je andere auszuschließen oder ein «Aufholen» anzunehmen.",
+                "why": "Eine Auswahl mit Schwerpunkt auf historisch seltener gezogenen Zahlen zusammenstellen.",
+                "detailIntro": "Dieses Modell berechnet die Gesamthäufigkeit jeder Zahl in der geladenen Historie und vergibt das Gewicht (1 + Maximalhäufigkeit − Häufigkeit der Zahl).",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Fokus auf geringste Gesamthäufigkeiten",
+                    "desc": "6, 14, 29, 37 und 48 erhalten die höchsten fiktiven Gewichte (37 bis 29 gegenüber 1 für Zahl 10).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Gewichtete Ziehung mit Durchschnittszahl",
+                    "desc": "In [6, 22, 29, 37, 41] erscheint auch 22 (Gewicht 17) neben vier seltenen Zahlen, weil die Auswahl probabilistisch bleibt.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Weitere Kombination seltener Zahlen",
+                    "desc": "Tipp [14, 29, 37, 41, 48] illustriert eine weitere plausible Ziehung aus derselben Rangfolge.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Eine seltene Zahl hat kein « Nachholbedürfnis » (der Zufall hat kein Gedächtnis). Frühere Regeländerungen des Zahlenbereichs können neuere hohe Zahlen künstlich selten erscheinen lassen.",
+                "fictitiousHistory": "In dieser fiktiven 500-Ziehungen-Historie (Maximum 68 für Zahl 10): 6 (32-mal), 14 (35), 29 (37), 37 (39), 48 (40) und 41 (42) kamen am seltensten; 22 (52) liegt im Durchschnitt."
+              },
+              {
+                "icon": "⏱",
+                "title": "Lange ausgeblieben",
+                "tier": "Pro",
+                "desc": "Bevorzugen Sie lange nicht gezogene Zahlen.",
+                "principle": "Erhöht das Auswahlgewicht von Zahlen mit den längsten aufeinanderfolgenden Ausbleibzeiten.",
+                "mechanism": "Zählt, wie viele aufeinanderfolgende Ziehungen seit dem letzten Erscheinen jeder Zahl vergangen sind (0 bei Treffer in der letzten Ziehung) und setzt das Gewicht auf (1 + aktueller Abstand) für Haupt- und Zusatzzahlen. Längere Pausen erhalten höheres Gewicht, obwohl jede Zahl real die exakt gleiche Chance behält.",
+                "why": "Lange ausgebliebene Zahlen priorisieren, ohne kürzlich gezogene Zahlen komplett zu blockieren.",
+                "detailIntro": "Der Abstand misst, wie viele Ziehungen seit dem letzten Erscheinen vergangen sind (0 bei Treffer in der letzten Ziehung). Das Gewicht beträgt (1 + aktueller Abstand).",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Lange Ausbleibzeiten im Fokus",
+                    "desc": "9, 18, 26, 39 und 50 tragen die höchsten fiktiven Gewichte (32 bis 20 gegenüber 1 für Zahl 4).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Kombination mit moderatem Abstand",
+                    "desc": "Bei [9, 15, 18, 26, 44] gelangt 15 (Abstand 6, Gewicht 7) ebenfalls in den Tipp, da jede Zahl positives Gewicht behält.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Zweite Auswahl langer Abstände",
+                    "desc": "Die Auswahl [18, 26, 39, 44, 50] tauscht 9 gegen 44 (Abstand 15, Gewicht 16) und zeigt die Variationsbreite.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Bei unabhängigen Ziehungen ist eine seit 30 Ziehungen ausgebliebene Zahl weder « überfällig » noch wahrscheinlicher als eine gestern gezogene.",
+                "fictitiousHistory": "In dieser fiktiven Historie: aktuelle Abstände sind 9 (31 Ziehungen), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6) und 4 (0, zuletzt gezogen)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Historische Mischung",
+                "tier": "Pro",
+                "desc": "Mischen Sie verschiedene historische Vorlieben.",
+                "principle": "Füllt jeden Tipp schrittweise aus drei Kriterien: jüngste Häufigkeit, aktuelles Ausbleiben und Gleichverteilung.",
+                "mechanism": "Füllt freie Plätze des Tipps in drei Phasen: zuerst bis zu 2 nach jüngster Häufigkeit gewichtete Zahlen, dann bis zu 2 nach aktuellem Ausbleiben gewichtete und die restlichen Plätze gleichverteilt zufällig (Zusatzzahlen wechseln diese 3 Regeln ab). Fixierte Favoriten verringern die für diese Phasen offenen Plätze.",
+                "why": "Einen gemischten Tipp erstellen, der jüngste Häufigkeiten, Ausbleibezeiten und reinen Zufall vereint.",
+                "detailIntro": "Die historische Mischung füllt offene Plätze nacheinander: zuerst bis zu 2 Zahlen mit Häufigkeits-Gewichtung, dann bis zu 2 mit Ausbleibe-Gewichtung und den Rest gleichverteilt zufällig. Vorgegebene Favoriten verringern die offenen Plätze.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Vollständige Mischung (2 + 2 + 1)",
+                    "desc": "Bei 5 freien Plätzen: 7 und 34 aus Phase 1 (zuletzt häufig), 9 und 26 aus Phase 2 (lange ausgeblieben) und 15 zufällig aus Phase 3.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Zweite 2 + 2 + 1-Mischung",
+                    "desc": "Dasselbe Prinzip mit weiteren fiktiven Zahlen: 19 und 34 (häufig), 26 und 50 (abwesend) sowie 41 (zufällig).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Einfluss von Favoriten",
+                    "desc": "Sind 4 und 42 als Favoriten gesetzt, bleiben nur 3 Plätze: 2 gehen an Phase 1 (7, 19) und 1 an Phase 2 (28), ohne Platz für Phase 3.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Prüft weder Gerade/Ungerade noch zentrale Summen wie das Ausgewogene Profil; Kriterien können sich je nach Historie und Favoriten überlagern.",
+                "fictitiousHistory": "In dieser fiktiven Historie: zuletzt häufig = 7, 19, 34; lange abwesend = 9, 26, 28, 50; neutrale Beispiele = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Historische Paare",
+                "tier": "Pro",
+                "desc": "Erkunden Sie häufig gemeinsam gezogene Zahlen.",
+                "principle": "Gewichtet jede weitere Zahl anhand früherer gemeinsamer Auftritte mit bereits gesetzten Zahlen.",
+                "mechanism": "Erstellt eine Paar-Matrix aus der geladenen Historie: Ohne vorab fixierte Zahlen startet der Tipp zufällig mit einem der 10 historisch häufigsten Paare. Jede weitere Zahl erhält Gewicht (1 + Summe gemeinsamer Auftritte mit den bereits im Tipp gesetzten Zahlen); Zusatzzahlen nutzen jüngste Häufigkeits-Gewichte.",
+                "why": "Historische Zahlenpaare und gemeinsam aufgetretene Kombinationen aus der Historie erkunden.",
+                "detailIntro": "Ohne vorgegebene Startzahlen wählt das Modell gleichmäßig eines der 10 am häufigsten gemeinsam gezogenen Paare. Jede weitere Zahl erhält das Gewicht (1 + Summe der gemeinsamen Auftritte mit allen bereits gewählten Zahlen).",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Aufbaukette ab Paar (12, 27)",
+                    "desc": "Das fiktive Duo (12, 27) beginnt; 35, 41 und 48 folgen wegen hoher kumulierter Co-Häufigkeiten mit den bereits gewählten Zahlen.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Weiteres Top-10-Startpaar (5, 21)",
+                    "desc": "Ausgehend vom zweiten fiktiven Paar (5, 21) begünstigt die Summe der Paarungen hier 14, 33 und 47.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Zahl mit geringer Bindung bleibt möglich",
+                    "desc": "In [8, 12, 27, 35, 49] kann 49 trotz seltener Kopplung erscheinen, da (+1) ein positives Grundgewicht sichert.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Co-Häufigkeiten sind unbereinigte Rohzählungen ohne Korrektur für Einzelhäufigkeiten oder alte Regeländerungen und belegen keinen künftigen Zusammenhang.",
+                "fictitiousHistory": "In dieser fiktiven 300-Ziehungen-Historie: (12, 27) (18-mal zusammen) und (5, 21) (16-mal) gehören zu den Top 10. Mit (12, 27) erschienen oft 35 (14), 41 (12) und 48 (11); mit (5, 21) oft 14, 33 und 47; 8 und 49 hatten nur 1 gemeinsames Erscheinen."
+              }
+            ]
+          },
+          {
+            "name": "Verteilung nach Wunsch",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Verteilung nach Zehnern",
+                "tier": "Pro",
+                "desc": "Verteilen Sie Zahlen auf mehrere Zehnergruppen.",
+                "principle": "Verteilt Zahlen über mehrere Zehnergruppen und begrenzt wiederholte Endziffern.",
+                "mechanism": "Zieht gleichverteilte Tipps, bis mindestens 3 verschiedene Zehnergruppen abgedeckt sind (4 beim Swiss Loto; auf 1–50 zählt 50 zu 41–50) und maximal 2 Zahlen pro Endziffer (0–9) vorkommen. Wird in 1 000 Versuchen (oder wegen Vorgaben) kein passender Tipp gefunden, erfolgt ein Zufalls-Fallback.",
+                "why": "Häufungen innerhalb einer einzigen Zehnergruppe oder mit derselben Endziffer vermeiden.",
+                "detailIntro": "Zieht gleichverteilte Tipps, bis mindestens 3 Zehnergruppen (4 beim Swiss Loto; auf 1–50 zählt 50 zu 41–50) abgedeckt sind und höchstens 2 Zahlen dieselbe Endziffer (0–9) teilen. Nach 1 000 Fehlversuchen greift ein reiner Zufallstipp.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — 5 Zehnergruppen und 5 Endziffern",
+                    "desc": "Geprüft: eine Zahl pro Gruppe (3, 14, 26, 38, 49), also 5 Gruppen (≥ 3) und 5 unterschiedliche Endziffern (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — 5 Gruppen mit erlaubter Doppel-Endziffer",
+                    "desc": "In [7, 17, 23, 35, 41] sind alle 5 Gruppen belegt, während 7 und 17 beide auf 7 enden (Limit von maximal 2 eingehalten).",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — 4 Gruppen und eine doppelte Endziffer",
+                    "desc": "In [2, 8, 24, 34, 49] liegen zwei Zahlen in 1–10 (2, 8); trotzdem sind 4 Gruppen abgedeckt (≥ 3) und Endziffer 4 tritt höchstens zweimal auf (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Kontrolliert weder Summe noch Parität noch Zahlenfolgen. Blockieren Vorgaben das Profil in 1 000 Versuchen, erfolgt ein Zufalls-Fallback."
+              },
+              {
+                "icon": "👑",
+                "title": "Beliebte Muster meiden",
+                "tier": "Pro",
+                "desc": "Meiden Sie häufige Vorlieben wie Datumszahlen.",
+                "principle": "Vermeidet typische Kalenderdaten (1–31) per Gewichtung und lehnt 3 aufeinanderfolgende Zahlen ab.",
+                "mechanism": "Gewichtet weg von typischen Kalenderdaten: Gewicht 3,5 über 31, Gewicht 1,0 für 13–31 und reduziertes Gewicht 0,45 für 1–12, wobei 3 aufeinanderfolgende Zahlen verworfen werden (bis zu 500 Versuche). Zielt rein hypothetisch auf seltenere Gewinnteilung, ohne die Ziehungs-Wahrscheinlichkeit zu ändern.",
+                "why": "Seltener gewählte hohe Zahlen (> 31) bevorzugen, um bei einem Gewinn theoretisch seltener teilen zu müssen.",
+                "detailIntro": "Viele Spieler nutzen Geburtsdaten und Monate (1–12 und 1–31). Dieses Modell vergibt Gewicht 3,5 über 31, Gewicht 1,0 für 13–31 und 0,45 für 1–12, und lehnt 3 aufeinanderfolgende Zahlen ab.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Nur Zahlen über 31",
+                    "desc": "Alle Zahlen (33, 36, 41, 45, 50) liegen über 31 (Gewicht 3,5), meiden alle Kalendertage (1–31) und bilden keine 3er-Folge.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Mehrheit > 31 mit Mittelbereichszahl",
+                    "desc": "In [19, 33, 38, 44, 49] sind vier Zahlen > 31 und 19 (13–31, Gewicht 1,0) zeigt, dass ≤ 31 nur geringer gewichtet, nicht gesperrt ist.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Gelegentlich eine kleine Zahl",
+                    "desc": "In [11, 25, 34, 40, 47] tritt 11 (Gewicht 0,45) ohne 3er-Folge auf – ein Hinweis darauf, dass es sich um eine Gewichtung ohne hartes Verbot handelt.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Erhöht niemals die Gewinnchance. Verfolgt lediglich die ungemessene Annahme seltenerer Gewinnteilung und hat bei Spielen bis 40 oder 42 nur wenig Raum über 31."
+              }
+            ]
+          },
+          {
+            "name": "Erweiterte Erkundung",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Abstand nahe dem Mittelwert",
+                "tier": "Pro",
+                "desc": "Erkunden Sie eine experimentelle Abstandsauswahl.",
+                "principle": "Exploratives Modell, das Zahlen bevorzugt, deren aktuelle Pause nahe am historischen Mittelwert liegt.",
+                "mechanism": "Exploratives Modell, das für jede Zahl das historische Durchschnittsintervall (Ziehungen ÷ Häufigkeit) bestimmt und den aktuellen Abstand per Glockenkurve damit vergleicht (1 + 3 × exp(−2,5 × (Verhältnis − 1)²)). Das Gewicht erreicht den Spitzenwert 4 bei Abstand ≈ Mittelwert und fällt bei sehr kurzen oder sehr langen Pausen Richtung 1.",
+                "why": "Eine experimentelle Auswahl rund um Abstände nahe dem historischen Durchschnitt testen (ohne echten Zyklus).",
+                "detailIntro": "Für jede bereits gezogene Zahl berechnet das Modell das mittlere Intervall (Ziehungen ÷ Häufigkeit) und vergleicht den aktuellen Abstand damit. Das Gewicht erreicht bei Abstand ≈ Mittelwert den Spitzenwert 4 und sinkt für sehr kurze oder sehr lange Pausen gegen 1.",
+                "examples": [
+                  {
+                    "title": "Beispiel 1 — Abstände nahe dem Mittelwert",
+                    "desc": "Alle 5 Zahlen (8, 16, 25, 36, 44) liegen im fiktiven Beispiel nahe dem Verhältnis 1:1 rund um das Maximalgewicht 4.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 2 — Sehr kurzer Abstand bleibt wählbar",
+                    "desc": "In [8, 12, 25, 36, 44] bleibt Zahl 12 (Abstand 1) wählbar, da das Minimalgewicht mindestens 1 beträgt.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Beispiel 3 — Unterschied zu « Lange ausgeblieben »",
+                    "desc": "In [16, 25, 31, 36, 44] wird 31 (langer Abstand 29, Gewicht ~1,0) im Gegensatz zu « Lange ausgeblieben » NICHT bevorzugt, da es den Mittelwert weit überschreitet.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Rein explorativ: Ein vergangener Mittelwert ist kein echter Zyklus. Zahlen erscheinen nicht turnusmäßig und behalten bei jedem Abstand dieselbe Chance.",
+                "fictitiousHistory": "In dieser fiktiven 500-Ziehungen-Historie: 8 (Ø 10,0 / Abstand 10), 16 (9,6 / 10), 25 (10,4 / 9), 36 (10,0 / 11) und 44 (9,8 / 9) liegen nahe Verhältnis 1 (Gewicht ~3,9–4,0); 12 (Ø 10,0 / Abstand 1, Gewicht ~1,4) ist zu frisch, 31 (Ø 10,0 / Abstand 29, Gewicht ~1,0) weit darüber."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Geprüftes Teilsystem beherrschen",
+      "summary": "Decken Sie einen Pool von 7 bis 12 Zahlen mit weniger Reihen als bei einem Vollsystem ab — mit bedingter Garantie auf die Hauptzahlen (Pro-Modus).",
+      "intro": "Das geprüfte Teilsystem ist ein kombinatorisches Werkzeug im Pro-Modus (monatlich oder jährlich). Es erstellt eine reduzierte Anzahl von Reihen aus einem erweiterten Pool von 7 bis 12 Zahlen, mit einer garantierten Mindesttrefferzahl ausschließlich dann, wenn die Gewinnzahlen in Ihrem gewählten Pool enthalten sind — ohne jemals Gewinne vorherzusagen oder zu versprechen.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Modell aktivieren und Garantie wählen",
+          "body": "Wählen Sie im Generator „Geprüftes Teilsystem“, um das zugehörige Konfigurationsfeld zu öffnen:",
+          "bullets": [
+            "Strategieauswahl: Aktivieren Sie „Geprüftes Teilsystem“ (im Pro-Modus enthalten).",
+            "Badge „OPTIMAL“ und Prinzip: Das System reduziert die benötigten Reihen und prüft zugleich die mathematische Abdeckung.",
+            "Bedingte Treffergarantie: Wählen Sie passend zu Ihrem Budget zwischen Garantie 4 (wenn alle 5 Gewinnzahlen im Pool liegen) und Garantie 3."
+          ],
+          "example": "Mit einem Pool von 8 Eurojackpot-Zahlen und Garantie 4 erzeugt LotoExpert ein geprüftes System in nur 5 Reihen.",
+          "callout": "Bedingte Garantie",
+          "caption": "Auswahl der Strategie Geprüftes Teilsystem und des gewünschten Garantieniveaus."
+        },
+        "build-pool": {
+          "title": "Ihren Pool aus 7 bis 12 Zahlen zusammenstellen",
+          "body": "Legen Sie die Ausgangsgruppe der Hauptzahlen fest, für die das Teilsystem die Abdeckung berechnet:",
+          "bullets": [
+            "Zähler „Systemzahlen“ (z. B. 8/12) und Schaltfläche „Löschen“, um neu zu beginnen.",
+            "Automatische Auswahl per Modell („Zufällig“ + „Ziehen“) und Größe des Pools zwischen Min (7) und Max (12).",
+            "Interaktives Raster: Tippen Sie Zahlen an, um sie manuell hinzuzufügen oder zu entfernen. Denken Sie bei Eurojackpot daran, direkt darunter auch Ihre 2 Eurozahlen auszuwählen, bevor Sie generieren."
+          ],
+          "callout": "Pool 7 bis 12",
+          "caption": "Aufbau eines Eurojackpot-Pools im Bereich Geprüftes Teilsystem."
+        },
+        "generate-validate": {
+          "title": "Reduzierte Reihen generieren, prüfen und spielen",
+          "body": "Starten Sie die Generierung, um sofort das gesamte optimierte System im rechten Bereich zu erhalten:",
+          "bullets": [
+            "Paket-Übersicht: Zeigt die Anzahl der unterschiedlichen abgedeckten Zahlen (von 50) und den Überschneidungsgrad zwischen den Reihen.",
+            "Karten mit Badge „Geprüftes Teilsystem“: Jede Reihe zeigt Profilwert, Parität, Summe und Historienprüfung.",
+            "Aktionen pro Reihe: Klicken Sie auf „Bestätigen“, „Analysieren & Bearbeiten“, „Kopieren“ oder „Löschen“.",
+            "Globale Aktionsleiste unten: Erstellen Sie mit „Spielen“ einen Schein, kopieren Sie alles mit „Kopieren“ oder setzen Sie mit „Alles löschen“ zurück."
+          ],
+          "callout": "System bereit",
+          "caption": "Generierte reduzierte Eurojackpot-Reihen, bereit zur Prüfung und Speicherung als Schein.",
+          "bodyAndroid": "Starten Sie die Generierung und scrollen Sie nach unten, um das gesamte geprüfte Teilsystem einzusehen:"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Statistiken und Diagramme lesen",
+      "summary": "Entdecken Sie die Übersicht, die 9 visuellen Diagramme (2 im Free-Modus, 7 im Pro-Modus) und die vollständige Rangliste der offiziellen Historie.",
+      "intro": "Der Bereich Statistiken bündelt 9 interaktive Diagramme zur Beobachtung der tatsächlichen Verteilung vergangener Ziehungen: 2 sind im Free-Modus verfügbar (Häufigkeiten sowie Parität & Zehner) und 7 im Pro-Modus (monatlich oder jährlich) enthalten.",
+      "steps": {
+        "choose-scope": {
+          "title": "Lotterie und Quelle wählen und Übersicht lesen",
+          "body": "Legen Sie oben den Analysebereich fest, bevor Sie die wichtigsten Kennzahlen und die Leiste der 9 Diagramme durchgehen:",
+          "bullets": [
+            "Lotterie-Auswahl: Wählen Sie Ihr Spiel (hier Eurojackpot; die 12 Eurozahlen werden ab dem 25.03.2022 ausgewertet).",
+            "Datenquelle: Wechseln Sie zwischen „Offizielle Ziehungen“ und Ihren eigenen gespeicherten Reihen, um Ihre Gewohnheiten zu vergleichen.",
+            "Karte „Übersicht“: Abgedeckter Zeitraum, gespeicherte Ziehungen (1.018), Durchschnittssumme (Smart-Bereich) und durchschnittliches Gerade/Ungerade-Verhältnis.",
+            "„Visuelle Analysen & Diagramme“: Alle 9 Diagramm-Reiter und die Schaltfläche ℹ️ („Dieses Diagramm verstehen“) für die zugehörige Hilfe."
+          ],
+          "example": "Sehen Sie die 1.018 lokal gespeicherten Eurojackpot-Ziehungen mit automatisch berechneter Durchschnittssumme (126,5).",
+          "callout": "Analysebereich",
+          "caption": "Eurojackpot-Auswahl, Datenquelle, Übersicht und Leiste der 9 Diagramme."
+        },
+        "read-charts": {
+          "title": "Parität und Zehner auf einen Blick analysieren",
+          "body": "Der Reiter „Parität & Zehner“ (im Free-Modus enthalten) veranschaulicht die Gesamtverteilung der historischen Ziehungen:",
+          "bullets": [
+            "Aktiver Reiter „Parität & Zehner“: Wechseln Sie mit einem Klick zwischen den Diagrammen (2 Free- und 7 Pro-Diagramme).",
+            "Donut „Parität“: Zeigt die Anteile der Gerade/Ungerade-Profile (z. B. dominieren 3 ungerade / 2 gerade und 2 ungerade / 3 gerade deutlich).",
+            "Balken „Zehner“: Vergleicht den Anteil der Ziehungen je Bereich (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Drehen Sie das Gerät ins Querformat für eine größere Diagrammansicht.",
+          "windowsTip": "Nutzen Sie die Bildschirmbreite, um Donut und Zehner-Balken gleichzeitig nebeneinander zu sehen.",
+          "callout": "Diagramme",
+          "caption": "Paritätsverteilung (Donut) und Zehnergruppen in der Eurojackpot-Historie."
+        },
+        "compare-pool": {
+          "title": "Hauptzahlen und Eurozahlen trennen und Rangliste lesen",
+          "body": "Unter den Diagrammen zeigt „Häufigkeiten und Rangliste“ jede Zahl mit ihrer genauen Häufigkeit:",
+          "bullets": [
+            "Auswahl „Zahlen-Pool“: Untersuchen Sie die Hauptzahlen (1–50) und die Eurojackpot-Eurozahlen (1–12) getrennt.",
+            "Kopfzeile „Häufigkeiten und Rangliste“: Ein- und ausklappbar, um sich auf die detaillierten Listen zu konzentrieren.",
+            "Detaillierte Rangliste: Sortieren Sie nach „Am häufigsten“, „Am seltensten“ oder Rückständen mit Balken, Prozentwert und exakter Trefferzahl (z. B. 119×)."
+          ],
+          "callout": "Rangliste",
+          "caption": "Pool-Auswahl, Sortierart und genaue absolute Häufigkeiten."
+        }
+      },
+      "catalog": {
+        "title": "Die 9 Analysediagramme",
+        "intro": "Unten findest du alle 9 Diagramme in LotoExpert: 2 im Free-Modus enthalten und 7 im Pro-Modus (monatlich oder jährlich). Klicke auf die Hilfe, um die vollständige Erklärung und den Screenshot aus der App zu öffnen.",
+        "contextNote": "Der Umschalter Zahlen / Eurozahlen passt die Analyse an die Bonuszahlen an (Zusatzzahlen / Sterne / Chance). In den Einstellungen kannst du außerdem die angezeigten Diagramme unter Statistiken ausblenden oder neu anordnen.",
+        "labels": {
+          "understand": "Dieses Diagramm verstehen"
+        },
+        "groups": [
+          {
+            "name": "Im Free-Modus enthaltene Diagramme (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Häufigkeits-Histogramm",
+                "tier": "Free",
+                "desc": "Überprüfen Sie die Ziehungshäufigkeit jeder Kugel über den gewählten Beobachtungszeitraum.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Überprüfen Sie die Ziehungshäufigkeit jeder Kugel über den gewählten Beobachtungszeitraum."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Goldene Balken: Häufigste Zahlen («Heiß»).",
+                      "🔵 Cyan Balken: Seltenste Zahlen («Kalt»).",
+                      "➖ Gestrichelte Linie: Theoretischer Durchschnitt.",
+                      "👆 Berühren Sie einen Balken für die genaue Ziehungszahl und Prozentangabe."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Wechseln Sie zwischen den Filtern (80 Ziehungen, 1 Jahr, Gesamthistorie), um Trends zu erkennen."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Parität & Zehner-Verteilung",
+                "tier": "Free",
+                "desc": "Visualisiert den Gesamtanteil historischer Ziehungen nach Parität (gerade/ungerade) und Dekadengruppen.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Visualisiert den Gesamtanteil historischer Ziehungen nach Parität (gerade/ungerade) und Dekadengruppen."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Donut-Ring: Historische Anteile der Paritätsmuster (z. B. 3G/2U vs. 5G/0U).",
+                      "📊 Dekaden-Histogramm: Häufigkeit jeder Zehnergruppe (1-9, 10-19, 20-29...)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Das Diagramm zeigt, dass Extremziehungen (z. B. alle Zahlen gerade oder in einer Dekade) unter 3 % der Geschichte ausmachen."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Erweiterte Diagramme im Pro-Modus (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Heatmap des Zahlenfelds",
+                "tier": "Pro",
+                "desc": "Erfassen Sie die statistische «Temperatur» des gesamten Zahlenpools sofort auf einer einzigen Matrix.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Erfassen Sie die statistische «Temperatur» des gesamten Zahlenpools sofort auf einer einzigen Matrix."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟦 Eisblau: Sehr kalte Zahlen (selten gezogen).",
+                      "🟩 Grün / Cyan: Zahlen mit ausgewogener Durchschnittshäufigkeit.",
+                      "🟧 Bernsteinorange: Häufige und aktive Zahlen.",
+                      "🟥 Feuriges Rot: Die am häufigsten gezogenen Zahlen.",
+                      "🔢 Jedes Feld: Oben die Zahl, unten die Gesamtzahl der Ziehungen.",
+                      "🟣 Violetter Rahmen: Hebt die Zahlen Ihres Feldes hervor."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Die Heatmap zeigt auf einen Blick, ob bestimmte Bereiche des Zahlenfelds vernachlässigt oder überrepräsentiert sind."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Zahlensumme & Gleichgewichtszone",
+                "tier": "Pro",
+                "desc": "Beobachten Sie die zeitliche Entwicklung der Gesamtsumme der gezogenen Zahlen von Ziehung zu Ziehung.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Beobachten Sie die zeitliche Entwicklung der Gesamtsumme der gezogenen Zahlen von Ziehung zu Ziehung."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Zeitleiste: Summe jeder Ziehung der letzten 80 Ereignisse.",
+                      "🟩 Grünes zentrales Band: Die ideale Gleichgewichtszone mit rund 70 % aller Ziehungen.",
+                      "🔴 Ausreißerpunkte: Ungewöhnliche Ziehungen mit extrem niedrigen oder hohen Summen."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Beachten Sie, wie stark die Kurve zum grünen Band zurückkehrt: Summenanomalien halten selten mehrere Ziehungen an."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Chronologie & Abstände der Zahl",
+                "tier": "Pro",
+                "desc": "Untersuchen Sie den Rhythmus und die Ruheintervalle einer bestimmten Zahl im Zeitverlauf.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Untersuchen Sie den Rhythmus und die Ruheintervalle einer bestimmten Zahl im Zeitverlauf."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📍 Trefferpunkte: Jede Ziehung, bei der die Zahl erschienen ist.",
+                      "📏 Intervallbalken: Anzahl der Ziehungen ohne Treffer zwischen zwei Auftritten.",
+                      "🏷️ Kennzahlen: Aktueller Abstand, historischer Durchschnitt und Höchstabstand."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Erkennen Sie, ob eine Zahl in engen Serien («Schüben») erscheint oder längeren Pausen folgt."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Zahlenpaare & Koinzidenzen",
+                "tier": "Pro",
+                "desc": "Finden Sie heraus, welche Zahlenpaare in der Geschichte des Spiels am häufigsten gemeinsam gezogen wurden.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Finden Sie heraus, welche Zahlenpaare in der Geschichte des Spiels am häufigsten gemeinsam gezogen wurden."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "👥 Rangliste: Die häufigsten Paare absteigend nach gemeinsamen Ziehungen geordnet.",
+                      "📊 Horizontale Balken: Prozentualer Anteil gemeinsamer Ziehungen.",
+                      "👆 Berühren Sie ein Paar für detaillierte Statistiken."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Bewährte Zahlenpaare sind eine solide Grundlage für Permutationen und Dauerscheine."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Überfällige Zahlen (Rückstand vs Rekord)",
+                "tier": "Pro",
+                "desc": "Ordnet alle Zahlen nach ihrer aktuellen Abwesenheitsdauer im Vergleich zu ihrem historischen Höchstrekord ein.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Ordnet alle Zahlen nach ihrer aktuellen Abwesenheitsdauer im Vergleich zu ihrem historischen Höchstrekord ein."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Grüne Balken: Normaler Abstand (kürzlich gezogen).",
+                      "🟠 Orange Balken: Mäßige Verzögerung (50 % bis 80 % des Rekords).",
+                      "🔴 Rote Balken: Kritische Verzögerung (> 80 % des Allzeit-Rekordabstands).",
+                      "➖ Goldene Markierung: Der historische Höchstabstand jeder Zahl."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Frühere Rückstände garantieren keinen Treffer, doch Rekordabstände zeigen langfristige statistische Tendenzen auf."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Verteilung der Endziffern (0 bis 9)",
+                "tier": "Pro",
+                "desc": "Beobachten Sie die Häufigkeit jeder Endziffer (Einer 0 bis 9) über alle Ziehungen hinweg.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Beobachten Sie die Häufigkeit jeder Endziffer (Einer 0 bis 9) über alle Ziehungen hinweg."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Violette Balken: Tatsächliche Häufigkeit jeder Endziffer (...0, ...1, ...9).",
+                      "🟢 Grüne Referenzstriche: Der mathematische Richtwert je nach Trommelgröße (z. B. bei 49 Kugeln hat die 0 vier Kugeln = 8,16 %, die anderen je fünf = 10,2 %).",
+                      "👆 Berühren Sie einen Balken zum Vergleich."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Vermeiden Sie Felder, bei denen alle Zahlen dieselbe Endung tragen (z. B. 3, 13, 23, 33, 43)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Ziehungs-Spannweite (Max - Min)",
+                "tier": "Pro",
+                "desc": "Misst die gesamte numerische Streuung einer Ziehung (Differenz zwischen höchster und niedrigster Zahl).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Misst die gesamte numerische Streuung einer Ziehung (Differenz zwischen höchster und niedrigster Zahl)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Zeitleiste: Spannweite der letzten 80 Ziehungen.",
+                      "🟩 Grünes Band: Empfohlener Idealbereich, in dem die meisten Ziehungen landen (z. B. 28 bis 44).",
+                      "⚠️ Hohe / tiefe Spitzen: Ungewöhnliche Ziehungen in einer Schein-Hälfte oder an den Rändern."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Liegt Ihre Spannweite im grünen Band, ist eine natürliche Streuung über den gesamten Spielschein sichergestellt."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Eine Kombination prüfen",
+      "summary": "Testen Sie Ihre Zahlen gegen die offizielle Historie, erkunden Sie das visuelle Audit und ändern Sie direkt eine Reihe aus dem Generator.",
+      "intro": "Vor oder nach dem Spielen vergleicht die Gewinnprüfung Ihre Kombination mit vergangenen Ziehungen und bietet ein interaktives visuelles Audit (2 Diagramme im Free-Modus, 7 erweiterte Diagramme im Pro-Modus). Sie können sie auch direkt aus jeder Reihe im Generator öffnen.",
+      "steps": {
+        "enter-grid": {
+          "title": "Reihe eingeben und Analyse starten",
+          "body": "Wählen Sie Ihre Lotterie und stellen Sie Ihre vollständige Kombination im interaktiven Raster zusammen:",
+          "bullets": [
+            "Lotterie-Auswahl und interaktives Raster: Wählen Sie Eurojackpot sowie Ihre 5 Hauptzahlen (1–50) und 2 Eurozahlen (1–12).",
+            "Schaltfläche „Verlauf prüfen“: Aktiv, sobald die Auswahl vollständig ist (5/5 und 2/2), um den Vergleich sofort zu starten.",
+            "Schalter „Automatische Analyse“: Aktualisiert Bericht und Diagramme automatisch, sobald Ihre Reihe vollständig ist."
+          ],
+          "example": "Wählen Sie bei Eurojackpot 5 Zahlen zwischen 1 und 50 sowie 2 Eurozahlen zwischen 1 und 12.",
+          "callout": "Schnelleingabe",
+          "caption": "Vollständige Eurojackpot-Auswahl (5/5 und 2/2), Prüfschaltfläche und Audit-Reiter."
+        },
+        "past-matches": {
+          "title": "Den vollständigen historischen Bericht lesen",
+          "body": "Das Feld „Historischer Bericht“ prüft Ihre Reihe sofort anhand aller gespeicherten offiziellen Ziehungen:",
+          "bullets": [
+            "Kopfzeile „Historischer Bericht“: Ein- oder ausklappbar für eine übersichtliche Ansicht während Ihrer Anpassungen.",
+            "Sofortergebnis: Zeigt an, ob diese Kombination aus 5 Zahlen bereits gezogen wurde, und fasst die Treffer in allen gespeicherten Ziehungen zusammen.",
+            "Aufschlüsselung nach Gewinnklasse und exakten Daten: Listet frühere Übereinstimmungen (5, 4 oder 3 Zahlen, mit oder ohne Eurozahlen) samt Ziehungsdatum auf."
+          ],
+          "callout": "Historie",
+          "caption": "Ausführlicher historischer Bericht mit Gesamtergebnis, Treffern je Klasse und genauen Daten."
+        },
+        "audit-gauges": {
+          "title": "Visuelles Audit erkunden und eine Zahl tauschen",
+          "body": "Das „Visuelle Audit & Benchmarking“ vergleicht Ihre Reihe mit der Historie (Häufigkeiten und Parität im Free-Modus; 7 weitere Diagramme im Pro-Modus) und erlaubt den direkten Tausch einer Zahl:",
+          "bullets": [
+            "Umschalter „Zahlen / Eurozahlen“ und Sortierung: Prüfen Sie Hauptzahlen oder Eurozahlen numerisch oder nach absteigender Häufigkeit.",
+            "Interaktives Diagramm: Ihre 5 Zahlen sind violett im Vergleich zum historischen Mittelwert hervorgehoben (tippen oder ziehen zum Tauschen).",
+            "Schaltfläche „Zahl ersetzen“: Übernimmt sofort den oben in den Auswahlmenüs gewählten Tausch."
+          ],
+          "androidTip": "Scrollen Sie unter das Raster, um das vollständige visuelle Audit zu sehen.",
+          "windowsTip": "Die Tausch-Auswahlmenüs und das interaktive Diagramm stehen direkt neben Ihrer Kombination.",
+          "callout": "Visuelles Audit",
+          "caption": "Häufigkeits-Audit-Diagramm mit hervorgehobenen Zahlen und Schnelltausch-Werkzeug."
+        },
+        "from-generator": {
+          "title": "Eine Reihe direkt aus dem Generator öffnen",
+          "body": "Um eine neu erzeugte Reihe ohne erneute Eingabe zu prüfen oder zu verfeinern, öffnen Sie die Gewinnprüfung direkt von ihrer Karte im Generator:",
+          "bullets": [
+            "Karte der generierten Reihe (hier #3): Wählen Sie rechts die Reihe, die Sie prüfen oder anpassen möchten.",
+            "Schnelle Historienvorschau: Zeigt bereits an, ob die Hauptkombination jemals erschien und wie oft 5, 4 oder 3 Richtige auftraten.",
+            "Schaltfläche „Analysieren & Bearbeiten“: Öffnet diese Reihe sofort im Prüfer in einer mit dem Generator verknüpften Sitzung."
+          ],
+          "callout": "Aus dem Generator",
+          "caption": "Schaltfläche „Analysieren & Bearbeiten“ auf einer generierten Eurojackpot-Reihe."
+        },
+        "return-to-generator": {
+          "title": "Änderungen bestätigen und zum Generator zurückkehren",
+          "body": "Wenn die Gewinnprüfung aus dem Generator geöffnet wird, schützt ein eigener Bearbeitungsmodus Ihre Originalreihe beim Testen:",
+          "bullets": [
+            "Hinweiszeile der verknüpften Sitzung: Zeigt oben Nummer und Lotterie der geprüften Reihe („#3 • Eurojackpot — Prüfung & Bearbeitung aus dem Generator“).",
+            "Schaltfläche „✓ Bestätigen & Zurück“: Ersetzt die Reihe im Generator durch Ihre geänderte Kombination.",
+            "Schaltfläche „‹ Ohne Übernahme zum Generator zurück“: Verwirft die Änderungen und behält die ursprüngliche Reihe unverändert."
+          ],
+          "callout": "Hin und zurück",
+          "caption": "Mit dem Generator verknüpfte Sitzung mit Kopfleiste, Tausch-Diagramm und Rückkehr-Schaltflächen."
+        }
+      },
+      "catalog": {
+        "title": "Die 9 visuellen Audit-Diagramme",
+        "intro": "Unten findest du alle 9 Audit-Diagramme in der Gewinnprüfung: 2 im Free-Modus (Häufigkeiten und Parität) und 7 im Pro-Modus (monatlich oder jährlich). Öffne eine Karte für den eigenen Screenshot und die vollständige Erklärung aus der App.",
+        "contextNote": "Standardmäßig werden 5 Audit-Diagramme in der Gewinnprüfung angezeigt. Du kannst alle 9 Diagramme jederzeit unter Einstellungen → Lotterien → Audit-Diagramme ein- oder ausblenden.",
+        "labels": {
+          "understand": "Dieses Diagramm verstehen"
+        },
+        "groups": [
+          {
+            "name": "Im Free-Modus enthaltene Audit-Diagramme (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Häufigkeiten (1 bis N)",
+                "tier": "Free",
+                "desc": "Ordet die Zahlen Ihres Feldes in das Gesamthäufigkeitsspektrum des Spiels ein.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Ordet die Zahlen Ihres Feldes in das Gesamthäufigkeitsspektrum des Spiels ein."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Goldene Balken: Sehr häufige Zahlen («Heiß»).",
+                      "🔵 Cyanfarbene Balken: Seltene Zahlen («Kalt»).",
+                      "🟣 Neonglänzender violetter Rahmen: Hebt die Zahlen Ihres Feldes hervor.",
+                      "➖ Mittellinie: Der mathematisch erwartete Durchschnittswert."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Natürliche Ziehungen bestehen meistens aus einer gesunden Mischung häufiger und seltener Zahlen.",
+                      "⚠️ Vergangene Häufigkeiten ändern die Wahrscheinlichkeiten der nächsten Ziehung nicht."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Paritäts-Donut",
+                "tier": "Free",
+                "desc": "Überprüft die Balance zwischen geraden/ungeraden Zahlen und die Verteilung nach Zehnergruppen.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Überprüft die Balance zwischen geraden/ungeraden Zahlen und die Verteilung nach Zehnergruppen."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Paritäts-Donut: Historische Anteile (z. B. 3G/2U). Ein violetter Punkt markiert Ihr Feld.",
+                      "📊 Horizontale Zehner-Balken: Verteilung auf Dekaden (1-9, 10-19...). Violette Punkte zeigen Ihre Zahlen."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Bevorzugen Sie ausgewogene Muster (2G/3U oder 3G/2U) und verteilen Sie Ihre Zahlen auf mindestens 3 bis 4 Dekaden."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Erweiterte Audit-Diagramme im Pro-Modus (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "6-Achsen-Konformitätsradar",
+                "tier": "Pro",
+                "desc": "Bewertet das statistische Gesamtgleichgewicht Ihres Feldes anhand von 6 Schlüsselkriterien gleichzeitig (Parität, Dekaden, Summe, Abstände, Folgen und Streuung).",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Bewertet das statistische Gesamtgleichgewicht Ihres Feldes anhand von 6 Schlüsselkriterien gleichzeitig (Parität, Dekaden, Summe, Abstände, Folgen und Streuung)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟩 Dunkelgrünes Hintergrundpolygon: Das ideale Profil einer historisch harmonischen Ziehung.",
+                      "🔷 Gezeichnete farbige Form: Ihre aktuelle Auswahl mit den Werten auf jeder Achse.",
+                      "🕸️ Konzentrische Ringe (25 %, 50 %, 75 %, 100 %): Die Konformitätsskala.",
+                      "👆 Berühren Sie eine Achse für den genauen Vergleich zwischen Ihrem Feld und dem Referenzwert."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Streben Sie eine offene, runde Form an. Eine zur Mitte (0) eingefallene Achse signalisiert ein starkes Ungleichgewicht."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Verteilung der Summen",
+                "tier": "Pro",
+                "desc": "Kontrolliert, ob die Gesamtsumme Ihrer Zahlen in der Gauß-Glockenkurve liegt, in der die meisten Ziehungen landen.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Kontrolliert, ob die Gesamtsumme Ihrer Zahlen in der Gauß-Glockenkurve liegt, in der die meisten Ziehungen landen."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Graue Glockenkurve: Wahrscheinlichkeitsverteilung aller denkbaren Summen.",
+                      "🟩 Grüner Schattenbereich («Idealzone»): Bereich, in den rund 70 % aller Ziehungen fallen.",
+                      "📍 Vertikaler Zeiger: Ihr Feld. Grün («Ideal») im Zentrum, Rot («Extrem») außerhalb."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Bleiben Sie im grünen Zentrum. Extrem niedrige oder extrem hohe Summen haben eine winzige Wahrscheinlichkeit."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Paar-Affinitätsnetzwerk",
+                "tier": "Pro",
+                "desc": "Analysiert historische gemeinsame Auslosungen zwischen jedem Zahlenpaar Ihrer Auswahl.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Analysiert historische gemeinsame Auslosungen zwischen jedem Zahlenpaar Ihrer Auswahl."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Violette Kugeln: Ihre Zahlen im Kreis angeordnet.",
+                      "🟧 Dicke goldene Linien: Paare mit sehr hoher Affinität (häufig zusammen gezogen).",
+                      "🟩 Smaragdgrüne Linien: Solide, regelmäßige Zahlenpaare.",
+                      "⚪ Dezent graue Linien: Neutrale oder noch nie gemeinsam gezogene Paare.",
+                      "👆 Berühren Sie eine Linie für die genaue Anzahl gemeinsamer Ziehungen."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Eine ausgewogene Kombination verbindet bewährte Paare mit frischen Kombinationen."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Dynamik & Momentum",
+                "tier": "Pro",
+                "desc": "Misst die aktuelle Form jeder Zahl im Vergleich zu ihrem langfristigen historischen Durchschnitt.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Misst die aktuelle Form jeder Zahl im Vergleich zu ihrem langfristigen historischen Durchschnitt."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Oberer blauer Balken: Gesamthäufigkeit über den gesamten Verlauf.",
+                      "🟢/🟠 Unterer dynamischer Balken: Häufigkeit der jüngsten Ziehungen. Grün («Im Trend») bei Beschleunigung, Orange («Rückläufig») bei Verlangsamung.",
+                      "🏷️ Rechter Status: Schnelldiagnose («Im Trend», «Neutral», «Rückläufig»)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Kombinieren Sie formstarke Zahlen mit konstanten Werten für ein ausgewogenes Feld."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Ausstehende Ziehungen & Rekorde",
+                "tier": "Pro",
+                "desc": "Verfolgt die Abwesenheitsdauer jeder Zahl im Vergleich zu ihren historischen Rekorden.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Verfolgt die Abwesenheitsdauer jeder Zahl im Vergleich zu ihren historischen Rekorden."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Grüner Balken: Normaler Abstand (kürzlich gezogen).",
+                      "🟠 Oranger Balken: Mäßige Verzögerung (über dem üblichen Schnitt).",
+                      "🔴 Roter Balken: Kritische Verzögerung (nahe dem historischen Rekord).",
+                      "➖ Gold gestrichelte Markierung: Der Allzeit-Abwesenheitsrekord dieser Zahl."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Vermeiden Sie Felder, die ausschließlich aus roten Rekordverzögerungen bestehen."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Historische Treffer-Timeline",
+                "tier": "Pro",
+                "desc": "Prüft, ob Ihre Kombination oder größere Teilmengen (2, 3, 4, 5 Treffer) in der Vergangenheit bereits gezogen wurden.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Prüft, ob Ihre Kombination oder größere Teilmengen (2, 3, 4, 5 Treffer) in der Vergangenheit bereits gezogen wurden."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📅 Horizontale Zeitleiste: Von den ältesten Ziehungen links zu den neuesten rechts.",
+                      "🟡 Goldene Balken: Ziehungen mit 5 oder 6 gemeinsamen Zahlen.",
+                      "🔴 Rote Balken: Ziehungen mit 4 Treffern.",
+                      "🟠 Orange Balken: Ziehungen mit 3 Treffern.",
+                      "🔵 Cyan Balken: Ziehungen mit 2 Treffern.",
+                      "👆 Berühren Sie einen Balken für Datum und genaue Trefferzahlen."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Eine vollständige 5- oder 6-Zahlen-Kombination hat sich in der Lotteriegeschichte so gut wie nie identisch wiederholt."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Räumliche Verteilung auf dem Spielschein",
+                "tier": "Pro",
+                "desc": "Veranschaulicht die geometrische Verteilung Ihrer Zahlen direkt auf dem Spielschein-Raster.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 ZIEL",
+                    "paragraphs": [
+                      "Veranschaulicht die geometrische Verteilung Ihrer Zahlen direkt auf dem Spielschein-Raster."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUELLE ELEMENTE",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Violette Felder: Ihre angekreuzten Zahlen auf dem Schein.",
+                      "🎯 Zentraler Gold-Zielpunkt: Der geometrische Schwerpunkt Ihrer Auswahl.",
+                      "🟡 Gold gestrichelter Kreis: Der Gesamtradius der Zahlenverteilung.",
+                      "🏷️ Diagnose oben: Bewertung (z. B. «Harmonische Verteilung» oder «Zu geballt»)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIPP",
+                    "paragraphs": [
+                      "Vermeiden Sie dichte Klumpen in einer Ecke oder offensichtliche Muster (Linien, Diagonalen)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Spielscheine und Gewinne verfolgen",
+      "summary": "Speichern Sie Ihre gespielten Reihen und verfolgen Sie Einsätze, Nettosaldo, Synchronisierung und erkannte Gewinne.",
+      "intro": "Das Modul Tickets bündelt Ihre gespielten Scheine, synchronisiert sie auf Ihren Geräten (bis zu 3 mit verbundenem Konto) und gleicht sie automatisch mit den verfügbaren offiziellen Ergebnissen ab. Für die Auszahlung eines Gewinns ist ausschließlich die offizielle Spielquittung maßgeblich.",
+      "steps": {
+        "save-ticket": {
+          "title": "Einen Spielschein aus dem Generator speichern",
+          "body": "Bestätigen Sie Ihre bevorzugten Reihen im Generator und speichern Sie sie als Schein, um die zugehörige Ziehung automatisch zu verfolgen:",
+          "bullets": [
+            "Bestätigungszähler („3/5 bestätigt“): Zeigt oben rechts, wie viele Reihen spielbereit sind.",
+            "Badge „✓ Bestätigt“ (und Schaltfläche „Bestätigen“): Wählt die Reihen aus, die in Ihren Schein aufgenommen werden sollen.",
+            "Aktionsleiste „Spielen“: Erstellt den Schein für die richtige Eurojackpot-Ziehung und den zugehörigen Einzelpreis."
+          ],
+          "example": "Speichern Sie Ihre Eurojackpot-Reihen in wenigen Sekunden für die Dienstags- oder Freitagsziehung.",
+          "callout": "Schaltfläche Spielen",
+          "caption": "Bestätigung und Speicherung von Reihen aus dem Generator."
+        },
+        "track-status": {
+          "title": "Einsätze, Nettosaldo, Hinweise und Filter prüfen",
+          "body": "Die Ansicht „Gespielte Tipps & Gewinne“ fasst Ihr Budget und den Synchronisierungsstatus Ihrer Scheine zusammen:",
+          "bullets": [
+            "Kopfzeile „Gespielte Tipps & Gewinne“: Cloud-Synchronisierungsstatus, Schaltfläche „+ Neuer Tipp“ und manuelle Aktualisierung.",
+            "4 Budget-Kennzahlen: Gesamteinsatz, Ausgezahlte Gewinne, Nettosaldo und Ausschüttungsquote werden automatisch berechnet.",
+            "Hinweisbanner „2 Gewinne erkannt“: Hebt zu prüfende Gewinne mit dem Badge „Aktion erforderlich“ hervor (Push-Meldungen im Pro-Modus verfügbar).",
+            "Filter nach Spiel / Status und „Auto-Schließen“: Filtern Sie nach „Alle Spiele“ oder „Gewinne bestätigen“ und klappen Sie bereits geöffnete Karten automatisch ein."
+          ],
+          "callout": "Budget-Überblick",
+          "caption": "Dashboard Gespielte Tipps & Gewinne mit Kennzahlen, Gewinnbanner und Filtern."
+        },
+        "check-prizes": {
+          "title": "Einen erkannten Gewinn prüfen und bestätigen",
+          "body": "Klappen Sie einen Gewinnschein auf, um jede Zahl mit der offiziellen Ziehung zu vergleichen, bevor Sie den Gewinn nach Prüfung Ihrer offiziellen Spielquittung bestätigen:",
+          "bullets": [
+            "Karte des gewinnenden Eurojackpot-Scheins: Offizielles Ziehungsdatum, gezogene Kombination und Badge „Offizieller Gewinn: 19,00 €“.",
+            "Aufgeklappte Reihe mit grünen Treffern: Richtige Hauptzahlen und Eurozahlen hervorgehoben sowie erreichte Klasse („Klasse 9 (3 + 1)“).",
+            "Schaltfläche „Einlösen“: Verbucht den Gewinn in Ihrer Statistik erst nach Prüfung Ihrer offiziellen Spielquittung.",
+            "Schnellaktionen: „Gewinn erneut spielen“, „Kopieren“, „Löschen“ sowie unten „Abgeschlossene löschen“ für eine saubere Übersicht."
+          ],
+          "callout": "Erkannte Gewinne",
+          "caption": "Aufgeklappter Eurojackpot-Gewinnschein mit grünen Treffern, Gewinnklasse und Schnellaktionen."
+        }
+      }
+    },
+    "draws": {
+      "title": "Ziehungshistorie durchsuchen",
+      "summary": "Durchsuchen Sie lokal gespeicherte offizielle Ziehungen, filtern Sie nach Jahr und synchronisieren oder ergänzen Sie Ziehungen über das Menü ⋮.",
+      "intro": "Der Bereich Ziehungen sammelt die auf Ihrem Gerät gespeicherten offiziellen Ergebnisse für schnellen Zugriff auch offline — mit direktem Hinweis, falls einer Ihrer Scheine gewonnen hat.",
+      "steps": {
+        "browse-history": {
+          "title": "Die neuesten offiziellen Ergebnisse ansehen",
+          "body": "Wählen Sie Ihre Lotterie, um die jüngsten Ziehungen, mögliche erkannte Gewinne und die Kennzahlen jeder Kombination anzuzeigen:",
+          "bullets": [
+            "Ziehungszähler („105 / 1019 Ziehungen“): Zeigt die angezeigte Anzahl im Verhältnis zur gesamten lokal gespeicherten Historie.",
+            "Lotterie-Auswahl (Eurojackpot): Wechseln Sie das Spiel und sehen Sie darüber das Banner, falls Gewinne bestätigt werden müssen.",
+            "Karte „Letzte Ziehung“: Datum, Badge „Gewinn erzielt! (19,00 €)“ bei einem Treffer, 5 Hauptzahlen und 2 Eurozahlen.",
+            "Kennzahlen „Σ • ungerade“ und Papierkorb: Gesamtsumme, Anzahl ungerader Zahlen und Löschen einzelner Ziehungen."
+          ],
+          "example": "Jede Eurojackpot-Zeile zeigt Datum, 5 Hauptzahlen, 2 Eurozahlen und ein Schein-Symbol, wenn Sie diese Ziehung gespielt haben.",
+          "callout": "Letzte Ziehung",
+          "caption": "Chronologische Eurojackpot-Historie mit Gewinnhinweis, Summe, Parität und Aktionen."
+        },
+        "filter-period": {
+          "title": "Nach Zeitraum oder Jahr filtern",
+          "body": "Öffnen Sie den Zeitraumfilter, um die Liste einzugrenzen und eine bestimmte Ziehung schnell wiederzufinden:",
+          "bullets": [
+            "Filter-Schaltfläche („Letzte 365 Tage“): Öffnet das Fenster „Jahr“ zur Auswahl des angezeigten Zeitraums.",
+            "Aktive Option („Letzte 365 Tage ✓“): Zeigt standardmäßig das letzte rollierende Jahr an.",
+            "Auswahl nach Jahr (2026, 2025, 2024…): Rufen Sie sofort ein einzelnes Jahr der offiziellen Historie auf."
+          ],
+          "callout": "Jahresfilter",
+          "caption": "Filterfenster für rollierenden Zeitraum oder einzelnes Jahr."
+        },
+        "sync-manual": {
+          "title": "Ziehungen synchronisieren, erfassen oder bereinigen",
+          "body": "Das Optionsmenü (⋮) oben rechts bündelt alle Verwaltungsaktionen für die lokale Datenbank der angezeigten Lotterie:",
+          "bullets": [
+            "Optionsschaltfläche „⋮“: Öffnet das Kontextmenü der aktiven Lotterie (hier Eurojackpot).",
+            "„Ziehung erfassen“: Fügt ein Ergebnis manuell hinzu, um es sofort offline zu testen.",
+            "„Synchronisieren“ und „Bereinigen“: Lädt die neuesten offiziellen Ergebnisse oder setzt die lokale Datenbank des gewählten Spiels zurück."
+          ],
+          "callout": "Menü ⋮",
+          "caption": "Optionsmenü für Eurojackpot: Ziehung erfassen, Synchronisieren und Bereinigen."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Konto, Synchronisierung & Benachrichtigungen",
+      "summary": "Synchronisieren Sie Ihre Scheine auf 3 Geräten, verwalten Sie optionale Alarme und sichern Sie Ihre Daten als JSON.",
+      "intro": "Ein LotoExpert-Konto ist im Free-Modus völlig optional, aktiviert aber die Synchronisierung auf mehreren Geräten (bis zu 3 Android- und Windows-Geräte) sowie Alarme und die Cloud-Verwaltung Ihrer Spielscheine.",
+      "steps": {
+        "create-account": {
+          "title": "Konto öffnen und Sitzung absichern",
+          "body": "Melden Sie sich unter Einstellungen → Daten mit Ihrem LotoExpert-Konto an, um Ihre Spielscheine und Ihren aktiven Pro-Zugang zwischen Windows und Android zu teilen:",
+          "bullets": [
+            "Unterreiter „💾 Daten“: Bündelt Konto, autorisierte Geräte, lokale Datenbank und Datensicherungen.",
+            "Karte „Konto & Multi-Geräte-Lizenz“: Zeigt Ihre angemeldete Adresse (beispiel@lotoexpert.app), den aktiven Pro-Status sowie „Einkäufe wiederherstellen“ / „Aktualisieren“.",
+            "Schalter „Biometrische Anmeldung“: Schützt den Kontozugriff per Fingerabdruck oder Gesichtserkennung."
+          ],
+          "callout": "Konto & Pro",
+          "caption": "Einstellungen → Daten: verbundenes Konto, Pro-Status und biometrische Anmeldung."
+        },
+        "manage-devices": {
+          "title": "Bis zu 3 autorisierte Geräte verwalten",
+          "body": "Ihr Konto läuft gleichzeitig auf 3 Geräten (Android und Windows), wobei jede Sitzung aus der Ferne verwaltet werden kann:",
+          "bullets": [
+            "Zähler „Autorisierte Geräte (2 / 3)“: Zeigt an, wie viele Plätze Ihres Kontos aktuell belegt sind.",
+            "Liste der verbundenen Geräte: Kennzeichnet das aktuelle Gerät („Windows-PC (Beispiel)“) und erlaubt das Abmelden eines anderen Geräts („Android-Smartphone (Beispiel)“) jederzeit.",
+            "Schaltfläche „Benachrichtigungen verwalten“: Öffnet die Seite für Alarm-Einstellungen und den Kontoverlauf."
+          ],
+          "callout": "Max. 3 Geräte",
+          "caption": "Liste der autorisierten Geräte (2 / 3), Fernabmeldung und Zugriff auf Benachrichtigungen.",
+          "bulletsAndroid": [
+            "Aktuelles Gerät («Dieses Gerät»): zeigt Ihr Android-Smartphone und das Datum der letzten Synchronisierung.",
+            "Weiteres verbundenes Gerät («Windows-PC (Beispiel)»): tippen Sie auf «Entfernen», um den Zugriff aus der Ferne zu widerrufen.",
+            "Schaltfläche «Benachrichtigungen verwalten»: öffnet den eigenen Bildschirm für Benachrichtigungseinstellungen und den Kontoverlauf."
+          ]
+        },
+        "notifications": {
+          "title": "Benachrichtigungen einstellen und Verlauf prüfen",
+          "body": "Alle Alarme sind freiwillig und werden über Ihr gesamtes Konto synchronisiert:",
+          "bullets": [
+            "Hinweis PC / Android: Unter Windows gelten die Einstellungen für das gesamte Konto, füllen den Verlauf unten und lösen Push-Benachrichtigungen auf Ihren verbundenen Android-Smartphones aus.",
+            "6 wählbare Alarmkategorien: Kontosicherheit, Gewinnmeldungen — Pro, Community-Gewinne, Riesen-Jackpots, Ziehungsergebnisse und Erinnerungen vor der Ziehung.",
+            "Schaltfläche „Speichern“: Sichert Ihre Auswahl (Android-Push-Meldungen enthalten weder gespielte Zahlen noch Ihre E-Mail-Adresse)."
+          ],
+          "androidTip": "Android-Push-Benachrichtigungen (FCM) informieren über einen erkannten Gewinn (Pro) oder eine Sicherheitsanmeldung, ohne gespielte Zahlen oder E-Mail im Text anzuzeigen.",
+          "windowsTip": "Unter Windows speichert der Verlauf die letzten 50 Meldungen der vergangenen 30 Tage ohne Anzeige von Gewinnbeträgen.",
+          "callout": "Benachrichtigungen",
+          "caption": "Bildschirm Benachrichtigungen mit den 6 Alarmkategorien und dem Kontoverlauf.",
+          "bulletsAndroid": [
+            "Status «Android-Berechtigung: erteilt»: bestätigt, dass das System Push-Benachrichtigungen auch bei geschlossener App zulässt.",
+            "6 aktivierbare Kategorien: Kontosicherheit, Gewinnmeldungen — Pro, Community-Gewinne, Riesen-Jackpots, Ziehungsergebnisse und Erinnerungen vor der Ziehung.",
+            "Schaltfläche «Speichern»: sichert Ihre Auswahl (Android-Push-Hinweise enthalten weder gespielte Zahlen noch Ihre E-Mail-Adresse)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Ziehungen importieren und JSON-Sicherung exportieren",
+          "body": "Unten im Reiter Daten behalten Sie die volle Kontrolle über Ihre lokalen Dateien und persönlichen Sicherungen:",
+          "bullets": [
+            "„Manueller Import (CSV / JSON)“: Importieren Sie ältere Ziehungsarchive je Spiel mithilfe der integrierten Anleitung.",
+            "Bereich „Daten & Datensicherung“: Sichern Sie Spielscheine und Favoriten lokal als JSON-Datei für einen sorgenfreien Gerätewechsel.",
+            "Schaltflächen „Exportieren“ und „Wiederherstellen“: Erstellen oder laden Sie Ihre JSON-Sicherung jederzeit (unwiderrufliche Aktionen im „Gefahrenbereich“ bleiben unten getrennt)."
+          ],
+          "windowsTip": "Unter Windows werden Ihre Spielscheine beim Start der App automatisch synchronisiert und können zusätzlich als JSON exportiert werden.",
+          "callout": "Sicherungen",
+          "caption": "CSV/JSON-Import, JSON-Sicherung & Wiederherstellung sowie getrennter Gefahrenbereich."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Free- & Pro-Modus (monatlich / jährlich)",
+      "summary": "Verstehen Sie die Unterschiede zwischen dem kostenlosen Free-Modus und den Pro-Abonnements monatlich oder jährlich (beim Jahresabo erstmals 7 Tage kostenlos möglich).",
+      "intro": "LotoExpert bietet einen kostenlosen Free-Modus für die Kernfunktionen und einen kostenpflichtigen Pro-Modus als Monats- oder Jahresabonnement. Die Jahresformel kann bei erstmaliger Buchung 7 kostenlose Tage enthalten, bevor das kostenpflichtige Abonnement automatisch beginnt (kündbar vor Ablauf der 7 Tage im Google Play Store oder Microsoft Store).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Free-Modus vs. Pro-Modus",
+          "body": "Wählen Sie frei zwischen dem kostenlosen Free-Modus und dem Pro-Zugang — je nach gewünschter Analysetiefe:",
+          "bullets": [
+            "Bereits im Free-Modus enthalten: Gewinnprüfung, offizielle Ziehungen, Tickets, Basisstatistiken (Häufigkeiten sowie Parität & Zehner) und einfaches visuelles Audit.",
+            "Erweiterte Funktionen im Pro-Modus: die 10 fortgeschrittenen Strategien (einschließlich Geprüftes Teilsystem), die 7 erweiterten Diagramme in Statistiken und Gewinnprüfung sowie Push-Gewinnmeldungen.",
+            "Banner „Konto verbunden ★ PRO“: Erkennt Ihren aktiven Pro-Zugang automatisch auf Ihren autorisierten Geräten (bis zu 3 Android- und Windows-Geräte)."
+          ],
+          "callout": "Free & Pro",
+          "caption": "Startseite mit Free-Modulen, Generator und dem Banner Konto verbunden ★ PRO.",
+          "bulletsAndroid": [
+            "Im Free-Modus enthalten: Gewinnprüfung, offizielle Ziehungen, Tickets und Basis-Statistiken (Häufigkeiten sowie Parität & Zehner).",
+            "Erweiterte Pro-Funktionen: die 10 erweiterten Strategien (einschließlich des geprüften Teilsystems), die 7 erweiterten Diagramme in Statistiken und Gewinnprüfung sowie Gewinn-Push-Benachrichtigungen.",
+            "Untere Navigationsleiste («Mehr» → Einstellungen → Daten): prüfen Sie Ihren Kontostatus und Ihren aktiven Pro-Zugang auf bis zu 3 Android- und Windows-Geräten."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Monatlich oder jährlich mit erstmals 7 kostenlosen Tagen",
+          "body": "Ihren Abonnementstatus und Ihre Geräte verwalten Sie unter Einstellungen → Daten:",
+          "bullets": [
+            "Status „PRO-LIZENZ AKTIV“: Zeigt an, dass Ihre Monats- oder Jahresformel aktiv ist (die Jahresformel kann erstmals 7 kostenlose Tage vor dem automatischen Übergang in das kostenpflichtige Abo bieten).",
+            "Schaltflächen „Einkäufe wiederherstellen“ und „Aktualisieren“: Synchronisieren Ihr Pro-Recht sofort mit dem Google Play Store oder Microsoft Store.",
+            "„Autorisierte Geräte (2 / 3)“: Nutzen Sie dasselbe Abonnement auf bis zu 3 Android- und Windows-Geräten; Verwaltung und Kündigung erfolgen vor Ablauf der 7 Tage direkt im Store."
+          ],
+          "androidTip": "Verwaltung und Kündigung des Abonnements (auch während der 7 kostenlosen Tage) erfolgen direkt im Google Play Store.",
+          "windowsTip": "Verwaltung und Kündigung des Abonnements (auch während der 7 kostenlosen Tage) erfolgen direkt im Microsoft Store.",
+          "callout": "Einstellungen",
+          "caption": "Einstellungen → Daten: aktive Pro-Lizenz, Einkäufe wiederherstellen und autorisierte Geräte."
+        }
+      },
+      "faq": [
+        {
+          "q": "Muss ich ein Konto erstellen, um LotoExpert zu nutzen?",
+          "a": "Nein. Im Free-Modus können Sie den Generator (Zufall, Ausgewogenes Profil und freie Eingabe), Ziehungen und Basisstatistiken lokal ohne Konto nutzen. Ein Konto wird nur für die Synchronisierung auf mehreren Geräten und die Cloud-Funktionen benötigt."
+        },
+        {
+          "q": "Wie funktionieren die 7 kostenlosen Tage beim Jahresabonnement?",
+          "a": "Wenn Sie die Jahresformel zum ersten Mal abschließen, können Sie 7 kostenlose Tage nutzen. Wenn Sie nicht vor Ablauf der 7 Tage im Google Play Store oder Microsoft Store kündigen, startet das Jahresabonnement automatisch."
+        },
+        {
+          "q": "Erhöht LotoExpert die Gewinnchancen?",
+          "a": "Nein… und Ja. Nein aus streng mathematischer Sicht der Ziehung: Jede offizielle Ziehung ist unabhängig und rein zufällig; alle gültigen Kombinationen haben exakt dieselbe mathematische Wahrscheinlichkeit — ohne Vorhersage oder Gewinngarantie. Und Ja bei der Qualität Ihrer Organisation und Ihrer Reihen: Mit Gewinnprüfung und visuellem Audit sortieren Sie bereits exakt gezogene Kombinationen oder sehr untypische Profile (Reihenfolgen, nur gerade/ungerade, extreme Summen) aus; mit Statistiken und Ausgewogenes Profil richten Sie Ihre Reihen an den in der Historie häufigsten Verteilungen aus (Parität, Zehner, Streuung); mit „Beliebte Muster meiden“ und „Vielfalt im Tippschein“ umgehen Sie stark gespielte Muster (Datumszahlen 1–31, wodurch sich das theoretische Risiko einer Gewinnteilung verringert) und vermeiden Dubletten zwischen Ihren Reihen; mit dem Geprüften Teilsystem (Pro) decken Sie einen erweiterten Pool aus 7 bis 12 Zahlen mit kleinerem Budget ab — unter der Bedingung, dass die Gewinnzahlen in Ihrem Pool liegen; und die Spielscheinverwaltung gleicht offizielle Ergebnisse automatisch ab, damit kein Gewinn übersehen wird, den Sie anhand Ihrer offiziellen Quittung prüfen sollten."
+        },
+        {
+          "q": "Kann ich dasselbe Abonnement auf Android und Windows nutzen?",
+          "a": "Ja. Wenn Sie mit demselben LotoExpert-Konto angemeldet sind, wird Ihr aktiver Pro-Zugang auf Ihren autorisierten Geräten (bis zu 3 Geräte) erkannt."
+        },
+        {
+          "q": "Ersetzen gespeicherte Spielscheine die offizielle Spielquittung?",
+          "a": "Niemals. LotoExpert ist ein persönliches Tracking-Werkzeug; für die Auszahlung eines Gewinns gilt ausschließlich die vom offiziellen Anbieter ausgestellte Quittung."
+        }
+      ]
+    }
+  }
+}

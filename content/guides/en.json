@@ -1,0 +1,1986 @@
+{
+  "gameName": "EuroMillions",
+  "ui": {
+    "indexTitle": "How to use LotoExpert",
+    "indexLead": "Start with the step-by-step setup wizard, then explore every screen of the app illustrated in light theme (EuroMillions examples).",
+    "catOnboardingTitle": "1. Getting started — The setup wizard",
+    "catOnboardingDesc": "A guided 7-step walkthrough to set your language, light theme, currency, EuroMillions as your favorite game, your account, and your alerts.",
+    "catPagesTitle": "2. Every page in the app",
+    "catPagesDesc": "A clear overview for every LotoExpert screen: its purpose, key options, practical tips, and helpful reminders.",
+    "gameExampleLabel": "Illustrated examples",
+    "platformLabel": "Screenshots:",
+    "readGuide": "Read guide",
+    "stepLabel": "Step",
+    "exampleLabel": "Example",
+    "prevLabel": "Previous guide",
+    "nextLabel": "Next guide",
+    "demoTitle": "Animated generation preview",
+    "demoBody": "From the home screen to the generator and all the way to grids ready to check or save as a ticket.",
+    "ctaTitle": "Ready to try LotoExpert?",
+    "ctaBody": "Available free on Android and Windows, with optional sync across 3 devices.",
+    "disclaimer": "Important reminder: LotoExpert is a statistical analysis and grid organization tool. Draws remain completely random; no method can predict or guarantee a win. This guide and the displayed results never replace the official receipt."
+  },
+  "pages": {
+    "getting-started": {
+      "title": "Setup wizard (7 steps)",
+      "summary": "Follow the setup wizard step by step: language, light theme, currency, favorite EuroMillions game, account, alerts, and summary.",
+      "intro": "On first launch (or anytime from Settings → Relaunch wizard), the setup wizard prepares LotoExpert in 7 simple steps.",
+      "steps": {
+        "wizard-1": {
+          "title": "Language & Appearance",
+          "body": "Choose the interface display language (or \"System\") and visual theme. For maximum reading comfort, this guide uses the light theme.",
+          "bullets": [
+            "13 languages available immediately without restarting.",
+            "Light, dark, or automatic system theme."
+          ],
+          "example": "Select English and Light.",
+          "callout": "Step 1 / 7",
+          "caption": "Setup wizard — App language and light theme."
+        },
+        "wizard-2": {
+          "title": "Region & Currency",
+          "body": "Select the currency used to display your stakes, winnings, and ticket financial balance.",
+          "example": "Select € Euro (Europe) to match your EuroMillions grids.",
+          "callout": "Step 2 / 7",
+          "caption": "Setup wizard — Currency selection."
+        },
+        "wizard-3": {
+          "title": "Your Games (EuroMillions favorite ★)",
+          "body": "Enable the lotteries you follow (at least one is required), then tap the ★ star on the right of your main game to open it by default at launch.",
+          "bullets": [
+            "The \"Select all\" and \"Select none\" buttons speed up selection.",
+            "The golden ★ star marks your favorite game shown at startup."
+          ],
+          "example": "Enable EuroMillions (5 numbers 1–50 + 2 stars 1–12) and place the golden ★ star on it.",
+          "callout": "Step 3 / 7",
+          "caption": "Setup wizard — Lottery selection and favorite EuroMillions ★ game."
+        },
+        "wizard-4": {
+          "title": "Usage Preferences",
+          "body": "Enable or hide the ticket management module and choose between the detailed home screen or the simplified one (large icons without descriptions).",
+          "callout": "Step 4 / 7",
+          "caption": "Setup wizard — Ticket management and home layout style."
+        },
+        "wizard-5": {
+          "title": "Your LotoExpert Account",
+          "body": "For your first sign-in, create an account or sign in to sync your tickets and preferences across your devices (up to 3 authorized devices). Once signed in, you can also enable biometric sign-in to unlock your account faster.",
+          "bullets": [
+            "Confirmed sign-in with cloud sync ready between Android and Windows.",
+            "\"Biometric Sign-In\" option available on supported devices.",
+            "Creating an account remains optional to get started in Free mode."
+          ],
+          "androidTip": "You can enable fingerprint or face biometric sign-in on your smartphone.",
+          "windowsTip": "Your authorized account automatically syncs your tickets between Windows and Android.",
+          "callout": "Step 5 / 7",
+          "caption": "Setup wizard — Signed-in account (example address) and biometric sign-in."
+        },
+        "wizard-6": {
+          "title": "Notifications & Alerts",
+          "body": "Enable the alert categories you want, then click \"Save\". On PC, no Windows notifications are shown, but your choices apply account-wide and trigger alerts on your connected Android phones.",
+          "bullets": [
+            "Account security: new device sign-ins and remote sign-out.",
+            "Prize alerts — Pro: alerts for your synced tickets (always verify the official receipt).",
+            "Draw reminders and official Draw results.",
+            "Mega jackpots and Community wins."
+          ],
+          "callout": "Step 6 / 7",
+          "caption": "Setup wizard — Full notification and alert configuration.",
+          "bodyAndroid": "Verify that \"Android permission: granted\" is shown, toggle the alert categories you want, and tap \"Save\" to receive push notifications on this phone."
+        },
+        "wizard-7": {
+          "title": "Setup complete!",
+          "body": "Review the full summary of your choices (language, theme, currency, active games, account, and notifications), then click \"Start analyzing\" to open the app.",
+          "example": "You can always relaunch this wizard later from Settings.",
+          "callout": "Step 7 / 7",
+          "caption": "Setup wizard — Final summary before opening LotoExpert."
+        }
+      }
+    },
+    "home": {
+      "title": "Home",
+      "summary": "Understand the main dashboard, compact vs. detailed layout, and quick shortcuts to every module.",
+      "intro": "The Home page centralizes access to all LotoExpert tools and shows your account and subscription status at a glance.",
+      "steps": {
+        "home-dashboard": {
+          "title": "All tools gathered on one screen",
+          "body": "From Home, jump straight into the optimized Grid Generator or open the Grid Checker, your Played tickets, Official Draws, and Statistics.",
+          "bullets": [
+            "Windows top bar: every tab stays one click away.",
+            "Account card at the bottom: shows your sign-in status and Pro badge."
+          ],
+          "androidTip": "The 4 main tools sit in the bottom bar; \"More\" opens Draws, Statistics, and Settings.",
+          "windowsTip": "The top horizontal bar groups Home, Generator, Checker, Tickets, Draws, Statistics, Settings, and Feedback.",
+          "callout": "Home",
+          "caption": "Home screen in light theme with quick shortcuts.",
+          "bulletsAndroid": [
+            "Bottom navigation bar: direct access to Home, Generator, Checker, Tickets, and \"More\" (Draws, Statistics, Settings).",
+            "Tickets card with the \"2 wins to check\" badge: immediately highlights detected prizes right from the home screen."
+          ]
+        },
+        "home-layout": {
+          "title": "Switch between compact and detailed home",
+          "body": "The toggle in the top right lets you switch between a clean layout (large visuals and titles only) and a detailed view with descriptions.",
+          "callout": "View",
+          "caption": "Home layout switcher."
+        }
+      }
+    },
+    "generator": {
+      "title": "Generate grids",
+      "summary": "Create 1 to 100 grids by choosing your strategy, lucky numbers, and distribution filters.",
+      "intro": "The Generator module builds structured combinations in seconds while checking them against official draw history.",
+      "steps": {
+        "select-game": {
+          "title": "Choose the game and view the latest draw",
+          "body": "At the top left of the Generator, pick your lottery and instantly view the details of the latest official draw.",
+          "bullets": [
+            "Game selector (EuroMillions here) and \"Guide\" button to understand the game.",
+            "Latest official draw with the date, 5 main numbers, and 2 stars.",
+            "Announced jackpot and countdown to the next draw."
+          ],
+          "example": "Select EuroMillions to generate grids in the 5 numbers (1–50) + 2 stars (1–12) format.",
+          "callout": "EuroMillions",
+          "caption": "Game selector, latest draw, and announced jackpot.",
+          "bodyAndroid": "At the top of the Generator, pick your lottery and immediately check the latest official draw details."
+        },
+        "configure-options": {
+          "title": "Configure strategy, profile, and favorites",
+          "body": "Expand the options (gear icon ⚙️) to tailor generation to your preferences:",
+          "bullets": [
+            "Generation strategy and \"Guide\" button covering all 12 models.",
+            "Options ⚙️: \"Profile and history\" (skips previously drawn combinations) and \"Lucky Numbers\".",
+            "Number of grids (5 here) and \"Generate grids\" button.",
+            "\"Free Input\" to manually add your own combination."
+          ],
+          "androidTip": "Scroll down to reach the generate button and your generated grids.",
+          "windowsTip": "Options remain visible on the left while your grids appear live on the right.",
+          "callout": "Options & Strategy",
+          "caption": "Generation options panel (gear icon expanded)."
+        },
+        "review-grids": {
+          "title": "Manage your generated grids (validated, collapsed, or to review)",
+          "body": "The right panel lists your 5 generated grids and their progress (\"3/5 validated\"):",
+          "bullets": [
+            "Grids #1 and #2 validated and collapsed (▼) to save screen space.",
+            "Grid #3 validated and expanded (▲): profile score, parity, sum, history check, and quick actions.",
+            "Grids #4 and #5 marked \"To review\" (not yet validated) with the \"Validate\" button.",
+            "Global bottom action bar: \"Play\" (save as a ticket), \"Copy\", or \"Delete all\"."
+          ],
+          "example": "For a EuroMillions grid, check at a glance that the exact combination has never appeared in past draws.",
+          "callout": "Grids ready",
+          "caption": "5 generated grids: 2 validated and collapsed, 1 validated and expanded, 2 to review.",
+          "bodyAndroid": "Scroll down to browse your 5 generated grids, review their profile, and run quick actions:",
+          "bulletsAndroid": [
+            "Collapse/expand button (▲) on each card (#2, #3…): fold a grid to save screen space.",
+            "\"Analyze & Edit\" button: opens the grid straight in the Checker with its full historical report.",
+            "\"Validate\" button: marks the grids you want to keep (currently \"To review\") before creating your ticket.",
+            "Fixed bottom action bar: \"Play\" (create a ticket), \"Copy\", or \"Clear all\"."
+          ]
+        }
+      }
+    },
+    "strategies": {
+      "title": "Understand the 12 strategies",
+      "summary": "Review all 12 strategies with their exact descriptions: 2 in Free mode (plus manual entry) and 10 in Pro mode.",
+      "intro": "LotoExpert's 12 models are mathematical or statistical methods to organize your number selection — never draw predictions. Free mode includes Random, Balanced profile, and manual entry; the other 10 strategies are included in Pro mode (monthly or yearly).",
+      "steps": {
+        "simple-strategies": {
+          "title": "Strategy guide & simple models (Free mode)",
+          "body": "Open the \"Guide\" button in the Generator to compare all 12 models grouped by approach and see which ones are included in your plan:",
+          "bullets": [
+            "\"Currently selected system\" banner: shows the model currently applied to your grids at the top.",
+            "Methodological reminder: since every draw is independent, none of the 12 models predicts or guarantees a win.",
+            "\"Simple choices\" group (Free mode): Random and Balanced profile, available free alongside manual entry.",
+            "\"Understand this model\" button (or ℹ️ icon): opens the full learning card with explanation, fictional examples, and limitations."
+          ],
+          "example": "On EuroMillions, \"Balanced profile\" filters grids to favor distributions such as 3 odd / 2 even spread between 1 and 50.",
+          "callout": "12-model guide",
+          "caption": "Strategy guide modal showing the active model, disclaimer, and simple choices."
+        },
+        "history-strategies": {
+          "title": "Open a model's detailed guide card",
+          "body": "Every strategy has its own educational card in the app so you can understand it before applying it to your grids:",
+          "bullets": [
+            "Model title: identifies the strategy being viewed (Random in Free mode here; the 10 advanced models are included in Pro mode).",
+            "\"Detailed explanation\": describes the exact rule used to pick or weight each number.",
+            "Fictional numeric examples (base 1 to 50, no stars or bonus): illustrate possible combinations produced by the method.",
+            "Extra examples and limitations: scroll down to review edge cases and the model's limits."
+          ],
+          "callout": "Learning card",
+          "caption": "Detailed strategy card with explanation and fictional numeric examples."
+        }
+      },
+      "catalog": {
+        "title": "Complete list of the 12 strategies",
+        "intro": "Here are the 12 models organized into the exact 5 groups inside LotoExpert, with full in-app content: description, principle, mechanism, recommended use, detailed explanation, fictitious numerical examples, and limits.",
+        "contextNote": "Important: all numbers above are fictitious selection examples illustrating the rule (5 main numbers out of 1–50, without stars or bonus). They are neither forecasts nor numbers more likely to be drawn. In real use, results also depend on the chosen game, your favorites, and exclusions (duplicates or history filter).",
+        "labels": {
+          "principle": "Principle",
+          "mechanism": "Mechanism",
+          "why": "Recommended for",
+          "understand": "Understand this model",
+          "howItWorks": "Detailed explanation",
+          "fictitiousHistory": "Fictitious illustrative history (not from real draws)",
+          "examplesTitle": "Numeric selection examples (1 to 50, no bonus)",
+          "initialPool": "Initial number group (pool)",
+          "builtGrids": "Grids built from this group",
+          "gridLabel": "Grid {0}",
+          "limitsTitle": "Model limits"
+        },
+        "groups": [
+          {
+            "name": "Simple choices",
+            "items": [
+              {
+                "icon": "🎲",
+                "title": "Random",
+                "tier": "Free",
+                "desc": "Choose numbers randomly, without using past draws.",
+                "principle": "Draw every number strictly uniformly and independently, without using past draw history.",
+                "mechanism": "Draws each missing number with strictly equal probability using a cryptographic random generator, without repetition inside a grid. Uses no past statistics and applies no shape filter (sum, parity, or consecutive runs). Only your active favorites and exclusions are respected.",
+                "why": "Fast, completely neutral grid generation with no statistical bias or pattern constraint.",
+                "detailIntro": "The random model draws each missing number with uniform probability (cryptographic random source), without repetition within a grid. It uses no past statistics and enforces no specific pattern. It is the neutral baseline in the app.",
+                "examples": [
+                  {
+                    "title": "Example 1 — Naturally spread selection",
+                    "desc": "These 5 numbers (3, 14, 27, 35, 48) illustrate a selection picked without weights or filters. They happen to span 1 to 50 by pure chance, not by constraint.",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        27,
+                        35,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Consecutive pairs allowed",
+                    "desc": "In this example (8, 9, 15, 41, 42), two consecutive pairs appear (8–9 and 41–42). The random model does not reject them because a grid with adjacent numbers is equally probable.",
+                    "grids": [
+                      [
+                        8,
+                        9,
+                        15,
+                        41,
+                        42
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — Possible clustering in one half",
+                    "desc": "Here (1, 12, 19, 24, 30), all numbers are ≤ 30. Without a low/high filter or exclusions, this pattern is normal and has the exact same intrinsic probability as any other valid grid.",
+                    "grids": [
+                      [
+                        1,
+                        12,
+                        19,
+                        24,
+                        30
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Does not avoid sequences or popular dates (1–31), and does not deliberately diversify separate runs beyond session duplicate prevention (unless exclusions or favorites are enabled)."
+              },
+              {
+                "icon": "🧠",
+                "title": "Balanced profile",
+                "tier": "Free",
+                "desc": "Create grids with a balanced layout.",
+                "principle": "Keep only randomized grids that pass 4 numerical balance criteria tailored to the chosen game.",
+                "mechanism": "Generates candidate grids and rejects any failing 4 game-specific balance criteria: odd/even parity, low/high split around the midpoint, total sum inside the central band, and no 3 consecutive numbers. Uses uniform sampling by default, or recent-frequency weights if enabled (up to 50,000 attempts).",
+                "why": "Filtering out atypical grids (runs of 3 consecutive numbers, extreme sums, or all-odd/even splits) on a neutral base.",
+                "detailIntro": "The balanced profile generates candidate grids (uniformly by default, or weighted by recent frequency if you enable that option) and keeps only those passing all 4 game-specific rules simultaneously: odd/even balance, low/high split around the game midpoint, total sum inside the central band, and no 3 consecutive numbers.",
+                "examples": [
+                  {
+                    "title": "Example 1 — 2 odd / 3 even and 3 low / 2 high balance",
+                    "desc": "Checked on 1–50: 2 odd (7, 35) and 3 even (16, 24, 44); 3 low ≤ 25 (7, 16, 24) and 2 high > 25 (35, 44); sum = 126 (within 95–160); no 3 consecutive numbers.",
+                    "grids": [
+                      [
+                        7,
+                        16,
+                        24,
+                        35,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Reversed 3 odd / 2 even balance",
+                    "desc": "Checked: 3 odd (5, 29, 37) and 2 even (18, 46); 2 low ≤ 25 (5, 18) and 3 high > 25 (29, 37, 46); sum = 135 (within 95–160); no 3 consecutive numbers.",
+                    "grids": [
+                      [
+                        5,
+                        18,
+                        29,
+                        37,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — Lower sum still inside range",
+                    "desc": "Checked: 2 odd (11, 33) / 3 even (4, 22, 40); 3 low (4, 11, 22) / 2 high (33, 40); sum = 110 (inside 95–160); no 3 consecutive numbers.",
+                    "grids": [
+                      [
+                        4,
+                        11,
+                        22,
+                        33,
+                        40
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Rejects a majority of 5/50 main sets (about 60–65%) because they fall outside at least one of the 4 criteria, yet kept grids have the exact same individual probability as rejected ones. Stops after 50,000 attempts if constraints are incompatible, and leaves a fully locked manual grid unchanged."
+              }
+            ]
+          },
+          {
+            "name": "Organize multiple grids",
+            "items": [
+              {
+                "icon": "🌐",
+                "title": "Portfolio diversity",
+                "tier": "Pro",
+                "desc": "Vary numbers across your grids.",
+                "principle": "Distribute main numbers across multiple grids by prioritizing numbers least used so far in your portfolio.",
+                "mechanism": "Counts how many times each main number already appears in your portfolio and current batch, then fills each new grid starting with the least-used numbers (random tie-breaking on equal counts). Bonus numbers stay uniform; this spreads single numbers across multiple grids without optimizing pairs or changing draw odds.",
+                "why": "Playing multiple grids together while maximizing distinct main-number variety instead of repeating the same numbers.",
+                "detailIntro": "Portfolio diversity counts how many times each main number already appears across existing portfolio grids and grids generated so far in the batch. For each new grid, numbers are sorted by ascending usage count (with random tie-breaking) so unused or least-used numbers come first.",
+                "examples": [
+                  {
+                    "title": "Example 1 — Two grids with zero overlap",
+                    "desc": "Grid 1 [2, 11, 23, 34, 46] uses 5 numbers once each. For Grid 2 [4, 15, 27, 38, 49], 45 numbers still have 0 uses: zero numbers are repeated (0 overlap), covering 10 distinct numbers out of 50.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Expanding to 3 grids (15 distinct numbers)",
+                    "desc": "Adding Grid 3 [6, 18, 29, 41, 50] draws from the 40 remaining unused numbers. All 3 grids are completely disjoint (0 overlap between any pair) and cover 15 distinct numbers (30% of 1–50).",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        4,
+                        15,
+                        27,
+                        38,
+                        49
+                      ],
+                      [
+                        6,
+                        18,
+                        29,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — When overlap occurs (favorite or 2nd pass)",
+                    "desc": "If favorite number 11 is imposed, Grid 2 [9, 11, 25, 37, 44] overlaps on 11 with Grid 1 [2, 11, 23, 34, 46] (1 overlap, 9 distinct numbers total) while diversifying the 4 remaining slots. Likewise, after 10 disjoint grids cover all 50 numbers once, an 11th grid reuses numbers seen once.",
+                    "grids": [
+                      [
+                        2,
+                        11,
+                        23,
+                        34,
+                        46
+                      ],
+                      [
+                        9,
+                        11,
+                        25,
+                        37,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Optimizes single-number variety in the current portfolio only, not mathematical coverage of pairs or specific prize tiers, and does not alter expected return for an equal budget or bonus numbers."
+              },
+              {
+                "icon": "🛡️",
+                "title": "Verified reduced system",
+                "tier": "Pro",
+                "desc": "Cover a number pool with fewer grids.",
+                "principle": "Cover a larger group of numbers with far fewer grids than a full wheel, under an exact main-number condition.",
+                "mechanism": "Starting from a larger initial pool of numbers (chosen or built according to your favorites mode), constructs a verified covering set with far fewer grids than playing all combinations. Exact condition: if ALL drawn main numbers fall inside that pool, at least one grid reaches the target match count (3, 4, or 5 main numbers). Covers neither bonus/stars nor net profit.",
+                "why": "Playing an expanded pool on a controlled budget with a mathematically verified conditional main-number guarantee.",
+                "detailIntro": "A reduced system starts from an initial group of numbers you choose (a pool, e.g., 7 or 8 numbers instead of 5). A full wheel would play every 5-number combination in that pool. A reduced system selects a verified shorter list of grids with an exact conditional guarantee on main numbers.",
+                "examples": [
+                  {
+                    "title": "Example 1 — 7-number pool, guarantee 4 (3 grids instead of 21)",
+                    "desc": "Initial pool: 7 numbers [4, 12, 19, 23, 35, 44, 48] (full wheel = 21 grids). This reduced system builds exactly 3 grids (85.7% fewer grids). Exact condition: if ALL 5 drawn main numbers are inside this 7-number pool, at least one of the 3 grids matches at least 4 main numbers (e.g., if 12, 19, 23, 44, 48 are drawn, Grid 2 matches 4). If even one winner falls outside the pool (e.g., 50 in 12, 23, 44, 48, 50), the guarantee does not apply (max 3 matches here).",
+                    "grids": [
+                      [
+                        4,
+                        12,
+                        19,
+                        23,
+                        35
+                      ],
+                      [
+                        4,
+                        12,
+                        19,
+                        44,
+                        48
+                      ],
+                      [
+                        4,
+                        23,
+                        35,
+                        44,
+                        48
+                      ]
+                    ],
+                    "pool": [
+                      4,
+                      12,
+                      19,
+                      23,
+                      35,
+                      44,
+                      48
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — 8-number pool, guarantee 3 (2 grids instead of 56)",
+                    "desc": "Initial pool: 8 numbers [3, 10, 17, 24, 31, 38, 42, 49] (full wheel = 56 grids). These 2 grids cover every 5-winner subset of the 8 numbers with at least 3 main matches (e.g., if 17, 24, 38, 42, 49 are drawn, Grid 2 gets 3 matches: 38, 42, 49). Very low cost, but only 2 of the 56 combinations can hit 5/5.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — 8-number pool, guarantee 4 (5 grids instead of 56)",
+                    "desc": "On the same 8-number pool, raising the guarantee from 3 to 4 requires 5 grids instead of 2. If all 5 winning main numbers are in the 8, at least one of the 5 grids achieves 4 or 5 matches. Crucial distinction between matches, prize, and profit: hitting 4 main matches guarantees neither a bonus match nor a prize exceeding the total cost of the 5 played grids.",
+                    "grids": [
+                      [
+                        3,
+                        10,
+                        17,
+                        24,
+                        31
+                      ],
+                      [
+                        3,
+                        10,
+                        38,
+                        42,
+                        49
+                      ],
+                      [
+                        17,
+                        24,
+                        31,
+                        38,
+                        42
+                      ],
+                      [
+                        3,
+                        17,
+                        24,
+                        31,
+                        49
+                      ],
+                      [
+                        10,
+                        17,
+                        24,
+                        31,
+                        49
+                      ]
+                    ],
+                    "pool": [
+                      3,
+                      10,
+                      17,
+                      24,
+                      31,
+                      38,
+                      42,
+                      49
+                    ]
+                  }
+                ],
+                "limits": "The guarantee fails if even one winning number is outside your initial pool or if you delete or edit a grid. Bonus/stars are never covered, net profit is never guaranteed, and jackpot coverage is lower than a full wheel.",
+                "link": "../reduced-system/",
+                "linkLabel": "Open the dedicated reduced wheel guide →"
+              }
+            ]
+          },
+          {
+            "name": "Explore past draws",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Recent frequent numbers",
+                "tier": "Pro",
+                "desc": "Favor numbers frequent in recent draws.",
+                "principle": "Weight number selection upward according to each number's recent appearance frequency over the selected rolling window.",
+                "mechanism": "Counts appearances of each main and bonus number over your selected recent window (20, 50, or 100 draws), then samples with weight (1 + 2 × recent frequency). More frequent recent numbers receive higher weight, while every other number retains at least weight 1 and remains probabilistically selectable.",
+                "why": "Exploring the most frequently drawn numbers in your chosen recent window, while keeping every number selectable.",
+                "detailIntro": "This model counts appearances for each number over a recent window (20, 50, or 100 draws) and assigns weight (1 + 2 × recent frequency). More frequent recent numbers get higher selection weight, while every other number retains at least weight 1.",
+                "examples": [
+                  {
+                    "title": "Example 1 — Selection dominated by recent high frequencies",
+                    "desc": "Numbers 7, 19, 28, 34, and 43 hold the highest fictitious weights (23 down to 17 vs 3 for a 1-hit number), explaining their selection here.",
+                    "grids": [
+                      [
+                        7,
+                        19,
+                        28,
+                        34,
+                        43
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Moderate or rare number still possible",
+                    "desc": "Grid [7, 12, 19, 34, 46] mixes hot picks (7, 19, 34) with moderate (12, weight 11) and rare (46, weight 5) because weighted sampling never excludes any number.",
+                    "grids": [
+                      [
+                        7,
+                        12,
+                        19,
+                        34,
+                        46
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — Variation with window size",
+                    "desc": "This alternate weighted pick [14, 19, 28, 39, 43] shows that multiple outcomes remain possible and changing the window (20 vs 100 draws) alters weights.",
+                    "grids": [
+                      [
+                        14,
+                        19,
+                        28,
+                        39,
+                        43
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "High recent frequency only describes the selected past window; it creates no momentum for future independent draws. With an empty history, all weights are equal.",
+                "fictitiousHistory": "In this fictitious 50-draw history: 7 (11 hits), 19 (10), 28 (9), 34 (9), and 43 (8) appeared most often; 14 (7) and 39 (6) follow; 12 (5) is moderate; 46 (2) and 5 (1) are rare."
+              },
+              {
+                "icon": "❄️",
+                "title": "Less frequent numbers",
+                "tier": "Pro",
+                "desc": "Favor numbers less frequent in past draws.",
+                "principle": "Give a higher relative selection weight to numbers with fewer total appearances across the entire loaded history.",
+                "mechanism": "Measures total appearances of each number across the entire loaded history and sets weight (1 + max frequency − number frequency) for both main and bonus numbers. Historically rarer numbers receive higher sampling weight, without excluding any number or implying any catch-up in future draws.",
+                "why": "Building a selection tilted toward numbers that appeared least often across all loaded history.",
+                "detailIntro": "This model measures each number's total appearances across the loaded history and assigns weight (1 + max frequency − number frequency). Numbers with fewer past appearances receive higher relative weight.",
+                "examples": [
+                  {
+                    "title": "Example 1 — Focus on the lowest cumulative counts",
+                    "desc": "Numbers 6, 14, 29, 37, and 48 carry the highest fictitious weights (from 37 for 6 down to 29 for 48, vs 1 for 10).",
+                    "grids": [
+                      [
+                        6,
+                        14,
+                        29,
+                        37,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Weighted draw including an average number",
+                    "desc": "In [6, 22, 29, 37, 41], average-frequency 22 (weight 17) appears alongside four rare numbers, showing selection remains probabilistic rather than fixed to the bottom 5.",
+                    "grids": [
+                      [
+                        6,
+                        22,
+                        29,
+                        37,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — Another low-frequency combination",
+                    "desc": "Grid [14, 29, 37, 41, 48] shows another plausible weighted selection from the same low-frequency ranking.",
+                    "grids": [
+                      [
+                        14,
+                        29,
+                        37,
+                        41,
+                        48
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Past rarity creates no « deficit to catch up » (draws have no memory). Historical rule changes expanding the number pool can also make higher numbers look artificially rare.",
+                "fictitiousHistory": "In this fictitious 500-draw cumulative history (maximum 68 hits for number 10): 6 (32 hits), 14 (35), 29 (37), 37 (39), 48 (40), and 41 (42) are least drawn; 22 (52) is average."
+              },
+              {
+                "icon": "⏱",
+                "title": "Long-absent numbers",
+                "tier": "Pro",
+                "desc": "Favor numbers absent for many draws.",
+                "principle": "Increase the selection weight of numbers that have gone the most consecutive draws without appearing.",
+                "mechanism": "Counts how many consecutive draws passed since each number's last appearance (0 if drawn in the latest draw) and sets weight (1 + current gap) for both main and bonus numbers. Longer absences carry greater weight in the weighted draw, though all numbers retain identical true odds.",
+                "why": "Highlighting long-absent numbers first without excluding numbers drawn recently.",
+                "detailIntro": "A number's gap counts how many consecutive draws passed since its last appearance (0 if drawn in the latest draw). This model sets weight to (1 + current gap), favoring long-absent numbers.",
+                "examples": [
+                  {
+                    "title": "Example 1 — Centered on the longest absences",
+                    "desc": "Numbers 9, 18, 26, 39, and 50 have the highest fictitious weights (32 down to 20, vs 1 for number 4).",
+                    "grids": [
+                      [
+                        9,
+                        18,
+                        26,
+                        39,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Mixing in a moderate gap",
+                    "desc": "Here [9, 15, 18, 26, 44], number 15 (gap 6, weight 7) is drawn alongside overdue picks because every number keeps positive weight.",
+                    "grids": [
+                      [
+                        9,
+                        15,
+                        18,
+                        26,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — Second long-absence variant",
+                    "desc": "Selection [18, 26, 39, 44, 50] swaps 9 for 44 (gap 15, weight 16), illustrating variety in weighted draws.",
+                    "grids": [
+                      [
+                        18,
+                        26,
+                        39,
+                        44,
+                        50
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "In independent draws, a number absent for 30 draws is neither « overdue » nor more likely to appear than one drawn yesterday.",
+                "fictitiousHistory": "In this fictitious history: current gaps are 9 (31 draws absent), 18 (27), 26 (24), 39 (21), 50 (19), 44 (15), 15 (6), and 4 (0 draws, drawn last time)."
+              },
+              {
+                "icon": "⚖️",
+                "title": "Historical mix",
+                "tier": "Pro",
+                "desc": "Combine several historical preferences.",
+                "principle": "Fill each grid progressively by mixing three criteria: recent frequency, current absence, and uniform random selection.",
+                "mechanism": "Fills remaining open grid slots in three steps: first up to 2 numbers weighted by recent frequency, then up to 2 weighted by current absence, and remaining slots uniformly at random (bonus slots alternate those 3 rules). Locked favorites reduce the open slots handled by these stages.",
+                "why": "Getting a hybrid grid that mixes recent frequency trends, long absences, and uniform randomness in one combination.",
+                "detailIntro": "Instead of one rule, Historical mix fills open grid slots in stages: first up to 2 numbers weighted by recent frequency, then up to 2 weighted by current absence, and remaining slots uniformly at random. Locked favorites reduce the open slots available to these phases.",
+                "examples": [
+                  {
+                    "title": "Example 1 — Full 3-phase mix (2 + 2 + 1)",
+                    "desc": "With 5 open slots: 7 and 34 come from phase 1 (recent frequent), 9 and 26 from phase 2 (long absent), and 15 fills slot 5 uniformly.",
+                    "grids": [
+                      [
+                        7,
+                        9,
+                        15,
+                        26,
+                        34
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Alternate 2 + 2 + 1 mix",
+                    "desc": "Same rule with different candidates: 19 and 34 (recent frequent), 26 and 50 (long absent), and 41 (uniform random).",
+                    "grids": [
+                      [
+                        19,
+                        26,
+                        34,
+                        41,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — How favorites alter the mix",
+                    "desc": "If 4 and 42 are already locked as favorites, only 3 slots remain: 2 go to recent frequency (7, 19) and just 1 to absence (28), leaving 0 uniform slots.",
+                    "grids": [
+                      [
+                        4,
+                        7,
+                        19,
+                        28,
+                        42
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Does not enforce odd/even or central sum rules like Balanced profile, and hot/overdue criteria can overlap depending on history and favorites.",
+                "fictitiousHistory": "In this fictitious history: recent frequent = 7, 19, 34; long absent = 9, 26, 28, 50; neutral examples = 15, 41."
+              },
+              {
+                "icon": "🔗",
+                "title": "Historical pairs",
+                "tier": "Pro",
+                "desc": "Explore numbers often drawn together.",
+                "principle": "Weight each next number by how often it co-occurred with numbers already placed in the grid across loaded history.",
+                "mechanism": "Builds a pairwise co-occurrence matrix from loaded history: when starting without locked numbers, seeds the grid uniformly from the top 10 most frequent historical pairs. Each next slot uses weight (1 + sum of past co-occurrences with numbers already in the grid), while bonus numbers follow recent frequency weights.",
+                "why": "Exploring historical pairs and number combinations that appeared together in past draws.",
+                "detailIntro": "When starting with no locked numbers, this model picks uniformly from the top 10 pairs most frequently drawn together in loaded history. Each subsequent number is weighted by (1 + sum of its past co-occurrences with every number already chosen in the grid).",
+                "examples": [
+                  {
+                    "title": "Example 1 — Association chain from pair (12, 27)",
+                    "desc": "Fictitious pair (12, 27) starts the grid, followed by 35, 41, and 48 due to high cumulative co-occurrences with numbers already in the grid.",
+                    "grids": [
+                      [
+                        12,
+                        27,
+                        35,
+                        41,
+                        48
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Another top-10 seed pair (5, 21)",
+                    "desc": "Starting from another top-10 fictitious pair (5, 21), cumulative affinity favors 14, 33, and 47 from the fictitious co-occurrence matrix.",
+                    "grids": [
+                      [
+                        5,
+                        14,
+                        21,
+                        33,
+                        47
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — Low-affinity number still selectable",
+                    "desc": "In [8, 12, 27, 35, 49], 49 can still be drawn despite rare pairings because the (+1) base term keeps every weight positive.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        27,
+                        35,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Co-occurrences are raw counts unadjusted for individual frequencies or past rule changes. They do not imply any physical link between balls in future draws.",
+                "fictitiousHistory": "In this fictitious 300-draw history: pairs (12, 27) (18 times together) and (5, 21) (16 times) are in the fictitious top 10. With (12, 27), 35 (14 co-occurrences), 41 (12), and 48 (11) pair often; with (5, 21), 14, 33, and 47 lead; 8 and 49 have just 1 co-occurrence."
+              }
+            ]
+          },
+          {
+            "name": "Layout preferences",
+            "items": [
+              {
+                "icon": "🌊",
+                "title": "Spread across decades",
+                "tier": "Pro",
+                "desc": "Spread numbers across several tens groups.",
+                "principle": "Spread numbers across multiple tens groups while capping how many share the same ending digit.",
+                "mechanism": "Draws uniform grids until finding one spanning at least 3 distinct tens groups (4 in Swiss Loto; on 1–50, 50 belongs to 41–50) while capping repeated ending digits (0–9) at 2 per grid. If no candidate satisfies both constraints within 1,000 tries (or due to locks), falls back to uniform random.",
+                "why": "Avoiding tight number clusters inside a single decade or ending in the same unit digit.",
+                "detailIntro": "This model draws uniform grids until finding one spanning at least 3 distinct tens groups (4 in Swiss Loto; on 1–50, 50 is grouped into 41–50) with at most 2 numbers sharing the same ending digit (0–9). After 1,000 failed attempts, it falls back to uniform random selection.",
+                "examples": [
+                  {
+                    "title": "Example 1 — 5 tens groups and 5 distinct endings",
+                    "desc": "Verified: one pick in every band (3, 14, 26, 38, 49) giving 5 distinct groups (≥ 3) and no repeated ending digits (3, 4, 6, 8, 9).",
+                    "grids": [
+                      [
+                        3,
+                        14,
+                        26,
+                        38,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — 5 tens groups with two matching endings allowed",
+                    "desc": "In [7, 17, 23, 35, 41], all 5 tens groups are covered and two numbers end in 7 (7 and 17), which meets the maximum of 2 repeated endings.",
+                    "grids": [
+                      [
+                        7,
+                        17,
+                        23,
+                        35,
+                        41
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — 4 tens groups and a repeated ending",
+                    "desc": "In [2, 8, 24, 34, 49], two numbers share 1–10 (2, 8), yet 4 groups are covered (≥ 3) and ending 4 appears twice (24, 34).",
+                    "grids": [
+                      [
+                        2,
+                        8,
+                        24,
+                        34,
+                        49
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Does not check total sum, odd/even balance, or consecutive runs. If locks or favorites make the profile impossible within 1,000 tries, it falls back to uniform random."
+              },
+              {
+                "icon": "👑",
+                "title": "Avoid popular choices",
+                "tier": "Pro",
+                "desc": "Avoid some common choices, such as dates.",
+                "principle": "Steer selection away from common calendar-date numbers (1–31) and reject sequences of 3 consecutive numbers.",
+                "mechanism": "Applies selection weights away from common calendar dates: weight 3.5 above 31, 1.0 for 13–31, and 0.45 for 1–12, while rejecting sequences of 3 consecutive numbers (up to 500 attempts). Only aims to reduce potential prize-sharing if others play dates, without changing draw odds.",
+                "why": "Favoring less commonly picked high numbers (> 31) to reduce theoretical prize sharing if your combination wins.",
+                "detailIntro": "Many players pick birthdays and months (1–12 and 1–31). This model assigns weight 3.5 above 31, 1.0 for 13–31, and 0.45 for 1–12, while rejecting grids containing 3 consecutive numbers.",
+                "examples": [
+                  {
+                    "title": "Example 1 — All picks above 31",
+                    "desc": "Every number (33, 36, 41, 45, 50) exceeds 31 (weight 3.5), completely avoiding calendar dates (1–31) with no 3 consecutive numbers.",
+                    "grids": [
+                      [
+                        33,
+                        36,
+                        41,
+                        45,
+                        50
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Majority > 31 with one mid-range number",
+                    "desc": "In [19, 33, 38, 44, 49], four numbers are > 31 alongside 19 (13–31, weight 1.0), showing ≤ 31 is down-weighted rather than banned.",
+                    "grids": [
+                      [
+                        19,
+                        33,
+                        38,
+                        44,
+                        49
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — Occasional low number still possible",
+                    "desc": "Here [11, 25, 34, 40, 47], 11 (weight 0.45) appears despite its low weight, with no 3 consecutive numbers, showing weighting is probabilistic.",
+                    "grids": [
+                      [
+                        11,
+                        25,
+                        34,
+                        40,
+                        47
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Never increases draw odds. Only aims at possibly sharing prizes less often if players favor dates—unmeasured against real ticket sales and narrower in games capped at 40 or 42."
+              }
+            ]
+          },
+          {
+            "name": "Advanced exploration",
+            "items": [
+              {
+                "icon": "🔄",
+                "title": "Gap near the average",
+                "tier": "Pro",
+                "desc": "Explore an experimental gap preference.",
+                "principle": "Exploratory model favoring numbers whose current absence is close to their historical mean interval.",
+                "mechanism": "Exploratory model that computes each number's historical mean interval (total draws ÷ frequency) and compares its current gap to that mean with a bell curve (1 + 3 × exp(−2.5 × (ratio − 1)²)). Weight peaks at 4 when gap matches the mean interval, dropping toward 1 for very short or very long absences.",
+                "why": "Testing an experimental gap-to-mean preference purely for exploration (real draws do not follow cycles).",
+                "detailIntro": "For each previously drawn number, this model computes its mean interval (total draws ÷ frequency) and compares its current gap to that mean. Weight peaks at 4 when gap ≈ mean interval, dropping back toward 1 for very short or very long gaps.",
+                "examples": [
+                  {
+                    "title": "Example 1 — Gaps near historical mean",
+                    "desc": "All 5 numbers (8, 16, 25, 36, 44) sit near a 1:1 ratio between current gap and fictitious average interval, near the peak weight of 4.",
+                    "grids": [
+                      [
+                        8,
+                        16,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 2 — Short-gap number still selectable",
+                    "desc": "In [8, 12, 25, 36, 44], number 12 (gap 1) remains selectable because minimum weight never drops below 1.",
+                    "grids": [
+                      [
+                        8,
+                        12,
+                        25,
+                        36,
+                        44
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "Example 3 — Contrast with « Long-absent »",
+                    "desc": "In [16, 25, 31, 36, 44], number 31 (huge gap 29, weight ~1.0) is NOT boosted here unlike Long-absent, because its gap is far above its past average.",
+                    "grids": [
+                      [
+                        16,
+                        25,
+                        31,
+                        36,
+                        44
+                      ]
+                    ]
+                  }
+                ],
+                "limits": "Purely exploratory: a past average interval is not a cycle. Numbers do not return on a schedule and retain identical odds regardless of gap.",
+                "fictitiousHistory": "In this fictitious 500-draw history: 8 (avg 10.0 / gap 10), 16 (9.6 / 10), 25 (10.4 / 9), 36 (10.0 / 11), and 44 (9.8 / 9) sit near ratio 1 (weight ~3.9–4.0); 12 (avg 10.0 / gap 1, weight ~1.4) is too recent and 31 (avg 10.0 / gap 29, weight ~1.0) is far past its average."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reduced-system": {
+      "title": "Master the verified reduced system",
+      "summary": "Cover a pool of 7 to 12 numbers with fewer grids than a full wheel, subject to a conditional main-number guarantee (Pro mode).",
+      "intro": "The Verified reduced system is a combinatorial tool in Pro mode (monthly or yearly). It builds a compact set of grids from an expanded pool of 7 to 12 numbers, guaranteeing a minimum match tier only if the winning numbers fall inside your chosen pool — without ever predicting or promising a win.",
+      "steps": {
+        "choose-guarantee": {
+          "title": "Enable the model and choose the guarantee",
+          "body": "Select \"Verified reduced system\" in the Generator to open its dedicated configuration panel:",
+          "bullets": [
+            "Strategy selector: enable \"Verified reduced system\" (included in Pro mode).",
+            "\"OPTIMAL\" badge and principle reminder: reduces the required grid count while mathematically verifying coverage.",
+            "Conditional match guarantee: pick Guarantee 4 (if all 5 winning numbers are in pool) or Guarantee 3 depending on your budget."
+          ],
+          "example": "With an 8-number EuroMillions pool and Guarantee 4, LotoExpert builds a verified system in just 5 grids.",
+          "callout": "Conditional guarantee",
+          "caption": "Selecting the Verified reduced system strategy and desired guarantee level."
+        },
+        "build-pool": {
+          "title": "Build your 7 to 12 number pool",
+          "body": "Define the starting group of main numbers for which the reduced system calculates coverage:",
+          "bullets": [
+            "\"System Numbers\" counter (e.g., 8/12) and \"Clear\" button to reset the selection.",
+            "Automatic model draw (\"Random\" + \"Draw\") and pool size slider between Min (7) and Max (12).",
+            "Interactive grid: tap numbers to add or remove them manually. For EuroMillions, remember to also pick your 2 stars right below before generating."
+          ],
+          "callout": "7 to 12 pool",
+          "caption": "Building an 8-number EuroMillions pool in the Verified reduced system panel."
+        },
+        "generate-validate": {
+          "title": "Generate, review, and play your reduced grids",
+          "body": "Run generation to instantly display the entire optimized system in the right panel:",
+          "bullets": [
+            "Portfolio summary: shows how many distinct numbers are covered (8 out of 50 here) and the overlap rate between grids.",
+            "Grid cards badged \"Verified reduced system\": each grid displays its profile score, parity, sum, and history check.",
+            "Per-grid actions: click \"Validate\", \"Analyze & Edit\", \"Copy\", or \"Delete\".",
+            "Global bottom action bar: create a ticket with \"Play\", copy all grids with \"Copy\", or reset with \"Delete all\"."
+          ],
+          "callout": "System ready",
+          "caption": "5 reduced EuroMillions grids generated, ready to review and save as a ticket.",
+          "bodyAndroid": "Launch generation and scroll down to inspect the complete verified reduced system:"
+        }
+      }
+    },
+    "statistics": {
+      "title": "Read statistics and charts",
+      "summary": "Explore the overview, 9 visual charts (2 in Free mode, 7 in Pro mode), and full rankings based on official history.",
+      "intro": "The Statistics screen brings together 9 interactive charts to observe the actual distribution of past draws: 2 are available in Free mode (Frequencies and Parity & Decades) and 7 are included in Pro mode (monthly or yearly).",
+      "steps": {
+        "choose-scope": {
+          "title": "Pick the lottery, data source, and read the overview",
+          "body": "At the top of the screen, set the analysis scope before exploring key metrics and the 9-chart bar:",
+          "bullets": [
+            "Lottery selector: pick your game (EuroMillions here; stars are analyzed since 27.09.2016 with 12 stars).",
+            "Draw source: switch between \"Official Draws\" and your own saved grids to compare your habits.",
+            "\"Overview\" card: covered period, total draws in database (2,009), average sum (Smart zone), and average even/odd split.",
+            "\"Visual Charts & Analytics\": the 9 chart tabs and the ℹ️ button (\"Understand this chart\") to read the dedicated guide."
+          ],
+          "example": "Inspect the 2,009 EuroMillions draws stored locally, with the average sum (127.7) calculated automatically.",
+          "callout": "Scope",
+          "caption": "EuroMillions selector, draw source, overview card, and 9-chart tab bar."
+        },
+        "read-charts": {
+          "title": "Analyze parity and decades at a glance",
+          "body": "The \"Parity & Decades\" tab (included in Free mode) shows the overall distribution across historical draws:",
+          "bullets": [
+            "Active \"Parity & Decades\" tab: switch between charts in one click (2 Free charts and 7 Pro charts).",
+            "\"Parity\" donut: shows the share of odd/even profiles (e.g., 3O/2E and 2O/3E dominate historical draws).",
+            "\"Decades\" bars: compares cumulative draw share by range (1–10, 11–20, 21–30, 31–40, 41–50)."
+          ],
+          "androidTip": "Rotate your device to landscape for a wider chart layout.",
+          "windowsTip": "Take advantage of the wide screen to view both the donut and decade bars side by side.",
+          "callout": "Charts",
+          "caption": "Parity donut and decade breakdown on EuroMillions history."
+        },
+        "compare-pool": {
+          "title": "Split main numbers / stars and read the ranking",
+          "body": "Below the charts, the \"Frequencies and ranking\" section details each number with its exact appearance count:",
+          "bullets": [
+            "\"Number pool\" selector: inspect main numbers (1–50) and EuroMillions stars (1–12) separately.",
+            "\"Frequencies and ranking\" header: expandable/collapsible to focus on the detailed tables.",
+            "Detailed ranking: sort by \"Most drawn\", \"Least drawn\", or overdue gaps with a visual bar, percentage, and exact count (e.g., 231×)."
+          ],
+          "callout": "Ranking",
+          "caption": "Pool selector, ranking sort order, and detailed absolute frequencies."
+        }
+      },
+      "catalog": {
+        "title": "The 9 analysis charts",
+        "intro": "Below are all 9 charts available in LotoExpert: 2 included in Free mode and 7 reserved for Pro mode (monthly or yearly). Click the explanation button to view the full in-app help and screenshot.",
+        "contextNote": "The Numbers / Stars selector adapts the analysis to bonus numbers (Bonus Numbers / Chance / Stars). In Settings, you can also hide or reorder the charts displayed on Statistics.",
+        "labels": {
+          "understand": "Understand this chart"
+        },
+        "groups": [
+          {
+            "name": "Charts included in Free mode (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Number Frequency Histogram",
+                "tier": "Free",
+                "desc": "Review draw counts for each individual ball over your selected observation window.",
+                "shot": "guide/win-stat-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Review draw counts for each individual ball over your selected observation window."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Gold bars: Most frequent numbers (\"Hot\").",
+                      "🔵 Cyan bars: Least frequent numbers (\"Cold\").",
+                      "➖ Dashed line: Theoretical expected average.",
+                      "👆 Touch any bar to view the exact draw count and percentage."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Toggle observation filters (80 draws, 1 year, all history) to distinguish short-term trends from long-term baselines."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🍩",
+                "title": "Parity & Decades Balance",
+                "tier": "Free",
+                "desc": "Visualize the overall proportion of draws by parity pattern (odd/even) and decade slices.",
+                "shot": "guide/win-stat-chart-balance",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Visualize the overall proportion of draws by parity pattern (odd/even) and decade slices."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Donut ring: Historical percentages of parity splits (e.g. 3 Odd / 2 Even vs 5 Even / 0 Odd).",
+                      "📊 Decade histogram: Cumulative volume by groups of ten (1-9, 10-19, 20-29...)."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "This chart shows that extreme draws (e.g. all even numbers or all numbers in the same decade) represent less than 3% of history."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Advanced charts in Pro mode (7)",
+            "items": [
+              {
+                "icon": "🔥",
+                "title": "Lottery Grid Heat Map",
+                "tier": "Pro",
+                "desc": "Instantly gauge the statistical temperature of the entire lottery drum on a single visual matrix.",
+                "shot": "guide/win-stat-chart-heatmap",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Instantly gauge the statistical temperature of the entire lottery drum on a single visual matrix."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟦 Ice blue: Cold numbers (rarely drawn).",
+                      "🟩 Green / Cyan: Balanced average frequency.",
+                      "🟧 Amber orange: Frequent and active numbers.",
+                      "🟥 Fiery red: Top performer numbers.",
+                      "🔢 Each cell: Number on top, total draw count on bottom.",
+                      "🟣 Purple border: Highlights your selected grid numbers."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "The heat map is the fastest tool to spot neglected or over-represented sections of the drum."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Draw Sums & Equilibrium Zone",
+                "tier": "Pro",
+                "desc": "Observe the chronological evolution of draw totals event by event.",
+                "shot": "guide/win-stat-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Observe the chronological evolution of draw totals event by event."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Timeline curve: Sum of numbers for the last 80 draws.",
+                      "🟩 Green central band: The ideal equilibrium zone containing nearly 70% of historical draws.",
+                      "🔴 Outlier points: Exceptional draws with unusually low or high sums."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Notice how strongly the curve pulls back toward the green band: sum anomalies rarely persist across consecutive draws."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🎯",
+                "title": "Number Timeline & Intervals",
+                "tier": "Pro",
+                "desc": "Examine the drawing rhythm and rest intervals of a specific number over time.",
+                "shot": "guide/win-stat-chart-timeline",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Examine the drawing rhythm and rest intervals of a specific number over time."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📍 Impact points: Each specific draw where the number appeared.",
+                      "📏 Interval bars: Number of missed draws between consecutive appearances.",
+                      "🏷️ Indicators: Current gap, average historical gap, and record absence."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Identify whether a number tends to appear in tight clusters (\"bursts\") or follows longer spacing cycles."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "👥",
+                "title": "Number Pairs & Co-occurrences",
+                "tier": "Pro",
+                "desc": "Discover which number pairs have been drawn together most frequently throughout lottery history.",
+                "shot": "guide/win-stat-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Discover which number pairs have been drawn together most frequently throughout lottery history."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "👥 Ranked list: Top pairs sorted in descending order of common draws.",
+                      "📊 Horizontal bars: Co-occurrence percentage relative to total analyzed draws.",
+                      "👆 Touch any pair for detailed joint statistics."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Leveraging recurring pairings is a proven method for designing reduced wheels and persistent grids."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Overdue Numbers (Current Gap vs Record)",
+                "tier": "Pro",
+                "desc": "Rank every number in the game by its current absence duration compared to its all-time record gap.",
+                "shot": "guide/win-stat-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Rank every number in the game by its current absence duration compared to its all-time record gap."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Green bars: Standard gap (drawn recently).",
+                      "🟠 Orange bars: Moderate delay (50% to 80% of record absence).",
+                      "🔴 Red bars: Critical delay (>80% of all-time record absence).",
+                      "➖ Gold reference marker: All-time max absence recorded for that ball."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Past delays do not guarantee a future draw, but tracking record gaps helps anticipate statistical reversion to the mean."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔟",
+                "title": "Ending Digits Distribution (0 to 9)",
+                "tier": "Pro",
+                "desc": "Observe the distribution of last digits (units 0 through 9) across all historical draws.",
+                "shot": "guide/win-stat-chart-endings",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Observe the distribution of last digits (units 0 through 9) across all historical draws."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Purple bars: Actual historical count for each ending digit (...0, ...1, ...9).",
+                      "🟢 Green tick marks: Theoretical reference based on drum size (e.g. in 1-49, ending 0 has 4 balls = 8.16%, others have 5 = 10.2%).",
+                      "👆 Touch any bar to compare observation with the theoretical benchmark."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Avoid grids where all numbers share the same ending digit (e.g. 3, 13, 23, 33, 43)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📐",
+                "title": "Draw Spread (Max - Min)",
+                "tier": "Pro",
+                "desc": "Measure total numerical dispersion of each draw (difference between highest and lowest ball drawn).",
+                "shot": "guide/win-stat-chart-spread",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Measure total numerical dispersion of each draw (difference between highest and lowest ball drawn)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📈 Timeline curve: Spread over the last 80 draws.",
+                      "🟩 Green band: Recommended ideal range where most natural draws land (e.g. 28 to 44).",
+                      "⚠️ High / low spikes: Atypical draws clustered in one half or spread to extreme bounds."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Keeping your grid's spread within the green band guarantees a natural dispersion across the entire slip."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checker": {
+      "title": "Check a combination",
+      "summary": "Test your numbers against official history, explore the visual audit, and directly edit any grid sent from the Generator.",
+      "intro": "Before or after playing, the Checker compares your combination against past draws and offers an interactive visual audit (2 charts in Free mode, 7 advanced charts in Pro mode). You can also launch it directly from any generated grid.",
+      "steps": {
+        "enter-grid": {
+          "title": "Enter a grid and run the analysis",
+          "body": "Choose your lottery, then build your full combination on the interactive grid:",
+          "bullets": [
+            "Lottery selector and interactive grid: pick EuroMillions, then 5 main numbers (1–50) and 2 stars (1–12).",
+            "\"Check history\" button: enabled once your selection is complete (5/5 and 2/2) to run the comparison instantly.",
+            "\"Auto-analysis\" toggle: refreshes the report and charts automatically as soon as the grid is complete."
+          ],
+          "example": "For EuroMillions, choose 5 numbers from 1 to 50 and 2 stars from 1 to 12.",
+          "callout": "Quick entry",
+          "caption": "Complete EuroMillions selection (5/5 and 2/2), check button, and visual audit tabs."
+        },
+        "past-matches": {
+          "title": "Read the complete historical report",
+          "body": "The \"Historical report\" panel immediately checks your grid across all stored official draws:",
+          "bullets": [
+            "\"Historical report\" header: expandable or collapsible to keep the screen tidy while editing.",
+            "Instant verdict: tells you whether the 5-number combination has ever been drawn and summarizes matches across the 2,009 official draws.",
+            "Breakdown by tier and exact dates: lists past matches (5, 4, or 3 numbers, with or without stars) and displays each matching draw date."
+          ],
+          "callout": "History",
+          "caption": "Detailed historical report with overall verdict, tier matches, and exact dates."
+        },
+        "audit-gauges": {
+          "title": "Explore the visual audit and swap a number",
+          "body": "The Visual Audit & Statistical Benchmarking compares your grid to history (Frequencies and Parity in Free mode; 7 more charts in Pro mode) and lets you swap a number live:",
+          "bullets": [
+            "\"Numbers / Stars\" toggle and sort: inspect main numbers or stars in numeric order or descending frequency.",
+            "Interactive chart: your 5 numbers are highlighted in purple against the historical average (drag or tap to swap).",
+            "\"Replace this number\" button: immediately applies the swap chosen in the dropdown selectors above."
+          ],
+          "androidTip": "Scroll down below the grid to view the full visual audit.",
+          "windowsTip": "The replacement selectors and interactive chart appear side by side with your combination.",
+          "callout": "Visual audit",
+          "caption": "Frequency audit chart with highlighted numbers and quick replacement tool."
+        },
+        "from-generator": {
+          "title": "Open a grid directly from the Generator",
+          "body": "To check or fine-tune a freshly generated grid without re-typing it, open the Checker straight from its card in the Generator:",
+          "bullets": [
+            "Generated grid card (#3 here): locate the grid you want to inspect or refine in the right panel.",
+            "Quick history preview: shows immediately if the main combination was ever drawn and how many 5, 4, or 3 number matches exist.",
+            "\"Analyze & Edit\" button: opens that grid directly in the Checker in a session linked to the Generator."
+          ],
+          "callout": "From Generator",
+          "caption": "\"Analyze & Edit\" button on a generated EuroMillions grid."
+        },
+        "return-to-generator": {
+          "title": "Confirm your edits and return to the Generator",
+          "body": "When the Checker is opened from the Generator, a safe editing mode lets you test changes before applying them:",
+          "bullets": [
+            "Linked session banner: reminds you which grid and lottery are being edited (\"#1 • EuroMillions — Check & Edit from Generator\").",
+            "\"✓ Confirm & Return\" button: replaces the grid in the Generator with your updated combination.",
+            "\"‹ Return to generator without applying\" button: discards your tests and keeps the original grid untouched."
+          ],
+          "callout": "Round trip",
+          "caption": "Linked Generator session with top banner, swap chart, and return buttons."
+        }
+      },
+      "catalog": {
+        "title": "The 9 visual audit charts",
+        "intro": "Below are all 9 audit charts available in the Checker: 2 included in Free mode (Frequencies and Parity) and 7 reserved for Pro mode (monthly or yearly). Open any card to view its dedicated screenshot and full in-app explanation.",
+        "contextNote": "By default, 5 audit charts are shown in the Checker. You can toggle all 9 charts anytime under Settings → Lotteries → Audit Charts.",
+        "labels": {
+          "understand": "Understand this chart"
+        },
+        "groups": [
+          {
+            "name": "Audit charts included in Free mode (2)",
+            "items": [
+              {
+                "icon": "📊",
+                "title": "Frequencies (1 to N)",
+                "tier": "Free",
+                "desc": "Position your selected numbers against the overall game frequency distribution.",
+                "shot": "guide/win-checker-chart-frequency",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Position your selected numbers against the overall game frequency distribution."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟡 Gold bars: High frequency numbers (\"Hot\").",
+                      "🔵 Cyan bars: Low frequency numbers (\"Cold\").",
+                      "🟣 Neon purple outline: Highlights the numbers in your current selection.",
+                      "➖ Midline: Theoretical expected average if all balls were drawn equally."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Natural winning draws usually contain a healthy blend of frequent and less frequent numbers.",
+                      "⚠️ Past frequencies do not change the probabilities of the next draw."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚖️",
+                "title": "Parity Donut",
+                "tier": "Free",
+                "desc": "Check odd/even parity and numerical decade spread across your combination.",
+                "shot": "guide/win-checker-chart-parity",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Check odd/even parity and numerical decade spread across your combination."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🍩 Parity donut ring: Historical distribution of odd/even splits. A purple dot marks your grid.",
+                      "📊 Horizontal decade bars: Breakdown by groups of ten (1-9, 10-19, 20-29...). Purple puces show how many of your numbers occupy each decade."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Favor balanced splits (2 Even / 3 Odd or 3 Even / 2 Odd) and spread your numbers across at least 3 to 4 distinct decades."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Advanced audit charts in Pro mode (7)",
+            "items": [
+              {
+                "icon": "🎯",
+                "title": "6-Axis Statistical Radar",
+                "tier": "Pro",
+                "desc": "Assess your grid's overall statistical balance across 6 key metrics simultaneously (Odd/Even, Decades, Sum, Gaps, Consecutive Runs, and Dispersion).",
+                "shot": "guide/win-checker-chart-radar",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Assess your grid's overall statistical balance across 6 key metrics simultaneously (Odd/Even, Decades, Sum, Gaps, Consecutive Runs, and Dispersion)."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟩 Dark green background polygon: The optimal profile of a historically balanced draw.",
+                      "🔷 Plotted colored shape: Your current selection, scoring each axis.",
+                      "🕸️ Concentric web rings (25%, 50%, 75%, 100%): Compliance scale.",
+                      "👆 Touch any axis to reveal exact metrics comparing your grid to the recommended benchmark."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Aim for an open, well-rounded shape. An axis collapsing toward center (0) indicates a significant imbalance (e.g. all even numbers or multiple consecutive numbers)."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🔔",
+                "title": "Distribution of sums",
+                "tier": "Pro",
+                "desc": "Ensure the total sum of your numbers falls within the Gaussian bell curve where most winning draws occur.",
+                "shot": "guide/win-checker-chart-sums",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Ensure the total sum of your numbers falls within the Gaussian bell curve where most winning draws occur."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔔 Gray bell curve: Normal probability distribution of all possible sums.",
+                      "🟩 Shaded green area (\"Ideal Zone\"): Sweet spot accounting for ~70% of historical winning draws.",
+                      "📍 Vertical marker: Your grid. Green (\"Ideal\") inside the zone, red (\"Extreme\") outside."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Stay inside the green bell curve. Grids with tiny sums (e.g. 1-2-3-4-5) or huge sums have minimal combined probability."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🕸️",
+                "title": "Pair Affinity Network",
+                "tier": "Pro",
+                "desc": "Analyze historical co-occurrence between each pair of numbers within your selection.",
+                "shot": "guide/win-checker-chart-pairs",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Analyze historical co-occurrence between each pair of numbers within your selection."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Purple circles: Your grid numbers arranged in a circular ring.",
+                      "🟧 Thick gold lines: High affinity pairs (numbers drawn together very frequently).",
+                      "🟩 Emerald green lines: Solid, regular co-occurring pairs.",
+                      "⚪ Subtle gray lines: Neutral or yet-unseen pairs.",
+                      "👆 Touch any line to display the exact number of shared draws and joint occurrence percentage."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "A robust combination balances proven pairings with fresh combinations without over-indexing on a single duo."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⚡",
+                "title": "Dynamics & Recent Momentum",
+                "tier": "Pro",
+                "desc": "Measure recent drawing frequency for each number compared to its long-term historical baseline.",
+                "shot": "guide/win-checker-chart-momentum",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Measure recent drawing frequency for each number compared to its long-term historical baseline."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🔵 Top blue bar: Overall historical drawing frequency.",
+                      "🟢/🟠 Bottom dynamic bar: Recent frequency. Green indicates accelerating momentum (\"Hot / Trending\"), orange indicates cooling activity (\"Cold / Lags\").",
+                      "🏷️ Right status badge: Quick diagnostic (\"Trending\", \"Neutral\", \"Cold\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Combine numbers with strong recent momentum alongside steady performers to avoid cold streaks."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "⏳",
+                "title": "Number Delay Barometer",
+                "tier": "Pro",
+                "desc": "Track how long each selected number has been absent relative to its historical absence habits.",
+                "shot": "guide/win-checker-chart-gaps",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Track how long each selected number has been absent relative to its historical absence habits."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟢 Green bar: Standard gap (recently drawn or within typical cycle).",
+                      "🟠 Orange bar: Moderate delay (exceeding normal cadence).",
+                      "🔴 Red bar: Critical delay (approaching or exceeding historical record absence).",
+                      "➖ Gold dashed marker: All-time historical record gap for this number."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Avoid building a grid made entirely of critical red delay numbers: simultaneous record departures are statistically very rare."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "📈",
+                "title": "Historical Hits Timeline",
+                "tier": "Pro",
+                "desc": "Check whether your combination or significant subsets (2, 3, 4, 5 matching numbers) have appeared in past draws.",
+                "shot": "guide/win-checker-chart-hits",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Check whether your combination or significant subsets (2, 3, 4, 5 matching numbers) have appeared in past draws."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "📅 Horizontal timeline: From oldest draws on the left to latest on the right.",
+                      "🟡 Gold bars: Past draws sharing 5 or 6 numbers (near-perfect match).",
+                      "🔴 Red bars: Past draws sharing 4 numbers.",
+                      "🟠 Orange bars: Past draws sharing 3 numbers.",
+                      "🔵 Cyan bars: Past draws sharing 2 numbers.",
+                      "👆 Touch any bar to view the draw date and the exact matching numbers."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "A full 5 or 6-number jackpot combination has almost never repeated identically in national lottery history."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              },
+              {
+                "icon": "🧭",
+                "title": "Ticket Spatial Dispersion",
+                "tier": "Pro",
+                "desc": "Visualize the geometric layout of your numbers directly on the physical lottery playslip.",
+                "shot": "guide/win-checker-chart-spatial",
+                "detailBlocks": [
+                  {
+                    "heading": "🎯 PURPOSE",
+                    "paragraphs": [
+                      "Visualize the geometric layout of your numbers directly on the physical lottery playslip."
+                    ],
+                    "bullets": []
+                  },
+                  {
+                    "heading": "🎨 VISUAL ELEMENTS",
+                    "paragraphs": [],
+                    "bullets": [
+                      "🟣 Purple cells: Your selected numbers marked on the playslip.",
+                      "🎯 Center gold bullseye: The geometric center of gravity (barycenter) of your selection.",
+                      "🟡 Gold dashed circle: Overall dispersion radius across the slip.",
+                      "🏷️ Top diagnostic badge: Layout assessment (e.g. \"Balanced Layout\" or \"Overclustered\")."
+                    ]
+                  },
+                  {
+                    "heading": "💡 TIP",
+                    "paragraphs": [
+                      "Avoid dense clusters in a single corner or obvious geometrical shapes (lines, diagonals) frequently overplayed by the public."
+                    ],
+                    "bullets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "tickets": {
+      "title": "Track your tickets and wins",
+      "summary": "Save your played grids, monitor your stakes, net balance, multi-device sync, and detected prizes.",
+      "intro": "The Tickets module centralizes your played tickets, syncs them across your devices (up to 3 with a signed-in account), and automatically compares them against available official results. Only the official operator receipt is valid for prize payout.",
+      "steps": {
+        "save-ticket": {
+          "title": "Save a ticket from the Generator",
+          "body": "Validate your favorite grids in the Generator, then save them as a ticket to automatically track the matching draw:",
+          "bullets": [
+            "Validation counter (\"3/5 validated\"): confirms at the top right how many grids are ready to play.",
+            "\"✓ Validated\" badge (and \"Validate\" button): marks which grids to include in your ticket.",
+            "\"Play\" action bar button: creates the ticket tied to the right EuroMillions draw and ticket price."
+          ],
+          "example": "Add your EuroMillions grids for the Tuesday or Friday draw in seconds.",
+          "callout": "Play button",
+          "caption": "Validating and saving grids from the Generator."
+        },
+        "track-status": {
+          "title": "Review stakes, net balance, alerts, and filters",
+          "body": "The Tickets & Wins screen summarizes your full budget tracking and ticket sync status:",
+          "bullets": [
+            "\"Tickets & Wins\" header: cloud sync status, \"+ New ticket\" button, and manual refresh.",
+            "4 budget metrics: Total wagered, Collected winnings, Net balance, and Return rate calculated automatically.",
+            "\"2 prizes detected\" alert banner: highlights wins to review with the \"Action required\" badge (push alerts available in Pro mode).",
+            "Game / status filters and \"Auto-collapse\": filter by \"All games\" or \"Unclaimed wins\" and auto-collapse open cards."
+          ],
+          "callout": "Budget tracking",
+          "caption": "Tickets & Wins dashboard with metrics, prize alert, and filters."
+        },
+        "check-prizes": {
+          "title": "Verify and claim a detected prize",
+          "body": "Expand a winning ticket to compare every number against the official draw before confirming the win after checking your paper or operator receipt:",
+          "bullets": [
+            "Winning EuroMillions ticket card: official draw date, drawn combination, and \"Official win: 10.80 €\" badge.",
+            "Expanded grid with green matches: winning numbers and stars highlighted alongside the tier reached (\"Tier 9 (3 + 1★)\").",
+            "\"Claim\" button: records the win in your budget stats only after checking your official receipt.",
+            "Quick actions: \"Replay winning numbers\", \"Copy\", \"Delete\", and \"Clear finished\" at the bottom to keep your history clean."
+          ],
+          "callout": "Detected wins",
+          "caption": "Expanded winning EuroMillions ticket with green matches, tier reached, and quick actions."
+        }
+      }
+    },
+    "draws": {
+      "title": "Browse draw history",
+      "summary": "Explore official draws stored locally, filter by year, and sync or add a draw from the ⋮ menu.",
+      "intro": "The Draws section stores official results on your device for fast offline browsing, with instant alerts whenever one of your tickets matches a prize.",
+      "steps": {
+        "browse-history": {
+          "title": "Browse the latest official results",
+          "body": "Select your lottery to view the most recent draws, any detected prizes, and quick stats for every combination:",
+          "bullets": [
+            "Draw counter (\"105 / 2009 draws\"): shows how many results are displayed out of the full local history.",
+            "Lottery selector (EuroMillions): switch games and spot the alert banner above if any wins need review.",
+            "\"Latest draw\" card: date, \"Prize won! (10.80 €)\" badge when a ticket matches, 5 main numbers, and 2 stars.",
+            "\"Σ • odd\" indicators and trash icon: total sum, odd number count, and individual draw deletion."
+          ],
+          "example": "Each EuroMillions row shows the date, 5 main numbers, 2 stars, and a ticket icon whenever you played that draw.",
+          "callout": "Latest draw",
+          "caption": "Chronological EuroMillions draw history with prize alert, sum, parity, and actions."
+        },
+        "filter-period": {
+          "title": "Filter by period or year",
+          "body": "Open the period filter to narrow the list and quickly jump to a specific draw:",
+          "bullets": [
+            "Filter button (\"Last 365 days\"): opens the \"Year\" dialog to pick your date range.",
+            "Active option (\"Last 365 days ✓\"): displays the rolling last year by default.",
+            "Year selector (2026, 2025, 2024…): browse any specific year of official draw history instantly."
+          ],
+          "callout": "Year filter",
+          "caption": "Filter dialog for rolling period or specific year."
+        },
+        "sync-manual": {
+          "title": "Sync, add, or purge draws",
+          "body": "The options menu (⋮) in the top right groups every local database action for the active lottery:",
+          "bullets": [
+            "\"⋮\" options button: opens the context menu for the selected game (EuroMillions here).",
+            "\"Add draw\": manually record a result if you want to test it immediately offline.",
+            "\"Synchronize\" and \"Purge\": fetch the latest official published results or reset the local history for the selected game."
+          ],
+          "callout": "⋮ Menu",
+          "caption": "EuroMillions options menu: Add draw, Synchronize, and Purge."
+        }
+      }
+    },
+    "account-sync": {
+      "title": "Account, sync & notifications",
+      "summary": "Sync your tickets across 3 devices, manage optional alerts, and back up your data to JSON.",
+      "intro": "A LotoExpert account is completely optional in Free mode, but it unlocks multi-device sync (up to 3 Android and Windows devices) along with cloud ticket tracking and optional alerts.",
+      "steps": {
+        "create-account": {
+          "title": "Access your account and secure your session",
+          "body": "From Settings → Data, sign in to your LotoExpert account to share your tickets and active Pro access across Windows and Android:",
+          "bullets": [
+            "\"💾 Data\" sub-tab: centralizes your account, authorized devices, local database, and backups.",
+            "\"Account & Multi-Device License\" card: displays your signed-in address (example@lotoexpert.app), active Pro status, and \"Restore purchases\" / \"Refresh\" buttons.",
+            "\"Biometric Sign-In\" switch: protects access to your account using fingerprint or facial recognition."
+          ],
+          "callout": "Account & Pro",
+          "caption": "Settings → Data: signed-in account, Pro status, and biometric sign-in."
+        },
+        "manage-devices": {
+          "title": "Manage up to 3 authorized devices",
+          "body": "Your account works simultaneously on up to 3 devices (Android and Windows) with remote session control:",
+          "bullets": [
+            "\"Authorized Devices (2 / 3)\" counter: shows how many slots are currently used on your account.",
+            "Connected device list: highlights the current device (\"Windows PC (example)\") and lets you sign out another device (\"Android smartphone (example)\") at any time.",
+            "\"Manage notifications\" button: opens the dedicated alert preferences and account history screen."
+          ],
+          "callout": "Up to 3 devices",
+          "caption": "Authorized devices list (2 / 3), remote sign-out, and notification shortcut.",
+          "bulletsAndroid": [
+            "Current device (\"This device\"): shows your Android phone and the date of the last sync.",
+            "Other connected device (\"Windows PC (example)\"): tap \"Remove\" to revoke its access remotely.",
+            "\"Manage notifications\" button: opens the dedicated screen for alert preferences and account history."
+          ]
+        },
+        "notifications": {
+          "title": "Configure notifications and view history",
+          "body": "Alerts are completely optional and synced across your entire account:",
+          "bullets": [
+            "PC / Android note: on Windows, settings apply account-wide, populate the history below, and trigger push notifications on your connected Android phones.",
+            "6 alert categories: Account security, Prize alerts — Pro, Community wins, Mega jackpots, Draw results, and Draw reminders.",
+            "\"Save\" button: stores your choices (Android push alerts never include played numbers or email addresses)."
+          ],
+          "androidTip": "Android push notifications (FCM) warn you about a detected prize (Pro) or a security sign-in, without ever including played numbers or your email in the message.",
+          "windowsTip": "On Windows, history keeps the last 50 alerts from the past 30 days without displaying prize amounts.",
+          "callout": "Notifications",
+          "caption": "Notifications screen showing the 6 alert categories and account history.",
+          "bulletsAndroid": [
+            "\"Android permission: granted\" status: confirms that the system allows push alerts even when the app is closed.",
+            "6 toggleable alert categories: Account security, Prize alerts — Pro, Community wins, Mega jackpots, Draw results, and Draw reminders.",
+            "\"Save\" button: stores your choices (Android push alerts never include played numbers or your email address)."
+          ]
+        },
+        "notifications-backup": {
+          "title": "Import draws and export a JSON backup",
+          "body": "At the bottom of the Data tab, you keep full control over your local files and personal backups:",
+          "bullets": [
+            "\"Manual Import (CSV / JSON)\": import older draw archives per game using the built-in format guide.",
+            "\"Data & Backup\" section: back up your tickets and favorites to a local JSON file to switch devices with peace of mind.",
+            "\"Export\" and \"Restore\" buttons: create or reload your JSON backup at any time (irreversible \"Danger Zone\" actions stay separated below)."
+          ],
+          "windowsTip": "On Windows, your tickets sync automatically when the app opens and can also be exported to JSON.",
+          "callout": "Backups",
+          "caption": "CSV/JSON import, JSON backup & restore, and separate danger zone."
+        }
+      }
+    },
+    "pro-faq": {
+      "title": "Free & Pro mode (monthly / yearly)",
+      "summary": "Understand the differences between Free mode and Pro monthly or yearly subscriptions (7 free days the first time on yearly).",
+      "intro": "LotoExpert offers a free Free mode for essential tools and a paid Pro mode as a monthly or yearly subscription. The yearly plan may offer 7 free days the first time before automatic paid subscription (cancelable before the end of the 7 days in Google Play Store or Microsoft Store).",
+      "steps": {
+        "free-vs-pro": {
+          "title": "Free mode vs Pro mode",
+          "body": "Choose freely between Free mode and Pro access depending on your analysis and tracking needs:",
+          "bullets": [
+            "Included in Free mode: Grid Checker, Official Draws, Tickets, core Statistics (Frequencies and Parity & Decades), and basic visual audit.",
+            "Advanced Pro features: all 10 advanced strategies (including Verified reduced system), the 7 advanced charts in Statistics and Checker, plus prize push alerts.",
+            "\"Signed in ★ PRO\" banner: automatically recognizes your active Pro access across your authorized devices (up to 3 Android and Windows devices)."
+          ],
+          "callout": "Free & Pro",
+          "caption": "Home screen highlighting Free modules, the Generator, and the Signed in ★ PRO banner.",
+          "bulletsAndroid": [
+            "Modules included in Free: Grid Checker, Official Draws, Tickets, and core Statistics (Frequencies and Parity & Decades).",
+            "Advanced Pro features: all 10 advanced strategies (including the Verified reduced system), all 7 advanced charts in Statistics and Checker, and prize push alerts.",
+            "Bottom navigation bar (\"More\" → Settings → Data): check your account status and active Pro access across up to 3 Android and Windows devices."
+          ]
+        },
+        "pass-and-trial": {
+          "title": "Monthly or yearly with 7 free days the first time",
+          "body": "Check your subscription status and manage your devices from Settings → Data:",
+          "bullets": [
+            "\"PRO LICENSE ACTIVE\" status: shows that your monthly or yearly plan is active (the yearly plan may offer 7 free days the first time before switching automatically to a paid subscription).",
+            "\"Restore purchases\" and \"Refresh\" buttons: instantly sync your Pro entitlement from Google Play Store or Microsoft Store.",
+            "\"Authorized Devices (2 / 3)\": use the same subscription on up to 3 Android and Windows devices; manage or cancel from your store before the 7 days end."
+          ],
+          "androidTip": "Subscription management and cancellation (including during the 7 free days) are handled directly in Google Play Store.",
+          "windowsTip": "Subscription management and cancellation (including during the 7 free days) are handled directly in the Microsoft Store.",
+          "callout": "Settings",
+          "caption": "Settings → Data: active Pro license, restore purchases, and authorized devices."
+        }
+      },
+      "faq": [
+        {
+          "q": "Do I need an account to use LotoExpert?",
+          "a": "No. In Free mode, you can use the generator (Random, Balanced profile, and manual entry), draw history, and core statistics locally without an account. An account is only required for multi-device sync and cloud features."
+        },
+        {
+          "q": "How do the 7 free days on the yearly plan work?",
+          "a": "The first time you subscribe to the yearly plan, you may receive 7 free days. If you do not cancel before the end of the 7 days in Google Play Store or Microsoft Store, the yearly subscription begins automatically."
+        },
+        {
+          "q": "Does LotoExpert increase the chances of winning?",
+          "a": "No… and Yes. No strictly from a mathematical draw standpoint: every official draw is independent and purely random; all valid combinations keep the exact same mathematical probability of being drawn, with zero prediction or guarantee of winning. And Yes in terms of how well you organize and build your grids: with the Checker and Visual Audit, you avoid combinations already drawn identically or highly atypical patterns (long sequences, all even/odd, extreme sums); with Statistics and Balanced profile, you align your grids with the distributions most commonly seen in history (parity, decades, spread); with Avoid popular choices and Portfolio diversity, you skip overplayed patterns (calendar dates 1–31, reducing the theoretical risk of splitting a prize) and eliminate duplicate overlaps across your grids; with the Verified reduced system (Pro), you cover a larger pool of 7 to 12 numbers on a smaller budget, provided the winning numbers fall inside your pool; and finally, ticket tracking automatically checks official results so you never miss a prize to verify on your official receipt."
+        },
+        {
+          "q": "Can I use the same subscription on Android and Windows?",
+          "a": "Yes. When signed in to the same LotoExpert account, your active Pro access is recognized on your authorized devices (up to 3 devices)."
+        },
+        {
+          "q": "Do saved tickets replace the official receipt?",
+          "a": "Never. LotoExpert is a personal tracking tool; only the receipt issued by the official lottery operator is valid for claiming a prize."
+        }
+      ]
+    }
+  }
+}

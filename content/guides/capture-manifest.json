@@ -1,0 +1,914 @@
+{
+  "version": 1,
+  "schemaVersion": 2,
+  "appPackageReference": "YvanF1.LotoExpert 1.1.13.0",
+  "theme": "light",
+  "totalUniqueCapturesPerLang": 47,
+  "outputDirTemplate": "assets/{lang}/guide",
+  "obsoleteFiles": [
+    "win-settings.webp"
+  ],
+  "languages": [
+    {
+      "lang": "fr",
+      "locale": "fr-FR",
+      "regionalGame": "EuroMillions",
+      "placeholderEmail": "exemple@lotoexpert.app",
+      "placeholderWindowsDevice": "PC Windows (exemple)",
+      "placeholderAndroidDevice": "Smartphone Android (exemple)"
+    },
+    {
+      "lang": "en",
+      "locale": "en-GB",
+      "regionalGame": "EuroMillions",
+      "placeholderEmail": "example@lotoexpert.app",
+      "placeholderWindowsDevice": "Windows PC (example)",
+      "placeholderAndroidDevice": "Android Smartphone (example)"
+    },
+    {
+      "lang": "es",
+      "locale": "es-ES",
+      "regionalGame": "EuroMillions",
+      "placeholderEmail": "ejemplo@lotoexpert.app",
+      "placeholderWindowsDevice": "PC Windows (ejemplo)",
+      "placeholderAndroidDevice": "Smartphone Android (ejemplo)"
+    },
+    {
+      "lang": "pt",
+      "locale": "pt-PT",
+      "regionalGame": "EuroMillions",
+      "placeholderEmail": "exemplo@lotoexpert.app",
+      "placeholderWindowsDevice": "PC Windows (exemplo)",
+      "placeholderAndroidDevice": "Smartphone Android (exemplo)"
+    },
+    {
+      "lang": "de",
+      "locale": "de-DE",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "beispiel@lotoexpert.app",
+      "placeholderWindowsDevice": "Windows-PC (Beispiel)",
+      "placeholderAndroidDevice": "Android-Smartphone (Beispiel)"
+    },
+    {
+      "lang": "it",
+      "locale": "it-IT",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "esempio@lotoexpert.app",
+      "placeholderWindowsDevice": "PC Windows (esempio)",
+      "placeholderAndroidDevice": "Smartphone Android (esempio)"
+    },
+    {
+      "lang": "da",
+      "locale": "da-DK",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "eksempel@lotoexpert.app",
+      "placeholderWindowsDevice": "Windows-pc (eksempel)",
+      "placeholderAndroidDevice": "Android-smartphone (eksempel)"
+    },
+    {
+      "lang": "sv",
+      "locale": "sv-SE",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "exempel@lotoexpert.app",
+      "placeholderWindowsDevice": "Windows-dator (exempel)",
+      "placeholderAndroidDevice": "Android-mobil (exempel)"
+    },
+    {
+      "lang": "no",
+      "locale": "no-NO",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "eksempel@lotoexpert.app",
+      "placeholderWindowsDevice": "Windows-PC (eksempel)",
+      "placeholderAndroidDevice": "Android-telefon (eksempel)"
+    },
+    {
+      "lang": "pl",
+      "locale": "pl-PL",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "przyklad@lotoexpert.app",
+      "placeholderWindowsDevice": "Komputer Windows (przyklad)",
+      "placeholderAndroidDevice": "Smartfon Android (przyklad)"
+    },
+    {
+      "lang": "cs",
+      "locale": "cs-CZ",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "priklad@lotoexpert.app",
+      "placeholderWindowsDevice": "PC Windows (priklad)",
+      "placeholderAndroidDevice": "Smartphone Android (priklad)"
+    },
+    {
+      "lang": "hu",
+      "locale": "hu-HU",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "pelda@lotoexpert.app",
+      "placeholderWindowsDevice": "Windows PC (pelda)",
+      "placeholderAndroidDevice": "Android okostelefon (pelda)"
+    },
+    {
+      "lang": "is",
+      "locale": "is-IS",
+      "regionalGame": "Eurojackpot",
+      "placeholderEmail": "daemi@lotoexpert.app",
+      "placeholderWindowsDevice": "Windows-tolva (daemi)",
+      "placeholderAndroidDevice": "Android-simi (daemi)"
+    }
+  ],
+  "globalRules": {
+    "theme": "light",
+    "noHoverTooltips": true,
+    "prodDemoAccount": "YvanF1@gmail.com",
+    "prodDemoTicketsNote": "Keep the 4 demo tickets intact (2 EuroMillions + 2 Eurojackpot, including 2 uncollected winning tickets) so Tickets (2) and 2 gains to verify appear in every language.",
+    "ocrAnonymization": {
+      "forbiddenLeakSubstrings": [
+        "yvan",
+        "gmail",
+        "caruso",
+        "laptop",
+        "s24",
+        "sm-s"
+      ],
+      "lifetimePlanLocalizationKey": "Settings_Plan_Lifetime",
+      "lifetimePlanNote": "Loaded dynamically from C:\\Antigravity\\Loto\\src\\LotoAnalyzer.Core\\Localization\\<lang>.json so the Lifetime label is cleanly erased in every language to match the public Free / Pro Monthly / Pro Yearly (7-day trial) model.",
+      "maxAllowedLeaks": 0
+    },
+    "androidCleanup": "Strip top status bar / notification icons, bottom system navigation bar, and side edge handle before exporting WebP.",
+    "webpEncoding": {
+      "quality": 86,
+      "method": 6
+    }
+  },
+  "formats": {
+    "full_screen": {
+      "windows": {
+        "width": 1280,
+        "height": 720,
+        "titleBarComposite": true
+      },
+      "android": {
+        "stripSystemBars": true
+      }
+    },
+    "stat_chart_crop": {
+      "windows": {
+        "x0Pct": 0.014,
+        "x1Pct": 0.986,
+        "y0Pct": 0.568,
+        "y1Detection": "auto_light_card_bottom_border",
+        "timelineY1Pct": 0.905,
+        "targetWidth": 1200
+      },
+      "android": {
+        "cropChartCard": true
+      }
+    },
+    "checker_chart_crop": {
+      "windows": {
+        "x0Pct": 0.506,
+        "x1Pct": 0.976,
+        "y0Pct": 0.285,
+        "y1Pct": 0.975,
+        "targetWidth": 1000
+      },
+      "android": {
+        "cropAuditCard": true
+      }
+    }
+  },
+  "captures": [
+    {
+      "order": 1,
+      "id": "wizard-1",
+      "section": "getting-started",
+      "windowsFile": "win-wizard-1.webp",
+      "androidFile": "android-wizard-1.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "getting-started/defaultShot",
+        "getting-started/wizard-1"
+      ],
+      "appState": "Assistant de configuration — étape 1/7 : langue cible et thème Clair sélectionnés."
+    },
+    {
+      "order": 2,
+      "id": "wizard-2",
+      "section": "getting-started",
+      "windowsFile": "win-wizard-2.webp",
+      "androidFile": "android-wizard-2.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "getting-started/wizard-2"
+      ],
+      "appState": "Assistant de configuration — étape 2/7 : choix des pays / loteries."
+    },
+    {
+      "order": 3,
+      "id": "wizard-3",
+      "section": "getting-started",
+      "windowsFile": "win-wizard-3.webp",
+      "androidFile": "android-wizard-3.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "getting-started/wizard-3"
+      ],
+      "appState": "Assistant de configuration — étape 3/7 : jeu favori sélectionné (EuroMillions ou Eurojackpot selon la langue)."
+    },
+    {
+      "order": 4,
+      "id": "wizard-4",
+      "section": "getting-started",
+      "windowsFile": "win-wizard-4.webp",
+      "androidFile": "android-wizard-4.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "getting-started/wizard-4"
+      ],
+      "appState": "Assistant de configuration — étape 4/7 : présentation / préférences."
+    },
+    {
+      "order": 5,
+      "id": "wizard-5",
+      "section": "getting-started",
+      "windowsFile": "win-wizard-5.webp",
+      "androidFile": "android-wizard-5.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": true,
+      "usedBy": [
+        "getting-started/wizard-5"
+      ],
+      "appState": "Assistant de configuration — étape 5/7 : simulation première connexion (écran de connexion, email masqué si affiché)."
+    },
+    {
+      "order": 6,
+      "id": "wizard-6",
+      "section": "getting-started",
+      "windowsFile": "win-wizard-6.webp",
+      "androidFile": "android-wizard-6.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "getting-started/wizard-6"
+      ],
+      "appState": "Assistant de configuration — étape 6/7 : Notifications & Alertes, les 6 catégories visibles et activées."
+    },
+    {
+      "order": 7,
+      "id": "wizard-7",
+      "section": "getting-started",
+      "windowsFile": "win-wizard-7.webp",
+      "androidFile": "android-wizard-7.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "getting-started/wizard-7"
+      ],
+      "appState": "Assistant de configuration — étape 7/7 : écran final Prêt."
+    },
+    {
+      "order": 8,
+      "id": "home",
+      "section": "home",
+      "windowsFile": "win-home.webp",
+      "androidFile": "android-home.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": true,
+      "usedBy": [
+        "home/defaultShot",
+        "home/home-dashboard",
+        "pro-faq/defaultShot",
+        "pro-faq/free-vs-pro"
+      ],
+      "appState": "Accueil en mode compact avec jeu favori régional, Tickets (2) et 2 gains à vérifier."
+    },
+    {
+      "order": 9,
+      "id": "home-detailed",
+      "section": "home",
+      "windowsFile": "win-home-detailed.webp",
+      "androidFile": "android-home-detailed.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": true,
+      "usedBy": [
+        "home/home-layout"
+      ],
+      "appState": "Accueil basculé en mode détaillé."
+    },
+    {
+      "order": 10,
+      "id": "generator",
+      "section": "generator",
+      "windowsFile": "win-generator.webp",
+      "androidFile": "android-generator.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "generator/defaultShot",
+        "generator/select-game",
+        "generator/configure-options",
+        "generator/review-grids",
+        "checker/from-generator",
+        "tickets/save-ticket"
+      ],
+      "appState": "Générateur avec zéro info-bulle au survol, roue dentée options déployées, et 5 grilles : #1 et #2 validées+réduites, #3 validée+dépliée, #4 et #5 non validées."
+    },
+    {
+      "order": 11,
+      "id": "strategies-guide",
+      "section": "strategies",
+      "windowsFile": "win-strategies-guide.webp",
+      "androidFile": "android-strategies-guide.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "strategies/defaultShot",
+        "strategies/simple-strategies"
+      ],
+      "appState": "Modale Guide des stratégies ouverte affichant les groupes et cartes de stratégies."
+    },
+    {
+      "order": 12,
+      "id": "strategies-detail",
+      "section": "strategies",
+      "windowsFile": "win-strategies-detail.webp",
+      "androidFile": "android-strategies-detail.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "strategies/history-strategies"
+      ],
+      "appState": "Fiche détaillée d'une stratégie ouverte (modèle historique avec exemple chiffré)."
+    },
+    {
+      "order": 13,
+      "id": "strategies-reduced",
+      "section": "reduced-system",
+      "windowsFile": "win-strategies-reduced.webp",
+      "androidFile": "android-strategies-reduced.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "reduced-system/defaultShot",
+        "reduced-system/choose-guarantee",
+        "reduced-system/build-pool",
+        "reduced-system/generate-validate"
+      ],
+      "appState": "Générateur en mode Système réduit avec garantie sélectionnée, vivier 7–12 numéros et grilles réduites générées à droite."
+    },
+    {
+      "order": 14,
+      "id": "statistics",
+      "section": "statistics",
+      "windowsFile": "win-statistics.webp",
+      "androidFile": "android-statistics.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/defaultShot",
+        "statistics/choose-scope"
+      ],
+      "appState": "Onglet Statistiques, vue Fréquences avec sélecteurs de jeu et période visibles."
+    },
+    {
+      "order": 15,
+      "id": "statistics-parity",
+      "section": "statistics",
+      "windowsFile": "win-statistics-parity.webp",
+      "androidFile": "android-statistics-parity.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/read-charts"
+      ],
+      "appState": "Onglet Statistiques, vue Équilibre / Parité."
+    },
+    {
+      "order": 16,
+      "id": "statistics-ranking",
+      "section": "statistics",
+      "windowsFile": "win-statistics-ranking.webp",
+      "androidFile": "android-statistics-ranking.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/compare-pool"
+      ],
+      "appState": "Onglet Statistiques, tableau / classement des numéros et comparaison de vivier."
+    },
+    {
+      "order": 17,
+      "id": "stat-chart-frequency",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-frequency.webp",
+      "androidFile": "android-stat-chart-frequency.webp",
+      "format": "stat_chart_crop",
+      "tier": "free",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/catalog/frequency"
+      ],
+      "appState": "Graphique Statistiques — Fréquences (Free), recadré sur la carte graphique."
+    },
+    {
+      "order": 18,
+      "id": "stat-chart-balance",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-balance.webp",
+      "androidFile": "android-stat-chart-balance.webp",
+      "format": "stat_chart_crop",
+      "tier": "free",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/catalog/balance"
+      ],
+      "appState": "Graphique Statistiques — Parité & Dizaines (Free), recadré sur la carte graphique."
+    },
+    {
+      "order": 19,
+      "id": "stat-chart-heatmap",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-heatmap.webp",
+      "androidFile": "android-stat-chart-heatmap.webp",
+      "format": "stat_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/catalog/heatmap"
+      ],
+      "appState": "Graphique Statistiques — Heatmap / Carte de chaleur (Pro), recadré sur la carte graphique."
+    },
+    {
+      "order": 20,
+      "id": "stat-chart-sums",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-sums.webp",
+      "androidFile": "android-stat-chart-sums.webp",
+      "format": "stat_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/catalog/sums"
+      ],
+      "appState": "Graphique Statistiques — Sommes (Pro), recadré sur la carte graphique."
+    },
+    {
+      "order": 21,
+      "id": "stat-chart-timeline",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-timeline.webp",
+      "androidFile": "android-stat-chart-timeline.webp",
+      "format": "stat_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "cropOverride": {
+        "windowsY1Pct": 0.905
+      },
+      "usedBy": [
+        "statistics/catalog/timeline"
+      ],
+      "appState": "Graphique Statistiques — Timeline / Chronologie (Pro), recadré avec y1Pct=0.905 pour conserver les 3 cartes d'écart."
+    },
+    {
+      "order": 22,
+      "id": "stat-chart-pairs",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-pairs.webp",
+      "androidFile": "android-stat-chart-pairs.webp",
+      "format": "stat_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/catalog/pairs"
+      ],
+      "appState": "Graphique Statistiques — Paires / Affinités (Pro), recadré sur la carte graphique."
+    },
+    {
+      "order": 23,
+      "id": "stat-chart-gaps",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-gaps.webp",
+      "androidFile": "android-stat-chart-gaps.webp",
+      "format": "stat_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/catalog/gaps"
+      ],
+      "appState": "Graphique Statistiques — Écarts (Pro), recadré sur la carte graphique."
+    },
+    {
+      "order": 24,
+      "id": "stat-chart-endings",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-endings.webp",
+      "androidFile": "android-stat-chart-endings.webp",
+      "format": "stat_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/catalog/endings"
+      ],
+      "appState": "Graphique Statistiques — Terminaisons (Pro), recadré sur la carte graphique."
+    },
+    {
+      "order": 25,
+      "id": "stat-chart-spread",
+      "section": "statistics",
+      "windowsFile": "win-stat-chart-spread.webp",
+      "androidFile": "android-stat-chart-spread.webp",
+      "format": "stat_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "statistics/catalog/spread"
+      ],
+      "appState": "Graphique Statistiques — Amplitude / Dispersion (Pro), recadré sur la carte graphique."
+    },
+    {
+      "order": 26,
+      "id": "results",
+      "section": "checker",
+      "windowsFile": "win-results.webp",
+      "androidFile": "android-results.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/defaultShot",
+        "checker/enter-grid"
+      ],
+      "appState": "Vérificateur autonome avec 5 numéros principaux + 2 étoiles/numéros Euro sélectionnés."
+    },
+    {
+      "order": 27,
+      "id": "checker-from-gen",
+      "section": "checker",
+      "windowsFile": "win-checker-from-gen.webp",
+      "androidFile": "android-checker-from-gen.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/past-matches"
+      ],
+      "appState": "Vérificateur ouvert depuis le Générateur (Analyser & Modifier) affichant le rapport historique complet."
+    },
+    {
+      "order": 28,
+      "id": "checker-audit",
+      "section": "checker",
+      "windowsFile": "win-checker-audit.webp",
+      "androidFile": "android-checker-audit.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/audit-gauges"
+      ],
+      "appState": "Vérificateur affichant la section Audit statistique, jauges et remplacement interactif."
+    },
+    {
+      "order": 29,
+      "id": "checker-return",
+      "section": "checker",
+      "windowsFile": "win-checker-return.webp",
+      "androidFile": "android-checker-return.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/return-to-generator"
+      ],
+      "appState": "Vérificateur ouvert depuis le Générateur montrant les boutons Valider & Revenir et Revenir sans appliquer."
+    },
+    {
+      "order": 30,
+      "id": "checker-chart-frequency",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-frequency.webp",
+      "androidFile": "android-checker-chart-frequency.webp",
+      "format": "checker_chart_crop",
+      "tier": "free",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/catalog/frequency"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Fréquences (Free), recadré sur le panneau droit."
+    },
+    {
+      "order": 31,
+      "id": "checker-chart-parity",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-parity.webp",
+      "androidFile": "android-checker-chart-parity.webp",
+      "format": "checker_chart_crop",
+      "tier": "free",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/catalog/parity"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Parité (Free), recadré sur le panneau droit."
+    },
+    {
+      "order": 32,
+      "id": "checker-chart-radar",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-radar.webp",
+      "androidFile": "android-checker-chart-radar.webp",
+      "format": "checker_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/catalog/radar"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Radar (Pro), recadré sur le panneau droit."
+    },
+    {
+      "order": 33,
+      "id": "checker-chart-sums",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-sums.webp",
+      "androidFile": "android-checker-chart-sums.webp",
+      "format": "checker_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/catalog/sums"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Sommes (Pro), recadré sur le panneau droit."
+    },
+    {
+      "order": 34,
+      "id": "checker-chart-pairs",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-pairs.webp",
+      "androidFile": "android-checker-chart-pairs.webp",
+      "format": "checker_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "checker/catalog/pairs"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Paires (Pro), recadré sur le panneau droit."
+    },
+    {
+      "order": 35,
+      "id": "checker-chart-momentum",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-momentum.webp",
+      "androidFile": "android-checker-chart-momentum.webp",
+      "format": "checker_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "temporarySettingsToggle": "Settings -> Lotteries -> Audit charts",
+      "restoreToggleOffAfterCapture": true,
+      "usedBy": [
+        "checker/catalog/momentum"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Momentum (Pro) ; activer temporairement dans Paramètres -> Loteries -> Graphiques d'audit puis remettre à Off."
+    },
+    {
+      "order": 36,
+      "id": "checker-chart-gaps",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-gaps.webp",
+      "androidFile": "android-checker-chart-gaps.webp",
+      "format": "checker_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "temporarySettingsToggle": "Settings -> Lotteries -> Audit charts",
+      "restoreToggleOffAfterCapture": true,
+      "usedBy": [
+        "checker/catalog/gaps"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Écarts (Pro) ; activer temporairement dans Paramètres -> Loteries -> Graphiques d'audit puis remettre à Off."
+    },
+    {
+      "order": 37,
+      "id": "checker-chart-hits",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-hits.webp",
+      "androidFile": "android-checker-chart-hits.webp",
+      "format": "checker_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "temporarySettingsToggle": "Settings -> Lotteries -> Audit charts",
+      "restoreToggleOffAfterCapture": true,
+      "usedBy": [
+        "checker/catalog/hits"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Hits / Fréquence de gains (Pro) ; activer temporairement dans Paramètres -> Loteries -> Graphiques d'audit puis remettre à Off."
+    },
+    {
+      "order": 38,
+      "id": "checker-chart-spatial",
+      "section": "checker",
+      "windowsFile": "win-checker-chart-spatial.webp",
+      "androidFile": "android-checker-chart-spatial.webp",
+      "format": "checker_chart_crop",
+      "tier": "pro",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "temporarySettingsToggle": "Settings -> Lotteries -> Audit charts",
+      "restoreToggleOffAfterCapture": true,
+      "usedBy": [
+        "checker/catalog/spatial"
+      ],
+      "appState": "Graphique d'audit Vérificateur — Répartition spatiale (Pro) ; activer temporairement dans Paramètres -> Loteries -> Graphiques d'audit puis remettre à Off."
+    },
+    {
+      "order": 39,
+      "id": "tickets",
+      "section": "tickets",
+      "windowsFile": "win-tickets.webp",
+      "androidFile": "android-tickets.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "tickets/defaultShot",
+        "tickets/track-status"
+      ],
+      "appState": "Tableau de bord Tickets complet (en-tête, 4 KPIs, bannière 2 gains détectés, filtres et liste)."
+    },
+    {
+      "order": 40,
+      "id": "tickets-gain",
+      "section": "tickets",
+      "windowsFile": "win-tickets-gain.webp",
+      "androidFile": "android-tickets-gain.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "tickets/check-prizes"
+      ],
+      "appState": "Page Tickets avec le ticket gagnant du jeu régional (EuroMillions ou Eurojackpot) déplié en vert."
+    },
+    {
+      "order": 41,
+      "id": "draws",
+      "section": "draws",
+      "windowsFile": "win-draws.webp",
+      "androidFile": "android-draws.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "draws/defaultShot",
+        "draws/browse-history"
+      ],
+      "appState": "Liste chronologique des tirages du jeu régional avec badge de gain."
+    },
+    {
+      "order": 42,
+      "id": "draws-period",
+      "section": "draws",
+      "windowsFile": "win-draws-period.webp",
+      "androidFile": "android-draws-period.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "draws/filter-period"
+      ],
+      "appState": "Fenêtre / filtre de période (Année) ouvert dans l'historique des tirages."
+    },
+    {
+      "order": 43,
+      "id": "draws-menu",
+      "section": "draws",
+      "windowsFile": "win-draws-menu.webp",
+      "androidFile": "android-draws-menu.webp",
+      "format": "full_screen",
+      "regionalGameDependent": true,
+      "ocrMaskingRequired": false,
+      "usedBy": [
+        "draws/sync-manual"
+      ],
+      "appState": "Menu d'options ⋮ ouvert (Saisir un tirage, Synchroniser, Purger)."
+    },
+    {
+      "order": 44,
+      "id": "account-profile",
+      "section": "account-sync",
+      "windowsFile": "win-account-profile.webp",
+      "androidFile": "android-account-profile.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": true,
+      "usedBy": [
+        "account-sync/defaultShot",
+        "account-sync/create-account",
+        "pro-faq/pass-and-trial"
+      ],
+      "appState": "Paramètres -> Compte : profil connecté et statut d'abonnement (email anonymisé et mention Settings_Plan_Lifetime effacée)."
+    },
+    {
+      "order": 45,
+      "id": "account-devices",
+      "section": "account-sync",
+      "windowsFile": "win-account-devices.webp",
+      "androidFile": "android-account-devices.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": true,
+      "usedBy": [
+        "account-sync/manage-devices"
+      ],
+      "appState": "Paramètres -> Compte : liste des appareils autorisés (noms génériques et mention Settings_Plan_Lifetime effacée)."
+    },
+    {
+      "order": 46,
+      "id": "account-notifications",
+      "section": "account-sync",
+      "windowsFile": "win-account-notifications.webp",
+      "androidFile": "android-account-notifications.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": true,
+      "usedBy": [
+        "account-sync/notifications"
+      ],
+      "appState": "Paramètres -> Notifications : catégories d'alertes (vérification OCR leaks=0)."
+    },
+    {
+      "order": 47,
+      "id": "account-backup",
+      "section": "account-sync",
+      "windowsFile": "win-account-backup.webp",
+      "androidFile": "android-account-backup.webp",
+      "format": "full_screen",
+      "regionalGameDependent": false,
+      "ocrMaskingRequired": true,
+      "usedBy": [
+        "account-sync/notifications-backup"
+      ],
+      "appState": "Paramètres -> Données : sauvegarde / export / import JSON (vérification OCR leaks=0)."
+    }
+  ],
+  "androidOnlyPortraitSplits": [
+    {
+      "file": "android-generator-options.webp",
+      "parentCaptureId": "generator",
+      "reason": "Portrait mobile splits generator header (android-generator.webp) from expanded options + 5-grid generate CTA (android-generator-options.webp).",
+      "usedBy": [
+        "generator/configure-options"
+      ]
+    },
+    {
+      "file": "android-generator-results.webp",
+      "parentCaptureId": "generator",
+      "reason": "Portrait mobile shows generated grids + actions + sticky bar separately below the form.",
+      "usedBy": [
+        "generator/review-grids",
+        "checker/from-generator",
+        "tickets/save-ticket"
+      ]
+    },
+    {
+      "file": "android-strategies-reduced-results.webp",
+      "parentCaptureId": "strategies-reduced",
+      "reason": "Portrait mobile shows generated reduced-system grids separately below guarantee + pool selector.",
+      "usedBy": [
+        "reduced-system/generate-validate"
+      ]
+    }
+  ]
+}

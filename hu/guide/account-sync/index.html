@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="hu-HU" data-root="../../../" data-page-locale="hu-HU" data-guide-slug="account-sync">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10142b">
+  <meta name="description" content="Szinkronizálja szelvényeit akár 3 eszközön, kezelje az opcionális értesítéseket, és készítsen JSON biztonsági mentést.">
+  <title>Fiók, szinkronizálás és értesítések — LotoExpert</title>
+  <link rel="canonical" href="https://yvanf1.github.io/hu/guide/account-sync/">
+  <link rel="alternate" hreflang="cs" href="https://yvanf1.github.io/cs/guide/account-sync/">
+  <link rel="alternate" hreflang="da" href="https://yvanf1.github.io/da/guide/account-sync/">
+  <link rel="alternate" hreflang="de" href="https://yvanf1.github.io/de/guide/account-sync/">
+  <link rel="alternate" hreflang="en" href="https://yvanf1.github.io/en/guide/account-sync/">
+  <link rel="alternate" hreflang="es" href="https://yvanf1.github.io/es/guide/account-sync/">
+  <link rel="alternate" hreflang="fr" href="https://yvanf1.github.io/guide/account-sync/">
+  <link rel="alternate" hreflang="hu" href="https://yvanf1.github.io/hu/guide/account-sync/">
+  <link rel="alternate" hreflang="is" href="https://yvanf1.github.io/is/guide/account-sync/">
+  <link rel="alternate" hreflang="it" href="https://yvanf1.github.io/it/guide/account-sync/">
+  <link rel="alternate" hreflang="no" href="https://yvanf1.github.io/no/guide/account-sync/">
+  <link rel="alternate" hreflang="pl" href="https://yvanf1.github.io/pl/guide/account-sync/">
+  <link rel="alternate" hreflang="pt" href="https://yvanf1.github.io/pt/guide/account-sync/">
+  <link rel="alternate" hreflang="sv" href="https://yvanf1.github.io/sv/guide/account-sync/">
+  <link rel="alternate" hreflang="x-default" href="https://yvanf1.github.io/guide/account-sync/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LotoExpert">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:url" content="https://yvanf1.github.io/hu/guide/account-sync/">
+  <meta property="og:title" content="Fiók, szinkronizálás és értesítések — LotoExpert">
+  <meta property="og:description" content="Szinkronizálja szelvényeit akár 3 eszközön, kezelje az opcionális értesítéseket, és készítsen JSON biztonsági mentést.">
+  <meta property="og:image" content="https://yvanf1.github.io/assets/og-icon-v2.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Fiók, szinkronizálás és értesítések — LotoExpert">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fiók, szinkronizálás és értesítések — LotoExpert">
+  <meta name="twitter:description" content="Szinkronizálja szelvényeit akár 3 eszközön, kezelje az opcionális értesítéseket, és készítsen JSON biztonsági mentést.">
+  <meta name="twitter:image" content="https://yvanf1.github.io/assets/hu/og.jpg">
+  <meta name="twitter:image:alt" content="Fiók, szinkronizálás és értesítések — LotoExpert">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "LotoExpert",
+      "item": "https://yvanf1.github.io/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "A LotoExpert használata",
+      "item": "https://yvanf1.github.io/hu/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Fiók, szinkronizálás és értesítések",
+      "item": "https://yvanf1.github.io/hu/guide/account-sync/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Fiók, szinkronizálás és értesítések",
+  "description": "Szinkronizálja szelvényeit akár 3 eszközön, kezelje az opcionális értesítéseket, és készítsen JSON biztonsági mentést.",
+  "inLanguage": "hu-HU",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Fiók elérése és a munkamenet biztonsága",
+      "text": "A Beállítások → Adatok menüben csatlakoztassa LotoExpert fiókját szelvényei és aktív Pro hozzáférése Windows és Android közötti megosztásához:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Legfeljebb 3 engedélyezett eszköz kezelése",
+      "text": "Fiókja egyszerre legfeljebb 3 eszközön (Android és Windows) használható, minden munkamenet távoli kezelésével:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Értesítések beállítása és előzmények megtekintése",
+      "text": "Az értesítések teljesen opcionálisak, és a teljes fiókra szinkronizálódnak:"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Sorsolások importálása és JSON biztonsági mentés exportálása",
+      "text": "Az Adatok fül alján teljes irányítást tart helyi fájljai és személyes biztonsági mentései felett:"
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="../../../assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="../../../styles.css?v=2">
+  <script defer src="../../../guide.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ugrás a tartalomhoz</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../../hu/" aria-label="LotoExpert">
+        <img src="../../../assets/logo.webp" width="36" height="36" alt="">
+        <span>LotoExpert</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../../hu/#screens">Képernyőképek</a>
+        <a href="../../../hu/#about">Névjegy</a>
+        <a href="../../../hu/guide/" class="nav-guide-keep">Útmutató</a>
+      </nav>
+      <label class="language">
+        <span class="globe" aria-hidden="true"></span>
+        <span class="visually-hidden">Nyelv</span>
+        <select id="language" disabled>
+          <option value="cs-CZ" lang="cs">Čeština</option>
+          <option value="da-DK" lang="da">Dansk</option>
+          <option value="de-DE" lang="de">Deutsch</option>
+          <option value="en-GB" lang="en">English</option>
+          <option value="es-ES" lang="es">Español</option>
+          <option value="fr-FR" lang="fr">Français</option>
+          <option value="hu-HU" lang="hu" selected>Magyar</option>
+          <option value="is-IS" lang="is">Íslenska</option>
+          <option value="it-IT" lang="it">Italiano</option>
+          <option value="no-NO" lang="no">Norsk</option>
+          <option value="pl-PL" lang="pl">Polski</option>
+          <option value="pt-PT" lang="pt">Português</option>
+          <option value="sv-SE" lang="sv">Svenska</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main">
+    <section class="guide-hero">
+      <div class="wrap">
+        <nav aria-label="Breadcrumb">
+          <ol class="guide-breadcrumb">
+            <li><a href="../../../hu/">LotoExpert</a></li>
+            <li><a href="../">Útmutató</a></li>
+            <li aria-current="page">Fiók, szinkronizálás és értesítések</li>
+          </ol>
+        </nav>
+        <h1>Fiók, szinkronizálás és értesítések</h1>
+        <p class="guide-hero-lead">A LotoExpert fiók Free módban teljesen opcionális, de aktiválja a többeszközös szinkronizálást (legfeljebb 3 Android és Windows eszközön), valamint az értesítéseket és a szelvények felhőalapú követését.</p>
+        <div class="guide-hero-meta">
+          <span class="guide-game-badge">🎯 Illusztrált példák: Eurojackpot</span>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="guide-toolbar-label">Képernyőképek:</span>
+            <div class="platform-switch" role="group" aria-label="Képernyőképek:">
+              <button type="button" data-platform="android" aria-pressed="false" disabled>Android</button>
+              <button type="button" data-platform="windows" aria-pressed="false" disabled>Windows</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="guide-main">
+      <div class="wrap">
+        <div class="guide-steps">
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 1</span>
+              <h2>Fiók elérése és a munkamenet biztonsága</h2>
+              <p>A Beállítások → Adatok menüben csatlakoztassa LotoExpert fiókját szelvényei és aktív Pro hozzáférése Windows és Android közötti megosztásához:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>„💾 Adatok” alfül: egy helyen kezeli a fiókot, az engedélyezett eszközöket, a helyi adatbázist és a biztonsági mentéseket.</span></li>
+                <li><span class="guide-point-num">2</span><span>„Fiók és többeszközös licenc” kártya: mutatja a bejelentkezett címet (pelda@lotoexpert.app), az aktív Pro állapotot, valamint a „Vásárlások visszaállítása” / „Frissítés” gombokat.</span></li>
+                <li><span class="guide-point-num">3</span><span>„Biometrikus bejelentkezés” kapcsoló: ujjlenyomattal vagy arcfelismeréssel védi a fiókhoz való hozzáférést.</span></li>
+              </ol>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-account-profile.webp"
+                       data-src-android="../../../assets/hu/guide/android-account-profile.webp"
+                       data-src-windows="../../../assets/hu/guide/win-account-profile.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Beállítások → Adatok: csatlakoztatott fiók, Pro állapot és biometrikus bejelentkezés.">
+                  <span class="guide-pin" data-pin-android="77.0,17.5" data-pin-windows="19.8,17.6" style="left:77.0%;top:17.5%;">1</span>
+                  <span class="guide-pin" data-pin-android="42.0,48.5" data-pin-windows="24.0,38.8" style="left:42.0%;top:48.5%;">2</span>
+                  <span class="guide-pin" data-pin-android="79.0,67.5" data-pin-windows="92.0,51.8" style="left:79.0%;top:67.5%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Beállítások → Adatok: csatlakoztatott fiók, Pro állapot és biometrikus bejelentkezés.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 2</span>
+              <h2>Legfeljebb 3 engedélyezett eszköz kezelése</h2>
+              <p>Fiókja egyszerre legfeljebb 3 eszközön (Android és Windows) használható, minden munkamenet távoli kezelésével:</p>
+              <ol class="guide-points" data-platform-only="windows">
+                <li><span class="guide-point-num">1</span><span>„Engedélyezett eszközök (2 / 3)” számláló: jelzi, hány eszköz foglal el jelenleg helyet a fiókjában.</span></li>
+                <li><span class="guide-point-num">2</span><span>Csatlakoztatott eszközök listája: azonosítja az aktuális eszközt („Ez a készülék” — pl. Windows PC), és bármikor lehetővé teszi egy másik eszköz eltávolítását („Távolítsa el”, pl. Android okostelefon).</span></li>
+                <li><span class="guide-point-num">3</span><span>„Értesítések kezelése” gomb: megnyitja az értesítési beállítások és a fiókelőzmények képernyőjét.</span></li>
+              </ol>
+              <ol class="guide-points" data-platform-only="android" hidden>
+                <li><span class="guide-point-num">1</span><span>Jelenlegi eszköz («Ez a készülék»): megjeleníti Android telefonját és az utolsó szinkronizálás dátumát.</span></li>
+                <li><span class="guide-point-num">2</span><span>Másik csatlakoztatott eszköz («Windows PC (pelda)»): koppintson a «Távolítsa el» gombra a távoli hozzáférés visszavonásához.</span></li>
+                <li><span class="guide-point-num">3</span><span>«Értesítések kezelése» gomb: megnyitja az értesítési beállítások és a fiókelőzmények oldalát.</span></li>
+              </ol>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-account-devices.webp"
+                       data-src-android="../../../assets/hu/guide/android-account-devices.webp"
+                       data-src-windows="../../../assets/hu/guide/win-account-devices.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Engedélyezett eszközök listája (2 / 3), távoli kijelentkeztetés és értesítések elérése.">
+                  <span class="guide-pin" data-pin-android="62.0,2.0" data-pin-windows="18.0,32.5" style="left:62.0%;top:2.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="90.0,9.5" data-pin-windows="90.0,49.5" style="left:90.0%;top:9.5%;">2</span>
+                  <span class="guide-pin" data-pin-android="54.0,30.0" data-pin-windows="16.2,65.0" style="left:54.0%;top:30.0%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Engedélyezett eszközök listája (2 / 3), távoli kijelentkeztetés és értesítések elérése.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 3</span>
+              <h2>Értesítések beállítása és előzmények megtekintése</h2>
+              <p>Az értesítések teljesen opcionálisak, és a teljes fiókra szinkronizálódnak:</p>
+              <ol class="guide-points" data-platform-only="windows">
+                <li><span class="guide-point-num">1</span><span>PC / Android megjegyzés: Windowson a beállítások a teljes fiókra vonatkoznak, frissítik az alábbi előzményeket, és push értesítéseket indítanak a csatlakoztatott Android-telefonjain.</span></li>
+                <li><span class="guide-point-num">2</span><span>6 engedélyezhető kategória: Fiókbiztonság, Nyereményértesítések – Pro, Közösségi nyeremények, Hatalmas jackpotok, Sorsolási eredmények és Sorsolás előtti emlékeztetők.</span></li>
+                <li><span class="guide-point-num">3</span><span>„Mentés” gomb: elmenti választásait (az Android push értesítések nem tartalmaznak sem megjátszott számokat, sem e-mail-címet).</span></li>
+              </ol>
+              <ol class="guide-points" data-platform-only="android" hidden>
+                <li><span class="guide-point-num">1</span><span>«Android engedély: megadva» állapot: megerősíti, hogy a rendszer zárt alkalmazásnál is engedélyezi a push értesítéseket.</span></li>
+                <li><span class="guide-point-num">2</span><span>6 bekapcsolható kategória: Fiókbiztonság, Nyereményértesítések – Pro, Közösségi nyeremények, Hatalmas jackpotok, Sorsolási eredmények és Sorsolás előtti emlékeztetők.</span></li>
+                <li><span class="guide-point-num">3</span><span>«Mentés» gomb: elmenti a beállításokat (az Android push üzenetek soha nem tartalmaznak megjátszott számokat vagy e-mail-címet).</span></li>
+              </ol>
+              <p class="guide-note" data-platform-only="android"><strong>Android:</strong> Az Android push értesítések (FCM) jelzik az észlelt nyereményt (Pro) vagy a biztonsági bejelentkezést anélkül, hogy megjátszott számokat vagy e-mail-címet tartalmaznának.</p>
+              <p class="guide-note" data-platform-only="windows"><strong>Windows:</strong> Windowson az előzmények az elmúlt 30 nap utolsó 50 értesítését őrzik meg nyereményösszeg megjelenítése nélkül.</p>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-account-notifications.webp"
+                       data-src-android="../../../assets/hu/guide/android-account-notifications.webp"
+                       data-src-windows="../../../assets/hu/guide/win-account-notifications.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="Értesítések képernyő a 6 értesítési kategóriával és a fiókelőzményekkel.">
+                  <span class="guide-pin" data-pin-android="45.0,26.5" data-pin-windows="71.0,20.5" style="left:45.0%;top:26.5%;">1</span>
+                  <span class="guide-pin" data-pin-android="83.0,55.0" data-pin-windows="69.0,45.8" style="left:83.0%;top:55.0%;">2</span>
+                  <span class="guide-pin" data-pin-android="50.0,42.0" data-pin-windows="58.5,36.8" style="left:50.0%;top:42.0%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>Értesítések képernyő a 6 értesítési kategóriával és a fiókelőzményekkel.</figcaption>
+            </figure>
+          </article>
+          <article class="guide-step">
+            <div class="guide-step-body">
+              <span class="guide-step-num">Lépés 4</span>
+              <h2>Sorsolások importálása és JSON biztonsági mentés exportálása</h2>
+              <p>Az Adatok fül alján teljes irányítást tart helyi fájljai és személyes biztonsági mentései felett:</p>
+              <ol class="guide-points">
+                <li><span class="guide-point-num">1</span><span>„Kézi importálás (CSV/JSON)”: importáljon régebbi sorsolási archívumokat játékonként a beépített útmutatóval.</span></li>
+                <li><span class="guide-point-num">2</span><span>„Adatok és biztonsági mentés” szakasz: mentse szelvényeit és kedvenceit helyi JSON fájlba a gondtalan eszközváltáshoz.</span></li>
+                <li><span class="guide-point-num">3</span><span>„Exportálás” és „Visszaállítás” gombok: bármikor létrehozhatja vagy visszatöltheti JSON biztonsági mentését (a „Veszélyzóna” visszafordíthatatlan műveletei alul elkülönítve maradnak).</span></li>
+              </ol>
+              <p class="guide-note" data-platform-only="windows"><strong>Windows:</strong> Windowson szelvényei automatikusan szinkronizálódnak az alkalmazás megnyitásakor, és JSON formátumban is exportálhatók.</p>
+            </div>
+            <figure class="guide-shot" data-platform-view="android">
+              <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
+                <span class="guide-shot-frame">
+                  <img src="../../../assets/hu/guide/android-account-backup.webp"
+                       data-src-android="../../../assets/hu/guide/android-account-backup.webp"
+                       data-src-windows="../../../assets/hu/guide/win-account-backup.webp"
+                       data-w-android="504" data-h-android="974"
+                       data-w-windows="1280" data-h-windows="720"
+                       width="504" height="974"
+                       loading="lazy" decoding="async"
+                       alt="CSV/JSON importálás, JSON biztonsági mentés és visszaállítás, valamint elkülönített veszélyzóna.">
+                  <span class="guide-pin" data-pin-android="50.0,13.0" data-pin-windows="25.5,20.5" style="left:50.0%;top:13.0%;">1</span>
+                  <span class="guide-pin" data-pin-android="45.0,25.5" data-pin-windows="24.0,53.8" style="left:45.0%;top:25.5%;">2</span>
+                  <span class="guide-pin" data-pin-android="72.0,37.5" data-pin-windows="50.0,61.5" style="left:72.0%;top:37.5%;">3</span>
+                </span>
+                
+                <span class="zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption>CSV/JSON importálás, JSON biztonsági mentés és visszaállítás, valamint elkülönített veszélyzóna.</figcaption>
+            </figure>
+          </article>
+        </div>
+        <p class="guide-disclaimer">Fontos emlékeztető: A LotoExpert egy statisztikai elemző és mezőszervező eszköz. A sorsolások teljesen véletlenszerűek; semmilyen módszer nem jósolja meg és nem garantálja a nyereményt. Ez az útmutató és a megjelenített eredmények soha nem helyettesítik a hivatalos szelvényigazolást.</p>
+        <nav class="guide-pager" aria-label="Pagination">
+          <a class="prev" href="../draws/"><span>← Előző útmutató</span><strong>Sorsolási előzmények megtekintése</strong></a>
+          <a class="next" href="../pro-faq/"><span>Következő útmutató →</span><strong>Free és Pro mód (havi / éves)</strong></a>
+        </nav>
+        <aside class="guide-cta">
+          <div>
+            <h2>Készen áll a LotoExpert kipróbálására?</h2>
+            <p>Ingyenesen elérhető Androidon és Windowson, opcionális szinkronizálással akár 3 eszközön.</p>
+          </div>
+          <div class="store-links">
+            <a class="store-link primary" href="https://play.google.com/store/apps/details?id=com.yvanf.lotoexpert">
+              <span class="play-icon" aria-hidden="true"></span><span>Google Play</span>
+            </a>
+            <a class="store-link secondary" href="https://apps.microsoft.com/detail/9N9H5VJGSHB5">
+              <span class="windows-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Microsoft Store</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../../../hu/" aria-label="LotoExpert"><img src="../../../assets/logo.webp" width="34" height="34" alt=""><span>LotoExpert</span></a>
+      <nav class="footer-links">
+        <a href="../../../hu/guide/">Útmutató</a>
+        <a href="mailto:LotoExpert.contact@gmail.com">Támogatás</a>
+        <a href="../../../legal/hu-HU/privacy.html">Adatvédelem</a>
+        <a href="../../../legal/hu-HU/terms.html">Felhasználási feltételek</a>
+      </nav>
+    </div>
+  </footer>
+  <dialog class="lightbox" id="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-header">
+      <h2 id="lightbox-title"></h2>
+      <form method="dialog"><button type="submit">Bezárás</button></form>
+    </div>
+    <img id="lightbox-image" alt="">
+  </dialog>
+</body>
+</html>
