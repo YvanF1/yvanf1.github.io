@@ -141,7 +141,7 @@
           </ol>
         </nav>
         <h1>Az ellenőrzött csökkentett rendszer használata</h1>
-        <p class="guide-hero-lead">Az Ellenőrzött csökkentett rendszer a Pro mód (havi vagy éves) kombinatorikai eszköze. Egy 7–12 számból álló bővített csoportból csökkentett számú mezőt hoz létre, amely csak akkor garantál minimális nyerőosztályt, ha a nyerőszámok az Ön választott számkészletében szerepelnek — soha nem jósolja meg és nem ígéri a nyereményt.</p>
+        <p class="guide-hero-lead">Az Ellenőrzött csökkentett rendszer a Pro mód (havi vagy éves) kombinatorikai eszköze. Egy 7–12 számból álló bővített csoportból csökkentett számú mezőt hoz létre. Eurojackpotban a 3. garanciával: ha mind az 5 kihúzott fő szám szerepel a 12 választott között, a 6 mezőből legalább egyben 3 vagy több találat lesz. A garancia csak a fő számokra vonatkozik, eurószámok nélkül — soha nem jósolja meg és nem ígéri a nyereményt.</p>
         <div class="guide-hero-meta">
           <span class="guide-game-badge">🎯 Illusztrált példák: Eurojackpot</span>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -156,6 +156,77 @@
     </section>
     <section class="guide-main">
       <div class="wrap">
+        <nav class="rs-jump-nav" aria-label="Gyors navigáció az útmutatóban">
+          <a href="#rs-intro-example">Fiktív sorsolás és 792 vs 6</a>
+          <a href="#rs-steps">Használat (3 lépés)</a>
+          <a href="#rs-explainer">Táblázat, korlátok és matek</a>
+        </nav>
+        <section class="rs-intro-example" id="rs-intro-example" aria-labelledby="rs-intro-example-title">
+          <span class="rs-scope-badge">Konkrét példa · 12 szám · 3. garancia</span>
+          <h2 id="rs-intro-example-title">Egy fiktív sorsolás 6 mezőn</h2>
+          <p class="rs-intro-example-lead">Képzeljünk el egy fiktív sorsolást, amelynek mind az 5 fő száma szerepel a 12 számos csoportunkban. Így reagál a LotoExpert 6 valódi mezője 3. garanciával (eurószámok nélkül):</p>
+          <div class="rs-pool-strip is-draw">
+            <span class="rs-pool-label">Fiktív sorsolás (5 szám a 12-ből):</span>
+            <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball rs-ball-draw">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball rs-ball-draw">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball rs-ball-draw">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball rs-ball-draw">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball rs-ball-draw">49</span></div>
+          </div>
+          <div class="rs-sample-grid">
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Mező 1</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garancia teljesült</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Mező 2</strong><span class="rs-status-pill is-sub">2/5 · 3 találat alatt</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Mező 3</strong><span class="rs-status-pill is-sub">0/5 · 3 találat alatt</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Mező 4</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garancia teljesült</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">34</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Mező 5</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garancia teljesült</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Mező 6</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garancia teljesült</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-hit">34</span></div></article>
+          </div>
+          <p class="rs-example-summary">Ennek a példának az eredménye: 6-ból 4 mező ér el 3 találatot (zölddel jelölve). A 3. garancia nem mindig 4 nyertes mezőt ígér, hanem legalább 1 mezőt 3/5 vagy jobb találattal, ha mind az 5 kihúzott fő szám a 12 között van.</p>
+        </section>
+        <section class="rs-compare-banner" id="rs-compare" aria-labelledby="rs-compare-title">
+          <span class="rs-eyebrow">Egyszerű matematika · 12 szám · 3. garancia</span>
+          <h2 id="rs-compare-title">Mit garantál 6 mező a 792 lehetséges kombinációból?</h2>
+          <p class="rs-banner-lead">Nincs varázslat: a csökkentett rendszer kombinatorikával (Lotto Design) távolítja el a teljes rendszer átfedéseit. Összehasonlítás 12 Eurojackpot-számra:</p>
+          <div class="rs-shared-condition">
+            <span class="rs-shared-label">Mindkét rendszer közös feltétele</span>
+            <p>Ha mind az 5 kihúzott fő szám szerepel a 12 választott szám között</p>
+          </div>
+          <div class="rs-compare-pair">
+            <article class="rs-compare-card">
+              <h3>Teljes rendszer</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">792 mező</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">1 584 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Garancia a fő számokra (eurószámok nélkül)</span>
+                <strong>Legalább egy 5/5 mező</strong>
+              </div>
+            </article>
+            <article class="rs-compare-card">
+              <h3>Csökkentett rendszer, 3. garancia</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">6 mező</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">12 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Garancia a fő számokra (eurószámok nélkül)</span>
+                <strong>Legalább egy 3/5 vagy jobb mező</strong>
+              </div>
+            </article>
+          </div>
+          <div class="rs-diff-strip">
+            <div class="rs-diff-main">
+              <span class="rs-diff-label">Költségkülönbség</span>
+              <strong class="rs-diff-value">−1 572 € (−99,2 % · keret ÷ 132)</strong>
+            </div>
+            <p class="rs-diff-shift">A költségkülönbségért cserébe a garancia 5/5-ről legalább 3/5-re változik.</p>
+            <p class="rs-diff-unit">A költségek 2,00 € / mező áron számítva (Eurojackpot alapár euróban; a garancia csak fő számokra szól).</p>
+          </div>
+        </section>
+        <div class="rs-steps-intro" id="rs-steps">
+          <span class="rs-scope-badge is-steps">Beállítási példa · 8 szám · 4. garancia</span>
+          <h2>Csökkentett rendszer beállítása és létrehozása (8 szám, 5 mező)</h2>
+          <p>Az alábbi három lépés egy 8 számos csoportot mutat 4. garanciával (5 mező). Ez eltér a lejjebb látható 12 számos, 3. garanciás matematikai példától (6 mező).</p>
+        </div>
         <div class="guide-steps">
           <article class="guide-step">
             <div class="guide-step-body">
@@ -167,7 +238,7 @@
                 <li><span class="guide-point-num">2</span><span>„OPTIMÁLIS” jelvény és alapelv: a rendszer csökkenti a szükséges mezők számát, miközben ellenőrzi a matematikai lefedettséget.</span></li>
                 <li><span class="guide-point-num">3</span><span>Feltételes meccsgarancia: költségvetése szerint válasszon a 4. garancia (ha mind az 5 nyerőszám benne van) és a 3. garancia között.</span></li>
               </ol>
-              <div class="guide-example"><strong>Példa (Eurojackpot):</strong> Egy 8 számból álló Eurojackpot készlettel és a 4. garanciával a LotoExpert mindössze 5 mezős ellenőrzött rendszert készít.</div>
+              <div class="guide-example"><strong>Példa (Eurojackpot):</strong> Útmutató alább 8 Eurojackpot-számmal és a 4. garanciával: a LotoExpert 5 mezős ellenőrzött rendszert készít (elkülönítve a 12 számos, 3. garanciás matematikai példától).</div>
             </div>
             <figure class="guide-shot" data-platform-view="android">
               <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
@@ -258,6 +329,208 @@
             </figure>
           </article>
         </div>
+        <section class="rs-explainer" id="rs-explainer" aria-labelledby="rs-explainer-title">
+          <header class="rs-explainer-head">
+            <h2 id="rs-explainer-title">Összehasonlító táblázat, korlátok és matematika</h2>
+            <p>Tekintse meg a 3 szintet 12 számra, a véletlen mezőkkel való összevetést, a 3 korlátot és a választható levezetést.</p>
+          </header>
+
+          <div class="rs-blocks">
+            <details class="rs-math-details">
+              <summary>
+                <span class="rs-math-sum-text">
+                  <span class="rs-math-sum-title">Matematikai részletek megjelenítése (01–03. szakasz)</span>
+                  <span class="rs-math-sum-hint">792 kombináció képlete, egy mező lefedése (246/792) és halmozott diagramok</span>
+                </span>
+              </summary>
+              <div class="rs-math-details-body">
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">01</span>
+                    <h3>Honnan jön a 792?</h3>
+                  </div>
+                  <p>Eurojackpotban minden mező 5 fő számból áll. A 12-ből 5 összes kombinációja:</p>
+                  <div class="rs-formula-box" role="img" aria-label="12 alatt az 5 az 792 mező, 1 584 euró 2,00 eurós mezőáron.">
+                    <span class="rs-binom" aria-hidden="true"><span>12</span><span>5</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-frac" aria-hidden="true"><span class="rs-num">12 × 11 × 10 × 9 × 8</span><span class="rs-den">5 × 4 × 3 × 2 × 1</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-res" aria-hidden="true"><strong>792 mező</strong><small>1 584 € (2,00 € / mező)</small></span>
+                  </div>
+                  <p class="rs-note-inline">A teljes rendszer 5/5-öt garantál, ha mind az 5 fő szám a 12 között van. Legalább 3 találathoz azonban erősen redundáns.</p>
+                  <div class="rs-pool-strip">
+                    <span class="rs-pool-label">A fenti fiktív példában használt 12 szám:</span>
+                    <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball is-pool">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball is-pool">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball is-pool">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball is-pool">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball is-pool">49</span></div>
+                  </div>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">02</span>
+                    <h3>A titok: 1 mező már 246 / 792 esetet lefed</h3>
+                  </div>
+                  <p>Ha mind az 5 nyerőszám a 12-ben van, a teljes rendszer (792) 246 darab 3+-os mezőt ad. Egyetlen mező 246 / 792 kombinációt fed le 3/5+-ra (31,1 %):</p>
+                  <div class="rs-two-col">
+                    <div class="rs-break-list">
+                  <div class="rs-break-row is-gold"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">5 / 5 pontos</span><code class="rs-break-formula">C(5,5) × C(7,0)</code><strong class="rs-break-count">1 húzás</strong><span class="rs-break-pct">0,1 %</span></div>
+                  <div class="rs-break-row is-cyan"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">4 / 5 találat</span><code class="rs-break-formula">C(5,4) × C(7,1) = 5 × 7</code><strong class="rs-break-count">35 húzás</strong><span class="rs-break-pct">4,4 %</span></div>
+                  <div class="rs-break-row is-emerald"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">3 / 5 találat</span><code class="rs-break-formula">C(5,3) × C(7,2) = 10 × 21</code><strong class="rs-break-count">210 húzás</strong><span class="rs-break-pct">26,5 %</span></div>
+                      <div class="rs-break-total">
+                        <span>1 mezővel lefedve (≥ 3/5)</span>
+                        <strong>246 / 792 (31,1 %)</strong>
+                      </div>
+                    </div>
+                    <figure class="rs-figure">
+                <svg class="rs-svg" role="img" viewBox="0 0 700 176" aria-labelledby="rs-svg-cov-title">
+                  <title id="rs-svg-cov-title">A 792 kombinációból 1 mezővel 3+ találatra lefedett rész</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <text x="30" y="28" fill="#065f46" font-size="14" font-weight="700">246 lefedve (31,1 %)</text>
+                    <line x1="30" y1="36" x2="232" y2="36" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="30" y1="36" x2="30" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="232" y1="36" x2="232" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="451" y="28" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">546 ≤ 2/5 (68,9 %)</text>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="#cbd5e1"/>
+                    <clipPath id="rs-cov-clip"><rect x="30" y="50" width="640" height="52" rx="10"/></clipPath>
+                    <g clip-path="url(#rs-cov-clip)">
+                      <rect x="30" y="50" width="6" height="52" fill="#d97706"/>
+                      <rect x="36" y="50" width="28" height="52" fill="#0284c7"/>
+                      <rect x="64" y="50" width="168" height="52" fill="#059669"/>
+                      <rect x="232" y="50" width="438" height="52" fill="#cbd5e1"/>
+                    </g>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="none" stroke="#64748b" stroke-width="1"/>
+                    <text x="148" y="81" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">210</text>
+                    <text x="451" y="81" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="700">546</text>
+                    <text x="30" y="122" fill="#475569" font-size="12" font-weight="600">0</text>
+                    <text x="670" y="122" text-anchor="end" fill="#475569" font-size="12" font-weight="600">792 húzás</text>
+                    <g transform="translate(30, 144)" font-size="12" font-weight="600" fill="#1e293b">
+                      <rect x="0" y="-10" width="12" height="12" rx="3" fill="#d97706"/>
+                      <text x="17" y="0">1 × 5/5 (0,1 %)</text>
+                      <rect x="136" y="-10" width="12" height="12" rx="3" fill="#0284c7"/>
+                      <text x="153" y="0">35 × 4/5 (4,4 %)</text>
+                      <rect x="282" y="-10" width="12" height="12" rx="3" fill="#059669"/>
+                      <text x="299" y="0">210 × 3/5 (26,5 %)</text>
+                      <rect x="446" y="-10" width="12" height="12" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+                      <text x="463" y="0">546 × ≤ 2/5 (68,9 %)</text>
+                    </g>
+                  </g>
+                </svg>
+                      <figcaption>792-ből egyetlen mező 246-ot (31,1 %) lefed 3/5+-ra: 1× 5/5, 35× 4/5 és 210× 3/5.</figcaption>
+                    </figure>
+                  </div>
+                  <p class="rs-callout-math">Elméletben (átfedés nélkül) ⌈792 ÷ 246⌉ = 4 mező elég lenne. Az átfedések miatt a Covering Design L(12, 5, 3, 5) 6 mezőt használ lyukak nélkül.</p>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">03</span>
+                    <h3>Hogyan fed le 6 mező 100 %-ot a 792 kombinációból 3/5+-ra</h3>
+                  </div>
+                  <p>Minden ellenőrzött mező új kombinációkat fed le. Ha mind az 5 kihúzott fő szám a 12 között van, együttesen a 792 kombináció 100 %-át (792 / 792) lefedik legalább 3/5-re:</p>
+                  <figure class="rs-figure rs-figure-wide">
+                <svg class="rs-svg" role="img" viewBox="0 0 740 314" aria-labelledby="rs-svg-cumul-title">
+                  <title id="rs-svg-cumul-title">A 6 mező halmozott lefedése 100 %-ig a 792 kombinációból 3/5+-ra</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <g transform="translate(0,18)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Mező 1</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 8 · 28 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="5" fill="#5841b8"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">246 / 792 (31,1 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+246</text></g>
+                    <g transform="translate(0,66)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Mező 2</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 10 · 28 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="7" fill="#94a3b8"/><rect x="282" y="8" width="106" height="26" rx="5" fill="#0284c7"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">456 / 792 (57,6 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+210</text></g>
+                    <g transform="translate(0,114)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Mező 3</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 6 · 9 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="230" height="26" rx="7" fill="#94a3b8"/><rect x="388" y="8" width="71" height="26" rx="5" fill="#0d9488"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">597 / 792 (75,4 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+141</text></g>
+                    <g transform="translate(0,162)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Mező 4</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">8 · 10 · 29 · 34 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="302" height="26" rx="7" fill="#94a3b8"/><rect x="460" y="8" width="55" height="26" rx="5" fill="#059669"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">705 / 792 (89,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+108</text></g>
+                    <g transform="translate(0,210)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Mező 5</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 5 · 8 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="356" height="26" rx="7" fill="#94a3b8"/><rect x="514" y="8" width="17" height="26" rx="5" fill="#10b981"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">738 / 792 (93,2 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+33</text></g>
+                    <g transform="translate(0,258)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Mező 6</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 6 · 9 · 28 · 34</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="373" height="26" rx="7" fill="#94a3b8"/><rect x="531" y="8" width="27" height="26" rx="5" fill="#047857"/><text x="568" y="25" fill="#065f46" font-size="13" font-weight="800">792 / 792 (100,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+54</text></g>
+                  </g>
+                </svg>
+                    <figcaption>A LotoExpert 5_12_3 modell valós lefedése: 792/792 kombináció 3/5+-ra (eurószámok nélkül).</figcaption>
+                  </figure>
+                  <p class="rs-subhead">Legjobb eredmény, ha mind az 5 kihúzott fő szám a 12 között van:</p>
+                  <div class="rs-outcomes-grid">
+                <div class="rs-outcome is-emerald"><span>Legjobb 3 / 5</span><strong>75,0 %</strong><small>594 / 792 kombináció</small></div>
+                <div class="rs-outcome is-cyan"><span>4 / 5 találat</span><strong>24,2 %</strong><small>192 / 792 kombináció</small></div>
+                <div class="rs-outcome is-gold"><span>Pontos 5 / 5</span><strong>0,8 %</strong><small>6 / 792 kombináció</small></div>
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">04</span>
+                <h3>Valódi kompromisszum: garanciaszint választása</h3>
+              </div>
+              <p>Nincs varázslat: alacsonyabb garancia mellett jóval kisebb a költség. 12 Eurojackpot-szám (2,00 € / mező):</p>
+              <div tabindex="0" role="region" aria-labelledby="rs-compare-caption" class="rs-table-wrap">
+                <table class="rs-table" style='--col-2:"Mezők";--col-3:"Költség (2,00 € / mező)";--col-4:"Költségkülönbség";--col-5:"Garancia (ha az 5 kihúzott a 12-ben van)"'>
+                  <caption id="rs-compare-caption">12 Eurojackpot-szám összehasonlítása 2,00 € mezőáron (csak fő számok, eurószámok nélkül)</caption>
+                  <thead>
+                    <tr>
+                    <th scope="col">Rendszer (12 szám)</th>
+                    <th scope="col">Mezők</th>
+                    <th scope="col">Költség (2,00 € / mező)</th>
+                    <th scope="col">Költségkülönbség</th>
+                    <th scope="col">Garancia (ha az 5 kihúzott a 12-ben van)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                  <tr>
+                    <th scope="row">Teljes rendszer</th>
+                    <td>792</td>
+                    <td>1 584 €</td>
+                    <td class="rs-td-save">Alap</td>
+                    <td>A 792 eset 100 %-a lefedve 5/5-re</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Csökkentett · 4. garancia <span class="rs-tbl-badge">Pro</span></th>
+                    <td>40</td>
+                    <td>80 €</td>
+                    <td class="rs-td-save">−1 504 € (−94,9 %)</td>
+                    <td>Garancia 5/5 → min. 4/5 (792 eset 100 %-a 4/5+; ~5,1 % 5/5)</td>
+                  </tr>
+                  <tr class="is-highlight">
+                    <th scope="row">Csökkentett · 3. garancia <span class="rs-tbl-badge">Optimális</span></th>
+                    <td>6</td>
+                    <td>12 €</td>
+                    <td class="rs-td-save">−1 572 € (−99,2 %)</td>
+                    <td>Garancia 5/5 → min. 3/5 (792 eset 100 %-a 3/5+; 24,2 % 4/5; 0,8 % 5/5)</td>
+                  </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">05</span>
+                <h3>Miért jobb, mint 6 véletlenszerű mező?</h3>
+              </div>
+              <p>Azonos áron (12 €, 2,00 € / mező) a kombinatorikai elrendezés teljesen megváltoztatja a lefedettséget:</p>
+              <div class="rs-vs-grid">
+                <article class="rs-vs-card is-danger">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✕</span><h4>6 véletlenszerű mező (12 €)</h4></div>
+                  <ul>
+                    <li>Egyes számok 4× szerepelnek, mások csak 1×.</li>
+                    <li>A nagy átfedés pazarolja a kombinációkat.</li>
+                    <li>Lyukak maradnak: 5 találat a 12-ben sem garantálja a 3/5-öt.</li>
+                  </ul>
+                </article>
+                <article class="rs-vs-card is-emerald">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✓</span><h4>6 ellenőrzött mező (12 €)</h4></div>
+                  <ul>
+                    <li>Minden szám kiegyensúlyozottan szerepel.</li>
+                    <li>Szabályozott átfedés a maximális lefedettségért.</li>
+                    <li>Nincs lyuk: mind a 792 / 792 eset ellenőrizve 3/5+-ra, ha az 5 kihúzott a 12-ben van.</li>
+                  </ul>
+                </article>
+              </div>
+            </article>
+
+            <div class="rs-limits-section">
+              <h3>3 lényeges korlát</h3>
+              <div class="rs-limits-grid">
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎯</span><h4>Elengedhetetlen feltétel</h4><p>A választott szinten 100 %-ban lefedett kombinációkra adott garancia csak akkor érvényes, ha mind az 5 kihúzott fő szám a 12-ben van.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">⭐</span><h4>Csak fő számok</h4><p>Az optimalizálás kizárólag az 5 fő számra vonatkozik; az eurószámokat nem garantálja.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎲</span><h4>Független véletlen húzások</h4><p>Egy adott mező esélye változatlan. Az algoritmus nem jósol, csak a költségkeretet rendezi.</p></article>
+              </div>
+            </div>
+          </div>
+        </section>
         <p class="guide-disclaimer">Fontos emlékeztető: A LotoExpert egy statisztikai elemző és mezőszervező eszköz. A sorsolások teljesen véletlenszerűek; semmilyen módszer nem jósolja meg és nem garantálja a nyereményt. Ez az útmutató és a megjelenített eredmények soha nem helyettesítik a hivatalos szelvényigazolást.</p>
         <nav class="guide-pager" aria-label="Pagination">
           <a class="prev" href="../strategies/"><span>← Előző útmutató</span><strong>A 12 stratégia megértése</strong></a>

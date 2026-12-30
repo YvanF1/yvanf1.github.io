@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Geprüftes Teilsystem beherrschen",
       "summary": "Decken Sie einen Pool von 7 bis 12 Zahlen mit weniger Reihen als bei einem Vollsystem ab — mit bedingter Garantie auf die Hauptzahlen (Pro-Modus).",
-      "intro": "Das geprüfte Teilsystem ist ein kombinatorisches Werkzeug im Pro-Modus (monatlich oder jährlich). Es erstellt eine reduzierte Anzahl von Reihen aus einem erweiterten Pool von 7 bis 12 Zahlen, mit einer garantierten Mindesttrefferzahl ausschließlich dann, wenn die Gewinnzahlen in Ihrem gewählten Pool enthalten sind — ohne jemals Gewinne vorherzusagen oder zu versprechen.",
+      "intro": "Das geprüfte Teilsystem ist ein kombinatorisches Werkzeug im Pro-Modus (monatlich oder jährlich). Es erstellt eine reduzierte Anzahl von Reihen aus einem erweiterten Pool von 7 bis 12 Zahlen. Bei Eurojackpot mit Garantie 3 gilt: Liegen alle 5 gezogenen Hauptzahlen in Ihren 12 gewählten Zahlen, hat mindestens eine Ihrer 6 Reihen 3 oder mehr Richtige. Diese Garantie gilt nur für die Hauptzahlen, ohne Eurozahlen — ohne jemals Gewinne vorherzusagen oder zu versprechen.",
       "steps": {
         "choose-guarantee": {
           "title": "Modell aktivieren und Garantie wählen",
@@ -1007,7 +1007,7 @@
             "Badge „OPTIMAL“ und Prinzip: Das System reduziert die benötigten Reihen und prüft zugleich die mathematische Abdeckung.",
             "Bedingte Treffergarantie: Wählen Sie passend zu Ihrem Budget zwischen Garantie 4 (wenn alle 5 Gewinnzahlen im Pool liegen) und Garantie 3."
           ],
-          "example": "Mit einem Pool von 8 Eurojackpot-Zahlen und Garantie 4 erzeugt LotoExpert ein geprüftes System in nur 5 Reihen.",
+          "example": "Anleitung unten mit 8 Eurojackpot-Zahlen und Garantie 4: LotoExpert erzeugt ein geprüftes System in 5 Reihen (getrennt vom mathematischen Beispiel mit 12 Zahlen und Garantie 3).",
           "callout": "Bedingte Garantie",
           "caption": "Auswahl der Strategie Geprüftes Teilsystem und des gewünschten Garantieniveaus."
         },
@@ -1035,6 +1035,392 @@
           "caption": "Generierte reduzierte Eurojackpot-Reihen, bereit zur Prüfung und Speicherung als Schein.",
           "bodyAndroid": "Starten Sie die Generierung und scrollen Sie nach unten, um das gesamte geprüfte Teilsystem einzusehen:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Praxisbeispiel · 8 Zahlen · Garantie 4",
+        "title": "Teilsystem einrichten und erzeugen (Beispiel: 8 Zahlen, 5 Reihen)",
+        "body": "Die drei annotierten Schritte unten zeigen einen Pool aus 8 Zahlen mit Garantie 4 (5 Reihen). Dieses Einrichtungsbeispiel ist getrennt vom mathematischen Beispiel weiter unten (12 Zahlen, Garantie 3, 6 Reihen)."
+      },
+      "introExample": {
+        "badge": "Konkretes Beispiel · 12 Zahlen · Garantie 3",
+        "title": "Eine fiktive Ziehung auf 6 Reihen",
+        "intro": "Nehmen wir eine fiktive Ziehung an, deren 5 Hauptzahlen alle in unserem Pool aus 12 Zahlen liegen. So reagieren die 6 echten LotoExpert-Reihen mit Garantie 3 (nur Hauptzahlen, ohne Eurozahlen):",
+        "drawLabel": "Fiktive Ziehung (5 Zahlen aus dem 12er-Pool):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Reihe",
+        "hitLabel": "✓ Garantie erfüllt",
+        "missLabel": "Unter 3 Richtigen",
+        "summary": "Ergebnis dieses konkreten Beispiels: 4 von 6 Reihen erreichen 3 Richtige (grün markiert). Garantie 3 verspricht nicht jedes Mal 4 Trefferreihen, sondern mindestens 1 Reihe mit 3/5 oder besser, sofern alle 5 gezogenen Hauptzahlen in Ihren 12 Zahlen liegen.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Mathematik einfach erklärt · 12 Zahlen · Garantie 3",
+        "title": "Was garantieren 6 Reihen aus den 792 möglichen Kombinationen?",
+        "lead": "Ein Teilsystem ist keine Zauberei: Es beseitigt die enorme Redundanz eines Vollsystems durch Kombinatorik (Lotto Design). Hier ist der genaue Vergleich für 12 Zahlen bei Eurojackpot (getrennt vom 8-Zahlen-Beispiel mit Garantie 4 oben).",
+        "sharedConditionLabel": "Gemeinsame Bedingung für beide Systeme",
+        "sharedCondition": "Wenn alle 5 gezogenen Hauptzahlen in Ihren 12 gewählten Zahlen enthalten sind",
+        "comparePair": [
+          {
+            "title": "Vollsystem",
+            "grids": "792 Reihen",
+            "cost": "1 584 €",
+            "guaranteeLabel": "Garantie auf Hauptzahlen (ohne Eurozahlen)",
+            "guarantee": "Mindestens eine Reihe mit 5/5"
+          },
+          {
+            "title": "Teilsystem, Garantie 3",
+            "grids": "6 Reihen",
+            "cost": "12 €",
+            "guaranteeLabel": "Garantie auf Hauptzahlen (ohne Eurozahlen)",
+            "guarantee": "Mindestens eine Reihe mit 3/5 oder besser"
+          }
+        ],
+        "costDiff": {
+          "label": "Kostenunterschied",
+          "value": "−1 572 € (−99,2 % · Budget ÷ 132)",
+          "shift": "Im Gegenzug zu diesem Kostenunterschied sinkt die Garantie von 5/5 auf mindestens 3/5.",
+          "unitNote": "Kosten berechnet zu 2,00 € pro Reihe (Standardpreis Eurojackpot in Euro; Garantie gilt nur für Hauptzahlen)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Woher kommt die Zahl 792?",
+          "intro": "Bei Eurojackpot hat jede Reihe 5 Hauptzahlen. Alle möglichen Kombinationen von 5 aus 12 entsprechen dem Binomialkoeffizienten:",
+          "ariaLabel": "12 über 5 ergibt 792 Reihen, also 1 584 Euro bei 2,00 Euro pro Reihe.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 Reihen",
+          "resultSub": "1 584 € (2,00 € / Reihe)",
+          "note": "Das Vollsystem garantiert mindestens eine 5/5-Reihe, wenn alle 5 gezogenen Hauptzahlen in Ihren 12 liegen. Für mindestens 3 Richtige ist es massiv redundant.",
+          "poolLabel": "12er-Pool aus dem fiktiven Beispiel oben:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "Das Geheimnis: 1 Reihe deckt schon 246 von 792 Ziehungen ab",
+          "intro": "Liegen die 5 Gewinnzahlen in Ihren 12, liefert das Vollsystem (792) auf einen Schlag 246 Reihen mit 3+ Richtigen. Umgekehrt deckt eine einzige Reihe 246 von 792 Kombinationen mit 3/5+ ab (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 exakt",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 Ziehung",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 Richtige",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 Ziehungen",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 Richtige",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 Ziehungen",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Durch 1 Reihe abgedeckt (≥ 3/5)",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "Rein theoretisch (ohne Überschneidung) würden ⌈792 ÷ 246⌉ = 4 Reihen reichen. Wegen unvermeidlicher Überschneidungen verbindet Covering Design L(12, 5, 3, 5) genau 6 Reihen ohne Lücke.",
+          "svgTitle": "Anteil der 792 Ziehungen, die eine einzelne Reihe mit 3+ Richtigen abdeckt",
+          "svgCaption": "Von 792 Kombinationen deckt eine Reihe bereits 246 (31,1 %) mit 3/5+ ab: 1× 5/5, 35× 4/5 und 210× 3/5.",
+          "svgLabels": {
+            "covered": "246 abgedeckt (31,1 %)",
+            "uncovered": "546 mit ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 Ziehungen"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Wie 6 Reihen 100 % der 792 Kombinationen mit 3/5+ abdecken",
+          "intro": "Jede geprüfte Reihe ergänzt neue Kombinationen. Liegen alle 5 gezogenen Hauptzahlen in Ihren 12 gewählten Zahlen, decken alle 6 zusammen 100 % der 792 Kombinationen (792 / 792) mit mindestens 3/5 ab:",
+          "svgTitle": "Kumulative Abdeckung der 6 geprüften Reihen bis 100 % der 792 Kombinationen mit 3/5+",
+          "svgCaption": "Echte Abdeckung des LotoExpert-Modells 5_12_3: 792/792 Kombinationen mit 3/5+ abgedeckt (ohne Eurozahlen).",
+          "gridPrefix": "Reihe",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Bestes Ergebnis, wenn alle 5 gezogenen Hauptzahlen in Ihren 12 liegen:",
+          "outcomes": [
+            {
+              "label": "Maximal 3 / 5",
+              "value": "594 / 792 Kombinationen",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "Ein 4 / 5 erzielt",
+              "value": "192 / 792 Kombinationen",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "Exakt 5 / 5",
+              "value": "6 / 792 Kombinationen",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Der echte Kompromiss: Ihre Garantietiefe wählen",
+          "intro": "Keine Magie: Eine niedrigere Garantie reduziert die Kosten stark. Vergleich für 12 Eurojackpot-Zahlen (2,00 € pro Reihe):",
+          "caption": "Vergleich für 12 Eurojackpot-Zahlen zu 2,00 € pro Reihe (nur Hauptzahlen, ohne Eurozahlen)",
+          "headers": [
+            "System (12 Zahlen)",
+            "Reihen",
+            "Kosten (2,00 € / Reihe)",
+            "Kostenunterschied",
+            "Garantie (wenn alle 5 gezogenen in Ihren 12 liegen)"
+          ],
+          "rows": [
+            {
+              "name": "Vollsystem",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 584 €",
+              "savings": "Referenz",
+              "guarantee": "100 % der 792 Fälle mit 5/5 abgedeckt (mind. 1× 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Teilsystem · Garantie 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "80 €",
+              "savings": "−1 504 € (−94,9 %)",
+              "guarantee": "Garantie 5/5 → mind. 4/5 (100 % der 792 Fälle mit 4/5+; ~5,1 % für 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Teilsystem · Garantie 3",
+              "badge": "Optimal",
+              "grids": "6",
+              "cost": "12 €",
+              "savings": "−1 572 € (−99,2 %)",
+              "guarantee": "Garantie 5/5 → mind. 3/5 (100 % der 792 Fälle mit 3/5+; 24,2 % für 4/5; 0,8 % für 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Warum besser als 6 zufällige Reihen?",
+          "intro": "Bei gleichem Budget (12 € zu 2,00 € je Reihe) verändert die kombinatorische Verteilung die Abdeckung entscheidend:",
+          "left": {
+            "icon": "✕",
+            "title": "6 Zufallsreihen (12 €)",
+            "tone": "danger",
+            "items": [
+              "Manche Zahlen kommen 4× vor, andere nur 1×.",
+              "Zu viel Überschneidung verschwendet Kombinationen.",
+              "Es bleiben Lücken: Selbst mit 5 Treffern im Pool kann 3/5 fehlen."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 geprüfte Teilsystem-Reihen (12 €)",
+            "tone": "emerald",
+            "items": [
+              "Jede Poolzahl ist ausgewogen verteilt.",
+              "Kontrollierte Überschneidung maximiert die Abdeckung.",
+              "Keine Lücken: alle 792 / 792 Fälle mit 3/5+ geprüft, wenn alle 5 gezogenen Zahlen in Ihren 12 liegen."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 wichtige Grenzen",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Zwingende Bedingung",
+              "body": "Die Garantie von 100 % abgedeckter Kombinationen auf der gewählten Stufe gilt nur, wenn alle 5 gezogenen Hauptzahlen in Ihren 12 liegen."
+            },
+            {
+              "icon": "⭐",
+              "title": "Nur Hauptzahlen",
+              "body": "Die Optimierung betrifft ausschließlich die 5 Hauptzahlen; Eurozahlen sind nicht garantiert."
+            },
+            {
+              "icon": "🎲",
+              "title": "Unabhängige Zufallsziehungen",
+              "body": "Die Gewinnchance einer einzelnen Reihe bleibt unverändert. Der Algorithmus prognostiziert nichts, sondern organisiert nur Ihr Budget."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Vergleichstabelle, Grenzen und mathematische Details",
+        "detailsHeaderLead": "Überblick über die 3 Systemstufen für 12 Zahlen, Zufallsvergleich, 3 Grenzen und die optionale Herleitung.",
+        "mathDetailsSummary": "Mathematische Details anzeigen (Abschnitte 01 bis 03)",
+        "mathDetailsHint": "Formel der 792 Kombinationen, Deckung einer Reihe (246/792) und kumulative Diagramme"
+      },
+      "jumpNav": {
+        "ariaLabel": "Schnellnavigation in dieser Anleitung",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Fiktive Ziehung & 792 vs. 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Anleitung (3 Schritte)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tabelle, Grenzen & Mathe-Details"
+          }
+        ]
       }
     },
     "statistics": {

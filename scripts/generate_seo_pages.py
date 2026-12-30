@@ -575,6 +575,357 @@ def render_guide_index(
     return out_path, html_out
 
 
+def render_jump_nav(nav: dict) -> str:
+    """Render compact in-page anchor links for quick navigation across desktop & mobile."""
+    links_html = "\n".join(
+        f'          <a href="{esc(item["href"])}">{esc(item["label"])}</a>'
+        for item in nav["items"]
+    )
+    return f"""        <nav class="rs-jump-nav" aria-label="{esc(nav["ariaLabel"])}">
+{links_html}
+        </nav>"""
+
+
+def render_reduced_system_intro_example(ex: dict) -> str:
+    """Render the concrete 12-number fictitious draw example at the top of the guide, before the walkthrough steps."""
+    draw_set = set(ex["draw"])
+    pool_draw_html = "".join(
+        f'<span class="guide-ball {"rs-ball-draw" if n in draw_set else "is-pool"}">{n}</span>'
+        for n in ex["pool"]
+    )
+    sample_cards: list[str] = []
+    for g in ex["grids"]:
+        is_hit = g["matches"] >= 3
+        balls_html = "".join(
+            f'<span class="guide-ball {"rs-ball-hit" if n in draw_set else "rs-ball-miss"}">{n}</span>'
+            for n in g["nums"]
+        )
+        status_cls = "is-hit" if is_hit else "is-sub"
+        status_txt = f'{g["matches"]}/5 · {ex["hitLabel"]}' if is_hit else f'{g["matches"]}/5 · {ex["missLabel"]}'
+        sample_cards.append(
+            f'            <article class="rs-grid-card {status_cls}">'
+            f'<div class="rs-grid-card-head">'
+            f'<strong>{esc(ex["gridPrefix"])} {g["idx"]}</strong>'
+            f'<span class="rs-status-pill {status_cls}">{esc(status_txt)}</span></div>'
+            f'<div class="guide-ball-row">{balls_html}</div>'
+            f"</article>"
+        )
+    return f"""        <section class="rs-intro-example" id="rs-intro-example" aria-labelledby="rs-intro-example-title">
+          <span class="rs-scope-badge">{esc(ex["badge"])}</span>
+          <h2 id="rs-intro-example-title">{esc(ex["title"])}</h2>
+          <p class="rs-intro-example-lead">{esc(ex["intro"])}</p>
+          <div class="rs-pool-strip is-draw">
+            <span class="rs-pool-label">{esc(ex["drawLabel"])}</span>
+            <div class="guide-ball-row">{pool_draw_html}</div>
+          </div>
+          <div class="rs-sample-grid">
+{chr(10).join(sample_cards)}
+          </div>
+          <p class="rs-example-summary">{esc(ex["summary"])}</p>
+        </section>"""
+
+
+def render_reduced_system_compare_banner(ex: dict) -> str:
+    """Render the equal-weight 792 vs 6 comparative banner directly under the fictitious draw example."""
+    compare_cards_html = "\n".join(
+        f'            <article class="rs-compare-card">\n'
+        f'              <h3>{esc(c["title"])}</h3>\n'
+        f'              <div class="rs-compare-metrics">\n'
+        f'                <span class="rs-compare-grids">{esc(c["grids"])}</span>\n'
+        f'                <span class="rs-compare-sep" aria-hidden="true">·</span>\n'
+        f'                <span class="rs-compare-cost">{esc(c["cost"])}</span>\n'
+        f'              </div>\n'
+        f'              <div class="rs-compare-guarantee">\n'
+        f'                <span class="rs-compare-glabel">{esc(c["guaranteeLabel"])}</span>\n'
+        f'                <strong>{esc(c["guarantee"])}</strong>\n'
+        f'              </div>\n'
+        f'            </article>'
+        for c in ex["comparePair"]
+    )
+    cd = ex["costDiff"]
+    return f"""        <section class="rs-compare-banner" id="rs-compare" aria-labelledby="rs-compare-title">
+          <span class="rs-eyebrow">{esc(ex["eyebrow"])}</span>
+          <h2 id="rs-compare-title">{esc(ex["title"])}</h2>
+          <p class="rs-banner-lead">{esc(ex["lead"])}</p>
+          <div class="rs-shared-condition">
+            <span class="rs-shared-label">{esc(ex["sharedConditionLabel"])}</span>
+            <p>{esc(ex["sharedCondition"])}</p>
+          </div>
+          <div class="rs-compare-pair">
+{compare_cards_html}
+          </div>
+          <div class="rs-diff-strip">
+            <div class="rs-diff-main">
+              <span class="rs-diff-label">{esc(cd["label"])}</span>
+              <strong class="rs-diff-value">{esc(cd["value"])}</strong>
+            </div>
+            <p class="rs-diff-shift">{esc(cd["shift"])}</p>
+            <p class="rs-diff-unit">{esc(cd["unitNote"])}</p>
+          </div>
+        </section>"""
+
+
+def render_steps_intro(si: dict) -> str:
+    """Render a short framing header right above the annotated walkthrough steps."""
+    return f"""        <div class="rs-steps-intro" id="rs-steps">
+          <span class="rs-scope-badge is-steps">{esc(si["badge"])}</span>
+          <h2>{esc(si["title"])}</h2>
+          <p>{esc(si["body"])}</p>
+        </div>"""
+
+
+def render_reduced_system_explainer(ex: dict) -> str:
+    """Render the table, random-vs-verified comparison, limits, and collapsible pure-math blocks 01-03."""
+
+    # Block 01 — Binomial formula & 12-ball pool
+    fb = ex["formulaBlock"]
+    pool_balls = "".join(f'<span class="guide-ball is-pool">{n}</span>' for n in fb["pool"])
+
+    # Block 02 — Single-grid coverage breakdown + inline accessible SVG #1
+    rb = ex["redundancyBlock"]
+    breakdown_rows = "\n".join(
+        f'                  <div class="rs-break-row is-{esc(r["tone"])}">'
+        f'<span class="rs-break-dot" aria-hidden="true"></span>'
+        f'<span class="rs-break-rank">{esc(r["rank"])}</span>'
+        f'<code class="rs-break-formula">{esc(r["formula"])}</code>'
+        f'<strong class="rs-break-count">{esc(r["count"])}</strong>'
+        f'<span class="rs-break-pct">{esc(r["pct"])}</span></div>'
+        for r in rb["rows"]
+    )
+    sl = rb["svgLabels"]
+    svg_breakdown = f"""                <svg class="rs-svg" role="img" viewBox="0 0 700 176" aria-labelledby="rs-svg-cov-title">
+                  <title id="rs-svg-cov-title">{esc(rb["svgTitle"])}</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <text x="30" y="28" fill="#065f46" font-size="14" font-weight="700">{esc(sl["covered"])}</text>
+                    <line x1="30" y1="36" x2="232" y2="36" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="30" y1="36" x2="30" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="232" y1="36" x2="232" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="451" y="28" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">{esc(sl["uncovered"])}</text>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="#cbd5e1"/>
+                    <clipPath id="rs-cov-clip"><rect x="30" y="50" width="640" height="52" rx="10"/></clipPath>
+                    <g clip-path="url(#rs-cov-clip)">
+                      <rect x="30" y="50" width="6" height="52" fill="#d97706"/>
+                      <rect x="36" y="50" width="28" height="52" fill="#0284c7"/>
+                      <rect x="64" y="50" width="168" height="52" fill="#059669"/>
+                      <rect x="232" y="50" width="438" height="52" fill="#cbd5e1"/>
+                    </g>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="none" stroke="#64748b" stroke-width="1"/>
+                    <text x="148" y="81" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">210</text>
+                    <text x="451" y="81" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="700">546</text>
+                    <text x="30" y="122" fill="#475569" font-size="12" font-weight="600">{esc(sl["axisStart"])}</text>
+                    <text x="670" y="122" text-anchor="end" fill="#475569" font-size="12" font-weight="600">{esc(sl["axisEnd"])}</text>
+                    <g transform="translate(30, 144)" font-size="12" font-weight="600" fill="#1e293b">
+                      <rect x="0" y="-10" width="12" height="12" rx="3" fill="#d97706"/>
+                      <text x="17" y="0">{esc(sl["legend5"])}</text>
+                      <rect x="136" y="-10" width="12" height="12" rx="3" fill="#0284c7"/>
+                      <text x="153" y="0">{esc(sl["legend4"])}</text>
+                      <rect x="282" y="-10" width="12" height="12" rx="3" fill="#059669"/>
+                      <text x="299" y="0">{esc(sl["legend3"])}</text>
+                      <rect x="446" y="-10" width="12" height="12" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+                      <text x="463" y="0">{esc(sl["legendOther"])}</text>
+                    </g>
+                  </g>
+                </svg>"""
+
+    # Block 03 — Cumulative 6-grid coverage SVG #2 + outcome pills
+    cb = ex["coverageBlock"]
+    bar_colors = ["#5841b8", "#0284c7", "#0d9488", "#059669", "#10b981", "#047857"]
+    svg_rows: list[str] = []
+    for i, st in enumerate(cb["steps"]):
+        y = 18 + i * 48
+        w_prev = int(round(((st["cumul"] - st["added"]) / 792.0) * 400))
+        w_new = max(6, int(round((st["added"] / 792.0) * 400)))
+        if w_prev + w_new > 400:
+            w_new = 400 - w_prev
+        lbl_txt = f'{cb["gridPrefix"]} {st["grid"]}'
+        pct_str = f'{st["pct"]:.1f}'.replace(".", ",") + " %"
+        val_txt = f'{st["cumul"]} / 792 ({pct_str})'
+        add_txt = f'{cb["addedPrefix"]}{st["added"]}'
+        is_last = i == len(cb["steps"]) - 1
+        val_fill = "#065f46" if is_last else "#1e293b"
+        svg_rows.append(
+            f'                    <g transform="translate(0,{y})">'
+            f'<text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">{esc(lbl_txt)}</text>'
+            f'<text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">{esc(st["nums"])}</text>'
+            f'<rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/>'
+            + (f'<rect x="158" y="8" width="{w_prev}" height="26" rx="7" fill="#94a3b8"/>' if w_prev > 0 else "")
+            + f'<rect x="{158 + w_prev}" y="8" width="{w_new}" height="26" rx="5" fill="{bar_colors[i]}"/>'
+            + f'<text x="568" y="25" fill="{val_fill}" font-size="13" font-weight="800">{esc(val_txt)}</text>'
+            + f'<text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">{esc(add_txt)}</text>'
+            + "</g>"
+        )
+    svg_cumul = (
+        '                <svg class="rs-svg" role="img" viewBox="0 0 740 314" aria-labelledby="rs-svg-cumul-title">\n'
+        f'                  <title id="rs-svg-cumul-title">{esc(cb["svgTitle"])}</title>\n'
+        '                  <g font-family="Segoe UI, system-ui, sans-serif">\n'
+        + "\n".join(svg_rows)
+        + "\n                  </g>\n                </svg>"
+    )
+    outcomes_html = "\n".join(
+        f'                <div class="rs-outcome is-{esc(o["tone"])}">'
+        f'<span>{esc(o["label"])}</span>'
+        f'<strong>{esc(o["pct"])}</strong>'
+        f'<small>{esc(o["value"])}</small></div>'
+        for o in cb["outcomes"]
+    )
+
+    # Block 04 — Accessible responsive comparison table
+    tb = ex["tableBlock"]
+    th_cols = "\n".join(f'                    <th scope="col">{esc(h)}</th>' for h in tb["headers"])
+    t_css_vars = ";".join(f'--col-{i}:"{esc(h)}"' for i, h in enumerate(tb["headers"][1:], start=2))
+    t_rows_html: list[str] = []
+    for r in tb["rows"]:
+        tr_cls = ' class="is-highlight"' if r.get("highlight") else ""
+        badge_html = f' <span class="rs-tbl-badge">{esc(r["badge"])}</span>' if r.get("badge") else ""
+        t_rows_html.append(
+            f"                  <tr{tr_cls}>\n"
+            f'                    <th scope="row">{esc(r["name"])}{badge_html}</th>\n'
+            f'                    <td>{esc(r["grids"])}</td>\n'
+            f'                    <td>{esc(r["cost"])}</td>\n'
+            f'                    <td class="rs-td-save">{esc(r["savings"])}</td>\n'
+            f'                    <td>{esc(r["guarantee"])}</td>\n'
+            f"                  </tr>"
+        )
+
+    # Block 05 — Random vs Reduced + 3 Limits
+    vb = ex["versusBlock"]
+    def render_vs(side: dict) -> str:
+        items_html = "\n".join(f"                    <li>{esc(it)}</li>" for it in side["items"])
+        return (
+            f'                <article class="rs-vs-card is-{esc(side["tone"])}">\n'
+            f'                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">{esc(side["icon"])}</span>'
+            f'<h4>{esc(side["title"])}</h4></div>\n'
+            f"                  <ul>\n{items_html}\n                  </ul>\n"
+            f"                </article>"
+        )
+
+    lb = ex["limitsBlock"]
+    limits_html = "\n".join(
+        f'                <article class="rs-limit-card">'
+        f'<span class="rs-limit-icon" aria-hidden="true">{esc(it["icon"])}</span>'
+        f'<h4>{esc(it["title"])}</h4>'
+        f'<p>{esc(it["body"])}</p></article>'
+        for it in lb["items"]
+    )
+
+    return f"""        <section class="rs-explainer" id="rs-explainer" aria-labelledby="rs-explainer-title">
+          <header class="rs-explainer-head">
+            <h2 id="rs-explainer-title">{esc(ex["detailsHeaderTitle"])}</h2>
+            <p>{esc(ex["detailsHeaderLead"])}</p>
+          </header>
+
+          <div class="rs-blocks">
+            <details class="rs-math-details">
+              <summary>
+                <span class="rs-math-sum-text">
+                  <span class="rs-math-sum-title">{esc(ex["mathDetailsSummary"])}</span>
+                  <span class="rs-math-sum-hint">{esc(ex["mathDetailsHint"])}</span>
+                </span>
+              </summary>
+              <div class="rs-math-details-body">
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">{esc(fb["num"])}</span>
+                    <h3>{esc(fb["title"])}</h3>
+                  </div>
+                  <p>{esc(fb["intro"])}</p>
+                  <div class="rs-formula-box" role="img" aria-label="{esc(fb["ariaLabel"])}">
+                    <span class="rs-binom" aria-hidden="true"><span>{esc(fb["symbolTop"])}</span><span>{esc(fb["symbolBot"])}</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-frac" aria-hidden="true"><span class="rs-num">{esc(fb["numerator"])}</span><span class="rs-den">{esc(fb["denominator"])}</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-res" aria-hidden="true"><strong>{esc(fb["result"])}</strong><small>{esc(fb["resultSub"])}</small></span>
+                  </div>
+                  <p class="rs-note-inline">{esc(fb["note"])}</p>
+                  <div class="rs-pool-strip">
+                    <span class="rs-pool-label">{esc(fb["poolLabel"])}</span>
+                    <div class="guide-ball-row">{pool_balls}</div>
+                  </div>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">{esc(rb["num"])}</span>
+                    <h3>{esc(rb["title"])}</h3>
+                  </div>
+                  <p>{esc(rb["intro"])}</p>
+                  <div class="rs-two-col">
+                    <div class="rs-break-list">
+{breakdown_rows}
+                      <div class="rs-break-total">
+                        <span>{esc(rb["totalLabel"])}</span>
+                        <strong>{esc(rb["totalValue"])}</strong>
+                      </div>
+                    </div>
+                    <figure class="rs-figure">
+{svg_breakdown}
+                      <figcaption>{esc(rb["svgCaption"])}</figcaption>
+                    </figure>
+                  </div>
+                  <p class="rs-callout-math">{esc(rb["theoryNote"])}</p>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">{esc(cb["num"])}</span>
+                    <h3>{esc(cb["title"])}</h3>
+                  </div>
+                  <p>{esc(cb["intro"])}</p>
+                  <figure class="rs-figure rs-figure-wide">
+{svg_cumul}
+                    <figcaption>{esc(cb["svgCaption"])}</figcaption>
+                  </figure>
+                  <p class="rs-subhead">{esc(cb["outcomesTitle"])}</p>
+                  <div class="rs-outcomes-grid">
+{outcomes_html}
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">{esc(tb["num"])}</span>
+                <h3>{esc(tb["title"])}</h3>
+              </div>
+              <p>{esc(tb["intro"])}</p>
+              <div tabindex="0" role="region" aria-labelledby="rs-compare-caption" class="rs-table-wrap">
+                <table class="rs-table" style='{t_css_vars}'>
+                  <caption id="rs-compare-caption">{esc(tb["caption"])}</caption>
+                  <thead>
+                    <tr>
+{th_cols}
+                    </tr>
+                  </thead>
+                  <tbody>
+{chr(10).join(t_rows_html)}
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">{esc(vb["num"])}</span>
+                <h3>{esc(vb["title"])}</h3>
+              </div>
+              <p>{esc(vb["intro"])}</p>
+              <div class="rs-vs-grid">
+{render_vs(vb["left"])}
+{render_vs(vb["right"])}
+              </div>
+            </article>
+
+            <div class="rs-limits-section">
+              <h3>{esc(lb["title"])}</h3>
+              <div class="rs-limits-grid">
+{limits_html}
+              </div>
+            </div>
+          </div>
+        </section>"""
+
+
 def render_guide_page(
     locale: str,
     lang2: str,
@@ -1006,11 +1357,42 @@ def render_guide_page(
         )
     pager_html = '\n        <nav class="guide-pager" aria-label="Pagination">\n' + "\n".join(pager_links) + "\n        </nav>"
 
+    jump_nav_html = (
+        render_jump_nav(p_data["jumpNav"]) + "\n"
+        if p_data.get("jumpNav")
+        else ""
+    )
+    intro_example_html = (
+        render_reduced_system_intro_example(p_data["introExample"]) + "\n"
+        if p_data.get("introExample")
+        else ""
+    )
+    compare_banner_html = (
+        render_reduced_system_compare_banner(p_data["explainer"]) + "\n"
+        if p_data.get("explainer")
+        else ""
+    )
+    steps_intro_html = (
+        render_steps_intro(p_data["stepsIntro"]) + "\n"
+        if p_data.get("stepsIntro")
+        else ""
+    )
+    explainer_html = (
+        "\n" + render_reduced_system_explainer(p_data["explainer"])
+        if p_data.get("explainer")
+        else ""
+    )
+
     body_html = (
-        '        <div class="guide-steps">\n'
+        jump_nav_html
+        + intro_example_html
+        + compare_banner_html
+        + steps_intro_html
+        + '        <div class="guide-steps">\n'
         + "\n".join(step_blocks)
         + "\n        </div>"
         + catalog_html
+        + explainer_html
         + demo_html
         + faq_html
         + f'\n        <p class="guide-disclaimer">{esc(g_ui["disclaimer"])}</p>'

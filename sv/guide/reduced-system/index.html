@@ -141,7 +141,7 @@
           </ol>
         </nav>
         <h1>Bemästra verifierat reducerat system</h1>
-        <p class="guide-hero-lead">Verifierat reducerat system är ett kombinatoriskt verktyg i Pro-läget (per månad eller per år). Det skapar ett reducerat antal rader utifrån en utökad pool på 7 till 12 nummer, med en garanterad lägsta vinstnivå endast om vinnarnumren finns i din valda pool — utan att någonsin förutsäga eller utlova vinst.</p>
+        <p class="guide-hero-lead">Verifierat reducerat system är ett kombinatoriskt verktyg i Pro-läget (per månad eller per år). Det skapar ett reducerat antal rader utifrån en utökad pool på 7 till 12 nummer. I Eurojackpot med Garanti 3 gäller: Om alla 5 dragna huvudnummer finns bland dina 12 valda nummer får minst en av dina 6 rader 3 eller fler rätt. Garantin gäller bara huvudnumren, utan euronummer — utan att någonsin förutsäga eller utlova vinst.</p>
         <div class="guide-hero-meta">
           <span class="guide-game-badge">🎯 Visade exempel: Eurojackpot</span>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -156,6 +156,77 @@
     </section>
     <section class="guide-main">
       <div class="wrap">
+        <nav class="rs-jump-nav" aria-label="Snabbnavigering i guiden">
+          <a href="#rs-intro-example">Fiktiv dragning &amp; 792 mot 6</a>
+          <a href="#rs-steps">Så gör du (3 steg)</a>
+          <a href="#rs-explainer">Tabell, gränser &amp; matematik</a>
+        </nav>
+        <section class="rs-intro-example" id="rs-intro-example" aria-labelledby="rs-intro-example-title">
+          <span class="rs-scope-badge">Konkret exempel · 12 nummer · Garanti 3</span>
+          <h2 id="rs-intro-example-title">En fiktiv dragning på 6 rader</h2>
+          <p class="rs-intro-example-lead">Tänk dig en fiktiv dragning där alla 5 huvudnummer ingår i vår pool på 12 nummer. Så här reagerar de 6 verkliga LotoExpert-raderna med Garanti 3 (utan euronummer):</p>
+          <div class="rs-pool-strip is-draw">
+            <span class="rs-pool-label">Fiktiv dragning (5 nummer ur poolen på 12):</span>
+            <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball rs-ball-draw">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball rs-ball-draw">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball rs-ball-draw">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball rs-ball-draw">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball rs-ball-draw">49</span></div>
+          </div>
+          <div class="rs-sample-grid">
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Rad 1</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garanti uppfylld</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Rad 2</strong><span class="rs-status-pill is-sub">2/5 · Under 3 rätt</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Rad 3</strong><span class="rs-status-pill is-sub">0/5 · Under 3 rätt</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Rad 4</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garanti uppfylld</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">34</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Rad 5</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garanti uppfylld</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Rad 6</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garanti uppfylld</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-hit">34</span></div></article>
+          </div>
+          <p class="rs-example-summary">Resultat av just detta exempel: 4 av 6 rader får 3 rätt (grönmarkerade). Garanti 3 lovar inte alltid 4 vinnande rader, utan minst 1 rad med 3/5 eller bättre om alla 5 dragna huvudnummer finns bland dina 12.</p>
+        </section>
+        <section class="rs-compare-banner" id="rs-compare" aria-labelledby="rs-compare-title">
+          <span class="rs-eyebrow">Förstå matematiken · 12 nummer · Garanti 3</span>
+          <h2 id="rs-compare-title">Vad garanterar 6 rader av de 792 möjliga kombinationerna?</h2>
+          <p class="rs-banner-lead">Ingen magi: Ett reducerat system tar bort det stora överlappet i ett fullständigt system med kombinatorik (Lotto Design). Jämförelse för 12 Eurojackpot-nummer:</p>
+          <div class="rs-shared-condition">
+            <span class="rs-shared-label">Gemensamt villkor för båda systemen</span>
+            <p>Om alla 5 dragna huvudnummer finns bland dina 12 valda nummer</p>
+          </div>
+          <div class="rs-compare-pair">
+            <article class="rs-compare-card">
+              <h3>Fullständigt system</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">792 rader</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">1 584 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Garanti på huvudnummer (utan euronummer)</span>
+                <strong>Minst en rad med 5/5</strong>
+              </div>
+            </article>
+            <article class="rs-compare-card">
+              <h3>Reducerat system, Garanti 3</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">6 rader</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">12 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Garanti på huvudnummer (utan euronummer)</span>
+                <strong>Minst en rad med 3/5 eller bättre</strong>
+              </div>
+            </article>
+          </div>
+          <div class="rs-diff-strip">
+            <div class="rs-diff-main">
+              <span class="rs-diff-label">Kostnadsskillnad</span>
+              <strong class="rs-diff-value">−1 572 € (−99,2 % · budget ÷ 132)</strong>
+            </div>
+            <p class="rs-diff-shift">I utbyte mot denna kostnadsskillnad går garantin från 5/5 till minst 3/5.</p>
+            <p class="rs-diff-unit">Kostnader beräknade till 2,00 € per rad (standardpris Eurojackpot i euro; garantin gäller bara huvudnummer).</p>
+          </div>
+        </section>
+        <div class="rs-steps-intro" id="rs-steps">
+          <span class="rs-scope-badge is-steps">Genomgång · 8 nummer · Garanti 4</span>
+          <h2>Ställ in och generera ett reducerat system (exempel: 8 nummer, 5 rader)</h2>
+          <p>De tre stegen nedan visar en pool på 8 nummer med Garanti 4 (5 rader). Detta skiljer sig från matematikexemplet längre ner med 12 nummer och Garanti 3 (6 rader).</p>
+        </div>
         <div class="guide-steps">
           <article class="guide-step">
             <div class="guide-step-body">
@@ -167,7 +238,7 @@
                 <li><span class="guide-point-num">2</span><span>Märkningen «OPTIMALT» och principen: systemet minskar antalet nödvändiga rader samtidigt som den matematiska täckningen verifieras.</span></li>
                 <li><span class="guide-point-num">3</span><span>Villkorade garantier: välj mellan Garanti 4 (om alla 5 vinnarnummer finns i poolen) och Garanti 3 utifrån din budget.</span></li>
               </ol>
-              <div class="guide-example"><strong>Exempel (Eurojackpot):</strong> Med en Eurojackpot-pool på 8 nummer och Garanti 4 tar LotoExpert fram ett verifierat system på bara 5 rader.</div>
+              <div class="guide-example"><strong>Exempel (Eurojackpot):</strong> Genomgång nedan med 8 Eurojackpot-nummer och Garanti 4: LotoExpert skapar ett verifierat system med 5 rader (skilt från matematikexemplet med 12 nummer och Garanti 3).</div>
             </div>
             <figure class="guide-shot" data-platform-view="android">
               <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
@@ -258,6 +329,208 @@
             </figure>
           </article>
         </div>
+        <section class="rs-explainer" id="rs-explainer" aria-labelledby="rs-explainer-title">
+          <header class="rs-explainer-head">
+            <h2 id="rs-explainer-title">Jämförelsetabell, begränsningar och matematik</h2>
+            <p>Se de 3 nivåerna för 12 nummer, slump jämfört med verifierat, 3 begränsningar och den valfria uträkningen.</p>
+          </header>
+
+          <div class="rs-blocks">
+            <details class="rs-math-details">
+              <summary>
+                <span class="rs-math-sum-text">
+                  <span class="rs-math-sum-title">Visa matematiska detaljer (avsnitt 01 till 03)</span>
+                  <span class="rs-math-sum-hint">Formel för 792 kombinationer, täckning för en rad (246/792) och kumulativa diagram</span>
+                </span>
+              </summary>
+              <div class="rs-math-details-body">
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">01</span>
+                    <h3>Varifrån kommer 792?</h3>
+                  </div>
+                  <p>I Eurojackpot har varje rad 5 huvudnummer. Alla kombinationer av 5 av 12 ger binomialkoefficienten:</p>
+                  <div class="rs-formula-box" role="img" aria-label="12 över 5 är 792 rader, 1 584 euro vid 2,00 euro per rad.">
+                    <span class="rs-binom" aria-hidden="true"><span>12</span><span>5</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-frac" aria-hidden="true"><span class="rs-num">12 × 11 × 10 × 9 × 8</span><span class="rs-den">5 × 4 × 3 × 2 × 1</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-res" aria-hidden="true"><strong>792 rader</strong><small>1 584 € (2,00 € / rad)</small></span>
+                  </div>
+                  <p class="rs-note-inline">Fullständigt system garanterar 5/5 om alla 5 huvudnummer finns i dina 12. För minst 3 rätt är det mycket överlappande.</p>
+                  <div class="rs-pool-strip">
+                    <span class="rs-pool-label">Poolen på 12 nummer i det fiktiva exemplet ovan:</span>
+                    <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball is-pool">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball is-pool">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball is-pool">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball is-pool">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball is-pool">49</span></div>
+                  </div>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">02</span>
+                    <h3>Hemligheten: 1 rad täcker redan 246 av 792 dragningar</h3>
+                  </div>
+                  <p>Om alla 5 dragna finns i dina 12 ger fullständigt system (792) 246 rader med 3+ rätt. En enda rad täcker 246 av 792 kombinationer med 3/5+ (31,1 %):</p>
+                  <div class="rs-two-col">
+                    <div class="rs-break-list">
+                  <div class="rs-break-row is-gold"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">5 / 5 exakt</span><code class="rs-break-formula">C(5,5) × C(7,0)</code><strong class="rs-break-count">1 dragning</strong><span class="rs-break-pct">0,1 %</span></div>
+                  <div class="rs-break-row is-cyan"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">4 / 5 rätt</span><code class="rs-break-formula">C(5,4) × C(7,1) = 5 × 7</code><strong class="rs-break-count">35 dragningar</strong><span class="rs-break-pct">4,4 %</span></div>
+                  <div class="rs-break-row is-emerald"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">3 / 5 rätt</span><code class="rs-break-formula">C(5,3) × C(7,2) = 10 × 21</code><strong class="rs-break-count">210 dragningar</strong><span class="rs-break-pct">26,5 %</span></div>
+                      <div class="rs-break-total">
+                        <span>Täckt av 1 rad (≥ 3/5)</span>
+                        <strong>246 / 792 (31,1 %)</strong>
+                      </div>
+                    </div>
+                    <figure class="rs-figure">
+                <svg class="rs-svg" role="img" viewBox="0 0 700 176" aria-labelledby="rs-svg-cov-title">
+                  <title id="rs-svg-cov-title">Andel av 792 dragningar täckta med 3+ rätt av en rad</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <text x="30" y="28" fill="#065f46" font-size="14" font-weight="700">246 täckta (31,1 %)</text>
+                    <line x1="30" y1="36" x2="232" y2="36" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="30" y1="36" x2="30" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="232" y1="36" x2="232" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="451" y="28" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">546 med ≤ 2/5 (68,9 %)</text>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="#cbd5e1"/>
+                    <clipPath id="rs-cov-clip"><rect x="30" y="50" width="640" height="52" rx="10"/></clipPath>
+                    <g clip-path="url(#rs-cov-clip)">
+                      <rect x="30" y="50" width="6" height="52" fill="#d97706"/>
+                      <rect x="36" y="50" width="28" height="52" fill="#0284c7"/>
+                      <rect x="64" y="50" width="168" height="52" fill="#059669"/>
+                      <rect x="232" y="50" width="438" height="52" fill="#cbd5e1"/>
+                    </g>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="none" stroke="#64748b" stroke-width="1"/>
+                    <text x="148" y="81" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">210</text>
+                    <text x="451" y="81" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="700">546</text>
+                    <text x="30" y="122" fill="#475569" font-size="12" font-weight="600">0</text>
+                    <text x="670" y="122" text-anchor="end" fill="#475569" font-size="12" font-weight="600">792 dragningar</text>
+                    <g transform="translate(30, 144)" font-size="12" font-weight="600" fill="#1e293b">
+                      <rect x="0" y="-10" width="12" height="12" rx="3" fill="#d97706"/>
+                      <text x="17" y="0">1 × 5/5 (0,1 %)</text>
+                      <rect x="136" y="-10" width="12" height="12" rx="3" fill="#0284c7"/>
+                      <text x="153" y="0">35 × 4/5 (4,4 %)</text>
+                      <rect x="282" y="-10" width="12" height="12" rx="3" fill="#059669"/>
+                      <text x="299" y="0">210 × 3/5 (26,5 %)</text>
+                      <rect x="446" y="-10" width="12" height="12" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+                      <text x="463" y="0">546 × ≤ 2/5 (68,9 %)</text>
+                    </g>
+                  </g>
+                </svg>
+                      <figcaption>Av 792 kombinationer täcker en rad redan 246 (31,1 %) med 3/5+: 1× 5/5, 35× 4/5 och 210× 3/5.</figcaption>
+                    </figure>
+                  </div>
+                  <p class="rs-callout-math">I ren teori (utan överlapp) skulle ⌈792 ÷ 246⌉ = 4 rader räcka. På grund av överlapp sätter Covering Design L(12, 5, 3, 5) ihop 6 rader utan luckor.</p>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">03</span>
+                    <h3>Så täcker 6 rader 100 % av de 792 kombinationerna med 3/5+</h3>
+                  </div>
+                  <p>Varje verifierad rad lägger till nya kombinationer. Om alla 5 dragna huvudnummer finns bland dina 12 täcker de tillsammans 100 % av de 792 kombinationerna (792 / 792) med minst 3/5:</p>
+                  <figure class="rs-figure rs-figure-wide">
+                <svg class="rs-svg" role="img" viewBox="0 0 740 314" aria-labelledby="rs-svg-cumul-title">
+                  <title id="rs-svg-cumul-title">Kumulativ täckning för 6 rader upp till 100 % av de 792 kombinationerna med 3/5+</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <g transform="translate(0,18)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Rad 1</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 8 · 28 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="5" fill="#5841b8"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">246 / 792 (31,1 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+246</text></g>
+                    <g transform="translate(0,66)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Rad 2</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 10 · 28 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="7" fill="#94a3b8"/><rect x="282" y="8" width="106" height="26" rx="5" fill="#0284c7"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">456 / 792 (57,6 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+210</text></g>
+                    <g transform="translate(0,114)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Rad 3</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 6 · 9 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="230" height="26" rx="7" fill="#94a3b8"/><rect x="388" y="8" width="71" height="26" rx="5" fill="#0d9488"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">597 / 792 (75,4 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+141</text></g>
+                    <g transform="translate(0,162)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Rad 4</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">8 · 10 · 29 · 34 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="302" height="26" rx="7" fill="#94a3b8"/><rect x="460" y="8" width="55" height="26" rx="5" fill="#059669"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">705 / 792 (89,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+108</text></g>
+                    <g transform="translate(0,210)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Rad 5</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 5 · 8 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="356" height="26" rx="7" fill="#94a3b8"/><rect x="514" y="8" width="17" height="26" rx="5" fill="#10b981"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">738 / 792 (93,2 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+33</text></g>
+                    <g transform="translate(0,258)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Rad 6</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 6 · 9 · 28 · 34</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="373" height="26" rx="7" fill="#94a3b8"/><rect x="531" y="8" width="27" height="26" rx="5" fill="#047857"/><text x="568" y="25" fill="#065f46" font-size="13" font-weight="800">792 / 792 (100,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+54</text></g>
+                  </g>
+                </svg>
+                    <figcaption>Verklig täckning för LotoExperts 5_12_3-modell: 792/792 kombinationer täckta med 3/5+ (utan euronummer).</figcaption>
+                  </figure>
+                  <p class="rs-subhead">Bästa resultat om alla 5 dragna huvudnummer finns i dina 12:</p>
+                  <div class="rs-outcomes-grid">
+                <div class="rs-outcome is-emerald"><span>Bäst 3 / 5</span><strong>75,0 %</strong><small>594 / 792 kombinationer</small></div>
+                <div class="rs-outcome is-cyan"><span>En 4 / 5 satt</span><strong>24,2 %</strong><small>192 / 792 kombinationer</small></div>
+                <div class="rs-outcome is-gold"><span>Exakt 5 / 5</span><strong>0,8 %</strong><small>6 / 792 kombinationer</small></div>
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">04</span>
+                <h3>Den verkliga kompromissen: välj garanti</h3>
+              </div>
+              <p>Ingen magi: lägre garanti sänker kostnaden kraftigt. Jämförelse för 12 Eurojackpot-nummer (2,00 € per rad):</p>
+              <div tabindex="0" role="region" aria-labelledby="rs-compare-caption" class="rs-table-wrap">
+                <table class="rs-table" style='--col-2:"Rader";--col-3:"Kostnad (2,00 € / rad)";--col-4:"Kostnadsskillnad";--col-5:"Garanti (om 5 dragna är i dina 12)"'>
+                  <caption id="rs-compare-caption">Jämförelse för 12 Eurojackpot-nummer till 2,00 € per rad (bara huvudnummer, utan euronummer)</caption>
+                  <thead>
+                    <tr>
+                    <th scope="col">System (12 nummer)</th>
+                    <th scope="col">Rader</th>
+                    <th scope="col">Kostnad (2,00 € / rad)</th>
+                    <th scope="col">Kostnadsskillnad</th>
+                    <th scope="col">Garanti (om 5 dragna är i dina 12)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                  <tr>
+                    <th scope="row">Fullständigt system</th>
+                    <td>792</td>
+                    <td>1 584 €</td>
+                    <td class="rs-td-save">Referens</td>
+                    <td>100 % av 792 fall täckta med 5/5</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Reducerat · Garanti 4 <span class="rs-tbl-badge">Pro</span></th>
+                    <td>40</td>
+                    <td>80 €</td>
+                    <td class="rs-td-save">−1 504 € (−94,9 %)</td>
+                    <td>Garanti 5/5 → minst 4/5 (100 % av 792 fall med 4/5+; ~5,1 % för 5/5)</td>
+                  </tr>
+                  <tr class="is-highlight">
+                    <th scope="row">Reducerat · Garanti 3 <span class="rs-tbl-badge">Optimal</span></th>
+                    <td>6</td>
+                    <td>12 €</td>
+                    <td class="rs-td-save">−1 572 € (−99,2 %)</td>
+                    <td>Garanti 5/5 → minst 3/5 (100 % av 792 fall med 3/5+; 24,2 % för 4/5; 0,8 % för 5/5)</td>
+                  </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">05</span>
+                <h3>Varför bättre än 6 slumpmässiga rader?</h3>
+              </div>
+              <p>För exakt samma pris (12 € vid 2,00 € per rad) förändrar strukturen hela täckningen:</p>
+              <div class="rs-vs-grid">
+                <article class="rs-vs-card is-danger">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✕</span><h4>6 slumpmässiga rader (12 €)</h4></div>
+                  <ul>
+                    <li>Vissa nummer förekommer 4 gånger, andra bara 1.</li>
+                    <li>Överlapp slösar bort kombinationer.</li>
+                    <li>Luckor finns kvar: även med alla 5 dragna i poolen kan 3/5 utebli.</li>
+                  </ul>
+                </article>
+                <article class="rs-vs-card is-emerald">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✓</span><h4>6 verifierade rader (12 €)</h4></div>
+                  <ul>
+                    <li>Varje nummer placeras balanserat.</li>
+                    <li>Kontrollerat överlapp maximerar täckningen.</li>
+                    <li>Inga luckor: alla 792 / 792 fall verifierade till 3/5+ om de 5 dragna finns i dina 12.</li>
+                  </ul>
+                </article>
+              </div>
+            </article>
+
+            <div class="rs-limits-section">
+              <h3>3 viktiga begränsningar</h3>
+              <div class="rs-limits-grid">
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎯</span><h4>Nödvändigt villkor</h4><p>Garantin om 100 % täckta kombinationer på vald nivå gäller bara om alla 5 dragna huvudnummer finns i dina 12.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">⭐</span><h4>Endast huvudnummer</h4><p>Optimeringen gäller bara de 5 huvudnumren; euronummer garanteras inte.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎲</span><h4>Oberoende slumpdragningar</h4><p>Varje rads sannolikhet är oförändrad. Algoritmen förutsäger inget – den organiserar bara budgeten.</p></article>
+              </div>
+            </div>
+          </div>
+        </section>
         <p class="guide-disclaimer">Viktig påminnelse: LotoExpert är ett verktyg för statistisk analys och organisering av rader. Varje dragning är helt slumpmässig; ingen metod kan förutsäga eller garantera vinst. Den här guiden och de visade resultaten ersätter aldrig ditt officiella kvitto.</p>
         <nav class="guide-pager" aria-label="Pagination">
           <a class="prev" href="../strategies/"><span>← Föregående guide</span><strong>Förstå de 12 strategierna</strong></a>

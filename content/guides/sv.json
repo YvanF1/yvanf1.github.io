@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Bemästra verifierat reducerat system",
       "summary": "Täck en pool på 7 till 12 nummer med färre rader än ett fullständigt system, med villkorad garanti på huvudnumren (Pro-läge).",
-      "intro": "Verifierat reducerat system är ett kombinatoriskt verktyg i Pro-läget (per månad eller per år). Det skapar ett reducerat antal rader utifrån en utökad pool på 7 till 12 nummer, med en garanterad lägsta vinstnivå endast om vinnarnumren finns i din valda pool — utan att någonsin förutsäga eller utlova vinst.",
+      "intro": "Verifierat reducerat system är ett kombinatoriskt verktyg i Pro-läget (per månad eller per år). Det skapar ett reducerat antal rader utifrån en utökad pool på 7 till 12 nummer. I Eurojackpot med Garanti 3 gäller: Om alla 5 dragna huvudnummer finns bland dina 12 valda nummer får minst en av dina 6 rader 3 eller fler rätt. Garantin gäller bara huvudnumren, utan euronummer — utan att någonsin förutsäga eller utlova vinst.",
       "steps": {
         "choose-guarantee": {
           "title": "Aktivera modellen och välj garanti",
@@ -1007,7 +1007,7 @@
             "Märkningen «OPTIMALT» och principen: systemet minskar antalet nödvändiga rader samtidigt som den matematiska täckningen verifieras.",
             "Villkorade garantier: välj mellan Garanti 4 (om alla 5 vinnarnummer finns i poolen) och Garanti 3 utifrån din budget."
           ],
-          "example": "Med en Eurojackpot-pool på 8 nummer och Garanti 4 tar LotoExpert fram ett verifierat system på bara 5 rader.",
+          "example": "Genomgång nedan med 8 Eurojackpot-nummer och Garanti 4: LotoExpert skapar ett verifierat system med 5 rader (skilt från matematikexemplet med 12 nummer och Garanti 3).",
           "callout": "Villkorad garanti",
           "caption": "Val av strategin Verifierat reducerat system och önskad garantinivå."
         },
@@ -1035,6 +1035,392 @@
           "caption": "5 reducerade Eurojackpot-rader genererade, redo att granskas och sparas som kupong.",
           "bodyAndroid": "Starta genereringen och rulla nedåt för att se hela det verifierade reducerade systemet:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Genomgång · 8 nummer · Garanti 4",
+        "title": "Ställ in och generera ett reducerat system (exempel: 8 nummer, 5 rader)",
+        "body": "De tre stegen nedan visar en pool på 8 nummer med Garanti 4 (5 rader). Detta skiljer sig från matematikexemplet längre ner med 12 nummer och Garanti 3 (6 rader)."
+      },
+      "introExample": {
+        "badge": "Konkret exempel · 12 nummer · Garanti 3",
+        "title": "En fiktiv dragning på 6 rader",
+        "intro": "Tänk dig en fiktiv dragning där alla 5 huvudnummer ingår i vår pool på 12 nummer. Så här reagerar de 6 verkliga LotoExpert-raderna med Garanti 3 (utan euronummer):",
+        "drawLabel": "Fiktiv dragning (5 nummer ur poolen på 12):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Rad",
+        "hitLabel": "✓ Garanti uppfylld",
+        "missLabel": "Under 3 rätt",
+        "summary": "Resultat av just detta exempel: 4 av 6 rader får 3 rätt (grönmarkerade). Garanti 3 lovar inte alltid 4 vinnande rader, utan minst 1 rad med 3/5 eller bättre om alla 5 dragna huvudnummer finns bland dina 12.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Förstå matematiken · 12 nummer · Garanti 3",
+        "title": "Vad garanterar 6 rader av de 792 möjliga kombinationerna?",
+        "lead": "Ingen magi: Ett reducerat system tar bort det stora överlappet i ett fullständigt system med kombinatorik (Lotto Design). Jämförelse för 12 Eurojackpot-nummer:",
+        "sharedConditionLabel": "Gemensamt villkor för båda systemen",
+        "sharedCondition": "Om alla 5 dragna huvudnummer finns bland dina 12 valda nummer",
+        "comparePair": [
+          {
+            "title": "Fullständigt system",
+            "grids": "792 rader",
+            "cost": "1 584 €",
+            "guaranteeLabel": "Garanti på huvudnummer (utan euronummer)",
+            "guarantee": "Minst en rad med 5/5"
+          },
+          {
+            "title": "Reducerat system, Garanti 3",
+            "grids": "6 rader",
+            "cost": "12 €",
+            "guaranteeLabel": "Garanti på huvudnummer (utan euronummer)",
+            "guarantee": "Minst en rad med 3/5 eller bättre"
+          }
+        ],
+        "costDiff": {
+          "label": "Kostnadsskillnad",
+          "value": "−1 572 € (−99,2 % · budget ÷ 132)",
+          "shift": "I utbyte mot denna kostnadsskillnad går garantin från 5/5 till minst 3/5.",
+          "unitNote": "Kostnader beräknade till 2,00 € per rad (standardpris Eurojackpot i euro; garantin gäller bara huvudnummer)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Varifrån kommer 792?",
+          "intro": "I Eurojackpot har varje rad 5 huvudnummer. Alla kombinationer av 5 av 12 ger binomialkoefficienten:",
+          "ariaLabel": "12 över 5 är 792 rader, 1 584 euro vid 2,00 euro per rad.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 rader",
+          "resultSub": "1 584 € (2,00 € / rad)",
+          "note": "Fullständigt system garanterar 5/5 om alla 5 huvudnummer finns i dina 12. För minst 3 rätt är det mycket överlappande.",
+          "poolLabel": "Poolen på 12 nummer i det fiktiva exemplet ovan:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "Hemligheten: 1 rad täcker redan 246 av 792 dragningar",
+          "intro": "Om alla 5 dragna finns i dina 12 ger fullständigt system (792) 246 rader med 3+ rätt. En enda rad täcker 246 av 792 kombinationer med 3/5+ (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 exakt",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 dragning",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 rätt",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 dragningar",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 rätt",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 dragningar",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Täckt av 1 rad (≥ 3/5)",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "I ren teori (utan överlapp) skulle ⌈792 ÷ 246⌉ = 4 rader räcka. På grund av överlapp sätter Covering Design L(12, 5, 3, 5) ihop 6 rader utan luckor.",
+          "svgTitle": "Andel av 792 dragningar täckta med 3+ rätt av en rad",
+          "svgCaption": "Av 792 kombinationer täcker en rad redan 246 (31,1 %) med 3/5+: 1× 5/5, 35× 4/5 och 210× 3/5.",
+          "svgLabels": {
+            "covered": "246 täckta (31,1 %)",
+            "uncovered": "546 med ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 dragningar"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Så täcker 6 rader 100 % av de 792 kombinationerna med 3/5+",
+          "intro": "Varje verifierad rad lägger till nya kombinationer. Om alla 5 dragna huvudnummer finns bland dina 12 täcker de tillsammans 100 % av de 792 kombinationerna (792 / 792) med minst 3/5:",
+          "svgTitle": "Kumulativ täckning för 6 rader upp till 100 % av de 792 kombinationerna med 3/5+",
+          "svgCaption": "Verklig täckning för LotoExperts 5_12_3-modell: 792/792 kombinationer täckta med 3/5+ (utan euronummer).",
+          "gridPrefix": "Rad",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Bästa resultat om alla 5 dragna huvudnummer finns i dina 12:",
+          "outcomes": [
+            {
+              "label": "Bäst 3 / 5",
+              "value": "594 / 792 kombinationer",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "En 4 / 5 satt",
+              "value": "192 / 792 kombinationer",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "Exakt 5 / 5",
+              "value": "6 / 792 kombinationer",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Den verkliga kompromissen: välj garanti",
+          "intro": "Ingen magi: lägre garanti sänker kostnaden kraftigt. Jämförelse för 12 Eurojackpot-nummer (2,00 € per rad):",
+          "caption": "Jämförelse för 12 Eurojackpot-nummer till 2,00 € per rad (bara huvudnummer, utan euronummer)",
+          "headers": [
+            "System (12 nummer)",
+            "Rader",
+            "Kostnad (2,00 € / rad)",
+            "Kostnadsskillnad",
+            "Garanti (om 5 dragna är i dina 12)"
+          ],
+          "rows": [
+            {
+              "name": "Fullständigt system",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 584 €",
+              "savings": "Referens",
+              "guarantee": "100 % av 792 fall täckta med 5/5",
+              "highlight": false
+            },
+            {
+              "name": "Reducerat · Garanti 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "80 €",
+              "savings": "−1 504 € (−94,9 %)",
+              "guarantee": "Garanti 5/5 → minst 4/5 (100 % av 792 fall med 4/5+; ~5,1 % för 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Reducerat · Garanti 3",
+              "badge": "Optimal",
+              "grids": "6",
+              "cost": "12 €",
+              "savings": "−1 572 € (−99,2 %)",
+              "guarantee": "Garanti 5/5 → minst 3/5 (100 % av 792 fall med 3/5+; 24,2 % för 4/5; 0,8 % för 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Varför bättre än 6 slumpmässiga rader?",
+          "intro": "För exakt samma pris (12 € vid 2,00 € per rad) förändrar strukturen hela täckningen:",
+          "left": {
+            "icon": "✕",
+            "title": "6 slumpmässiga rader (12 €)",
+            "tone": "danger",
+            "items": [
+              "Vissa nummer förekommer 4 gånger, andra bara 1.",
+              "Överlapp slösar bort kombinationer.",
+              "Luckor finns kvar: även med alla 5 dragna i poolen kan 3/5 utebli."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 verifierade rader (12 €)",
+            "tone": "emerald",
+            "items": [
+              "Varje nummer placeras balanserat.",
+              "Kontrollerat överlapp maximerar täckningen.",
+              "Inga luckor: alla 792 / 792 fall verifierade till 3/5+ om de 5 dragna finns i dina 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 viktiga begränsningar",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Nödvändigt villkor",
+              "body": "Garantin om 100 % täckta kombinationer på vald nivå gäller bara om alla 5 dragna huvudnummer finns i dina 12."
+            },
+            {
+              "icon": "⭐",
+              "title": "Endast huvudnummer",
+              "body": "Optimeringen gäller bara de 5 huvudnumren; euronummer garanteras inte."
+            },
+            {
+              "icon": "🎲",
+              "title": "Oberoende slumpdragningar",
+              "body": "Varje rads sannolikhet är oförändrad. Algoritmen förutsäger inget – den organiserar bara budgeten."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Jämförelsetabell, begränsningar och matematik",
+        "detailsHeaderLead": "Se de 3 nivåerna för 12 nummer, slump jämfört med verifierat, 3 begränsningar och den valfria uträkningen.",
+        "mathDetailsSummary": "Visa matematiska detaljer (avsnitt 01 till 03)",
+        "mathDetailsHint": "Formel för 792 kombinationer, täckning för en rad (246/792) och kumulativa diagram"
+      },
+      "jumpNav": {
+        "ariaLabel": "Snabbnavigering i guiden",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Fiktiv dragning & 792 mot 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Så gör du (3 steg)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tabell, gränser & matematik"
+          }
+        ]
       }
     },
     "statistics": {

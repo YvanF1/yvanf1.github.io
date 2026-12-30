@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Maîtriser le système réduit vérifié",
       "summary": "Couvrez un vivier de 7 à 12 numéros avec moins de grilles qu’un jeu intégral, sous condition de garantie sur les numéros principaux (mode Pro).",
-      "intro": "Le Système réduit vérifié est un outil combinatoire du mode Pro (mensuel ou annuel). Il construit un nombre réduit de grilles à partir d’un groupe élargi de 7 à 12 numéros, avec un rang minimum garanti uniquement si les numéros gagnants figurent dans votre vivier choisi — sans jamais prédire ni promettre de gain.",
+      "intro": "Le Système réduit vérifié est un outil combinatoire du mode Pro (mensuel ou annuel). Il construit un nombre réduit de grilles à partir d’un groupe élargi de 7 à 12 numéros. À l’EuroMillions, avec la Garantie 3, si les 5 numéros tirés figurent parmi les 12 que vous avez choisis, au moins une de vos 6 grilles aura 3 bons numéros ou plus. Cette garantie porte uniquement sur les numéros principaux, sans les étoiles — sans jamais prédire ni promettre de gain.",
       "steps": {
         "choose-guarantee": {
           "title": "Activer le modèle et choisir la garantie",
@@ -1007,7 +1007,7 @@
             "Badge « OPTIMAL » et rappel du principe : le système réduit le nombre de grilles nécessaires tout en vérifiant la couverture mathématique.",
             "Correspondances garanties, sous condition : choisissez entre Garantie 4 (si 5 gagnants parmi vos numéros) et Garantie 3 selon votre budget."
           ],
-          "example": "Avec un vivier de 8 numéros EuroMillions et la Garantie 4, LotoExpert génère un système vérifié en seulement 5 grilles.",
+          "example": "Prise en main illustrée ci-dessous avec un vivier de 8 numéros EuroMillions et la Garantie 4 : LotoExpert génère un système vérifié en 5 grilles (distinct de l’exemple mathématique à 12 numéros et Garantie 3).",
           "callout": "Garantie conditionnelle",
           "caption": "Sélection de la stratégie Système réduit vérifié et du niveau de garantie souhaité."
         },
@@ -1035,6 +1035,392 @@
           "caption": "5 grilles réduites EuroMillions générées, prêtes à être contrôlées et enregistrées en ticket.",
           "bodyAndroid": "Lancez la génération puis faites défiler vers le bas pour obtenir l’ensemble du système réduit vérifié :"
         }
+      },
+      "explainer": {
+        "eyebrow": "Comprendre les mathématiques simplement · 12 numéros · Garantie 3",
+        "title": "Que garantissent 6 grilles sur les 792 combinaisons possibles ?",
+        "lead": "Le système réduit n’a rien de magique : il supprime l’énorme redondance du système intégral grâce à la combinatoire (Lotto Design). Voici la comparaison exacte pour un vivier de 12 numéros à l’EuroMillions (distincte de l’exemple de prise en main à 8 numéros / Garantie 4 ci-dessus).",
+        "sharedConditionLabel": "Condition commune aux deux systèmes",
+        "sharedCondition": "Si les 5 numéros principaux tirés figurent parmi vos 12 numéros choisis",
+        "comparePair": [
+          {
+            "title": "Système intégral",
+            "grids": "792 grilles",
+            "cost": "1 980 €",
+            "guaranteeLabel": "Garantie sur les numéros principaux (sans étoiles)",
+            "guarantee": "Au moins une grille à 5/5"
+          },
+          {
+            "title": "Système réduit, Garantie 3",
+            "grids": "6 grilles",
+            "cost": "15 €",
+            "guaranteeLabel": "Garantie sur les numéros principaux (sans étoiles)",
+            "guarantee": "Au moins une grille à 3/5 ou mieux"
+          }
+        ],
+        "costDiff": {
+          "label": "Différence de coût",
+          "value": "−1 965 € (−99,2 % · budget ÷ 132)",
+          "shift": "En contrepartie de cette différence de coût, la garantie passe de 5/5 à au moins 3/5.",
+          "unitNote": "Coûts calculés à 2,50 € par grille (tarif standard EuroMillions en euros, numéros principaux seuls pris en compte dans la garantie)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "D’où vient le chiffre 792 ?",
+          "intro": "À l’EuroMillions, une grille compte 5 numéros principaux. Jouer toutes les combinaisons possibles de 5 numéros parmi vos 12 numéros revient à calculer le coefficient binomial :",
+          "ariaLabel": "Combinaison de 5 parmi 12 égale 12 fois 11 fois 10 fois 9 fois 8 divisé par 5 fois 4 fois 3 fois 2 fois 1 égale 792 grilles, soit 1 980 euros à 2,50 euros par grille.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 grilles",
+          "resultSub": "1 980 € (à 2,50 € / grille)",
+          "note": "Ce jeu intégral garantit au moins une grille à 5/5 si les 5 numéros principaux tirés figurent dans vos 12 numéros. Pour atteindre au moins 3 bons numéros, il est toutefois massivement redondant.",
+          "poolLabel": "Vivier de 12 numéros utilisé dans l’exemple fictif en haut de page :",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "Le secret : 1 seule grille couvre déjà 246 tirages sur 792",
+          "intro": "Si les 5 numéros principaux tirés figurent dans vos 12 numéros, le système intégral (792 grilles) vous donne 246 grilles à 3 bons numéros ou plus d’un seul coup. Par symétrie, une seule grille de 5 numéros couvre 246 des 792 combinaisons possibles à au moins 3/5 (31,1 %) :",
+          "rows": [
+            {
+              "rank": "5 / 5 exact",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 tirage",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 bons numéros",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 tirages",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 bons numéros",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 tirages",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Total couvert (≥ 3/5) par 1 seule grille",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "En théorie pure (sans aucun chevauchement), ⌈792 ÷ 246⌉ = 4 grilles suffiraient. Comme deux grilles issues des mêmes 12 numéros se recoupent forcément, l’algorithme de Covering Design L(12, 5, 3, 5) assemble 6 grilles optimisées pour ne laisser aucune combinaison de 5 numéros sans grille à 3/5 ou plus.",
+          "svgTitle": "Part des 792 tirages couverte à 3 bons numéros ou plus par une seule grille de 5 numéros",
+          "svgCaption": "Sur les 792 combinaisons possibles de 5 numéros parmi 12, une seule grille en couvre déjà 246 (31,1 %) à au moins 3/5 : 1 à 5/5, 35 à 4/5 et 210 à 3/5.",
+          "svgLabels": {
+            "covered": "246 tirages couverts (31,1 %)",
+            "uncovered": "546 tirages à ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 tirages"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Comment les 6 grilles couvrent 100 % des 792 combinaisons à 3/5 ou plus",
+          "intro": "Chaque grille vérifiée ajoute un nouveau bloc de combinaisons encore non couvertes à 3/5 ou plus. Ensemble, si les 5 numéros principaux tirés figurent parmi vos 12 numéros choisis, leur union couvre 100 % des 792 combinaisons possibles (792 / 792) avec au moins une grille à 3/5 ou mieux :",
+          "svgTitle": "Progression cumulée des 6 grilles du système réduit vérifié jusqu’à 100 % des 792 combinaisons couvertes à 3/5 ou plus",
+          "svgCaption": "Couverture cumulée réelle du modèle 5_12_3 de LotoExpert : les 792 combinaisons de 5 numéros issues du vivier de 12 sont couvertes à au moins 3/5 (sans les étoiles).",
+          "gridPrefix": "Grille",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Si les 5 numéros principaux tirés sont dans vos 12, quel sera votre meilleur score ?",
+          "outcomes": [
+            {
+              "label": "Au mieux 3 / 5",
+              "value": "594 / 792 combinaisons",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "Un 4 / 5 décroché",
+              "value": "192 / 792 combinaisons",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "Le 5 / 5 exact",
+              "value": "6 / 792 combinaisons",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Le vrai compromis : choisir votre niveau de garantie",
+          "intro": "Il n’y a aucune formule magique : on échange un niveau de garantie mathématique contre une baisse du budget. Comparez les 3 systèmes pour un vivier de 12 numéros à l’EuroMillions (coûts calculés à 2,50 € par grille) :",
+          "caption": "Comparaison pour 12 numéros EuroMillions à 2,50 € par grille (numéros principaux, sans les étoiles)",
+          "headers": [
+            "Système (12 numéros)",
+            "Grilles",
+            "Coût (2,50 € / grille)",
+            "Différence de coût",
+            "Garantie si les 5 numéros tirés sont dans vos 12"
+          ],
+          "rows": [
+            {
+              "name": "Système intégral",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 980 €",
+              "savings": "Référence",
+              "guarantee": "100 % des 792 cas couverts à 5/5 (au moins une grille à 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Réduit · Garantie 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "100 €",
+              "savings": "−1 880 € (−94,9 %)",
+              "guarantee": "Garantie 5/5 → au moins 4/5 (100 % des 792 cas couverts à 4/5+ ; ~5,1 % pour le 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Réduit · Garantie 3",
+              "badge": "Optimal",
+              "grids": "6",
+              "cost": "15 €",
+              "savings": "−1 965 € (−99,2 %)",
+              "guarantee": "Garantie 5/5 → au moins 3/5 (100 % des 792 cas couverts à 3/5+ ; 24,2 % pour le 4/5 ; 0,8 % pour le 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Pourquoi c’est mieux que 6 grilles choisies « au hasard » ?",
+          "intro": "Pour exactement le même budget (15 € à 2,50 € par grille), la répartition combinatoire change tout sur la couverture réelle de vos 12 numéros :",
+          "left": {
+            "icon": "✕",
+            "title": "6 grilles prises au hasard (15 €)",
+            "tone": "danger",
+            "items": [
+              "Certains numéros reviennent 4 fois quand d’autres n’apparaissent qu’une seule fois.",
+              "Plusieurs grilles se recoupent trop (gaspillage de combinaisons).",
+              "Des « trous » subsistent : même avec les 5 gagnants dans vos 12, vous pouvez finir sans aucun 3/5."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 grilles Système réduit vérifié (15 €)",
+            "tone": "emerald",
+            "items": [
+              "Chaque numéro du vivier est placé selon une structure combinatoire équilibrée.",
+              "Recoupement maîtrisé pour maximiser la zone couverte à chaque grille ajoutée.",
+              "Zéro trou : les 792 / 792 combinaisons possibles sont vérifiées à 3/5 ou mieux si les 5 numéros tirés sont dans vos 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "Les 3 limites essentielles à garder en tête",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Condition indispensable",
+              "body": "La garantie de 100 % des combinaisons couvertes au rang choisi s’applique uniquement si les 5 numéros principaux tirés figurent dans votre vivier de 12 numéros. S’il n’y en a que 3 ou 4, la garantie absolue ne joue pas."
+            },
+            {
+              "icon": "⭐",
+              "title": "Numéros principaux uniquement",
+              "body": "L’optimisation combinatoire porte exclusivement sur les 5 numéros principaux. Elle ne couvre ni ne garantit les étoiles."
+            },
+            {
+              "icon": "🎲",
+              "title": "Tirages indépendants et aléatoires",
+              "body": "La probabilité de sortie d’une grille précise reste strictement inchangée. L’algorithme ne prédit rien : il optimise uniquement l’organisation de votre budget."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Tableau comparatif, limites et détail mathématique",
+        "detailsHeaderLead": "Retrouvez ci-dessous la synthèse des 3 niveaux de système pour 12 numéros, la comparaison face au hasard, les 3 limites et la démonstration détaillée en option.",
+        "mathDetailsSummary": "Voir le détail mathématique (sections 01 à 03)",
+        "mathDetailsHint": "Formule des 792 combinaisons, pouvoir couvrant d’une grille (246/792) et graphiques de couverture cumulée"
+      },
+      "stepsIntro": {
+        "badge": "Exemple de prise en main · 8 numéros · Garantie 4",
+        "title": "Configurer et générer un système réduit (exemple à 8 numéros, 5 grilles)",
+        "body": "Les trois étapes ci-dessous et les captures annotées illustrent un vivier de 8 numéros avec la Garantie 4 (5 grilles). Ne confondez pas cet exemple de prise en main avec l’exemple mathématique détaillé plus bas, qui porte sur 12 numéros et la Garantie 3 (6 grilles)."
+      },
+      "introExample": {
+        "badge": "Exemple concret · 12 numéros · Garantie 3",
+        "title": "Un tirage fictif sur 6 grilles",
+        "intro": "Imaginons un tirage fictif dont les 5 numéros principaux figurent tous dans notre vivier de 12 numéros. Voici comment réagissent les 6 vraies grilles produites par LotoExpert en Garantie 3 (numéros principaux uniquement, sans les étoiles) :",
+        "drawLabel": "Tirage fictif (5 numéros issus du vivier de 12) :",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Grille",
+        "hitLabel": "✓ Garantie atteinte",
+        "missLabel": "Sous 3 bons numéros",
+        "summary": "Résultat de cet exemple précis : 4 grilles sur 6 atteignent 3 bons numéros (les numéros surlignés en vert correspondent au tirage fictif). La Garantie 3 n’assure pas 4 grilles gagnantes à chaque fois : elle assure au moins 1 grille à 3/5 ou mieux, à condition que les 5 numéros principaux tirés figurent parmi vos 12 numéros.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "jumpNav": {
+        "ariaLabel": "Navigation rapide dans ce guide",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Tirage fictif & comparatif 792 vs 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Mode d’emploi (3 étapes)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tableau, limites & détail mathématique"
+          }
+        ]
       }
     },
     "statistics": {

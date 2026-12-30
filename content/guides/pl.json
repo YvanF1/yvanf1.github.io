@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Opanuj zweryfikowany system zredukowany",
       "summary": "Pokryj pulę od 7 do 12 liczb mniejszą liczbą zakładów niż w systemie pełnym, z warunkową gwarancją na liczby główne (tryb Pro).",
-      "intro": "Zweryfikowany system zredukowany to narzędzie kombinatoryczne trybu Pro (miesięcznego lub rocznego). Tworzy mniejszą liczbę zakładów na bazie rozszerzonej puli od 7 do 12 liczb, z gwarantowanym minimalnym stopniem trafienia wyłącznie wtedy, gdy wylosowane liczby znajdą się w wybranej puli — bez przewidywania ani obiecywania wygranej.",
+      "intro": "Zweryfikowany system zredukowany to narzędzie kombinatoryczne trybu Pro (miesięcznego lub rocznego). Tworzy mniejszą liczbę zakładów na bazie rozszerzonej puli od 7 do 12 liczb. W Eurojackpot z Gwarancją 3: jeśli wszystkie 5 wylosowanych liczb głównych znajdzie się wśród 12 wybranych, co najmniej jeden z 6 zakładów trafi 3 lub więcej liczb. Gwarancja dotyczy wyłącznie liczb głównych, bez liczb Euro — bez przewidywania ani obiecywania wygranej.",
       "steps": {
         "choose-guarantee": {
           "title": "Włącz model i wybierz gwarancję",
@@ -1007,7 +1007,7 @@
             "Odznaka „OPTYMALNE” i zasada działania: system zmniejsza wymaganą liczbę zakładów przy jednoczesnym sprawdzeniu pokrycia matematycznego.",
             "Warunkowe gwarancje trafień: wybierz Gwarancja 4 (jeśli wszystkie 5 zwycięskich liczb jest w puli) lub Gwarancja 3 zależnie od budżetu."
           ],
-          "example": "Dla puli 8 liczb Eurojackpot i Gwarancji 4 LotoExpert generuje zweryfikowany system w zaledwie 5 zakładach.",
+          "example": "Przewodnik poniżej dla puli 8 liczb Eurojackpot i Gwarancji 4: LotoExpert generuje zweryfikowany system w 5 zakładach (oddzielny od przykładu matematycznego dla 12 liczb i Gwarancji 3).",
           "callout": "Gwarancja warunkowa",
           "caption": "Wybór strategii Zweryfikowany system zredukowany i pożądanego poziomu gwarancji."
         },
@@ -1035,6 +1035,392 @@
           "caption": "Wygenerowane zakłady zredukowane Eurojackpot, gotowe do sprawdzenia i zapisania na kuponie.",
           "bodyAndroid": "Uruchom generowanie i przewiń w dół, aby zobaczyć cały zweryfikowany system zredukowany:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Przykład konfiguracji · 8 liczb · Gwarancja 4",
+        "title": "Konfiguracja i generowanie systemu zredukowanego (8 liczb, 5 zakładów)",
+        "body": "Trzy opisane kroki poniżej ilustrują pulę 8 liczb z Gwarancją 4 (5 zakładów). Nie należy ich mylić z przykładem matematycznym niżej dla 12 liczb i Gwarancji 3 (6 zakładów)."
+      },
+      "introExample": {
+        "badge": "Konkretny przykład · 12 liczb · Gwarancja 3",
+        "title": "Fikcyjne losowanie na 6 zakładach",
+        "intro": "Wyobraźmy sobie fikcyjne losowanie, którego wszystkie 5 liczb głównych znajduje się w naszej puli 12 liczb. Oto jak reaguje 6 prawdziwych zakładów LotoExpert z Gwarancją 3 (bez liczb Euro):",
+        "drawLabel": "Fikcyjne losowanie (5 liczb z puli 12):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Zakład",
+        "hitLabel": "✓ Gwarancja spełniona",
+        "missLabel": "Poniżej 3 trafień",
+        "summary": "Wynik tego przykładu: 4 z 6 zakładów trafiają 3 liczby (zaznaczone na zielono). Gwarancja 3 nie obiecuje zawsze 4 trafień, lecz co najmniej 1 zakład z 3/5 lub więcej, jeśli 5 wylosowanych liczb głównych jest w Twoich 12.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Prosta matematyka · 12 liczb · Gwarancja 3",
+        "title": "Co gwarantuje 6 zakładów spośród 792 możliwych kombinacji?",
+        "lead": "Bez magii: system zredukowany usuwa nadmiarowość systemu pełnego dzięki kombinatoryce (Lotto Design). Dokładne porównanie dla 12 liczb Eurojackpot:",
+        "sharedConditionLabel": "Wspólny warunek dla obu systemów",
+        "sharedCondition": "Jeśli wszystkie 5 wylosowanych liczb głównych znajduje się wśród Twoich 12 wybranych liczb",
+        "comparePair": [
+          {
+            "title": "System pełny",
+            "grids": "792 zakłady",
+            "cost": "1 584 €",
+            "guaranteeLabel": "Gwarancja na liczby główne (bez Euro)",
+            "guarantee": "Co najmniej jeden zakład 5/5"
+          },
+          {
+            "title": "System zredukowany, Gwarancja 3",
+            "grids": "6 zakładów",
+            "cost": "12 €",
+            "guaranteeLabel": "Gwarancja na liczby główne (bez Euro)",
+            "guarantee": "Co najmniej jeden zakład 3/5 lub więcej"
+          }
+        ],
+        "costDiff": {
+          "label": "Różnica kosztu",
+          "value": "−1 572 € (−99,2 % · budżet ÷ 132)",
+          "shift": "W zamian za tę różnicę kosztu gwarancja spada z 5/5 do co najmniej 3/5.",
+          "unitNote": "Koszty obliczone przy 2,00 € za zakład (standardowa cena Eurojackpot w euro; gwarancja dotyczy tylko liczb głównych)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Skąd bierze się liczba 792?",
+          "intro": "W Eurojackpot każdy zakład ma 5 liczb głównych. Wszystkie kombinacje 5 z 12 daje symbol Newtona:",
+          "ariaLabel": "12 po 5 daje 792 zakłady, czyli 1 584 euro przy 2,00 euro za zakład.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 zakłady",
+          "resultSub": "1 584 € (2,00 € / zakł.)",
+          "note": "System pełny gwarantuje 5/5, jeśli wszystkie 5 wylosowanych liczb jest w Twoich 12. Dla minimum 3 trafień jest mocno nadmiarowy.",
+          "poolLabel": "Pula 12 liczb użyta w fikcyjnym przykładzie u góry strony:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "Sekret: 1 zakład pokrywa już 246 z 792 losowań",
+          "intro": "Jeśli 5 wygranych liczb jest w Twoich 12, system pełny (792) daje 246 zakładów z 3+. Jeden zakład pokrywa 246 z 792 kombinacji na 3/5+ (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 dokładnie",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 losowanie",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 trafień",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 losowań",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 trafień",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 losowań",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Pokryte przez 1 zakład (≥ 3/5)",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "Teoretycznie (bez nakładania) wystarczyłyby ⌈792 ÷ 246⌉ = 4 zakłady. Przez nakładanie algorytm Covering Design L(12, 5, 3, 5) układa 6 zakładów bez luk.",
+          "svgTitle": "Część z 792 losowań pokryta na 3+ trafień przez jeden zakład",
+          "svgCaption": "Z 792 kombinacji jeden zakład pokrywa 246 (31,1 %) na 3/5+: 1× 5/5, 35× 4/5 i 210× 3/5.",
+          "svgLabels": {
+            "covered": "246 pokrytych (31,1 %)",
+            "uncovered": "546 z ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 losowań"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Jak 6 zakładów pokrywa 100 % z 792 kombinacji na 3/5+",
+          "intro": "Każdy zweryfikowany zakład dodaje nowe kombinacje. Jeśli 5 wylosowanych liczb głównych jest wśród Twoich 12, ich suma pokrywa 100 % z 792 kombinacji (792 / 792) na co najmniej 3/5:",
+          "svgTitle": "Skumulowane pokrycie 6 zakładów do 100 % z 792 kombinacji na 3/5+",
+          "svgCaption": "Rzeczywiste pokrycie modelu 5_12_3 w LotoExpert: 792/792 kombinacji pokrytych na 3/5+ (bez liczb Euro).",
+          "gridPrefix": "Zakład",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Najlepszy wynik, jeśli 5 wylosowanych liczb jest w Twoich 12:",
+          "outcomes": [
+            {
+              "label": "Najlepiej 3 / 5",
+              "value": "594 / 792 kombinacji",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "Trafione 4 / 5",
+              "value": "192 / 792 kombinacji",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "Dokładnie 5 / 5",
+              "value": "6 / 792 kombinacji",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Prawdziwy kompromis: wybór poziomu gwarancji",
+          "intro": "Bez magii: niższa gwarancja mocno obniża koszt. Porównanie dla 12 liczb Eurojackpot (2,00 € za zakład):",
+          "caption": "Porównanie dla 12 liczb Eurojackpot przy 2,00 € za zakład (liczby główne, bez Euro)",
+          "headers": [
+            "System (12 liczb)",
+            "Zakłady",
+            "Koszt (2,00 € / zakł.)",
+            "Różnica kosztu",
+            "Gwarancja (gdy 5 wylosowanych jest w 12)"
+          ],
+          "rows": [
+            {
+              "name": "System pełny",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 584 €",
+              "savings": "Odniesienie",
+              "guarantee": "100 % z 792 przypadków pokrytych na 5/5",
+              "highlight": false
+            },
+            {
+              "name": "Zredukowany · Gwarancja 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "80 €",
+              "savings": "−1 504 € (−94,9 %)",
+              "guarantee": "Gwarancja 5/5 → min. 4/5 (100 % z 792 na 4/5+; ~5,1 % na 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Zredukowany · Gwarancja 3",
+              "badge": "Optymalny",
+              "grids": "6",
+              "cost": "12 €",
+              "savings": "−1 572 € (−99,2 %)",
+              "guarantee": "Gwarancja 5/5 → min. 3/5 (100 % z 792 na 3/5+; 24,2 % na 4/5; 0,8 % na 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Dlaczego lepsze niż 6 losowych zakładów?",
+          "intro": "Za tę samą cenę (12 € przy 2,00 € za zakład) rozkład kombinatoryczny zmienia całe pokrycie:",
+          "left": {
+            "icon": "✕",
+            "title": "6 losowych zakładów (12 €)",
+            "tone": "danger",
+            "items": [
+              "Niektóre liczby powtarzają się 4×, inne tylko 1×.",
+              "Nadmierne nakładanie marnuje kombinacje.",
+              "Powstają luki: nawet przy 5 wygranych w puli może zabraknąć 3/5."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 zweryfikowanych zakładów (12 €)",
+            "tone": "emerald",
+            "items": [
+              "Każda liczba jest równomiernie rozłożona.",
+              "Kontrolowane nakładanie maksymalizuje pokrycie.",
+              "Bez luk: wszystkie 792 / 792 przypadki zweryfikowane na 3/5+, gdy 5 wylosowanych jest w Twoich 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 kluczowe ograniczenia",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Warunek konieczny",
+              "body": "Gwarancja 100 % pokrytych kombinacji na wybranym poziomie działa tylko, gdy wszystkie 5 wylosowanych liczb głównych jest w Twoich 12."
+            },
+            {
+              "icon": "⭐",
+              "title": "Tylko liczby główne",
+              "body": "Optymalizacja dotyczy tylko 5 liczb głównych; nie gwarantuje liczb Euro."
+            },
+            {
+              "icon": "🎲",
+              "title": "Niezależne losowe losowania",
+              "body": "Szansa pojedynczego zakładu nie zmienia się. Algorytm nic nie przewiduje — tylko organizuje budżet."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Tabela porównawcza, ograniczenia i matematyka",
+        "detailsHeaderLead": "Zobacz 3 poziomy dla 12 liczb, porównanie z losowymi zakładami, 3 ograniczenia oraz opcjonalny opis matematyczny.",
+        "mathDetailsSummary": "Pokaż szczegóły matematyczne (sekcje 01–03)",
+        "mathDetailsHint": "Wzór na 792 kombinacje, pokrycie jednego zakładu (246/792) i wykresy skumulowane"
+      },
+      "jumpNav": {
+        "ariaLabel": "Szybka nawigacja w poradniku",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Fikcyjne losowanie i 792 vs 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Jak używać (3 kroki)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tabela, ograniczenia i matematyka"
+          }
+        ]
       }
     },
     "statistics": {

@@ -141,7 +141,7 @@
           </ol>
         </nav>
         <h1>Zvládnutí ověřeného redukovaného systému</h1>
-        <p class="guide-hero-lead">Ověřený redukovaný systém je kombinatorický nástroj režimu Pro (měsíčního nebo ročního). Vytvoří snížený počet sloupců z rozšířeného výběru 7 až 12 čísel s minimálním zaručeným pořadím pouze tehdy, pokud se výherní čísla nacházejí ve vašem zvoleném výběru — nikdy však nepředpovídá ani neslibuje výhru.</p>
+        <p class="guide-hero-lead">Ověřený redukovaný systém je kombinatorický nástroj režimu Pro (měsíčního nebo ročního). Vytvoří snížený počet sloupců z rozšířeného výběru 7 až 12 čísel. V Eurojackpotu se Zárukou 3 platí: pokud je všech 5 tažených hlavních čísel mezi vašimi 12 zvolenými čísly, alespoň jeden z vašich 6 sloupců bude mít 3 nebo více správných čísel. Tato záruka platí pouze pro hlavní čísla, bez euročísel — nikdy nepředpovídá ani neslibuje výhru.</p>
         <div class="guide-hero-meta">
           <span class="guide-game-badge">🎯 Ilustrované ukázky: Eurojackpot</span>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -156,6 +156,77 @@
     </section>
     <section class="guide-main">
       <div class="wrap">
+        <nav class="rs-jump-nav" aria-label="Rychlá navigace v průvodci">
+          <a href="#rs-intro-example">Fiktivní losování a 792 vs 6</a>
+          <a href="#rs-steps">Jak nastavit (3 kroky)</a>
+          <a href="#rs-explainer">Tabulka, limity a matematika</a>
+        </nav>
+        <section class="rs-intro-example" id="rs-intro-example" aria-labelledby="rs-intro-example-title">
+          <span class="rs-scope-badge">Konkrétní příklad · 12 čísel · Záruka 3</span>
+          <h2 id="rs-intro-example-title">Fiktivní losování na 6 sloupcích</h2>
+          <p class="rs-intro-example-lead">Představme si fiktivní losování, jehož všech 5 hlavních čísel je v našem výběru 12 čísel. Takhle reaguje 6 skutečných sloupců LotoExpertu se Zárukou 3 (bez euročísel):</p>
+          <div class="rs-pool-strip is-draw">
+            <span class="rs-pool-label">Fiktivní losování (5 čísel z výběru 12):</span>
+            <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball rs-ball-draw">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball rs-ball-draw">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball rs-ball-draw">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball rs-ball-draw">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball rs-ball-draw">49</span></div>
+          </div>
+          <div class="rs-sample-grid">
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Sloupec 1</strong><span class="rs-status-pill is-hit">3/5 · ✓ Záruka splněna</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Sloupec 2</strong><span class="rs-status-pill is-sub">2/5 · Méně než 3 shody</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Sloupec 3</strong><span class="rs-status-pill is-sub">0/5 · Méně než 3 shody</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Sloupec 4</strong><span class="rs-status-pill is-hit">3/5 · ✓ Záruka splněna</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">34</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Sloupec 5</strong><span class="rs-status-pill is-hit">3/5 · ✓ Záruka splněna</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Sloupec 6</strong><span class="rs-status-pill is-hit">3/5 · ✓ Záruka splněna</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-hit">34</span></div></article>
+          </div>
+          <p class="rs-example-summary">Výsledek tohoto konkrétního příkladu: 4 ze 6 sloupců mají 3 shody (zeleně zvýrazněné). Záruka 3 neslibuje vždy 4 vítězné sloupce, ale alespoň 1 sloupec se 3/5 nebo více, pokud je všech 5 tažených hlavních čísel mezi vašimi 12.</p>
+        </section>
+        <section class="rs-compare-banner" id="rs-compare" aria-labelledby="rs-compare-title">
+          <span class="rs-eyebrow">Jednoduchá matematika · 12 čísel · Záruka 3</span>
+          <h2 id="rs-compare-title">Co zaručuje 6 sloupců ze 792 možných kombinací?</h2>
+          <p class="rs-banner-lead">Žádná magie: redukovaný systém odstraňuje obrovskou redundanci plného rozpisu pomocí kombinatoriky (Lotto Design). Přesné srovnání pro 12 čísel Eurojackpotu:</p>
+          <div class="rs-shared-condition">
+            <span class="rs-shared-label">Společná podmínka pro oba systémy</span>
+            <p>Pokud je všech 5 tažených hlavních čísel mezi vašimi 12 zvolenými čísly</p>
+          </div>
+          <div class="rs-compare-pair">
+            <article class="rs-compare-card">
+              <h3>Plný rozpis</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">792 sloupců</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">1 584 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Záruka na hlavní čísla (bez euročísel)</span>
+                <strong>Alespoň jeden sloupec s 5/5</strong>
+              </div>
+            </article>
+            <article class="rs-compare-card">
+              <h3>Redukovaný systém, Záruka 3</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">6 sloupců</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">12 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Záruka na hlavní čísla (bez euročísel)</span>
+                <strong>Alespoň jeden sloupec se 3/5 nebo více</strong>
+              </div>
+            </article>
+          </div>
+          <div class="rs-diff-strip">
+            <div class="rs-diff-main">
+              <span class="rs-diff-label">Rozdíl v ceně</span>
+              <strong class="rs-diff-value">−1 572 € (−99,2 % · rozpočet ÷ 132)</strong>
+            </div>
+            <p class="rs-diff-shift">Výměnou za tento rozdíl v ceně se záruka snižuje z 5/5 na alespoň 3/5.</p>
+            <p class="rs-diff-unit">Náklady počítány při 2,00 € za sloupec (standardní cena Eurojackpotu v eurech; záruka jen na hlavní čísla).</p>
+          </div>
+        </section>
+        <div class="rs-steps-intro" id="rs-steps">
+          <span class="rs-scope-badge is-steps">Ukázka nastavení · 8 čísel · Záruka 4</span>
+          <h2>Nastavení a vygenerování redukovaného systému (příklad: 8 čísel, 5 sloupců)</h2>
+          <p>Tři popsané kroky níže ukazují výběr 8 čísel se Zárukou 4 (5 sloupců). Nezaměňujte jej s matematickým příkladem níže pro 12 čísel a Záruku 3 (6 sloupců).</p>
+        </div>
         <div class="guide-steps">
           <article class="guide-step">
             <div class="guide-step-body">
@@ -167,7 +238,7 @@
                 <li><span class="guide-point-num">2</span><span>Odznak „OPTIMÁLNÍ“ a připomenutí principu: systém snižuje počet potřebných sloupců a zároveň ověřuje matematické pokrytí.</span></li>
                 <li><span class="guide-point-num">3</span><span>Podmíněná záruka shody: vyberte mezi Záruka 4 (pokud je všech 5 výherních čísel v poolu) a Záruka 3 podle svého rozpočtu.</span></li>
               </ol>
-              <div class="guide-example"><strong>Příklad (Eurojackpot):</strong> S výběrem 8 čísel Eurojackpot a volbou Záruka 4 vygeneruje LotoExpert ověřený systém pouhých 5 sloupců.</div>
+              <div class="guide-example"><strong>Příklad (Eurojackpot):</strong> Postup níže s 8 čísly Eurojackpotu a Zárukou 4: LotoExpert vygeneruje ověřený systém z 5 sloupců (odlišné od matematického příkladu s 12 čísly a Zárukou 3).</div>
             </div>
             <figure class="guide-shot" data-platform-view="android">
               <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
@@ -258,6 +329,208 @@
             </figure>
           </article>
         </div>
+        <section class="rs-explainer" id="rs-explainer" aria-labelledby="rs-explainer-title">
+          <header class="rs-explainer-head">
+            <h2 id="rs-explainer-title">Srovnávací tabulka, omezení a podrobná matematika</h2>
+            <p>Přehled 3 úrovní pro 12 čísel, srovnání s náhodou, 3 klíčová omezení a volitelný matematický rozpis.</p>
+          </header>
+
+          <div class="rs-blocks">
+            <details class="rs-math-details">
+              <summary>
+                <span class="rs-math-sum-text">
+                  <span class="rs-math-sum-title">Zobrazit matematický rozpis (sekce 01 až 03)</span>
+                  <span class="rs-math-sum-hint">Vzorec 792 kombinací, pokrytí jednoho sloupce (246/792) a kumulativní grafy</span>
+                </span>
+              </summary>
+              <div class="rs-math-details-body">
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">01</span>
+                    <h3>Odkud pochází číslo 792?</h3>
+                  </div>
+                  <p>V Eurojackpotu má každý sloupec 5 hlavních čísel. Všechny kombinace 5 z 12 dává kombinační číslo:</p>
+                  <div class="rs-formula-box" role="img" aria-label="12 nad 5 je 792 sloupců, tedy 1 584 eur při 2,00 eur za sloupec.">
+                    <span class="rs-binom" aria-hidden="true"><span>12</span><span>5</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-frac" aria-hidden="true"><span class="rs-num">12 × 11 × 10 × 9 × 8</span><span class="rs-den">5 × 4 × 3 × 2 × 1</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-res" aria-hidden="true"><strong>792 sloupců</strong><small>1 584 € (2,00 € / sl.)</small></span>
+                  </div>
+                  <p class="rs-note-inline">Plný rozpis zaručuje 5/5, pokud je všech 5 tažených čísel ve vašich 12. Pro alespoň 3 shody je ale silně redundantní.</p>
+                  <div class="rs-pool-strip">
+                    <span class="rs-pool-label">Výběr 12 čísel použitý ve fiktivním příkladu výše:</span>
+                    <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball is-pool">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball is-pool">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball is-pool">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball is-pool">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball is-pool">49</span></div>
+                  </div>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">02</span>
+                    <h3>Tajemství: 1 sloupec pokryje 246 ze 792 kombinací</h3>
+                  </div>
+                  <p>Pokud je všech 5 tažených čísel ve vašich 12, plný rozpis (792) přinese 246 sloupců se 3+ shodami. Jeden sloupec tak pokryje 246 ze 792 kombinací na 3/5+ (31,1 %):</p>
+                  <div class="rs-two-col">
+                    <div class="rs-break-list">
+                  <div class="rs-break-row is-gold"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">5 / 5 přesně</span><code class="rs-break-formula">C(5,5) × C(7,0)</code><strong class="rs-break-count">1 tah</strong><span class="rs-break-pct">0,1 %</span></div>
+                  <div class="rs-break-row is-cyan"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">4 / 5 shod</span><code class="rs-break-formula">C(5,4) × C(7,1) = 5 × 7</code><strong class="rs-break-count">35 tahů</strong><span class="rs-break-pct">4,4 %</span></div>
+                  <div class="rs-break-row is-emerald"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">3 / 5 shod</span><code class="rs-break-formula">C(5,3) × C(7,2) = 10 × 21</code><strong class="rs-break-count">210 tahů</strong><span class="rs-break-pct">26,5 %</span></div>
+                      <div class="rs-break-total">
+                        <span>Celkem pokryto (≥ 3/5) 1 sloupcem</span>
+                        <strong>246 / 792 (31,1 %)</strong>
+                      </div>
+                    </div>
+                    <figure class="rs-figure">
+                <svg class="rs-svg" role="img" viewBox="0 0 700 176" aria-labelledby="rs-svg-cov-title">
+                  <title id="rs-svg-cov-title">Podíl ze 792 kombinací pokrytý jedním sloupcem na 3+ shod</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <text x="30" y="28" fill="#065f46" font-size="14" font-weight="700">246 pokryto (31,1 %)</text>
+                    <line x1="30" y1="36" x2="232" y2="36" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="30" y1="36" x2="30" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="232" y1="36" x2="232" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="451" y="28" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">546 s ≤ 2/5 (68,9 %)</text>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="#cbd5e1"/>
+                    <clipPath id="rs-cov-clip"><rect x="30" y="50" width="640" height="52" rx="10"/></clipPath>
+                    <g clip-path="url(#rs-cov-clip)">
+                      <rect x="30" y="50" width="6" height="52" fill="#d97706"/>
+                      <rect x="36" y="50" width="28" height="52" fill="#0284c7"/>
+                      <rect x="64" y="50" width="168" height="52" fill="#059669"/>
+                      <rect x="232" y="50" width="438" height="52" fill="#cbd5e1"/>
+                    </g>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="none" stroke="#64748b" stroke-width="1"/>
+                    <text x="148" y="81" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">210</text>
+                    <text x="451" y="81" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="700">546</text>
+                    <text x="30" y="122" fill="#475569" font-size="12" font-weight="600">0</text>
+                    <text x="670" y="122" text-anchor="end" fill="#475569" font-size="12" font-weight="600">792 tahů</text>
+                    <g transform="translate(30, 144)" font-size="12" font-weight="600" fill="#1e293b">
+                      <rect x="0" y="-10" width="12" height="12" rx="3" fill="#d97706"/>
+                      <text x="17" y="0">1 × 5/5 (0,1 %)</text>
+                      <rect x="136" y="-10" width="12" height="12" rx="3" fill="#0284c7"/>
+                      <text x="153" y="0">35 × 4/5 (4,4 %)</text>
+                      <rect x="282" y="-10" width="12" height="12" rx="3" fill="#059669"/>
+                      <text x="299" y="0">210 × 3/5 (26,5 %)</text>
+                      <rect x="446" y="-10" width="12" height="12" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+                      <text x="463" y="0">546 × ≤ 2/5 (68,9 %)</text>
+                    </g>
+                  </g>
+                </svg>
+                      <figcaption>Z 792 kombinací pokryje jediný sloupec 246 (31,1 %) na 3/5+: 1× 5/5, 35× 4/5 a 210× 3/5.</figcaption>
+                    </figure>
+                  </div>
+                  <p class="rs-callout-math">Teoreticky (bez překryvu) by stačily ⌈792 ÷ 246⌉ = 4 sloupce. Kvůli překryvům algoritmus Covering Design L(12, 5, 3, 5) skládá 6 sloupců bez mezer.</p>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">03</span>
+                    <h3>Jak 6 sloupců pokryje 100 % ze 792 kombinací na 3/5+</h3>
+                  </div>
+                  <p>Každý ověřený sloupec doplní dosud nepokryté kombinace. Pokud je všech 5 tažených hlavních čísel mezi vašimi 12, jejich sjednocení pokryje 100 % ze 792 kombinací (792 / 792) alespoň na 3/5:</p>
+                  <figure class="rs-figure rs-figure-wide">
+                <svg class="rs-svg" role="img" viewBox="0 0 740 314" aria-labelledby="rs-svg-cumul-title">
+                  <title id="rs-svg-cumul-title">Kumulativní pokrytí 6 ověřených sloupců až na 100 % ze 792 kombinací</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <g transform="translate(0,18)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Sloupec 1</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 8 · 28 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="5" fill="#5841b8"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">246 / 792 (31,1 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+246</text></g>
+                    <g transform="translate(0,66)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Sloupec 2</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 10 · 28 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="7" fill="#94a3b8"/><rect x="282" y="8" width="106" height="26" rx="5" fill="#0284c7"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">456 / 792 (57,6 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+210</text></g>
+                    <g transform="translate(0,114)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Sloupec 3</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 6 · 9 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="230" height="26" rx="7" fill="#94a3b8"/><rect x="388" y="8" width="71" height="26" rx="5" fill="#0d9488"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">597 / 792 (75,4 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+141</text></g>
+                    <g transform="translate(0,162)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Sloupec 4</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">8 · 10 · 29 · 34 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="302" height="26" rx="7" fill="#94a3b8"/><rect x="460" y="8" width="55" height="26" rx="5" fill="#059669"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">705 / 792 (89,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+108</text></g>
+                    <g transform="translate(0,210)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Sloupec 5</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 5 · 8 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="356" height="26" rx="7" fill="#94a3b8"/><rect x="514" y="8" width="17" height="26" rx="5" fill="#10b981"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">738 / 792 (93,2 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+33</text></g>
+                    <g transform="translate(0,258)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Sloupec 6</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 6 · 9 · 28 · 34</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="373" height="26" rx="7" fill="#94a3b8"/><rect x="531" y="8" width="27" height="26" rx="5" fill="#047857"/><text x="568" y="25" fill="#065f46" font-size="13" font-weight="800">792 / 792 (100,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+54</text></g>
+                  </g>
+                </svg>
+                    <figcaption>Skutečné pokrytí modelu 5_12_3 v LotoExpert: 792/792 kombinací pokryto na 3/5+ (bez euročísel).</figcaption>
+                  </figure>
+                  <p class="rs-subhead">Nejlepší výsledek, pokud je všech 5 tažených čísel ve vašich 12:</p>
+                  <div class="rs-outcomes-grid">
+                <div class="rs-outcome is-emerald"><span>Nejlépe 3 / 5</span><strong>75,0 %</strong><small>594 / 792 kombinací</small></div>
+                <div class="rs-outcome is-cyan"><span>4 / 5 trefa</span><strong>24,2 %</strong><small>192 / 792 kombinací</small></div>
+                <div class="rs-outcome is-gold"><span>Přesně 5 / 5</span><strong>0,8 %</strong><small>6 / 792 kombinací</small></div>
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">04</span>
+                <h3>Skutečný kompromis: volba záruky</h3>
+              </div>
+              <p>Žádná magie: nižší záruka výrazně snižuje cenu. Srovnání pro 12 čísel Eurojackpotu (2,00 € za sloupec):</p>
+              <div tabindex="0" role="region" aria-labelledby="rs-compare-caption" class="rs-table-wrap">
+                <table class="rs-table" style='--col-2:"Sloupce";--col-3:"Cena (2,00 € / sl.)";--col-4:"Rozdíl v ceně";--col-5:"Záruka (jsou-li 5 tažených ve vašich 12)"'>
+                  <caption id="rs-compare-caption">Srovnání pro 12 čísel Eurojackpotu při 2,00 € za sloupec (pouze hlavní čísla, bez euročísel)</caption>
+                  <thead>
+                    <tr>
+                    <th scope="col">Systém (12 čísel)</th>
+                    <th scope="col">Sloupce</th>
+                    <th scope="col">Cena (2,00 € / sl.)</th>
+                    <th scope="col">Rozdíl v ceně</th>
+                    <th scope="col">Záruka (jsou-li 5 tažených ve vašich 12)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                  <tr>
+                    <th scope="row">Plný rozpis</th>
+                    <td>792</td>
+                    <td>1 584 €</td>
+                    <td class="rs-td-save">Reference</td>
+                    <td>100 % ze 792 případů pokryto na 5/5 (min. 1× 5/5)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Redukovaný · Záruka 4 <span class="rs-tbl-badge">Pro</span></th>
+                    <td>40</td>
+                    <td>80 €</td>
+                    <td class="rs-td-save">−1 504 € (−94,9 %)</td>
+                    <td>Záruka 5/5 → min. 4/5 (100 % ze 792 případů na 4/5+; ~5,1 % pro 5/5)</td>
+                  </tr>
+                  <tr class="is-highlight">
+                    <th scope="row">Redukovaný · Záruka 3 <span class="rs-tbl-badge">Optimální</span></th>
+                    <td>6</td>
+                    <td>12 €</td>
+                    <td class="rs-td-save">−1 572 € (−99,2 %)</td>
+                    <td>Záruka 5/5 → min. 3/5 (100 % ze 792 případů na 3/5+; 24,2 % pro 4/5; 0,8 % pro 5/5)</td>
+                  </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">05</span>
+                <h3>Proč je to lepší než 6 náhodných sloupců?</h3>
+              </div>
+              <p>Za stejnou cenu (12 € při 2,00 € za sloupec) mění kombinatorické rozložení skutečné pokrytí:</p>
+              <div class="rs-vs-grid">
+                <article class="rs-vs-card is-danger">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✕</span><h4>6 náhodných sloupců (12 €)</h4></div>
+                  <ul>
+                    <li>Některá čísla se opakují 4×, jiná jen 1×.</li>
+                    <li>Přílišné překryvy plýtvají kombinacemi.</li>
+                    <li>Zůstávají mezery: i s 5 výherními ve 12 nemusíte trefit 3/5.</li>
+                  </ul>
+                </article>
+                <article class="rs-vs-card is-emerald">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✓</span><h4>6 ověřených sloupců (12 €)</h4></div>
+                  <ul>
+                    <li>Každé číslo je rovnoměrně zastoupeno.</li>
+                    <li>Řízený překryv maximalizuje pokrytí.</li>
+                    <li>Bez mezer: všech 792 / 792 případů ověřeno na 3/5+, jsou-li 5 tažených ve vašich 12.</li>
+                  </ul>
+                </article>
+              </div>
+            </article>
+
+            <div class="rs-limits-section">
+              <h3>3 zásadní omezení</h3>
+              <div class="rs-limits-grid">
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎯</span><h4>Nutná podmínka</h4><p>Záruka 100 % pokrytých kombinací na zvolené úrovni platí jen tehdy, jsou-li všechna 5 tažená hlavní čísla ve vašich 12.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">⭐</span><h4>Pouze hlavní čísla</h4><p>Optimalizace se týká jen 5 hlavních čísel; euročísla nezaručuje.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎲</span><h4>Nezávislá náhodná losování</h4><p>Pravděpodobnost jednoho sloupce zůstává stejná. Algoritmus nic nepředpovídá, jen organizuje rozpočet.</p></article>
+              </div>
+            </div>
+          </div>
+        </section>
         <p class="guide-disclaimer">Důležité upozornění: LotoExpert je nástroj pro statistickou analýzu a organizaci sloupců. Slosování zůstávají zcela náhodná; žádná metoda výhru nepředpovídá ani nezaručuje. Tento průvodce ani zobrazené výsledky nikdy nenahrazují oficiální potvrzenku.</p>
         <nav class="guide-pager" aria-label="Pagination">
           <a class="prev" href="../strategies/"><span>← Předchozí průvodce</span><strong>Pochopení 12 strategií</strong></a>

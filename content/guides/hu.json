@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Az ellenőrzött csökkentett rendszer használata",
       "summary": "Fedjen le egy 7–12 számból álló készletet kevesebb mezővel, mint egy teljes rendszer esetén, feltételes főszám-garanciával (Pro mód).",
-      "intro": "Az Ellenőrzött csökkentett rendszer a Pro mód (havi vagy éves) kombinatorikai eszköze. Egy 7–12 számból álló bővített csoportból csökkentett számú mezőt hoz létre, amely csak akkor garantál minimális nyerőosztályt, ha a nyerőszámok az Ön választott számkészletében szerepelnek — soha nem jósolja meg és nem ígéri a nyereményt.",
+      "intro": "Az Ellenőrzött csökkentett rendszer a Pro mód (havi vagy éves) kombinatorikai eszköze. Egy 7–12 számból álló bővített csoportból csökkentett számú mezőt hoz létre. Eurojackpotban a 3. garanciával: ha mind az 5 kihúzott fő szám szerepel a 12 választott között, a 6 mezőből legalább egyben 3 vagy több találat lesz. A garancia csak a fő számokra vonatkozik, eurószámok nélkül — soha nem jósolja meg és nem ígéri a nyereményt.",
       "steps": {
         "choose-guarantee": {
           "title": "Modell aktiválása és garancia kiválasztása",
@@ -1007,7 +1007,7 @@
             "„OPTIMÁLIS” jelvény és alapelv: a rendszer csökkenti a szükséges mezők számát, miközben ellenőrzi a matematikai lefedettséget.",
             "Feltételes meccsgarancia: költségvetése szerint válasszon a 4. garancia (ha mind az 5 nyerőszám benne van) és a 3. garancia között."
           ],
-          "example": "Egy 8 számból álló Eurojackpot készlettel és a 4. garanciával a LotoExpert mindössze 5 mezős ellenőrzött rendszert készít.",
+          "example": "Útmutató alább 8 Eurojackpot-számmal és a 4. garanciával: a LotoExpert 5 mezős ellenőrzött rendszert készít (elkülönítve a 12 számos, 3. garanciás matematikai példától).",
           "callout": "Feltételes garancia",
           "caption": "Az Ellenőrzött csökkentett rendszer stratégia és a kívánt garanciaszint kiválasztása."
         },
@@ -1035,6 +1035,392 @@
           "caption": "5 generált csökkentett Eurojackpot mező ellenőrzésre és szelvényként való mentésre készen.",
           "bodyAndroid": "Indítsa el a generálást, majd görgessen lefelé a teljes ellenőrzött csökkentett rendszer megtekintéséhez:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Beállítási példa · 8 szám · 4. garancia",
+        "title": "Csökkentett rendszer beállítása és létrehozása (8 szám, 5 mező)",
+        "body": "Az alábbi három lépés egy 8 számos csoportot mutat 4. garanciával (5 mező). Ez eltér a lejjebb látható 12 számos, 3. garanciás matematikai példától (6 mező)."
+      },
+      "introExample": {
+        "badge": "Konkrét példa · 12 szám · 3. garancia",
+        "title": "Egy fiktív sorsolás 6 mezőn",
+        "intro": "Képzeljünk el egy fiktív sorsolást, amelynek mind az 5 fő száma szerepel a 12 számos csoportunkban. Így reagál a LotoExpert 6 valódi mezője 3. garanciával (eurószámok nélkül):",
+        "drawLabel": "Fiktív sorsolás (5 szám a 12-ből):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Mező",
+        "hitLabel": "✓ Garancia teljesült",
+        "missLabel": "3 találat alatt",
+        "summary": "Ennek a példának az eredménye: 6-ból 4 mező ér el 3 találatot (zölddel jelölve). A 3. garancia nem mindig 4 nyertes mezőt ígér, hanem legalább 1 mezőt 3/5 vagy jobb találattal, ha mind az 5 kihúzott fő szám a 12 között van.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Egyszerű matematika · 12 szám · 3. garancia",
+        "title": "Mit garantál 6 mező a 792 lehetséges kombinációból?",
+        "lead": "Nincs varázslat: a csökkentett rendszer kombinatorikával (Lotto Design) távolítja el a teljes rendszer átfedéseit. Összehasonlítás 12 Eurojackpot-számra:",
+        "sharedConditionLabel": "Mindkét rendszer közös feltétele",
+        "sharedCondition": "Ha mind az 5 kihúzott fő szám szerepel a 12 választott szám között",
+        "comparePair": [
+          {
+            "title": "Teljes rendszer",
+            "grids": "792 mező",
+            "cost": "1 584 €",
+            "guaranteeLabel": "Garancia a fő számokra (eurószámok nélkül)",
+            "guarantee": "Legalább egy 5/5 mező"
+          },
+          {
+            "title": "Csökkentett rendszer, 3. garancia",
+            "grids": "6 mező",
+            "cost": "12 €",
+            "guaranteeLabel": "Garancia a fő számokra (eurószámok nélkül)",
+            "guarantee": "Legalább egy 3/5 vagy jobb mező"
+          }
+        ],
+        "costDiff": {
+          "label": "Költségkülönbség",
+          "value": "−1 572 € (−99,2 % · keret ÷ 132)",
+          "shift": "A költségkülönbségért cserébe a garancia 5/5-ről legalább 3/5-re változik.",
+          "unitNote": "A költségek 2,00 € / mező áron számítva (Eurojackpot alapár euróban; a garancia csak fő számokra szól)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Honnan jön a 792?",
+          "intro": "Eurojackpotban minden mező 5 fő számból áll. A 12-ből 5 összes kombinációja:",
+          "ariaLabel": "12 alatt az 5 az 792 mező, 1 584 euró 2,00 eurós mezőáron.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 mező",
+          "resultSub": "1 584 € (2,00 € / mező)",
+          "note": "A teljes rendszer 5/5-öt garantál, ha mind az 5 fő szám a 12 között van. Legalább 3 találathoz azonban erősen redundáns.",
+          "poolLabel": "A fenti fiktív példában használt 12 szám:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "A titok: 1 mező már 246 / 792 esetet lefed",
+          "intro": "Ha mind az 5 nyerőszám a 12-ben van, a teljes rendszer (792) 246 darab 3+-os mezőt ad. Egyetlen mező 246 / 792 kombinációt fed le 3/5+-ra (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 pontos",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 húzás",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 találat",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 húzás",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 találat",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 húzás",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "1 mezővel lefedve (≥ 3/5)",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "Elméletben (átfedés nélkül) ⌈792 ÷ 246⌉ = 4 mező elég lenne. Az átfedések miatt a Covering Design L(12, 5, 3, 5) 6 mezőt használ lyukak nélkül.",
+          "svgTitle": "A 792 kombinációból 1 mezővel 3+ találatra lefedett rész",
+          "svgCaption": "792-ből egyetlen mező 246-ot (31,1 %) lefed 3/5+-ra: 1× 5/5, 35× 4/5 és 210× 3/5.",
+          "svgLabels": {
+            "covered": "246 lefedve (31,1 %)",
+            "uncovered": "546 ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 húzás"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Hogyan fed le 6 mező 100 %-ot a 792 kombinációból 3/5+-ra",
+          "intro": "Minden ellenőrzött mező új kombinációkat fed le. Ha mind az 5 kihúzott fő szám a 12 között van, együttesen a 792 kombináció 100 %-át (792 / 792) lefedik legalább 3/5-re:",
+          "svgTitle": "A 6 mező halmozott lefedése 100 %-ig a 792 kombinációból 3/5+-ra",
+          "svgCaption": "A LotoExpert 5_12_3 modell valós lefedése: 792/792 kombináció 3/5+-ra (eurószámok nélkül).",
+          "gridPrefix": "Mező",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Legjobb eredmény, ha mind az 5 kihúzott fő szám a 12 között van:",
+          "outcomes": [
+            {
+              "label": "Legjobb 3 / 5",
+              "value": "594 / 792 kombináció",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "4 / 5 találat",
+              "value": "192 / 792 kombináció",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "Pontos 5 / 5",
+              "value": "6 / 792 kombináció",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Valódi kompromisszum: garanciaszint választása",
+          "intro": "Nincs varázslat: alacsonyabb garancia mellett jóval kisebb a költség. 12 Eurojackpot-szám (2,00 € / mező):",
+          "caption": "12 Eurojackpot-szám összehasonlítása 2,00 € mezőáron (csak fő számok, eurószámok nélkül)",
+          "headers": [
+            "Rendszer (12 szám)",
+            "Mezők",
+            "Költség (2,00 € / mező)",
+            "Költségkülönbség",
+            "Garancia (ha az 5 kihúzott a 12-ben van)"
+          ],
+          "rows": [
+            {
+              "name": "Teljes rendszer",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 584 €",
+              "savings": "Alap",
+              "guarantee": "A 792 eset 100 %-a lefedve 5/5-re",
+              "highlight": false
+            },
+            {
+              "name": "Csökkentett · 4. garancia",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "80 €",
+              "savings": "−1 504 € (−94,9 %)",
+              "guarantee": "Garancia 5/5 → min. 4/5 (792 eset 100 %-a 4/5+; ~5,1 % 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Csökkentett · 3. garancia",
+              "badge": "Optimális",
+              "grids": "6",
+              "cost": "12 €",
+              "savings": "−1 572 € (−99,2 %)",
+              "guarantee": "Garancia 5/5 → min. 3/5 (792 eset 100 %-a 3/5+; 24,2 % 4/5; 0,8 % 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Miért jobb, mint 6 véletlenszerű mező?",
+          "intro": "Azonos áron (12 €, 2,00 € / mező) a kombinatorikai elrendezés teljesen megváltoztatja a lefedettséget:",
+          "left": {
+            "icon": "✕",
+            "title": "6 véletlenszerű mező (12 €)",
+            "tone": "danger",
+            "items": [
+              "Egyes számok 4× szerepelnek, mások csak 1×.",
+              "A nagy átfedés pazarolja a kombinációkat.",
+              "Lyukak maradnak: 5 találat a 12-ben sem garantálja a 3/5-öt."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 ellenőrzött mező (12 €)",
+            "tone": "emerald",
+            "items": [
+              "Minden szám kiegyensúlyozottan szerepel.",
+              "Szabályozott átfedés a maximális lefedettségért.",
+              "Nincs lyuk: mind a 792 / 792 eset ellenőrizve 3/5+-ra, ha az 5 kihúzott a 12-ben van."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 lényeges korlát",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Elengedhetetlen feltétel",
+              "body": "A választott szinten 100 %-ban lefedett kombinációkra adott garancia csak akkor érvényes, ha mind az 5 kihúzott fő szám a 12-ben van."
+            },
+            {
+              "icon": "⭐",
+              "title": "Csak fő számok",
+              "body": "Az optimalizálás kizárólag az 5 fő számra vonatkozik; az eurószámokat nem garantálja."
+            },
+            {
+              "icon": "🎲",
+              "title": "Független véletlen húzások",
+              "body": "Egy adott mező esélye változatlan. Az algoritmus nem jósol, csak a költségkeretet rendezi."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Összehasonlító táblázat, korlátok és matematika",
+        "detailsHeaderLead": "Tekintse meg a 3 szintet 12 számra, a véletlen mezőkkel való összevetést, a 3 korlátot és a választható levezetést.",
+        "mathDetailsSummary": "Matematikai részletek megjelenítése (01–03. szakasz)",
+        "mathDetailsHint": "792 kombináció képlete, egy mező lefedése (246/792) és halmozott diagramok"
+      },
+      "jumpNav": {
+        "ariaLabel": "Gyors navigáció az útmutatóban",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Fiktív sorsolás és 792 vs 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Használat (3 lépés)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Táblázat, korlátok és matek"
+          }
+        ]
       }
     },
     "statistics": {

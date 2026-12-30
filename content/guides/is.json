@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Ná tökum á staðfestu minnkuðu kerfi",
       "summary": "Náðu yfir safn 7 til 12 talna með færri röðum en í fullri samsetningu, með skilyrtri ábyrgð á aðalnúmerum (Pro hamur).",
-      "intro": "Staðfest minnkað kerfi er samsetningartól í Pro ham (mánaðarlegum eða árlegum). Það býr til færri raðir úr stækkuðu safni 7 til 12 talna með lágmarksábyrgð eingöngu ef vinningstölurnar eru í völdu safni þínu — án þess nokkru sinni að spá fyrir um eða lofa vinningi.",
+      "intro": "Staðfest minnkað kerfi er samsetningartól í Pro ham (mánaðarlegum eða árlegum). Það býr til færri raðir úr stækkuðu safni 7 til 12 talna. Í Eurojackpot með Ábyrgð 3 gildir: Ef allar 5 dregnar aðaltölur eru í þeim 12 tölum sem þú valdir fær að minnsta kosti ein af 6 röðum þínum 3 eða fleiri réttar. Þessi ábyrgð gildir aðeins um aðaltölur, án stjörnutalna — án þess nokkru sinni að spá fyrir um eða lofa vinningi.",
       "steps": {
         "choose-guarantee": {
           "title": "Virkja líkanið og velja ábyrgð",
@@ -1007,7 +1007,7 @@
             "Merkið „BESTUR“ og grundvallarreglan: kerfið fækkar nauðsynlegum röðum á meðan það staðfestir stærðfræðilega þekju.",
             "Skilyrt mótsábyrgð: veldu á milli Ábyrgð 4 (ef allar 5 vinningstölurnar eru í potti) og Ábyrgð 3 eftir fjárhagsáætlun."
           ],
-          "example": "Með 8 Eurojackpot tölum og Ábyrgð 4 býr LotoExpert til staðfest kerfi í aðeins 5 röðum.",
+          "example": "Leiðbeiningar hér að neðan með 8 Eurojackpot tölum og Ábyrgð 4: LotoExpert býr til staðfest kerfi í 5 röðum (aðskilið frá stærðfræðidæminu með 12 tölum og Ábyrgð 3).",
           "callout": "Skilyrt ábyrgð",
           "caption": "Val á aðferðinni Staðfest minnkað kerfi og æskilegu ábyrgðarstigi."
         },
@@ -1035,6 +1035,392 @@
           "caption": "5 minnkaðar Eurojackpot raðir tilbúnar til skoðunar og vistunar í miða.",
           "bodyAndroid": "Ræstu miðagerðina og skrunaðu niður til að skoða allt staðfesta minnkaða kerfið:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Uppsetningardæmi · 8 tölur · Ábyrgð 4",
+        "title": "Setja upp og búa til minnkað kerfi (8 tölur, 5 raðir)",
+        "body": "Þrjú skrefin hér að neðan sýna safn með 8 tölum og Ábyrgð 4 (5 raðir). Þetta er aðskilið frá stærðfræðidæminu neðar með 12 tölum og Ábyrgð 3 (6 raðir)."
+      },
+      "introExample": {
+        "badge": "Konkret dæmi · 12 tölur · Ábyrgð 3",
+        "title": "Skáldaður útdráttur á 6 röðum",
+        "intro": "Ímyndum okkur skáldaðan útdrátt þar sem allar 5 aðaltölurnar eru í 12 talna safninu okkar. Svona svara 6 raunverulegar LotoExpert-raðir með Ábyrgð 3 (án stjörnutalna):",
+        "drawLabel": "Skáldaður útdráttur (5 tölur úr 12):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Röð",
+        "hitLabel": "✓ Ábyrgð náð",
+        "missLabel": "Undir 3 réttum",
+        "summary": "Niðurstaða þessa dæmis: 4 af 6 röðum ná 3 réttum (grænmerktar). Ábyrgð 3 lofar ekki alltaf 4 vinningsröðum heldur að minnsta kosti 1 röð með 3/5 eða betra ef allar 5 dregnar aðaltölur eru í þínum 12.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Einföld stærðfræði · 12 tölur · Ábyrgð 3",
+        "title": "Hverju ábyrgjast 6 raðir af 792 mögulegum samsetningum?",
+        "lead": "Engin galdur: Minnkað kerfi fjarlægir óþarfa skörun fulls kerfis með samsetningarfræði (Lotto Design). Samanburður fyrir 12 Eurojackpot tölur:",
+        "sharedConditionLabel": "Sameiginlegt skilyrði beggja kerfa",
+        "sharedCondition": "Ef allar 5 dregnar aðaltölur eru í þínum 12 völdu tölum",
+        "comparePair": [
+          {
+            "title": "Fullt kerfi",
+            "grids": "792 raðir",
+            "cost": "1 584 €",
+            "guaranteeLabel": "Ábyrgð á aðaltölum (án stjörnutalna)",
+            "guarantee": "Að minnsta kosti ein 5/5 röð"
+          },
+          {
+            "title": "Minnkað kerfi, Ábyrgð 3",
+            "grids": "6 raðir",
+            "cost": "12 €",
+            "guaranteeLabel": "Ábyrgð á aðaltölum (án stjörnutalna)",
+            "guarantee": "Að minnsta kosti ein 3/5 röð eða betri"
+          }
+        ],
+        "costDiff": {
+          "label": "Kostnaðarmunur",
+          "value": "−1 572 € (−99,2 % · kostnaður ÷ 132)",
+          "shift": "Á móti þessum kostnaðarmun fer ábyrgðin úr 5/5 í að minnsta kosti 3/5.",
+          "unitNote": "Kostnaður reiknaður á 2,00 € á röð (venjulegt verð Eurojackpot í evrum; ábyrgð aðeins á aðaltölum)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Hvaðan kemur talan 792?",
+          "intro": "Í Eurojackpot eru 5 aðaltölur í röð. Allar samsetningar af 5 úr 12 gefa tvíliðustuðulinn:",
+          "ariaLabel": "12 yfir 5 er 792 raðir, 1 584 evrur á 2,00 evrur á röð.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 raðir",
+          "resultSub": "1 584 € (2,00 € / röð)",
+          "note": "Fullt kerfi ábyrgist 5/5 ef allar 5 dregnar tölur eru í þínum 12. Fyrir 3 rétta er það hins vegar afar skarað.",
+          "poolLabel": "12 talna safnið úr skáldaða dæminu efst:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "Leyndarmálið: 1 röð nær yfir 246 af 792 útdráttum",
+          "intro": "Ef allar 5 vinningstölur eru í þínum 12 gefur fullt kerfi (792) 246 raðir með 3+ réttum. Ein röð nær yfir 246 af 792 samsetningum með 3/5+ (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 nákvæmt",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 útdráttur",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 réttar",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 útdrættir",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 réttar",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 útdrættir",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Þakið af 1 röð (≥ 3/5)",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "Í hreinni kenningu (án skörunar) nægðu ⌈792 ÷ 246⌉ = 4 raðir. Vegna skörunar notar Covering Design L(12, 5, 3, 5) 6 raðir án glufa.",
+          "svgTitle": "Hlutfall 792 útdrátta sem ein röð nær yfir með 3+ réttum",
+          "svgCaption": "Af 792 samsetningum nær ein röð yfir 246 (31,1 %) með 3/5+: 1× 5/5, 35× 4/5 og 210× 3/5.",
+          "svgLabels": {
+            "covered": "246 þakið (31,1 %)",
+            "uncovered": "546 með ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 útdrættir"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Hvernig 6 raðir ná yfir 100 % af 792 samsetningum með 3/5+",
+          "intro": "Hver staðfest röð bætir við nýjum samsetningum. Ef allar 5 dregnar aðaltölur eru í þínum 12 ná þær saman yfir 100 % af 792 samsetningum (792 / 792) með að minnsta kosti 3/5:",
+          "svgTitle": "Samanlögð þekja 6 raða upp í 100 % af 792 samsetningum með 3/5+",
+          "svgCaption": "Raunveruleg þekja LotoExpert 5_12_3: 792/792 samsetningar með 3/5+ (án stjörnutalna).",
+          "gridPrefix": "Röð",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Besta niðurstaða ef allar 5 dregnar aðaltölur eru í þínum 12:",
+          "outcomes": [
+            {
+              "label": "Best 3 / 5",
+              "value": "594 / 792 samsetningar",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "Ein 4 / 5",
+              "value": "192 / 792 samsetningar",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "Nákvæmt 5 / 5",
+              "value": "6 / 792 samsetningar",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Raunveruleg málamiðlun: veldu ábyrgð",
+          "intro": "Engin galdur: lægri ábyrgð lækkar verðið verulega. Samanburður fyrir 12 Eurojackpot tölur (2,00 € á röð):",
+          "caption": "Samanburður fyrir 12 Eurojackpot tölur á 2,00 € á röð (aðaltölur, án stjörnutalna)",
+          "headers": [
+            "Kerfi (12 tölur)",
+            "Raðir",
+            "Kostnaður (2,00 € / röð)",
+            "Kostnaðarmunur",
+            "Ábyrgð (ef 5 dregnar eru í þínum 12)"
+          ],
+          "rows": [
+            {
+              "name": "Fullt kerfi",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 584 €",
+              "savings": "Viðmið",
+              "guarantee": "100 % af 792 tilvikum þakin með 5/5",
+              "highlight": false
+            },
+            {
+              "name": "Minnkað · Ábyrgð 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "80 €",
+              "savings": "−1 504 € (−94,9 %)",
+              "guarantee": "Ábyrgð 5/5 → min. 4/5 (100 % af 792 með 4/5+; ~5,1 % fyrir 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Minnkað · Ábyrgð 3",
+              "badge": "Best",
+              "grids": "6",
+              "cost": "12 €",
+              "savings": "−1 572 € (−99,2 %)",
+              "guarantee": "Ábyrgð 5/5 → min. 3/5 (100 % af 792 með 3/5+; 24,2 % fyrir 4/5; 0,8 % fyrir 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Af hverju betra en 6 tilviljanakenndar raðir?",
+          "intro": "Fyrir sama verð (12 € á 2,00 € á röð) breytir samsetningin allri þekjunni:",
+          "left": {
+            "icon": "✕",
+            "title": "6 tilviljanakenndar raðir (12 €)",
+            "tone": "danger",
+            "items": [
+              "Sumar tölur koma 4× fyrir en aðrar aðeins 1×.",
+              "Mikil skörun sóar samsetningum.",
+              "Glufur myndast: jafnvel með 5 vinningstölur í safninu getur 3/5 vantað."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 staðfestar raðir (12 €)",
+            "tone": "emerald",
+            "items": [
+              "Sérhver tala er í jafnvægi.",
+              "Stýrð skörun hámarkar þekju.",
+              "Engar glufur: öll 792 / 792 tilvik staðfest á 3/5+ ef 5 dregnar eru í þínum 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 mikilvægar takmarkanir",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Nauðsynlegt skilyrði",
+              "body": "Ábyrgðin á 100 % þöktum samsetningum á völdu þrepi gildir aðeins ef allar 5 dregnar aðaltölur eru í þínum 12."
+            },
+            {
+              "icon": "⭐",
+              "title": "Aðeins aðaltölur",
+              "body": "Bestunin nær aðeins til 5 aðaltalna; stjörnutölur eru ekki tryggðar."
+            },
+            {
+              "icon": "🎲",
+              "title": "Óháðir slembiútdrættir",
+              "body": "Líkur hverrar raðar breytast ekki. Reikniritið spáir engu, það skipuleggur aðeins kostnaðinn."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Samanburðartafla, takmarkanir og stærðfræði",
+        "detailsHeaderLead": "Skoðaðu 3 kerfisstig fyrir 12 tölur, samanburð við tilviljun, 3 takmarkanir og valfrjálsa útreikninga.",
+        "mathDetailsSummary": "Sýna stærðfræðilegar skýringar (kaflar 01–03)",
+        "mathDetailsHint": "Formúla 792 samsetninga, þekja einnar raðar (246/792) og samanlögð gröf"
+      },
+      "jumpNav": {
+        "ariaLabel": "Flýtivísun á þessari síðu",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Skáldaður útdráttur og 792 vs 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Notkun (3 skref)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tafla, takmarkanir og stærðfræði"
+          }
+        ]
       }
     },
     "statistics": {

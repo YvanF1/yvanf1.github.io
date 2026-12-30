@@ -141,7 +141,7 @@
           </ol>
         </nav>
         <h1>Maîtriser le système réduit vérifié</h1>
-        <p class="guide-hero-lead">Le Système réduit vérifié est un outil combinatoire du mode Pro (mensuel ou annuel). Il construit un nombre réduit de grilles à partir d’un groupe élargi de 7 à 12 numéros, avec un rang minimum garanti uniquement si les numéros gagnants figurent dans votre vivier choisi — sans jamais prédire ni promettre de gain.</p>
+        <p class="guide-hero-lead">Le Système réduit vérifié est un outil combinatoire du mode Pro (mensuel ou annuel). Il construit un nombre réduit de grilles à partir d’un groupe élargi de 7 à 12 numéros. À l’EuroMillions, avec la Garantie 3, si les 5 numéros tirés figurent parmi les 12 que vous avez choisis, au moins une de vos 6 grilles aura 3 bons numéros ou plus. Cette garantie porte uniquement sur les numéros principaux, sans les étoiles — sans jamais prédire ni promettre de gain.</p>
         <div class="guide-hero-meta">
           <span class="guide-game-badge">🎯 Exemples illustrés: EuroMillions</span>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -156,6 +156,77 @@
     </section>
     <section class="guide-main">
       <div class="wrap">
+        <nav class="rs-jump-nav" aria-label="Navigation rapide dans ce guide">
+          <a href="#rs-intro-example">Tirage fictif &amp; comparatif 792 vs 6</a>
+          <a href="#rs-steps">Mode d’emploi (3 étapes)</a>
+          <a href="#rs-explainer">Tableau, limites &amp; détail mathématique</a>
+        </nav>
+        <section class="rs-intro-example" id="rs-intro-example" aria-labelledby="rs-intro-example-title">
+          <span class="rs-scope-badge">Exemple concret · 12 numéros · Garantie 3</span>
+          <h2 id="rs-intro-example-title">Un tirage fictif sur 6 grilles</h2>
+          <p class="rs-intro-example-lead">Imaginons un tirage fictif dont les 5 numéros principaux figurent tous dans notre vivier de 12 numéros. Voici comment réagissent les 6 vraies grilles produites par LotoExpert en Garantie 3 (numéros principaux uniquement, sans les étoiles) :</p>
+          <div class="rs-pool-strip is-draw">
+            <span class="rs-pool-label">Tirage fictif (5 numéros issus du vivier de 12) :</span>
+            <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball rs-ball-draw">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball rs-ball-draw">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball rs-ball-draw">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball rs-ball-draw">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball rs-ball-draw">49</span></div>
+          </div>
+          <div class="rs-sample-grid">
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Grille 1</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garantie atteinte</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Grille 2</strong><span class="rs-status-pill is-sub">2/5 · Sous 3 bons numéros</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Grille 3</strong><span class="rs-status-pill is-sub">0/5 · Sous 3 bons numéros</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Grille 4</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garantie atteinte</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">34</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Grille 5</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garantie atteinte</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Grille 6</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garantie atteinte</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-hit">34</span></div></article>
+          </div>
+          <p class="rs-example-summary">Résultat de cet exemple précis : 4 grilles sur 6 atteignent 3 bons numéros (les numéros surlignés en vert correspondent au tirage fictif). La Garantie 3 n’assure pas 4 grilles gagnantes à chaque fois : elle assure au moins 1 grille à 3/5 ou mieux, à condition que les 5 numéros principaux tirés figurent parmi vos 12 numéros.</p>
+        </section>
+        <section class="rs-compare-banner" id="rs-compare" aria-labelledby="rs-compare-title">
+          <span class="rs-eyebrow">Comprendre les mathématiques simplement · 12 numéros · Garantie 3</span>
+          <h2 id="rs-compare-title">Que garantissent 6 grilles sur les 792 combinaisons possibles ?</h2>
+          <p class="rs-banner-lead">Le système réduit n’a rien de magique : il supprime l’énorme redondance du système intégral grâce à la combinatoire (Lotto Design). Voici la comparaison exacte pour un vivier de 12 numéros à l’EuroMillions (distincte de l’exemple de prise en main à 8 numéros / Garantie 4 ci-dessus).</p>
+          <div class="rs-shared-condition">
+            <span class="rs-shared-label">Condition commune aux deux systèmes</span>
+            <p>Si les 5 numéros principaux tirés figurent parmi vos 12 numéros choisis</p>
+          </div>
+          <div class="rs-compare-pair">
+            <article class="rs-compare-card">
+              <h3>Système intégral</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">792 grilles</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">1 980 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Garantie sur les numéros principaux (sans étoiles)</span>
+                <strong>Au moins une grille à 5/5</strong>
+              </div>
+            </article>
+            <article class="rs-compare-card">
+              <h3>Système réduit, Garantie 3</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">6 grilles</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">15 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Garantie sur les numéros principaux (sans étoiles)</span>
+                <strong>Au moins une grille à 3/5 ou mieux</strong>
+              </div>
+            </article>
+          </div>
+          <div class="rs-diff-strip">
+            <div class="rs-diff-main">
+              <span class="rs-diff-label">Différence de coût</span>
+              <strong class="rs-diff-value">−1 965 € (−99,2 % · budget ÷ 132)</strong>
+            </div>
+            <p class="rs-diff-shift">En contrepartie de cette différence de coût, la garantie passe de 5/5 à au moins 3/5.</p>
+            <p class="rs-diff-unit">Coûts calculés à 2,50 € par grille (tarif standard EuroMillions en euros, numéros principaux seuls pris en compte dans la garantie).</p>
+          </div>
+        </section>
+        <div class="rs-steps-intro" id="rs-steps">
+          <span class="rs-scope-badge is-steps">Exemple de prise en main · 8 numéros · Garantie 4</span>
+          <h2>Configurer et générer un système réduit (exemple à 8 numéros, 5 grilles)</h2>
+          <p>Les trois étapes ci-dessous et les captures annotées illustrent un vivier de 8 numéros avec la Garantie 4 (5 grilles). Ne confondez pas cet exemple de prise en main avec l’exemple mathématique détaillé plus bas, qui porte sur 12 numéros et la Garantie 3 (6 grilles).</p>
+        </div>
         <div class="guide-steps">
           <article class="guide-step">
             <div class="guide-step-body">
@@ -167,7 +238,7 @@
                 <li><span class="guide-point-num">2</span><span>Badge « OPTIMAL » et rappel du principe : le système réduit le nombre de grilles nécessaires tout en vérifiant la couverture mathématique.</span></li>
                 <li><span class="guide-point-num">3</span><span>Correspondances garanties, sous condition : choisissez entre Garantie 4 (si 5 gagnants parmi vos numéros) et Garantie 3 selon votre budget.</span></li>
               </ol>
-              <div class="guide-example"><strong>Exemple (EuroMillions):</strong> Avec un vivier de 8 numéros EuroMillions et la Garantie 4, LotoExpert génère un système vérifié en seulement 5 grilles.</div>
+              <div class="guide-example"><strong>Exemple (EuroMillions):</strong> Prise en main illustrée ci-dessous avec un vivier de 8 numéros EuroMillions et la Garantie 4 : LotoExpert génère un système vérifié en 5 grilles (distinct de l’exemple mathématique à 12 numéros et Garantie 3).</div>
             </div>
             <figure class="guide-shot" data-platform-view="android">
               <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
@@ -258,6 +329,208 @@
             </figure>
           </article>
         </div>
+        <section class="rs-explainer" id="rs-explainer" aria-labelledby="rs-explainer-title">
+          <header class="rs-explainer-head">
+            <h2 id="rs-explainer-title">Tableau comparatif, limites et détail mathématique</h2>
+            <p>Retrouvez ci-dessous la synthèse des 3 niveaux de système pour 12 numéros, la comparaison face au hasard, les 3 limites et la démonstration détaillée en option.</p>
+          </header>
+
+          <div class="rs-blocks">
+            <details class="rs-math-details">
+              <summary>
+                <span class="rs-math-sum-text">
+                  <span class="rs-math-sum-title">Voir le détail mathématique (sections 01 à 03)</span>
+                  <span class="rs-math-sum-hint">Formule des 792 combinaisons, pouvoir couvrant d’une grille (246/792) et graphiques de couverture cumulée</span>
+                </span>
+              </summary>
+              <div class="rs-math-details-body">
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">01</span>
+                    <h3>D’où vient le chiffre 792 ?</h3>
+                  </div>
+                  <p>À l’EuroMillions, une grille compte 5 numéros principaux. Jouer toutes les combinaisons possibles de 5 numéros parmi vos 12 numéros revient à calculer le coefficient binomial :</p>
+                  <div class="rs-formula-box" role="img" aria-label="Combinaison de 5 parmi 12 égale 12 fois 11 fois 10 fois 9 fois 8 divisé par 5 fois 4 fois 3 fois 2 fois 1 égale 792 grilles, soit 1 980 euros à 2,50 euros par grille.">
+                    <span class="rs-binom" aria-hidden="true"><span>12</span><span>5</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-frac" aria-hidden="true"><span class="rs-num">12 × 11 × 10 × 9 × 8</span><span class="rs-den">5 × 4 × 3 × 2 × 1</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-res" aria-hidden="true"><strong>792 grilles</strong><small>1 980 € (à 2,50 € / grille)</small></span>
+                  </div>
+                  <p class="rs-note-inline">Ce jeu intégral garantit au moins une grille à 5/5 si les 5 numéros principaux tirés figurent dans vos 12 numéros. Pour atteindre au moins 3 bons numéros, il est toutefois massivement redondant.</p>
+                  <div class="rs-pool-strip">
+                    <span class="rs-pool-label">Vivier de 12 numéros utilisé dans l’exemple fictif en haut de page :</span>
+                    <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball is-pool">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball is-pool">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball is-pool">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball is-pool">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball is-pool">49</span></div>
+                  </div>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">02</span>
+                    <h3>Le secret : 1 seule grille couvre déjà 246 tirages sur 792</h3>
+                  </div>
+                  <p>Si les 5 numéros principaux tirés figurent dans vos 12 numéros, le système intégral (792 grilles) vous donne 246 grilles à 3 bons numéros ou plus d’un seul coup. Par symétrie, une seule grille de 5 numéros couvre 246 des 792 combinaisons possibles à au moins 3/5 (31,1 %) :</p>
+                  <div class="rs-two-col">
+                    <div class="rs-break-list">
+                  <div class="rs-break-row is-gold"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">5 / 5 exact</span><code class="rs-break-formula">C(5,5) × C(7,0)</code><strong class="rs-break-count">1 tirage</strong><span class="rs-break-pct">0,1 %</span></div>
+                  <div class="rs-break-row is-cyan"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">4 / 5 bons numéros</span><code class="rs-break-formula">C(5,4) × C(7,1) = 5 × 7</code><strong class="rs-break-count">35 tirages</strong><span class="rs-break-pct">4,4 %</span></div>
+                  <div class="rs-break-row is-emerald"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">3 / 5 bons numéros</span><code class="rs-break-formula">C(5,3) × C(7,2) = 10 × 21</code><strong class="rs-break-count">210 tirages</strong><span class="rs-break-pct">26,5 %</span></div>
+                      <div class="rs-break-total">
+                        <span>Total couvert (≥ 3/5) par 1 seule grille</span>
+                        <strong>246 / 792 (31,1 %)</strong>
+                      </div>
+                    </div>
+                    <figure class="rs-figure">
+                <svg class="rs-svg" role="img" viewBox="0 0 700 176" aria-labelledby="rs-svg-cov-title">
+                  <title id="rs-svg-cov-title">Part des 792 tirages couverte à 3 bons numéros ou plus par une seule grille de 5 numéros</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <text x="30" y="28" fill="#065f46" font-size="14" font-weight="700">246 tirages couverts (31,1 %)</text>
+                    <line x1="30" y1="36" x2="232" y2="36" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="30" y1="36" x2="30" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="232" y1="36" x2="232" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="451" y="28" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">546 tirages à ≤ 2/5 (68,9 %)</text>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="#cbd5e1"/>
+                    <clipPath id="rs-cov-clip"><rect x="30" y="50" width="640" height="52" rx="10"/></clipPath>
+                    <g clip-path="url(#rs-cov-clip)">
+                      <rect x="30" y="50" width="6" height="52" fill="#d97706"/>
+                      <rect x="36" y="50" width="28" height="52" fill="#0284c7"/>
+                      <rect x="64" y="50" width="168" height="52" fill="#059669"/>
+                      <rect x="232" y="50" width="438" height="52" fill="#cbd5e1"/>
+                    </g>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="none" stroke="#64748b" stroke-width="1"/>
+                    <text x="148" y="81" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">210</text>
+                    <text x="451" y="81" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="700">546</text>
+                    <text x="30" y="122" fill="#475569" font-size="12" font-weight="600">0</text>
+                    <text x="670" y="122" text-anchor="end" fill="#475569" font-size="12" font-weight="600">792 tirages</text>
+                    <g transform="translate(30, 144)" font-size="12" font-weight="600" fill="#1e293b">
+                      <rect x="0" y="-10" width="12" height="12" rx="3" fill="#d97706"/>
+                      <text x="17" y="0">1 × 5/5 (0,1 %)</text>
+                      <rect x="136" y="-10" width="12" height="12" rx="3" fill="#0284c7"/>
+                      <text x="153" y="0">35 × 4/5 (4,4 %)</text>
+                      <rect x="282" y="-10" width="12" height="12" rx="3" fill="#059669"/>
+                      <text x="299" y="0">210 × 3/5 (26,5 %)</text>
+                      <rect x="446" y="-10" width="12" height="12" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+                      <text x="463" y="0">546 × ≤ 2/5 (68,9 %)</text>
+                    </g>
+                  </g>
+                </svg>
+                      <figcaption>Sur les 792 combinaisons possibles de 5 numéros parmi 12, une seule grille en couvre déjà 246 (31,1 %) à au moins 3/5 : 1 à 5/5, 35 à 4/5 et 210 à 3/5.</figcaption>
+                    </figure>
+                  </div>
+                  <p class="rs-callout-math">En théorie pure (sans aucun chevauchement), ⌈792 ÷ 246⌉ = 4 grilles suffiraient. Comme deux grilles issues des mêmes 12 numéros se recoupent forcément, l’algorithme de Covering Design L(12, 5, 3, 5) assemble 6 grilles optimisées pour ne laisser aucune combinaison de 5 numéros sans grille à 3/5 ou plus.</p>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">03</span>
+                    <h3>Comment les 6 grilles couvrent 100 % des 792 combinaisons à 3/5 ou plus</h3>
+                  </div>
+                  <p>Chaque grille vérifiée ajoute un nouveau bloc de combinaisons encore non couvertes à 3/5 ou plus. Ensemble, si les 5 numéros principaux tirés figurent parmi vos 12 numéros choisis, leur union couvre 100 % des 792 combinaisons possibles (792 / 792) avec au moins une grille à 3/5 ou mieux :</p>
+                  <figure class="rs-figure rs-figure-wide">
+                <svg class="rs-svg" role="img" viewBox="0 0 740 314" aria-labelledby="rs-svg-cumul-title">
+                  <title id="rs-svg-cumul-title">Progression cumulée des 6 grilles du système réduit vérifié jusqu’à 100 % des 792 combinaisons couvertes à 3/5 ou plus</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <g transform="translate(0,18)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Grille 1</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 8 · 28 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="5" fill="#5841b8"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">246 / 792 (31,1 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+246</text></g>
+                    <g transform="translate(0,66)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Grille 2</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 10 · 28 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="7" fill="#94a3b8"/><rect x="282" y="8" width="106" height="26" rx="5" fill="#0284c7"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">456 / 792 (57,6 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+210</text></g>
+                    <g transform="translate(0,114)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Grille 3</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 6 · 9 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="230" height="26" rx="7" fill="#94a3b8"/><rect x="388" y="8" width="71" height="26" rx="5" fill="#0d9488"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">597 / 792 (75,4 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+141</text></g>
+                    <g transform="translate(0,162)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Grille 4</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">8 · 10 · 29 · 34 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="302" height="26" rx="7" fill="#94a3b8"/><rect x="460" y="8" width="55" height="26" rx="5" fill="#059669"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">705 / 792 (89,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+108</text></g>
+                    <g transform="translate(0,210)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Grille 5</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 5 · 8 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="356" height="26" rx="7" fill="#94a3b8"/><rect x="514" y="8" width="17" height="26" rx="5" fill="#10b981"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">738 / 792 (93,2 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+33</text></g>
+                    <g transform="translate(0,258)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Grille 6</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 6 · 9 · 28 · 34</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="373" height="26" rx="7" fill="#94a3b8"/><rect x="531" y="8" width="27" height="26" rx="5" fill="#047857"/><text x="568" y="25" fill="#065f46" font-size="13" font-weight="800">792 / 792 (100,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+54</text></g>
+                  </g>
+                </svg>
+                    <figcaption>Couverture cumulée réelle du modèle 5_12_3 de LotoExpert : les 792 combinaisons de 5 numéros issues du vivier de 12 sont couvertes à au moins 3/5 (sans les étoiles).</figcaption>
+                  </figure>
+                  <p class="rs-subhead">Si les 5 numéros principaux tirés sont dans vos 12, quel sera votre meilleur score ?</p>
+                  <div class="rs-outcomes-grid">
+                <div class="rs-outcome is-emerald"><span>Au mieux 3 / 5</span><strong>75,0 %</strong><small>594 / 792 combinaisons</small></div>
+                <div class="rs-outcome is-cyan"><span>Un 4 / 5 décroché</span><strong>24,2 %</strong><small>192 / 792 combinaisons</small></div>
+                <div class="rs-outcome is-gold"><span>Le 5 / 5 exact</span><strong>0,8 %</strong><small>6 / 792 combinaisons</small></div>
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">04</span>
+                <h3>Le vrai compromis : choisir votre niveau de garantie</h3>
+              </div>
+              <p>Il n’y a aucune formule magique : on échange un niveau de garantie mathématique contre une baisse du budget. Comparez les 3 systèmes pour un vivier de 12 numéros à l’EuroMillions (coûts calculés à 2,50 € par grille) :</p>
+              <div tabindex="0" role="region" aria-labelledby="rs-compare-caption" class="rs-table-wrap">
+                <table class="rs-table" style='--col-2:"Grilles";--col-3:"Coût (2,50 € / grille)";--col-4:"Différence de coût";--col-5:"Garantie si les 5 numéros tirés sont dans vos 12"'>
+                  <caption id="rs-compare-caption">Comparaison pour 12 numéros EuroMillions à 2,50 € par grille (numéros principaux, sans les étoiles)</caption>
+                  <thead>
+                    <tr>
+                    <th scope="col">Système (12 numéros)</th>
+                    <th scope="col">Grilles</th>
+                    <th scope="col">Coût (2,50 € / grille)</th>
+                    <th scope="col">Différence de coût</th>
+                    <th scope="col">Garantie si les 5 numéros tirés sont dans vos 12</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                  <tr>
+                    <th scope="row">Système intégral</th>
+                    <td>792</td>
+                    <td>1 980 €</td>
+                    <td class="rs-td-save">Référence</td>
+                    <td>100 % des 792 cas couverts à 5/5 (au moins une grille à 5/5)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Réduit · Garantie 4 <span class="rs-tbl-badge">Pro</span></th>
+                    <td>40</td>
+                    <td>100 €</td>
+                    <td class="rs-td-save">−1 880 € (−94,9 %)</td>
+                    <td>Garantie 5/5 → au moins 4/5 (100 % des 792 cas couverts à 4/5+ ; ~5,1 % pour le 5/5)</td>
+                  </tr>
+                  <tr class="is-highlight">
+                    <th scope="row">Réduit · Garantie 3 <span class="rs-tbl-badge">Optimal</span></th>
+                    <td>6</td>
+                    <td>15 €</td>
+                    <td class="rs-td-save">−1 965 € (−99,2 %)</td>
+                    <td>Garantie 5/5 → au moins 3/5 (100 % des 792 cas couverts à 3/5+ ; 24,2 % pour le 4/5 ; 0,8 % pour le 5/5)</td>
+                  </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">05</span>
+                <h3>Pourquoi c’est mieux que 6 grilles choisies « au hasard » ?</h3>
+              </div>
+              <p>Pour exactement le même budget (15 € à 2,50 € par grille), la répartition combinatoire change tout sur la couverture réelle de vos 12 numéros :</p>
+              <div class="rs-vs-grid">
+                <article class="rs-vs-card is-danger">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✕</span><h4>6 grilles prises au hasard (15 €)</h4></div>
+                  <ul>
+                    <li>Certains numéros reviennent 4 fois quand d’autres n’apparaissent qu’une seule fois.</li>
+                    <li>Plusieurs grilles se recoupent trop (gaspillage de combinaisons).</li>
+                    <li>Des « trous » subsistent : même avec les 5 gagnants dans vos 12, vous pouvez finir sans aucun 3/5.</li>
+                  </ul>
+                </article>
+                <article class="rs-vs-card is-emerald">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✓</span><h4>6 grilles Système réduit vérifié (15 €)</h4></div>
+                  <ul>
+                    <li>Chaque numéro du vivier est placé selon une structure combinatoire équilibrée.</li>
+                    <li>Recoupement maîtrisé pour maximiser la zone couverte à chaque grille ajoutée.</li>
+                    <li>Zéro trou : les 792 / 792 combinaisons possibles sont vérifiées à 3/5 ou mieux si les 5 numéros tirés sont dans vos 12.</li>
+                  </ul>
+                </article>
+              </div>
+            </article>
+
+            <div class="rs-limits-section">
+              <h3>Les 3 limites essentielles à garder en tête</h3>
+              <div class="rs-limits-grid">
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎯</span><h4>Condition indispensable</h4><p>La garantie de 100 % des combinaisons couvertes au rang choisi s’applique uniquement si les 5 numéros principaux tirés figurent dans votre vivier de 12 numéros. S’il n’y en a que 3 ou 4, la garantie absolue ne joue pas.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">⭐</span><h4>Numéros principaux uniquement</h4><p>L’optimisation combinatoire porte exclusivement sur les 5 numéros principaux. Elle ne couvre ni ne garantit les étoiles.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎲</span><h4>Tirages indépendants et aléatoires</h4><p>La probabilité de sortie d’une grille précise reste strictement inchangée. L’algorithme ne prédit rien : il optimise uniquement l’organisation de votre budget.</p></article>
+              </div>
+            </div>
+          </div>
+        </section>
         <p class="guide-disclaimer">Rappel important : LotoExpert est un outil d’analyse statistique et d’organisation de grilles. Les tirages restent totalement aléatoires ; aucune méthode ne prédit ni ne garantit de gain. Ce guide et les résultats affichés ne remplacent jamais le reçu officiel.</p>
         <nav class="guide-pager" aria-label="Pagination">
           <a class="prev" href="../strategies/"><span>← Guide précédent</span><strong>Comprendre les 12 stratégies</strong></a>

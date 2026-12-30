@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Zvládnutí ověřeného redukovaného systému",
       "summary": "Pokryjte výběr 7 až 12 čísel menším počtem sloupců než u plného rozpisu s podmíněnou zárukou na hlavních číslech (režim Pro).",
-      "intro": "Ověřený redukovaný systém je kombinatorický nástroj režimu Pro (měsíčního nebo ročního). Vytvoří snížený počet sloupců z rozšířeného výběru 7 až 12 čísel s minimálním zaručeným pořadím pouze tehdy, pokud se výherní čísla nacházejí ve vašem zvoleném výběru — nikdy však nepředpovídá ani neslibuje výhru.",
+      "intro": "Ověřený redukovaný systém je kombinatorický nástroj režimu Pro (měsíčního nebo ročního). Vytvoří snížený počet sloupců z rozšířeného výběru 7 až 12 čísel. V Eurojackpotu se Zárukou 3 platí: pokud je všech 5 tažených hlavních čísel mezi vašimi 12 zvolenými čísly, alespoň jeden z vašich 6 sloupců bude mít 3 nebo více správných čísel. Tato záruka platí pouze pro hlavní čísla, bez euročísel — nikdy nepředpovídá ani neslibuje výhru.",
       "steps": {
         "choose-guarantee": {
           "title": "Aktivace modelu a volba záruky",
@@ -1007,7 +1007,7 @@
             "Odznak „OPTIMÁLNÍ“ a připomenutí principu: systém snižuje počet potřebných sloupců a zároveň ověřuje matematické pokrytí.",
             "Podmíněná záruka shody: vyberte mezi Záruka 4 (pokud je všech 5 výherních čísel v poolu) a Záruka 3 podle svého rozpočtu."
           ],
-          "example": "S výběrem 8 čísel Eurojackpot a volbou Záruka 4 vygeneruje LotoExpert ověřený systém pouhých 5 sloupců.",
+          "example": "Postup níže s 8 čísly Eurojackpotu a Zárukou 4: LotoExpert vygeneruje ověřený systém z 5 sloupců (odlišné od matematického příkladu s 12 čísly a Zárukou 3).",
           "callout": "Podmíněná záruka",
           "caption": "Výběr strategie Ověřený redukovaný systém a požadované úrovně záruky."
         },
@@ -1035,6 +1035,392 @@
           "caption": "5 redukovaných sloupců Eurojackpot připravených ke kontrole a uložení do sázenky.",
           "bodyAndroid": "Spusťte generování a posuňte se dolů pro zobrazení celého ověřeného redukovaného systému:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Ukázka nastavení · 8 čísel · Záruka 4",
+        "title": "Nastavení a vygenerování redukovaného systému (příklad: 8 čísel, 5 sloupců)",
+        "body": "Tři popsané kroky níže ukazují výběr 8 čísel se Zárukou 4 (5 sloupců). Nezaměňujte jej s matematickým příkladem níže pro 12 čísel a Záruku 3 (6 sloupců)."
+      },
+      "introExample": {
+        "badge": "Konkrétní příklad · 12 čísel · Záruka 3",
+        "title": "Fiktivní losování na 6 sloupcích",
+        "intro": "Představme si fiktivní losování, jehož všech 5 hlavních čísel je v našem výběru 12 čísel. Takhle reaguje 6 skutečných sloupců LotoExpertu se Zárukou 3 (bez euročísel):",
+        "drawLabel": "Fiktivní losování (5 čísel z výběru 12):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Sloupec",
+        "hitLabel": "✓ Záruka splněna",
+        "missLabel": "Méně než 3 shody",
+        "summary": "Výsledek tohoto konkrétního příkladu: 4 ze 6 sloupců mají 3 shody (zeleně zvýrazněné). Záruka 3 neslibuje vždy 4 vítězné sloupce, ale alespoň 1 sloupec se 3/5 nebo více, pokud je všech 5 tažených hlavních čísel mezi vašimi 12.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Jednoduchá matematika · 12 čísel · Záruka 3",
+        "title": "Co zaručuje 6 sloupců ze 792 možných kombinací?",
+        "lead": "Žádná magie: redukovaný systém odstraňuje obrovskou redundanci plného rozpisu pomocí kombinatoriky (Lotto Design). Přesné srovnání pro 12 čísel Eurojackpotu:",
+        "sharedConditionLabel": "Společná podmínka pro oba systémy",
+        "sharedCondition": "Pokud je všech 5 tažených hlavních čísel mezi vašimi 12 zvolenými čísly",
+        "comparePair": [
+          {
+            "title": "Plný rozpis",
+            "grids": "792 sloupců",
+            "cost": "1 584 €",
+            "guaranteeLabel": "Záruka na hlavní čísla (bez euročísel)",
+            "guarantee": "Alespoň jeden sloupec s 5/5"
+          },
+          {
+            "title": "Redukovaný systém, Záruka 3",
+            "grids": "6 sloupců",
+            "cost": "12 €",
+            "guaranteeLabel": "Záruka na hlavní čísla (bez euročísel)",
+            "guarantee": "Alespoň jeden sloupec se 3/5 nebo více"
+          }
+        ],
+        "costDiff": {
+          "label": "Rozdíl v ceně",
+          "value": "−1 572 € (−99,2 % · rozpočet ÷ 132)",
+          "shift": "Výměnou za tento rozdíl v ceně se záruka snižuje z 5/5 na alespoň 3/5.",
+          "unitNote": "Náklady počítány při 2,00 € za sloupec (standardní cena Eurojackpotu v eurech; záruka jen na hlavní čísla)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Odkud pochází číslo 792?",
+          "intro": "V Eurojackpotu má každý sloupec 5 hlavních čísel. Všechny kombinace 5 z 12 dává kombinační číslo:",
+          "ariaLabel": "12 nad 5 je 792 sloupců, tedy 1 584 eur při 2,00 eur za sloupec.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 sloupců",
+          "resultSub": "1 584 € (2,00 € / sl.)",
+          "note": "Plný rozpis zaručuje 5/5, pokud je všech 5 tažených čísel ve vašich 12. Pro alespoň 3 shody je ale silně redundantní.",
+          "poolLabel": "Výběr 12 čísel použitý ve fiktivním příkladu výše:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "Tajemství: 1 sloupec pokryje 246 ze 792 kombinací",
+          "intro": "Pokud je všech 5 tažených čísel ve vašich 12, plný rozpis (792) přinese 246 sloupců se 3+ shodami. Jeden sloupec tak pokryje 246 ze 792 kombinací na 3/5+ (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 přesně",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 tah",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 shod",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 tahů",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 shod",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 tahů",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Celkem pokryto (≥ 3/5) 1 sloupcem",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "Teoreticky (bez překryvu) by stačily ⌈792 ÷ 246⌉ = 4 sloupce. Kvůli překryvům algoritmus Covering Design L(12, 5, 3, 5) skládá 6 sloupců bez mezer.",
+          "svgTitle": "Podíl ze 792 kombinací pokrytý jedním sloupcem na 3+ shod",
+          "svgCaption": "Z 792 kombinací pokryje jediný sloupec 246 (31,1 %) na 3/5+: 1× 5/5, 35× 4/5 a 210× 3/5.",
+          "svgLabels": {
+            "covered": "246 pokryto (31,1 %)",
+            "uncovered": "546 s ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 tahů"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Jak 6 sloupců pokryje 100 % ze 792 kombinací na 3/5+",
+          "intro": "Každý ověřený sloupec doplní dosud nepokryté kombinace. Pokud je všech 5 tažených hlavních čísel mezi vašimi 12, jejich sjednocení pokryje 100 % ze 792 kombinací (792 / 792) alespoň na 3/5:",
+          "svgTitle": "Kumulativní pokrytí 6 ověřených sloupců až na 100 % ze 792 kombinací",
+          "svgCaption": "Skutečné pokrytí modelu 5_12_3 v LotoExpert: 792/792 kombinací pokryto na 3/5+ (bez euročísel).",
+          "gridPrefix": "Sloupec",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Nejlepší výsledek, pokud je všech 5 tažených čísel ve vašich 12:",
+          "outcomes": [
+            {
+              "label": "Nejlépe 3 / 5",
+              "value": "594 / 792 kombinací",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "4 / 5 trefa",
+              "value": "192 / 792 kombinací",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "Přesně 5 / 5",
+              "value": "6 / 792 kombinací",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Skutečný kompromis: volba záruky",
+          "intro": "Žádná magie: nižší záruka výrazně snižuje cenu. Srovnání pro 12 čísel Eurojackpotu (2,00 € za sloupec):",
+          "caption": "Srovnání pro 12 čísel Eurojackpotu při 2,00 € za sloupec (pouze hlavní čísla, bez euročísel)",
+          "headers": [
+            "Systém (12 čísel)",
+            "Sloupce",
+            "Cena (2,00 € / sl.)",
+            "Rozdíl v ceně",
+            "Záruka (jsou-li 5 tažených ve vašich 12)"
+          ],
+          "rows": [
+            {
+              "name": "Plný rozpis",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 584 €",
+              "savings": "Reference",
+              "guarantee": "100 % ze 792 případů pokryto na 5/5 (min. 1× 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Redukovaný · Záruka 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "80 €",
+              "savings": "−1 504 € (−94,9 %)",
+              "guarantee": "Záruka 5/5 → min. 4/5 (100 % ze 792 případů na 4/5+; ~5,1 % pro 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Redukovaný · Záruka 3",
+              "badge": "Optimální",
+              "grids": "6",
+              "cost": "12 €",
+              "savings": "−1 572 € (−99,2 %)",
+              "guarantee": "Záruka 5/5 → min. 3/5 (100 % ze 792 případů na 3/5+; 24,2 % pro 4/5; 0,8 % pro 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Proč je to lepší než 6 náhodných sloupců?",
+          "intro": "Za stejnou cenu (12 € při 2,00 € za sloupec) mění kombinatorické rozložení skutečné pokrytí:",
+          "left": {
+            "icon": "✕",
+            "title": "6 náhodných sloupců (12 €)",
+            "tone": "danger",
+            "items": [
+              "Některá čísla se opakují 4×, jiná jen 1×.",
+              "Přílišné překryvy plýtvají kombinacemi.",
+              "Zůstávají mezery: i s 5 výherními ve 12 nemusíte trefit 3/5."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 ověřených sloupců (12 €)",
+            "tone": "emerald",
+            "items": [
+              "Každé číslo je rovnoměrně zastoupeno.",
+              "Řízený překryv maximalizuje pokrytí.",
+              "Bez mezer: všech 792 / 792 případů ověřeno na 3/5+, jsou-li 5 tažených ve vašich 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 zásadní omezení",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Nutná podmínka",
+              "body": "Záruka 100 % pokrytých kombinací na zvolené úrovni platí jen tehdy, jsou-li všechna 5 tažená hlavní čísla ve vašich 12."
+            },
+            {
+              "icon": "⭐",
+              "title": "Pouze hlavní čísla",
+              "body": "Optimalizace se týká jen 5 hlavních čísel; euročísla nezaručuje."
+            },
+            {
+              "icon": "🎲",
+              "title": "Nezávislá náhodná losování",
+              "body": "Pravděpodobnost jednoho sloupce zůstává stejná. Algoritmus nic nepředpovídá, jen organizuje rozpočet."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Srovnávací tabulka, omezení a podrobná matematika",
+        "detailsHeaderLead": "Přehled 3 úrovní pro 12 čísel, srovnání s náhodou, 3 klíčová omezení a volitelný matematický rozpis.",
+        "mathDetailsSummary": "Zobrazit matematický rozpis (sekce 01 až 03)",
+        "mathDetailsHint": "Vzorec 792 kombinací, pokrytí jednoho sloupce (246/792) a kumulativní grafy"
+      },
+      "jumpNav": {
+        "ariaLabel": "Rychlá navigace v průvodci",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Fiktivní losování a 792 vs 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Jak nastavit (3 kroky)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tabulka, limity a matematika"
+          }
+        ]
       }
     },
     "statistics": {

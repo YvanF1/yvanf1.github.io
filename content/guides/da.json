@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Mestring af verificeret reduceret system",
       "summary": "Dæk en pulje på 7 til 12 numre med færre rækker end et fuldt system, under betinget garanti på hovednumrene (Pro-tilstand).",
-      "intro": "Verificeret reduceret system er et kombinatorisk værktøj i Pro-tilstand (månedlig eller årlig). Det bygger et reduceret antal rækker ud fra en udvidet pulje på 7 til 12 numre med en garanteret minimumsgevinstkategori udelukkende, hvis vindertallene ligger i din valgte pulje — uden nogensinde at forudsige eller love gevinst.",
+      "intro": "Verificeret reduceret system er et kombinatorisk værktøj i Pro-tilstand (månedlig eller årlig). Det bygger et reduceret antal rækker ud fra en udvidet pulje på 7 til 12 numre. I Eurojackpot med Garanti 3 gælder: Hvis alle 5 udtrukne hovedtal findes blandt dine 12 valgte tal, får mindst én af dine 6 rækker 3 eller flere rigtige. Garantien gælder kun hovedtallene uden Euro-tal — uden nogensinde at forudsige eller love gevinst.",
       "steps": {
         "choose-guarantee": {
           "title": "Aktivér modellen og vælg garanti",
@@ -1007,7 +1007,7 @@
             "Badgen «OPTIMAL» og princippet bag: systemet reducerer antallet af nødvendige rækker og verificerer samtidig den matematiske dækning.",
             "Betinget matchgaranti: vælg mellem Garanti 4 (hvis alle 5 vindertal er i din pulje) og Garanti 3 alt efter dit budget."
           ],
-          "example": "Med en Eurojackpot-pulje på 8 numre og Garanti 4 danner LotoExpert et verificeret system på kun 5 rækker.",
+          "example": "Gennemgang nedenfor med 8 Eurojackpot-tal og Garanti 4: LotoExpert danner et verificeret system på 5 rækker (adskilt fra matematikeksemplet med 12 tal og Garanti 3).",
           "callout": "Betinget garanti",
           "caption": "Valg af strategien Verificeret reduceret system og ønsket garantiniveau."
         },
@@ -1035,6 +1035,392 @@
           "caption": "5 reducerede Eurojackpot-rækker genereret og klar til gennemgang og oprettelse som kupon.",
           "bodyAndroid": "Start genereringen, og rul ned for at se hele det verificerede reducerede system:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Gennemgang · 8 tal · Garanti 4",
+        "title": "Opsæt og dan et reduceret system (eksempel: 8 tal, 5 rækker)",
+        "body": "De tre trin nedenfor viser en pulje på 8 tal med Garanti 4 (5 rækker). Det er adskilt fra matematikeksemplet længere nede med 12 tal og Garanti 3 (6 rækker)."
+      },
+      "introExample": {
+        "badge": "Konkret eksempel · 12 tal · Garanti 3",
+        "title": "En fiktiv trækning på 6 rækker",
+        "intro": "Forestil dig en fiktiv trækning, hvor alle 5 hovedtal ligger i vores pulje på 12 tal. Sådan reagerer de 6 rigtige LotoExpert-rækker med Garanti 3 (uden Euro-tal):",
+        "drawLabel": "Fiktiv trækning (5 tal fra puljen på 12):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Række",
+        "hitLabel": "✓ Garanti opfyldt",
+        "missLabel": "Under 3 rigtige",
+        "summary": "Resultat i dette eksempel: 4 af 6 rækker rammer 3 rigtige (markeret med grønt). Garanti 3 lover ikke altid 4 vindende rækker, men mindst 1 række med 3/5 eller bedre, hvis alle 5 udtrukne hovedtal er blandt dine 12.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Forstå matematikken · 12 tal · Garanti 3",
+        "title": "Hvad garanterer 6 rækker ud af de 792 mulige kombinationer?",
+        "lead": "Ingen magi: Et reduceret system fjerner det store overlap i et fuldt system via kombinatorik (Lotto Design). Sammenligning for 12 Eurojackpot-tal:",
+        "sharedConditionLabel": "Fælles betingelse for begge systemer",
+        "sharedCondition": "Hvis alle 5 udtrukne hovedtal er blandt dine 12 valgte tal",
+        "comparePair": [
+          {
+            "title": "Fuldt system",
+            "grids": "792 rækker",
+            "cost": "1 584 €",
+            "guaranteeLabel": "Garanti på hovedtal (uden Euro-tal)",
+            "guarantee": "Mindst én række med 5/5"
+          },
+          {
+            "title": "Reduceret system, Garanti 3",
+            "grids": "6 rækker",
+            "cost": "12 €",
+            "guaranteeLabel": "Garanti på hovedtal (uden Euro-tal)",
+            "guarantee": "Mindst én række med 3/5 eller bedre"
+          }
+        ],
+        "costDiff": {
+          "label": "Prisforskel",
+          "value": "−1 572 € (−99,2 % · budget ÷ 132)",
+          "shift": "Til gengæld for denne prisforskel ændres garantien fra 5/5 til mindst 3/5.",
+          "unitNote": "Priser beregnet til 2,00 € pr. række (standardpris Eurojackpot i euro; garanti gælder kun hovedtal)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Hvor kommer 792 fra?",
+          "intro": "I Eurojackpot har hver række 5 hovedtal. Alle kombinationer af 5 ud af 12 giver binomialkoefficienten:",
+          "ariaLabel": "12 over 5 er lig med 792 rækker, 1 584 euro ved 2,00 euro pr. række.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 rækker",
+          "resultSub": "1 584 € (2,00 € / række)",
+          "note": "Det fulde system garanterer 5/5, hvis alle 5 hovedtal er i dine 12. For mindst 3 rigtige er det massivt overflødigt.",
+          "poolLabel": "Puljen på 12 tal brugt i det fiktive eksempel ovenfor:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "Hemmeligheden: 1 række dækker allerede 246 af 792 trækninger",
+          "intro": "Hvis alle 5 vindertal er i dine 12, giver det fulde system (792) 246 rækker med 3+ rigtige. En enkelt række dækker 246 af 792 kombinationer med 3/5+ (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 præcis",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 trækning",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 rigtige",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 trækninger",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 rigtige",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 trækninger",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Dækket af 1 række (≥ 3/5)",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "I ren teori (uden overlap) ville ⌈792 ÷ 246⌉ = 4 række være nok. På grund af overlap samler Covering Design L(12, 5, 3, 5) 6 rækker uden huller.",
+          "svgTitle": "Andel af 792 trækninger dækket med 3+ rigtige af én række",
+          "svgCaption": "Ud af 792 kombinationer dækker én række 246 (31,1 %) med 3/5+: 1× 5/5, 35× 4/5 og 210× 3/5.",
+          "svgLabels": {
+            "covered": "246 dækket (31,1 %)",
+            "uncovered": "546 med ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 trækninger"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Sådan dækker 6 rækker 100 % af de 792 kombinationer med 3/5+",
+          "intro": "Hver verificeret række tilføjer nye kombinationer. Hvis alle 5 udtrukne hovedtal er blandt dine 12, dækker foreningen 100 % af de 792 kombinationer (792 / 792) med mindst 3/5:",
+          "svgTitle": "Kumulativ dækning af 6 rækker op til 100 % af de 792 kombinationer med 3/5+",
+          "svgCaption": "Faktisk dækning af LotoExperts 5_12_3-model: 792/792 kombinationer dækket med 3/5+ (uden Euro-tal).",
+          "gridPrefix": "Række",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Bedste resultat hvis alle 5 udtrukne hovedtal er i dine 12:",
+          "outcomes": [
+            {
+              "label": "Bedst 3 / 5",
+              "value": "594 / 792 kombinationer",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "En 4 / 5 ramt",
+              "value": "192 / 792 kombinationer",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "Præcis 5 / 5",
+              "value": "6 / 792 kombinationer",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Det reelle kompromis: vælg din garanti",
+          "intro": "Ingen magi: En lavere garanti sænker prisen kraftigt. Sammenligning for 12 Eurojackpot-tal (2,00 € pr. række):",
+          "caption": "Sammenligning for 12 Eurojackpot-tal til 2,00 € pr. række (kun hovedtal, uden Euro-tal)",
+          "headers": [
+            "System (12 tal)",
+            "Rækker",
+            "Pris (2,00 € / rk.)",
+            "Prisforskel",
+            "Garanti (hvis 5 udtrukne er i dine 12)"
+          ],
+          "rows": [
+            {
+              "name": "Fuldt system",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 584 €",
+              "savings": "Reference",
+              "guarantee": "100 % af de 792 tilfælde dækket med 5/5",
+              "highlight": false
+            },
+            {
+              "name": "Reduceret · Garanti 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "80 €",
+              "savings": "−1 504 € (−94,9 %)",
+              "guarantee": "Garanti 5/5 → mindst 4/5 (100 % af 792 tilfælde med 4/5+; ~5,1 % for 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Reduceret · Garanti 3",
+              "badge": "Optimal",
+              "grids": "6",
+              "cost": "12 €",
+              "savings": "−1 572 € (−99,2 %)",
+              "guarantee": "Garanti 5/5 → mindst 3/5 (100 % af 792 tilfælde med 3/5+; 24,2 % for 4/5; 0,8 % for 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Hvorfor er det bedre end 6 tilfældige rækker?",
+          "intro": "Til præcis samme pris (12 € ved 2,00 € pr. række) ændrer fordelingen hele dækningen:",
+          "left": {
+            "icon": "✕",
+            "title": "6 tilfældige rækker (12 €)",
+            "tone": "danger",
+            "items": [
+              "Nogle tal vises 4 gange, andre kun 1.",
+              "For meget overlap spilder kombinationer.",
+              "Der kan opstå huller uden 3/5 selv med alle 5 vindertal i puljen."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 verificerede rækker (12 €)",
+            "tone": "emerald",
+            "items": [
+              "Hvert tal placeres afbalanceret.",
+              "Kontrolleret overlap maksimerer dækningen.",
+              "Ingen huller: alle 792 / 792 tilfælde verificeret til 3/5+, hvis de 5 udtrukne er i dine 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 vigtige begrænsninger",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Nødvendig betingelse",
+              "body": "Garantien på 100 % dækkede kombinationer på valgt niveau gælder kun, hvis alle 5 udtrukne hovedtal findes i dine 12."
+            },
+            {
+              "icon": "⭐",
+              "title": "Kun hovedtal",
+              "body": "Optimeringen dækker kun de 5 hovedtal; Euro-tal garanteres ikke."
+            },
+            {
+              "icon": "🎲",
+              "title": "Uafhængige tilfældige trækninger",
+              "body": "Hver rækkes sandsynlighed er uændret. Algoritmen forudsiger intet – den organiserer kun budgettet."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Sammenligningstabel, begrænsninger og matematik",
+        "detailsHeaderLead": "Se de 3 systemniveauer for 12 tal, sammenligning med tilfældighed, 3 grænser og den valgfrie gennemgang.",
+        "mathDetailsSummary": "Vis matematiske detaljer (afsnit 01 til 03)",
+        "mathDetailsHint": "Formel for 792 kombinationer, dækning af én række (246/792) og kumulative diagrammer"
+      },
+      "jumpNav": {
+        "ariaLabel": "Hurtig navigation i guiden",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Fiktiv trækning & 792 mod 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Sådan gør du (3 trin)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tabel, grænser & matematik"
+          }
+        ]
       }
     },
     "statistics": {

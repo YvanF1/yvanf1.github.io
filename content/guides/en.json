@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Master the verified reduced system",
       "summary": "Cover a pool of 7 to 12 numbers with fewer grids than a full wheel, subject to a conditional main-number guarantee (Pro mode).",
-      "intro": "The Verified reduced system is a combinatorial tool in Pro mode (monthly or yearly). It builds a compact set of grids from an expanded pool of 7 to 12 numbers, guaranteeing a minimum match tier only if the winning numbers fall inside your chosen pool — without ever predicting or promising a win.",
+      "intro": "The Verified reduced system is a combinatorial tool in Pro mode (monthly or yearly). It builds a compact set of grids from an expanded pool of 7 to 12 numbers. In EuroMillions with Guarantee 3, if all 5 drawn main numbers are among the 12 you chose, at least one of your 6 grids will match 3 or more main numbers. This guarantee applies strictly to main numbers, without the Stars — without ever predicting or promising a win.",
       "steps": {
         "choose-guarantee": {
           "title": "Enable the model and choose the guarantee",
@@ -1007,7 +1007,7 @@
             "\"OPTIMAL\" badge and principle reminder: reduces the required grid count while mathematically verifying coverage.",
             "Conditional match guarantee: pick Guarantee 4 (if all 5 winning numbers are in pool) or Guarantee 3 depending on your budget."
           ],
-          "example": "With an 8-number EuroMillions pool and Guarantee 4, LotoExpert builds a verified system in just 5 grids.",
+          "example": "Guided walkthrough below using an 8-number EuroMillions pool and Guarantee 4: LotoExpert builds a verified system in 5 grids (distinct from the 12-number / Guarantee 3 math example).",
           "callout": "Conditional guarantee",
           "caption": "Selecting the Verified reduced system strategy and desired guarantee level."
         },
@@ -1035,6 +1035,392 @@
           "caption": "5 reduced EuroMillions grids generated, ready to review and save as a ticket.",
           "bodyAndroid": "Launch generation and scroll down to inspect the complete verified reduced system:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Walkthrough example · 8 numbers · Guarantee 4",
+        "title": "Set up and generate a reduced system (8-number example, 5 grids)",
+        "body": "The three annotated steps below illustrate an 8-number pool with Guarantee 4 (5 grids). This walkthrough example is distinct from the mathematical explanation further down, which uses 12 numbers and Guarantee 3 (6 grids)."
+      },
+      "introExample": {
+        "badge": "Concrete example · 12 numbers · Guarantee 3",
+        "title": "A fictitious draw across 6 grids",
+        "intro": "Imagine a fictitious draw whose 5 main numbers all fall inside our 12-number pool. Here is how the 6 actual LotoExpert Guarantee 3 grids respond (main numbers only, without the Stars):",
+        "drawLabel": "Fictitious draw (5 numbers from the pool of 12):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Grid",
+        "hitLabel": "✓ Guarantee met",
+        "missLabel": "Under 3 matches",
+        "summary": "Result of this specific example: 4 out of 6 grids match 3 numbers (highlighted in green). Guarantee 3 does not promise 4 winning grids every time: it guarantees at least 1 grid with 3/5 or better, provided all 5 drawn main numbers are inside your 12-number pool.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Understanding the math simply · 12 numbers · Guarantee 3",
+        "title": "What do 6 grids guarantee out of the 792 possible combinations?",
+        "lead": "There is no magic in a reduced system: it removes the massive redundancy of a full wheel using combinatorics (Lotto Design). Here is the exact comparison for a 12-number EuroMillions pool (distinct from the 8-number / Guarantee 4 walkthrough above).",
+        "sharedConditionLabel": "Condition shared by both systems",
+        "sharedCondition": "If all 5 drawn main numbers are among your 12 chosen numbers",
+        "comparePair": [
+          {
+            "title": "Full wheel",
+            "grids": "792 grids",
+            "cost": "€1,980",
+            "guaranteeLabel": "Main-number guarantee (without Stars)",
+            "guarantee": "At least one 5/5 grid"
+          },
+          {
+            "title": "Reduced system, Guarantee 3",
+            "grids": "6 grids",
+            "cost": "€15",
+            "guaranteeLabel": "Main-number guarantee (without Stars)",
+            "guarantee": "At least one 3/5 grid or better"
+          }
+        ],
+        "costDiff": {
+          "label": "Cost difference",
+          "value": "−€1,965 (−99.2% · budget ÷ 132)",
+          "shift": "In return for this cost difference, the guarantee shifts from 5/5 to at least 3/5.",
+          "unitNote": "Costs calculated at €2.50 per grid (standard EuroMillions price in euros; main numbers only are covered by the guarantee)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Where does 792 come from?",
+          "intro": "In EuroMillions, each grid has 5 main numbers. Playing every possible combination of 5 numbers from your 12 gives the binomial coefficient:",
+          "ariaLabel": "12 choose 5 equals 12 times 11 times 10 times 9 times 8 divided by 5 times 4 times 3 times 2 times 1 equals 792 grids, or 1,980 euros at 2.50 euros per grid.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 grids",
+          "resultSub": "€1,980 (€2.50 / grid)",
+          "note": "This full wheel guarantees at least one 5/5 grid if all 5 drawn main numbers are in your 12. For matching at least 3 numbers, however, it is massively redundant.",
+          "poolLabel": "12-number pool used in the fictitious example at the top of the page:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "The secret: 1 single grid already covers 246 out of 792 draws",
+          "intro": "If all 5 drawn main numbers fall inside your 12 numbers, the full 792-grid wheel yields 246 grids with 3+ matches at once. By symmetry, one single 5-number grid covers 246 of the 792 possible combinations at 3/5 or better (31.1%):",
+          "rows": [
+            {
+              "rank": "Exact 5 / 5",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 draw",
+              "pct": "0.1%",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 matches",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 draws",
+              "pct": "4.4%",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 matches",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 draws",
+              "pct": "26.5%",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Total covered (≥ 3/5) by 1 single grid",
+          "totalValue": "246 / 792 (31.1%)",
+          "theoryNote": "In pure theory (zero overlap), ⌈792 ÷ 246⌉ = 4 grids would suffice. Because two grids from the same 12 numbers must overlap, the Covering Design L(12, 5, 3, 5) combines 6 optimized grids so no 5-number combination is left without a 3/5+ match.",
+          "svgTitle": "Share of the 792 draws covered at 3+ matches by a single 5-number grid",
+          "svgCaption": "Out of 792 possible 5-number combinations from 12, one grid already covers 246 (31.1%) at 3/5+: 1 at 5/5, 35 at 4/5, and 210 at 3/5.",
+          "svgLabels": {
+            "covered": "246 covered draws (31.1%)",
+            "uncovered": "546 draws at ≤ 2/5 (68.9%)",
+            "legend5": "1 × 5/5 (0.1%)",
+            "legend4": "35 × 4/5 (4.4%)",
+            "legend3": "210 × 3/5 (26.5%)",
+            "legendOther": "546 × ≤ 2/5 (68.9%)",
+            "axisStart": "0",
+            "axisEnd": "792 draws"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "How the 6 grids cover 100% of the 792 combinations at 3/5 or better",
+          "intro": "Each verified grid adds a fresh block of combinations not yet covered at 3/5+. Together, if all 5 drawn main numbers are among your 12 chosen numbers, their union covers 100% of the 792 possible combinations (792 / 792) with at least one 3/5+ grid:",
+          "svgTitle": "Cumulative progression of the 6 verified reduced-system grids up to 100% of the 792 combinations covered at 3/5+",
+          "svgCaption": "Actual cumulative coverage of LotoExpert’s 5_12_3 wheel: all 792 5-number combinations from the pool of 12 are covered at 3/5+ (main numbers only).",
+          "gridPrefix": "Grid",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "If all 5 drawn main numbers are in your 12, what will your best match be?",
+          "outcomes": [
+            {
+              "label": "Best match 3 / 5",
+              "value": "594 / 792 combinations",
+              "pct": "75.0%",
+              "tone": "emerald"
+            },
+            {
+              "label": "A 4 / 5 match hit",
+              "value": "192 / 792 combinations",
+              "pct": "24.2%",
+              "tone": "cyan"
+            },
+            {
+              "label": "Exact 5 / 5 match",
+              "value": "6 / 792 combinations",
+              "pct": "0.8%",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "The real trade-off: choosing your guarantee level",
+          "intro": "There is no magic formula: you trade a lower mathematical guarantee for a much smaller budget. Compare the 3 systems for a 12-number EuroMillions pool (costs calculated at €2.50 per grid):",
+          "caption": "Comparison for 12 EuroMillions numbers at €2.50 per grid (main numbers only, without Stars)",
+          "headers": [
+            "System (12 numbers)",
+            "Grids",
+            "Cost (€2.50 / grid)",
+            "Cost difference",
+            "Guarantee if all 5 drawn numbers are in your 12"
+          ],
+          "rows": [
+            {
+              "name": "Full wheel",
+              "badge": "",
+              "grids": "792",
+              "cost": "€1,980",
+              "savings": "Baseline",
+              "guarantee": "100% of the 792 cases covered at 5/5 (at least one 5/5 grid)",
+              "highlight": false
+            },
+            {
+              "name": "Reduced · Guarantee 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "€100",
+              "savings": "−€1,880 (−94.9%)",
+              "guarantee": "Guarantee 5/5 → at least 4/5 (100% of the 792 cases covered at 4/5+; ~5.1% for 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Reduced · Guarantee 3",
+              "badge": "Optimal",
+              "grids": "6",
+              "cost": "€15",
+              "savings": "−€1,965 (−99.2%)",
+              "guarantee": "Guarantee 5/5 → at least 3/5 (100% of the 792 cases covered at 3/5+; 24.2% for 4/5; 0.8% for 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Why is it better than 6 randomly picked grids?",
+          "intro": "For the exact same budget (€15 at €2.50 per grid), combinatorial spacing transforms how well your 12 numbers are covered:",
+          "left": {
+            "icon": "✕",
+            "title": "6 random grids (€15)",
+            "tone": "danger",
+            "items": [
+              "Some numbers appear 4 times while others show up only once.",
+              "Too much overlap wastes combinations.",
+              "Coverage gaps remain: even with all 5 winners in your 12, you could miss 3/5 entirely."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 Verified reduced-system grids (€15)",
+            "tone": "emerald",
+            "items": [
+              "Every pool number is placed in a balanced combinatorial structure.",
+              "Controlled overlap maximizes coverage with each added grid.",
+              "Zero gaps: all 792 / 792 possible combinations are verified at 3/5+ if all 5 drawn numbers are in your 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 key limits to keep in mind",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Mandatory condition",
+              "body": "The 100% coverage guarantee at the chosen tier applies only if all 5 drawn main numbers appear in your 12-number pool. If only 3 or 4 do, the strict guarantee does not apply."
+            },
+            {
+              "icon": "⭐",
+              "title": "Main numbers only",
+              "body": "Combinatorial optimization covers the 5 main numbers exclusively. It neither covers nor guarantees the Stars."
+            },
+            {
+              "icon": "🎲",
+              "title": "Independent random draws",
+              "body": "The odds of any specific grid remain unchanged. The algorithm predicts nothing — it only optimizes how your budget is organized."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Comparison table, limits and math details",
+        "detailsHeaderLead": "Review the 3 system levels for 12 numbers, random vs verified grids, the 3 key limits, and the optional mathematical breakdown.",
+        "mathDetailsSummary": "Show the math breakdown (sections 01 to 03)",
+        "mathDetailsHint": "792-combination formula, single-grid coverage (246/792) and cumulative coverage charts"
+      },
+      "jumpNav": {
+        "ariaLabel": "Quick navigation on this page",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Fictitious draw & 792 vs 6 comparison"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "How to use (3 steps)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Table, limits & math details"
+          }
+        ]
       }
     },
     "statistics": {

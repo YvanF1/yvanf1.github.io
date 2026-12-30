@@ -141,7 +141,7 @@
           </ol>
         </nav>
         <h1>Padroneggiare il sistema ridotto verificato</h1>
-        <p class="guide-hero-lead">Il Sistema ridotto verificato è uno strumento combinatorio della modalità Pro (mensile o annuale). Costruisce un numero ridotto di combinazioni partendo da un gruppo esteso da 7 a 12 numeri, con una vincita minima garantita solo se i numeri estratti rientrano nel gruppo scelto — senza mai prevedere né promettere vincite.</p>
+        <p class="guide-hero-lead">Il Sistema ridotto verificato è uno strumento combinatorio della modalità Pro (mensile o annuale). Costruisce un numero ridotto di combinazioni partendo da un gruppo esteso da 7 a 12 numeri. All’Eurojackpot, con Garanzia 3, se i 5 numeri principali estratti rientrano nei 12 scelti, almeno una delle tue 6 combinazioni avrà 3 o più numeri esatti. La garanzia vale solo sui numeri principali, senza Euronumeri — senza mai prevedere né promettere vincite.</p>
         <div class="guide-hero-meta">
           <span class="guide-game-badge">🎯 Esempi illustrati: Eurojackpot</span>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -156,6 +156,77 @@
     </section>
     <section class="guide-main">
       <div class="wrap">
+        <nav class="rs-jump-nav" aria-label="Navigazione rapida in questa guida">
+          <a href="#rs-intro-example">Estrazione fittizia e 792 vs 6</a>
+          <a href="#rs-steps">Come usarlo (3 passaggi)</a>
+          <a href="#rs-explainer">Tabella, limiti e dettagli matematici</a>
+        </nav>
+        <section class="rs-intro-example" id="rs-intro-example" aria-labelledby="rs-intro-example-title">
+          <span class="rs-scope-badge">Esempio concreto · 12 numeri · Garanzia 3</span>
+          <h2 id="rs-intro-example-title">Un’estrazione fittizia su 6 combinazioni</h2>
+          <p class="rs-intro-example-lead">Immaginiamo un’estrazione fittizia i cui 5 numeri principali rientrano tutti nel nostro gruppo di 12 numeri. Ecco come reagiscono le 6 combinazioni reali create da LotoExpert in Garanzia 3 (solo principali, senza Euronumeri):</p>
+          <div class="rs-pool-strip is-draw">
+            <span class="rs-pool-label">Estrazione fittizia (5 numeri dal gruppo di 12):</span>
+            <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball rs-ball-draw">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball rs-ball-draw">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball rs-ball-draw">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball rs-ball-draw">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball rs-ball-draw">49</span></div>
+          </div>
+          <div class="rs-sample-grid">
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Colonna 1</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garanzia raggiunta</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Colonna 2</strong><span class="rs-status-pill is-sub">2/5 · Sotto 3 esatti</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Colonna 3</strong><span class="rs-status-pill is-sub">0/5 · Sotto 3 esatti</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Colonna 4</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garanzia raggiunta</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">34</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Colonna 5</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garanzia raggiunta</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Colonna 6</strong><span class="rs-status-pill is-hit">3/5 · ✓ Garanzia raggiunta</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-hit">34</span></div></article>
+          </div>
+          <p class="rs-example-summary">Risultato di questo esempio specifico: 4 colonne su 6 centrano 3 numeri (evidenziati in verde). La Garanzia 3 non assicura sempre 4 vincenti: garantisce almeno 1 colonna con 3/5 o più, purché i 5 numeri principali estratti siano nei tuoi 12.</p>
+        </section>
+        <section class="rs-compare-banner" id="rs-compare" aria-labelledby="rs-compare-title">
+          <span class="rs-eyebrow">Capire la matematica · 12 numeri · Garanzia 3</span>
+          <h2 id="rs-compare-title">Cosa garantiscono 6 combinazioni sulle 792 possibili?</h2>
+          <p class="rs-banner-lead">Nessuna magia: il sistema ridotto elimina la ridondanza del sistema integrale tramite la combinatoria (Lotto Design). Ecco il confronto esatto per 12 numeri all’Eurojackpot (distinto dall’esempio da 8 numeri / Garanzia 4 sopra).</p>
+          <div class="rs-shared-condition">
+            <span class="rs-shared-label">Condizione comune ai due sistemi</span>
+            <p>Se i 5 numeri principali estratti rientrano nei tuoi 12 numeri scelti</p>
+          </div>
+          <div class="rs-compare-pair">
+            <article class="rs-compare-card">
+              <h3>Sistema integrale</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">792 colonne</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">1 584 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Garanzia sui principali (senza Euronumeri)</span>
+                <strong>Almeno una colonna con 5/5</strong>
+              </div>
+            </article>
+            <article class="rs-compare-card">
+              <h3>Sistema ridotto, Garanzia 3</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">6 colonne</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">12 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Garanzia sui principali (senza Euronumeri)</span>
+                <strong>Almeno una colonna con 3/5 o più</strong>
+              </div>
+            </article>
+          </div>
+          <div class="rs-diff-strip">
+            <div class="rs-diff-main">
+              <span class="rs-diff-label">Differenza di costo</span>
+              <strong class="rs-diff-value">−1 572 € (−99,2 % · budget ÷ 132)</strong>
+            </div>
+            <p class="rs-diff-shift">In cambio di questa differenza di costo, la garanzia passa da 5/5 ad almeno 3/5.</p>
+            <p class="rs-diff-unit">Costi calcolati a 2,00 € per colonna (tariffa standard Eurojackpot in euro; garanzia solo sui numeri principali).</p>
+          </div>
+        </section>
+        <div class="rs-steps-intro" id="rs-steps">
+          <span class="rs-scope-badge is-steps">Esempio pratico · 8 numeri · Garanzia 4</span>
+          <h2>Configurare e generare un sistema ridotto (esempio: 8 numeri, 5 combinazioni)</h2>
+          <p>I tre passaggi annotati sotto mostrano un gruppo di 8 numeri con Garanzia 4 (5 combinazioni). Questo esempio pratico è distinto dall’esempio matematico più in basso (12 numeri, Garanzia 3, 6 combinazioni).</p>
+        </div>
         <div class="guide-steps">
           <article class="guide-step">
             <div class="guide-step-body">
@@ -167,7 +238,7 @@
                 <li><span class="guide-point-num">2</span><span>Badge «OTTIMALE» e principio: il sistema riduce il numero di schedine necessarie verificando la copertura matematica.</span></li>
                 <li><span class="guide-point-num">3</span><span>Corrispondenze garantite a condizione: scegli tra Garanzia 4 (se tutti i 5 estratti sono nel gruppo) e Garanzia 3 in base al tuo budget.</span></li>
               </ol>
-              <div class="guide-example"><strong>Esempio (Eurojackpot):</strong> Con un gruppo di 8 numeri Eurojackpot e Garanzia 4, LotoExpert genera un sistema verificato in sole 5 combinazioni.</div>
+              <div class="guide-example"><strong>Esempio (Eurojackpot):</strong> Guida pratica sotto con 8 numeri Eurojackpot e Garanzia 4: LotoExpert genera un sistema verificato in 5 combinazioni (distinto dall’esempio matematico con 12 numeri e Garanzia 3).</div>
             </div>
             <figure class="guide-shot" data-platform-view="android">
               <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
@@ -258,6 +329,208 @@
             </figure>
           </article>
         </div>
+        <section class="rs-explainer" id="rs-explainer" aria-labelledby="rs-explainer-title">
+          <header class="rs-explainer-head">
+            <h2 id="rs-explainer-title">Tabella comparativa, limiti e dettagli matematici</h2>
+            <p>Confronta i 3 livelli per 12 numeri, colonne casuali e verificate, i 3 limiti e la spiegazione matematica opzionale.</p>
+          </header>
+
+          <div class="rs-blocks">
+            <details class="rs-math-details">
+              <summary>
+                <span class="rs-math-sum-text">
+                  <span class="rs-math-sum-title">Mostra il dettaglio matematico (sezioni 01–03)</span>
+                  <span class="rs-math-sum-hint">Formula delle 792 combinazioni, copertura di una colonna (246/792) e grafici cumulativi</span>
+                </span>
+              </summary>
+              <div class="rs-math-details-body">
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">01</span>
+                    <h3>Da dove arriva 792?</h3>
+                  </div>
+                  <p>All’Eurojackpot ogni colonna ha 5 numeri principali. Giocare tutte le combinazioni di 5 su 12 corrisponde al coefficiente binomiale:</p>
+                  <div class="rs-formula-box" role="img" aria-label="Combinazione di 5 su 12 uguale a 792 colonne, pari a 1 584 euro a 2,00 euro a colonna.">
+                    <span class="rs-binom" aria-hidden="true"><span>12</span><span>5</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-frac" aria-hidden="true"><span class="rs-num">12 × 11 × 10 × 9 × 8</span><span class="rs-den">5 × 4 × 3 × 2 × 1</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-res" aria-hidden="true"><strong>792 colonne</strong><small>1 584 € (2,00 € / colonna)</small></span>
+                  </div>
+                  <p class="rs-note-inline">Il sistema integrale garantisce almeno un 5/5 se i 5 numeri estratti sono nei tuoi 12. Per almeno 3 esatti è però molto ridondante.</p>
+                  <div class="rs-pool-strip">
+                    <span class="rs-pool-label">Gruppo di 12 numeri usato nell’esempio fittizio iniziale:</span>
+                    <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball is-pool">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball is-pool">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball is-pool">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball is-pool">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball is-pool">49</span></div>
+                  </div>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">02</span>
+                    <h3>Il segreto: 1 sola colonna copre già 246 estrazioni su 792</h3>
+                  </div>
+                  <p>Se i 5 estratti sono nei tuoi 12, l’integrale (792) produce 246 colonne con 3+ esatti. Una sola colonna copre già 246 combinazioni su 792 con 3/5+ (31,1 %):</p>
+                  <div class="rs-two-col">
+                    <div class="rs-break-list">
+                  <div class="rs-break-row is-gold"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">5 / 5 esatto</span><code class="rs-break-formula">C(5,5) × C(7,0)</code><strong class="rs-break-count">1 estrazione</strong><span class="rs-break-pct">0,1 %</span></div>
+                  <div class="rs-break-row is-cyan"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">4 / 5 esatti</span><code class="rs-break-formula">C(5,4) × C(7,1) = 5 × 7</code><strong class="rs-break-count">35 estrazioni</strong><span class="rs-break-pct">4,4 %</span></div>
+                  <div class="rs-break-row is-emerald"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">3 / 5 esatti</span><code class="rs-break-formula">C(5,3) × C(7,2) = 10 × 21</code><strong class="rs-break-count">210 estrazioni</strong><span class="rs-break-pct">26,5 %</span></div>
+                      <div class="rs-break-total">
+                        <span>Totale coperto (≥ 3/5) da 1 colonna</span>
+                        <strong>246 / 792 (31,1 %)</strong>
+                      </div>
+                    </div>
+                    <figure class="rs-figure">
+                <svg class="rs-svg" role="img" viewBox="0 0 700 176" aria-labelledby="rs-svg-cov-title">
+                  <title id="rs-svg-cov-title">Quota delle 792 combinazioni coperta con 3+ esatti da una sola colonna</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <text x="30" y="28" fill="#065f46" font-size="14" font-weight="700">246 coperte (31,1 %)</text>
+                    <line x1="30" y1="36" x2="232" y2="36" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="30" y1="36" x2="30" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="232" y1="36" x2="232" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="451" y="28" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">546 con ≤ 2/5 (68,9 %)</text>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="#cbd5e1"/>
+                    <clipPath id="rs-cov-clip"><rect x="30" y="50" width="640" height="52" rx="10"/></clipPath>
+                    <g clip-path="url(#rs-cov-clip)">
+                      <rect x="30" y="50" width="6" height="52" fill="#d97706"/>
+                      <rect x="36" y="50" width="28" height="52" fill="#0284c7"/>
+                      <rect x="64" y="50" width="168" height="52" fill="#059669"/>
+                      <rect x="232" y="50" width="438" height="52" fill="#cbd5e1"/>
+                    </g>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="none" stroke="#64748b" stroke-width="1"/>
+                    <text x="148" y="81" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">210</text>
+                    <text x="451" y="81" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="700">546</text>
+                    <text x="30" y="122" fill="#475569" font-size="12" font-weight="600">0</text>
+                    <text x="670" y="122" text-anchor="end" fill="#475569" font-size="12" font-weight="600">792 estrazioni</text>
+                    <g transform="translate(30, 144)" font-size="12" font-weight="600" fill="#1e293b">
+                      <rect x="0" y="-10" width="12" height="12" rx="3" fill="#d97706"/>
+                      <text x="17" y="0">1 × 5/5 (0,1 %)</text>
+                      <rect x="136" y="-10" width="12" height="12" rx="3" fill="#0284c7"/>
+                      <text x="153" y="0">35 × 4/5 (4,4 %)</text>
+                      <rect x="282" y="-10" width="12" height="12" rx="3" fill="#059669"/>
+                      <text x="299" y="0">210 × 3/5 (26,5 %)</text>
+                      <rect x="446" y="-10" width="12" height="12" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+                      <text x="463" y="0">546 × ≤ 2/5 (68,9 %)</text>
+                    </g>
+                  </g>
+                </svg>
+                      <figcaption>Su 792 combinazioni, una colonna ne copre già 246 (31,1 %) con 3/5+: 1 da 5/5, 35 da 4/5 e 210 da 3/5.</figcaption>
+                    </figure>
+                  </div>
+                  <p class="rs-callout-math">In teoria pura (senza sovrapposizioni) basterebbero ⌈792 ÷ 246⌉ = 4 colonne. Per le inevitabili sovrapposizioni, Covering Design L(12, 5, 3, 5) usa 6 colonne senza buchi.</p>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">03</span>
+                    <h3>Come 6 colonne coprono il 100 % delle 792 combinazioni con 3/5+</h3>
+                  </div>
+                  <p>Ogni colonna verificata aggiunge combinazioni ancora scoperte. Se i 5 numeri principali estratti sono nei tuoi 12, l’unione copre il 100 % delle 792 combinazioni (792 / 792) con almeno un 3/5:</p>
+                  <figure class="rs-figure rs-figure-wide">
+                <svg class="rs-svg" role="img" viewBox="0 0 740 314" aria-labelledby="rs-svg-cumul-title">
+                  <title id="rs-svg-cumul-title">Progressione cumulativa delle 6 colonne fino al 100 % delle 792 combinazioni con 3/5+</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <g transform="translate(0,18)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Colonna 1</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 8 · 28 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="5" fill="#5841b8"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">246 / 792 (31,1 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+246</text></g>
+                    <g transform="translate(0,66)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Colonna 2</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 10 · 28 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="7" fill="#94a3b8"/><rect x="282" y="8" width="106" height="26" rx="5" fill="#0284c7"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">456 / 792 (57,6 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+210</text></g>
+                    <g transform="translate(0,114)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Colonna 3</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 6 · 9 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="230" height="26" rx="7" fill="#94a3b8"/><rect x="388" y="8" width="71" height="26" rx="5" fill="#0d9488"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">597 / 792 (75,4 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+141</text></g>
+                    <g transform="translate(0,162)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Colonna 4</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">8 · 10 · 29 · 34 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="302" height="26" rx="7" fill="#94a3b8"/><rect x="460" y="8" width="55" height="26" rx="5" fill="#059669"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">705 / 792 (89,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+108</text></g>
+                    <g transform="translate(0,210)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Colonna 5</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 5 · 8 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="356" height="26" rx="7" fill="#94a3b8"/><rect x="514" y="8" width="17" height="26" rx="5" fill="#10b981"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">738 / 792 (93,2 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+33</text></g>
+                    <g transform="translate(0,258)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Colonna 6</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 6 · 9 · 28 · 34</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="373" height="26" rx="7" fill="#94a3b8"/><rect x="531" y="8" width="27" height="26" rx="5" fill="#047857"/><text x="568" y="25" fill="#065f46" font-size="13" font-weight="800">792 / 792 (100,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+54</text></g>
+                  </g>
+                </svg>
+                    <figcaption>Copertura reale del modello 5_12_3 di LotoExpert: 792/792 combinazioni coperte con 3/5+ (senza Euronumeri).</figcaption>
+                  </figure>
+                  <p class="rs-subhead">Miglior risultato se i 5 principali estratti sono nei tuoi 12:</p>
+                  <div class="rs-outcomes-grid">
+                <div class="rs-outcome is-emerald"><span>Al massimo 3 / 5</span><strong>75,0 %</strong><small>594 / 792 combinazioni</small></div>
+                <div class="rs-outcome is-cyan"><span>Un 4 / 5 centrato</span><strong>24,2 %</strong><small>192 / 792 combinazioni</small></div>
+                <div class="rs-outcome is-gold"><span>5 / 5 esatto</span><strong>0,8 %</strong><small>6 / 792 combinazioni</small></div>
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">04</span>
+                <h3>Il compromesso reale: scegli la garanzia</h3>
+              </div>
+              <p>Nessuna magia: una garanzia inferiore riduce nettamente il costo. Confronto per 12 numeri Eurojackpot (2,00 € a colonna):</p>
+              <div tabindex="0" role="region" aria-labelledby="rs-compare-caption" class="rs-table-wrap">
+                <table class="rs-table" style='--col-2:"Colonne";--col-3:"Costo (2,00 € / col.)";--col-4:"Differenza di costo";--col-5:"Garanzia (se i 5 estratti sono nei tuoi 12)"'>
+                  <caption id="rs-compare-caption">Confronto per 12 numeri Eurojackpot a 2,00 € a colonna (solo principali, senza Euronumeri)</caption>
+                  <thead>
+                    <tr>
+                    <th scope="col">Sistema (12 numeri)</th>
+                    <th scope="col">Colonne</th>
+                    <th scope="col">Costo (2,00 € / col.)</th>
+                    <th scope="col">Differenza di costo</th>
+                    <th scope="col">Garanzia (se i 5 estratti sono nei tuoi 12)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                  <tr>
+                    <th scope="row">Sistema integrale</th>
+                    <td>792</td>
+                    <td>1 584 €</td>
+                    <td class="rs-td-save">Riferimento</td>
+                    <td>100 % dei 792 casi coperti con 5/5 (almeno un 5/5)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Ridotto · Garanzia 4 <span class="rs-tbl-badge">Pro</span></th>
+                    <td>40</td>
+                    <td>80 €</td>
+                    <td class="rs-td-save">−1 504 € (−94,9 %)</td>
+                    <td>Garanzia 5/5 → almeno 4/5 (100 % dei 792 casi con 4/5+; ~5,1 % per 5/5)</td>
+                  </tr>
+                  <tr class="is-highlight">
+                    <th scope="row">Ridotto · Garanzia 3 <span class="rs-tbl-badge">Ottimale</span></th>
+                    <td>6</td>
+                    <td>12 €</td>
+                    <td class="rs-td-save">−1 572 € (−99,2 %)</td>
+                    <td>Garanzia 5/5 → almeno 3/5 (100 % dei 792 casi con 3/5+; 24,2 % per 4/5; 0,8 % per 5/5)</td>
+                  </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">05</span>
+                <h3>Perché è meglio di 6 colonne scelte a caso?</h3>
+              </div>
+              <p>Allo stesso budget (12 € a 2,00 € a colonna), la struttura combinatoria cambia tutta la copertura:</p>
+              <div class="rs-vs-grid">
+                <article class="rs-vs-card is-danger">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✕</span><h4>6 colonne casuali (12 €)</h4></div>
+                  <ul>
+                    <li>Alcuni numeri appaiono 4 volte e altri solo 1.</li>
+                    <li>Troppa sovrapposizione spreca combinazioni.</li>
+                    <li>Restano vuoti: anche con 5 vincenti nei tuoi 12 puoi non avere nessun 3/5.</li>
+                  </ul>
+                </article>
+                <article class="rs-vs-card is-emerald">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✓</span><h4>6 colonne Sistema ridotto verificato (12 €)</h4></div>
+                  <ul>
+                    <li>Ogni numero è distribuito in modo equilibrato.</li>
+                    <li>Sovrapposizione controllata per massimizzare la copertura.</li>
+                    <li>Zero vuoti: tutti i 792 / 792 casi verificati a 3/5+ se i 5 estratti sono nei tuoi 12.</li>
+                  </ul>
+                </article>
+              </div>
+            </article>
+
+            <div class="rs-limits-section">
+              <h3>3 limiti essenziali da ricordare</h3>
+              <div class="rs-limits-grid">
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎯</span><h4>Condizione indispensabile</h4><p>La garanzia del 100 % delle combinazioni coperte al livello scelto vale solo se i 5 numeri principali estratti sono nei tuoi 12.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">⭐</span><h4>Solo numeri principali</h4><p>L’ottimizzazione riguarda solo i 5 numeri principali; non garantisce gli Euronumeri.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎲</span><h4>Estrazioni casuali indipendenti</h4><p>La probabilità di una singola colonna resta invariata. L’algoritmo non prevede nulla: organizza solo il budget.</p></article>
+              </div>
+            </div>
+          </div>
+        </section>
         <p class="guide-disclaimer">Promemoria importante: LotoExpert è uno strumento di analisi statistica e organizzazione di combinazioni. Le estrazioni restano totalmente casuali; nessun metodo prevede né garantisce vincite. Questa guida e i risultati mostrati non sostituiscono mai la ricevuta ufficiale.</p>
         <nav class="guide-pager" aria-label="Pagination">
           <a class="prev" href="../strategies/"><span>← Guida precedente</span><strong>Comprendere le 12 strategie</strong></a>

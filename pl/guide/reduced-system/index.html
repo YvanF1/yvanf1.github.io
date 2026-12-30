@@ -141,7 +141,7 @@
           </ol>
         </nav>
         <h1>Opanuj zweryfikowany system zredukowany</h1>
-        <p class="guide-hero-lead">Zweryfikowany system zredukowany to narzędzie kombinatoryczne trybu Pro (miesięcznego lub rocznego). Tworzy mniejszą liczbę zakładów na bazie rozszerzonej puli od 7 do 12 liczb, z gwarantowanym minimalnym stopniem trafienia wyłącznie wtedy, gdy wylosowane liczby znajdą się w wybranej puli — bez przewidywania ani obiecywania wygranej.</p>
+        <p class="guide-hero-lead">Zweryfikowany system zredukowany to narzędzie kombinatoryczne trybu Pro (miesięcznego lub rocznego). Tworzy mniejszą liczbę zakładów na bazie rozszerzonej puli od 7 do 12 liczb. W Eurojackpot z Gwarancją 3: jeśli wszystkie 5 wylosowanych liczb głównych znajdzie się wśród 12 wybranych, co najmniej jeden z 6 zakładów trafi 3 lub więcej liczb. Gwarancja dotyczy wyłącznie liczb głównych, bez liczb Euro — bez przewidywania ani obiecywania wygranej.</p>
         <div class="guide-hero-meta">
           <span class="guide-game-badge">🎯 Przykłady na ekranach: Eurojackpot</span>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -156,6 +156,77 @@
     </section>
     <section class="guide-main">
       <div class="wrap">
+        <nav class="rs-jump-nav" aria-label="Szybka nawigacja w poradniku">
+          <a href="#rs-intro-example">Fikcyjne losowanie i 792 vs 6</a>
+          <a href="#rs-steps">Jak używać (3 kroki)</a>
+          <a href="#rs-explainer">Tabela, ograniczenia i matematyka</a>
+        </nav>
+        <section class="rs-intro-example" id="rs-intro-example" aria-labelledby="rs-intro-example-title">
+          <span class="rs-scope-badge">Konkretny przykład · 12 liczb · Gwarancja 3</span>
+          <h2 id="rs-intro-example-title">Fikcyjne losowanie na 6 zakładach</h2>
+          <p class="rs-intro-example-lead">Wyobraźmy sobie fikcyjne losowanie, którego wszystkie 5 liczb głównych znajduje się w naszej puli 12 liczb. Oto jak reaguje 6 prawdziwych zakładów LotoExpert z Gwarancją 3 (bez liczb Euro):</p>
+          <div class="rs-pool-strip is-draw">
+            <span class="rs-pool-label">Fikcyjne losowanie (5 liczb z puli 12):</span>
+            <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball rs-ball-draw">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball rs-ball-draw">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball rs-ball-draw">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball rs-ball-draw">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball rs-ball-draw">49</span></div>
+          </div>
+          <div class="rs-sample-grid">
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Zakład 1</strong><span class="rs-status-pill is-hit">3/5 · ✓ Gwarancja spełniona</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Zakład 2</strong><span class="rs-status-pill is-sub">2/5 · Poniżej 3 trafień</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-sub"><div class="rs-grid-card-head"><strong>Zakład 3</strong><span class="rs-status-pill is-sub">0/5 · Poniżej 3 trafień</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-miss">33</span><span class="guide-ball rs-ball-miss">46</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Zakład 4</strong><span class="rs-status-pill is-hit">3/5 · ✓ Gwarancja spełniona</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">10</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">34</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Zakład 5</strong><span class="rs-status-pill is-hit">3/5 · ✓ Gwarancja spełniona</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-miss">1</span><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-hit">8</span><span class="guide-ball rs-ball-miss">29</span><span class="guide-ball rs-ball-hit">49</span></div></article>
+            <article class="rs-grid-card is-hit"><div class="rs-grid-card-head"><strong>Zakład 6</strong><span class="rs-status-pill is-hit">3/5 · ✓ Gwarancja spełniona</span></div><div class="guide-ball-row"><span class="guide-ball rs-ball-hit">5</span><span class="guide-ball rs-ball-miss">6</span><span class="guide-ball rs-ball-miss">9</span><span class="guide-ball rs-ball-hit">28</span><span class="guide-ball rs-ball-hit">34</span></div></article>
+          </div>
+          <p class="rs-example-summary">Wynik tego przykładu: 4 z 6 zakładów trafiają 3 liczby (zaznaczone na zielono). Gwarancja 3 nie obiecuje zawsze 4 trafień, lecz co najmniej 1 zakład z 3/5 lub więcej, jeśli 5 wylosowanych liczb głównych jest w Twoich 12.</p>
+        </section>
+        <section class="rs-compare-banner" id="rs-compare" aria-labelledby="rs-compare-title">
+          <span class="rs-eyebrow">Prosta matematyka · 12 liczb · Gwarancja 3</span>
+          <h2 id="rs-compare-title">Co gwarantuje 6 zakładów spośród 792 możliwych kombinacji?</h2>
+          <p class="rs-banner-lead">Bez magii: system zredukowany usuwa nadmiarowość systemu pełnego dzięki kombinatoryce (Lotto Design). Dokładne porównanie dla 12 liczb Eurojackpot:</p>
+          <div class="rs-shared-condition">
+            <span class="rs-shared-label">Wspólny warunek dla obu systemów</span>
+            <p>Jeśli wszystkie 5 wylosowanych liczb głównych znajduje się wśród Twoich 12 wybranych liczb</p>
+          </div>
+          <div class="rs-compare-pair">
+            <article class="rs-compare-card">
+              <h3>System pełny</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">792 zakłady</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">1 584 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Gwarancja na liczby główne (bez Euro)</span>
+                <strong>Co najmniej jeden zakład 5/5</strong>
+              </div>
+            </article>
+            <article class="rs-compare-card">
+              <h3>System zredukowany, Gwarancja 3</h3>
+              <div class="rs-compare-metrics">
+                <span class="rs-compare-grids">6 zakładów</span>
+                <span class="rs-compare-sep" aria-hidden="true">·</span>
+                <span class="rs-compare-cost">12 €</span>
+              </div>
+              <div class="rs-compare-guarantee">
+                <span class="rs-compare-glabel">Gwarancja na liczby główne (bez Euro)</span>
+                <strong>Co najmniej jeden zakład 3/5 lub więcej</strong>
+              </div>
+            </article>
+          </div>
+          <div class="rs-diff-strip">
+            <div class="rs-diff-main">
+              <span class="rs-diff-label">Różnica kosztu</span>
+              <strong class="rs-diff-value">−1 572 € (−99,2 % · budżet ÷ 132)</strong>
+            </div>
+            <p class="rs-diff-shift">W zamian za tę różnicę kosztu gwarancja spada z 5/5 do co najmniej 3/5.</p>
+            <p class="rs-diff-unit">Koszty obliczone przy 2,00 € za zakład (standardowa cena Eurojackpot w euro; gwarancja dotyczy tylko liczb głównych).</p>
+          </div>
+        </section>
+        <div class="rs-steps-intro" id="rs-steps">
+          <span class="rs-scope-badge is-steps">Przykład konfiguracji · 8 liczb · Gwarancja 4</span>
+          <h2>Konfiguracja i generowanie systemu zredukowanego (8 liczb, 5 zakładów)</h2>
+          <p>Trzy opisane kroki poniżej ilustrują pulę 8 liczb z Gwarancją 4 (5 zakładów). Nie należy ich mylić z przykładem matematycznym niżej dla 12 liczb i Gwarancji 3 (6 zakładów).</p>
+        </div>
         <div class="guide-steps">
           <article class="guide-step">
             <div class="guide-step-body">
@@ -167,7 +238,7 @@
                 <li><span class="guide-point-num">2</span><span>Odznaka „OPTYMALNE” i zasada działania: system zmniejsza wymaganą liczbę zakładów przy jednoczesnym sprawdzeniu pokrycia matematycznego.</span></li>
                 <li><span class="guide-point-num">3</span><span>Warunkowe gwarancje trafień: wybierz Gwarancja 4 (jeśli wszystkie 5 zwycięskich liczb jest w puli) lub Gwarancja 3 zależnie od budżetu.</span></li>
               </ol>
-              <div class="guide-example"><strong>Przykład (Eurojackpot):</strong> Dla puli 8 liczb Eurojackpot i Gwarancji 4 LotoExpert generuje zweryfikowany system w zaledwie 5 zakładach.</div>
+              <div class="guide-example"><strong>Przykład (Eurojackpot):</strong> Przewodnik poniżej dla puli 8 liczb Eurojackpot i Gwarancji 4: LotoExpert generuje zweryfikowany system w 5 zakładach (oddzielny od przykładu matematycznego dla 12 liczb i Gwarancji 3).</div>
             </div>
             <figure class="guide-shot" data-platform-view="android">
               <button type="button" class="guide-shot-trigger" aria-haspopup="dialog">
@@ -258,6 +329,208 @@
             </figure>
           </article>
         </div>
+        <section class="rs-explainer" id="rs-explainer" aria-labelledby="rs-explainer-title">
+          <header class="rs-explainer-head">
+            <h2 id="rs-explainer-title">Tabela porównawcza, ograniczenia i matematyka</h2>
+            <p>Zobacz 3 poziomy dla 12 liczb, porównanie z losowymi zakładami, 3 ograniczenia oraz opcjonalny opis matematyczny.</p>
+          </header>
+
+          <div class="rs-blocks">
+            <details class="rs-math-details">
+              <summary>
+                <span class="rs-math-sum-text">
+                  <span class="rs-math-sum-title">Pokaż szczegóły matematyczne (sekcje 01–03)</span>
+                  <span class="rs-math-sum-hint">Wzór na 792 kombinacje, pokrycie jednego zakładu (246/792) i wykresy skumulowane</span>
+                </span>
+              </summary>
+              <div class="rs-math-details-body">
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">01</span>
+                    <h3>Skąd bierze się liczba 792?</h3>
+                  </div>
+                  <p>W Eurojackpot każdy zakład ma 5 liczb głównych. Wszystkie kombinacje 5 z 12 daje symbol Newtona:</p>
+                  <div class="rs-formula-box" role="img" aria-label="12 po 5 daje 792 zakłady, czyli 1 584 euro przy 2,00 euro za zakład.">
+                    <span class="rs-binom" aria-hidden="true"><span>12</span><span>5</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-frac" aria-hidden="true"><span class="rs-num">12 × 11 × 10 × 9 × 8</span><span class="rs-den">5 × 4 × 3 × 2 × 1</span></span>
+                    <span class="rs-eq" aria-hidden="true">=</span>
+                    <span class="rs-res" aria-hidden="true"><strong>792 zakłady</strong><small>1 584 € (2,00 € / zakł.)</small></span>
+                  </div>
+                  <p class="rs-note-inline">System pełny gwarantuje 5/5, jeśli wszystkie 5 wylosowanych liczb jest w Twoich 12. Dla minimum 3 trafień jest mocno nadmiarowy.</p>
+                  <div class="rs-pool-strip">
+                    <span class="rs-pool-label">Pula 12 liczb użyta w fikcyjnym przykładzie u góry strony:</span>
+                    <div class="guide-ball-row"><span class="guide-ball is-pool">1</span><span class="guide-ball is-pool">5</span><span class="guide-ball is-pool">6</span><span class="guide-ball is-pool">8</span><span class="guide-ball is-pool">9</span><span class="guide-ball is-pool">10</span><span class="guide-ball is-pool">28</span><span class="guide-ball is-pool">29</span><span class="guide-ball is-pool">33</span><span class="guide-ball is-pool">34</span><span class="guide-ball is-pool">46</span><span class="guide-ball is-pool">49</span></div>
+                  </div>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">02</span>
+                    <h3>Sekret: 1 zakład pokrywa już 246 z 792 losowań</h3>
+                  </div>
+                  <p>Jeśli 5 wygranych liczb jest w Twoich 12, system pełny (792) daje 246 zakładów z 3+. Jeden zakład pokrywa 246 z 792 kombinacji na 3/5+ (31,1 %):</p>
+                  <div class="rs-two-col">
+                    <div class="rs-break-list">
+                  <div class="rs-break-row is-gold"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">5 / 5 dokładnie</span><code class="rs-break-formula">C(5,5) × C(7,0)</code><strong class="rs-break-count">1 losowanie</strong><span class="rs-break-pct">0,1 %</span></div>
+                  <div class="rs-break-row is-cyan"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">4 / 5 trafień</span><code class="rs-break-formula">C(5,4) × C(7,1) = 5 × 7</code><strong class="rs-break-count">35 losowań</strong><span class="rs-break-pct">4,4 %</span></div>
+                  <div class="rs-break-row is-emerald"><span class="rs-break-dot" aria-hidden="true"></span><span class="rs-break-rank">3 / 5 trafień</span><code class="rs-break-formula">C(5,3) × C(7,2) = 10 × 21</code><strong class="rs-break-count">210 losowań</strong><span class="rs-break-pct">26,5 %</span></div>
+                      <div class="rs-break-total">
+                        <span>Pokryte przez 1 zakład (≥ 3/5)</span>
+                        <strong>246 / 792 (31,1 %)</strong>
+                      </div>
+                    </div>
+                    <figure class="rs-figure">
+                <svg class="rs-svg" role="img" viewBox="0 0 700 176" aria-labelledby="rs-svg-cov-title">
+                  <title id="rs-svg-cov-title">Część z 792 losowań pokryta na 3+ trafień przez jeden zakład</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <text x="30" y="28" fill="#065f46" font-size="14" font-weight="700">246 pokrytych (31,1 %)</text>
+                    <line x1="30" y1="36" x2="232" y2="36" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="30" y1="36" x2="30" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="232" y1="36" x2="232" y2="44" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="451" y="28" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="600">546 z ≤ 2/5 (68,9 %)</text>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="#cbd5e1"/>
+                    <clipPath id="rs-cov-clip"><rect x="30" y="50" width="640" height="52" rx="10"/></clipPath>
+                    <g clip-path="url(#rs-cov-clip)">
+                      <rect x="30" y="50" width="6" height="52" fill="#d97706"/>
+                      <rect x="36" y="50" width="28" height="52" fill="#0284c7"/>
+                      <rect x="64" y="50" width="168" height="52" fill="#059669"/>
+                      <rect x="232" y="50" width="438" height="52" fill="#cbd5e1"/>
+                    </g>
+                    <rect x="30" y="50" width="640" height="52" rx="10" fill="none" stroke="#64748b" stroke-width="1"/>
+                    <text x="148" y="81" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">210</text>
+                    <text x="451" y="81" text-anchor="middle" fill="#1e293b" font-size="14" font-weight="700">546</text>
+                    <text x="30" y="122" fill="#475569" font-size="12" font-weight="600">0</text>
+                    <text x="670" y="122" text-anchor="end" fill="#475569" font-size="12" font-weight="600">792 losowań</text>
+                    <g transform="translate(30, 144)" font-size="12" font-weight="600" fill="#1e293b">
+                      <rect x="0" y="-10" width="12" height="12" rx="3" fill="#d97706"/>
+                      <text x="17" y="0">1 × 5/5 (0,1 %)</text>
+                      <rect x="136" y="-10" width="12" height="12" rx="3" fill="#0284c7"/>
+                      <text x="153" y="0">35 × 4/5 (4,4 %)</text>
+                      <rect x="282" y="-10" width="12" height="12" rx="3" fill="#059669"/>
+                      <text x="299" y="0">210 × 3/5 (26,5 %)</text>
+                      <rect x="446" y="-10" width="12" height="12" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+                      <text x="463" y="0">546 × ≤ 2/5 (68,9 %)</text>
+                    </g>
+                  </g>
+                </svg>
+                      <figcaption>Z 792 kombinacji jeden zakład pokrywa 246 (31,1 %) na 3/5+: 1× 5/5, 35× 4/5 i 210× 3/5.</figcaption>
+                    </figure>
+                  </div>
+                  <p class="rs-callout-math">Teoretycznie (bez nakładania) wystarczyłyby ⌈792 ÷ 246⌉ = 4 zakłady. Przez nakładanie algorytm Covering Design L(12, 5, 3, 5) układa 6 zakładów bez luk.</p>
+                </article>
+
+                <article class="rs-block">
+                  <div class="rs-block-head">
+                    <span class="rs-block-num">03</span>
+                    <h3>Jak 6 zakładów pokrywa 100 % z 792 kombinacji na 3/5+</h3>
+                  </div>
+                  <p>Każdy zweryfikowany zakład dodaje nowe kombinacje. Jeśli 5 wylosowanych liczb głównych jest wśród Twoich 12, ich suma pokrywa 100 % z 792 kombinacji (792 / 792) na co najmniej 3/5:</p>
+                  <figure class="rs-figure rs-figure-wide">
+                <svg class="rs-svg" role="img" viewBox="0 0 740 314" aria-labelledby="rs-svg-cumul-title">
+                  <title id="rs-svg-cumul-title">Skumulowane pokrycie 6 zakładów do 100 % z 792 kombinacji na 3/5+</title>
+                  <g font-family="Segoe UI, system-ui, sans-serif">
+                    <g transform="translate(0,18)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Zakład 1</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 8 · 28 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="5" fill="#5841b8"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">246 / 792 (31,1 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+246</text></g>
+                    <g transform="translate(0,66)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Zakład 2</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 10 · 28 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="124" height="26" rx="7" fill="#94a3b8"/><rect x="282" y="8" width="106" height="26" rx="5" fill="#0284c7"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">456 / 792 (57,6 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+210</text></g>
+                    <g transform="translate(0,114)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Zakład 3</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 6 · 9 · 33 · 46</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="230" height="26" rx="7" fill="#94a3b8"/><rect x="388" y="8" width="71" height="26" rx="5" fill="#0d9488"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">597 / 792 (75,4 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+141</text></g>
+                    <g transform="translate(0,162)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Zakład 4</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">8 · 10 · 29 · 34 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="302" height="26" rx="7" fill="#94a3b8"/><rect x="460" y="8" width="55" height="26" rx="5" fill="#059669"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">705 / 792 (89,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+108</text></g>
+                    <g transform="translate(0,210)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Zakład 5</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">1 · 5 · 8 · 29 · 49</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="356" height="26" rx="7" fill="#94a3b8"/><rect x="514" y="8" width="17" height="26" rx="5" fill="#10b981"/><text x="568" y="25" fill="#1e293b" font-size="13" font-weight="800">738 / 792 (93,2 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+33</text></g>
+                    <g transform="translate(0,258)"><text x="16" y="18" fill="#1e1b4b" font-size="13.5" font-weight="800">Zakład 6</text><text x="16" y="34" fill="#475569" font-size="11.5" font-weight="600">5 · 6 · 9 · 28 · 34</text><rect x="158" y="8" width="400" height="26" rx="7" fill="#e2e8f0"/><rect x="158" y="8" width="373" height="26" rx="7" fill="#94a3b8"/><rect x="531" y="8" width="27" height="26" rx="5" fill="#047857"/><text x="568" y="25" fill="#065f46" font-size="13" font-weight="800">792 / 792 (100,0 %)</text><text x="720" y="25" text-anchor="end" fill="#4c35ab" font-size="12" font-weight="700">+54</text></g>
+                  </g>
+                </svg>
+                    <figcaption>Rzeczywiste pokrycie modelu 5_12_3 w LotoExpert: 792/792 kombinacji pokrytych na 3/5+ (bez liczb Euro).</figcaption>
+                  </figure>
+                  <p class="rs-subhead">Najlepszy wynik, jeśli 5 wylosowanych liczb jest w Twoich 12:</p>
+                  <div class="rs-outcomes-grid">
+                <div class="rs-outcome is-emerald"><span>Najlepiej 3 / 5</span><strong>75,0 %</strong><small>594 / 792 kombinacji</small></div>
+                <div class="rs-outcome is-cyan"><span>Trafione 4 / 5</span><strong>24,2 %</strong><small>192 / 792 kombinacji</small></div>
+                <div class="rs-outcome is-gold"><span>Dokładnie 5 / 5</span><strong>0,8 %</strong><small>6 / 792 kombinacji</small></div>
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">04</span>
+                <h3>Prawdziwy kompromis: wybór poziomu gwarancji</h3>
+              </div>
+              <p>Bez magii: niższa gwarancja mocno obniża koszt. Porównanie dla 12 liczb Eurojackpot (2,00 € za zakład):</p>
+              <div tabindex="0" role="region" aria-labelledby="rs-compare-caption" class="rs-table-wrap">
+                <table class="rs-table" style='--col-2:"Zakłady";--col-3:"Koszt (2,00 € / zakł.)";--col-4:"Różnica kosztu";--col-5:"Gwarancja (gdy 5 wylosowanych jest w 12)"'>
+                  <caption id="rs-compare-caption">Porównanie dla 12 liczb Eurojackpot przy 2,00 € za zakład (liczby główne, bez Euro)</caption>
+                  <thead>
+                    <tr>
+                    <th scope="col">System (12 liczb)</th>
+                    <th scope="col">Zakłady</th>
+                    <th scope="col">Koszt (2,00 € / zakł.)</th>
+                    <th scope="col">Różnica kosztu</th>
+                    <th scope="col">Gwarancja (gdy 5 wylosowanych jest w 12)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                  <tr>
+                    <th scope="row">System pełny</th>
+                    <td>792</td>
+                    <td>1 584 €</td>
+                    <td class="rs-td-save">Odniesienie</td>
+                    <td>100 % z 792 przypadków pokrytych na 5/5</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Zredukowany · Gwarancja 4 <span class="rs-tbl-badge">Pro</span></th>
+                    <td>40</td>
+                    <td>80 €</td>
+                    <td class="rs-td-save">−1 504 € (−94,9 %)</td>
+                    <td>Gwarancja 5/5 → min. 4/5 (100 % z 792 na 4/5+; ~5,1 % na 5/5)</td>
+                  </tr>
+                  <tr class="is-highlight">
+                    <th scope="row">Zredukowany · Gwarancja 3 <span class="rs-tbl-badge">Optymalny</span></th>
+                    <td>6</td>
+                    <td>12 €</td>
+                    <td class="rs-td-save">−1 572 € (−99,2 %)</td>
+                    <td>Gwarancja 5/5 → min. 3/5 (100 % z 792 na 3/5+; 24,2 % na 4/5; 0,8 % na 5/5)</td>
+                  </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="rs-block">
+              <div class="rs-block-head">
+                <span class="rs-block-num">05</span>
+                <h3>Dlaczego lepsze niż 6 losowych zakładów?</h3>
+              </div>
+              <p>Za tę samą cenę (12 € przy 2,00 € za zakład) rozkład kombinatoryczny zmienia całe pokrycie:</p>
+              <div class="rs-vs-grid">
+                <article class="rs-vs-card is-danger">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✕</span><h4>6 losowych zakładów (12 €)</h4></div>
+                  <ul>
+                    <li>Niektóre liczby powtarzają się 4×, inne tylko 1×.</li>
+                    <li>Nadmierne nakładanie marnuje kombinacje.</li>
+                    <li>Powstają luki: nawet przy 5 wygranych w puli może zabraknąć 3/5.</li>
+                  </ul>
+                </article>
+                <article class="rs-vs-card is-emerald">
+                  <div class="rs-vs-head"><span class="rs-vs-icon" aria-hidden="true">✓</span><h4>6 zweryfikowanych zakładów (12 €)</h4></div>
+                  <ul>
+                    <li>Każda liczba jest równomiernie rozłożona.</li>
+                    <li>Kontrolowane nakładanie maksymalizuje pokrycie.</li>
+                    <li>Bez luk: wszystkie 792 / 792 przypadki zweryfikowane na 3/5+, gdy 5 wylosowanych jest w Twoich 12.</li>
+                  </ul>
+                </article>
+              </div>
+            </article>
+
+            <div class="rs-limits-section">
+              <h3>3 kluczowe ograniczenia</h3>
+              <div class="rs-limits-grid">
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎯</span><h4>Warunek konieczny</h4><p>Gwarancja 100 % pokrytych kombinacji na wybranym poziomie działa tylko, gdy wszystkie 5 wylosowanych liczb głównych jest w Twoich 12.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">⭐</span><h4>Tylko liczby główne</h4><p>Optymalizacja dotyczy tylko 5 liczb głównych; nie gwarantuje liczb Euro.</p></article>
+                <article class="rs-limit-card"><span class="rs-limit-icon" aria-hidden="true">🎲</span><h4>Niezależne losowe losowania</h4><p>Szansa pojedynczego zakładu nie zmienia się. Algorytm nic nie przewiduje — tylko organizuje budżet.</p></article>
+              </div>
+            </div>
+          </div>
+        </section>
         <p class="guide-disclaimer">Ważne przypomnienie: LotoExpert to narzędzie do analizy statystycznej i porządkowania zakładów. Losowania są całkowicie losowe; żadna metoda nie przewiduje ani nie gwarantuje wygranej. Ten przewodnik i wyświetlane wyniki nigdy nie zastępują oficjalnego potwierdzenia zakładu.</p>
         <nav class="guide-pager" aria-label="Pagination">
           <a class="prev" href="../strategies/"><span>← Poprzedni przewodnik</span><strong>Zrozumienie 12 strategii</strong></a>

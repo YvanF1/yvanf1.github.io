@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Padroneggiare il sistema ridotto verificato",
       "summary": "Copri un gruppo da 7 a 12 numeri con meno schedine di un sistema integrale, con garanzia condizionata sui numeri principali (modalità Pro).",
-      "intro": "Il Sistema ridotto verificato è uno strumento combinatorio della modalità Pro (mensile o annuale). Costruisce un numero ridotto di combinazioni partendo da un gruppo esteso da 7 a 12 numeri, con una vincita minima garantita solo se i numeri estratti rientrano nel gruppo scelto — senza mai prevedere né promettere vincite.",
+      "intro": "Il Sistema ridotto verificato è uno strumento combinatorio della modalità Pro (mensile o annuale). Costruisce un numero ridotto di combinazioni partendo da un gruppo esteso da 7 a 12 numeri. All’Eurojackpot, con Garanzia 3, se i 5 numeri principali estratti rientrano nei 12 scelti, almeno una delle tue 6 combinazioni avrà 3 o più numeri esatti. La garanzia vale solo sui numeri principali, senza Euronumeri — senza mai prevedere né promettere vincite.",
       "steps": {
         "choose-guarantee": {
           "title": "Attivare il modello e scegliere la garanzia",
@@ -1007,7 +1007,7 @@
             "Badge «OTTIMALE» e principio: il sistema riduce il numero di schedine necessarie verificando la copertura matematica.",
             "Corrispondenze garantite a condizione: scegli tra Garanzia 4 (se tutti i 5 estratti sono nel gruppo) e Garanzia 3 in base al tuo budget."
           ],
-          "example": "Con un gruppo di 8 numeri Eurojackpot e Garanzia 4, LotoExpert genera un sistema verificato in sole 5 combinazioni.",
+          "example": "Guida pratica sotto con 8 numeri Eurojackpot e Garanzia 4: LotoExpert genera un sistema verificato in 5 combinazioni (distinto dall’esempio matematico con 12 numeri e Garanzia 3).",
           "callout": "Garanzia condizionata",
           "caption": "Selezione della strategia Sistema ridotto verificato e del livello di garanzia desiderato."
         },
@@ -1035,6 +1035,392 @@
           "caption": "Combinazioni ridotte Eurojackpot generate, pronte da verificare e salvare come biglietto.",
           "bodyAndroid": "Avvia la generazione e scorri verso il basso per consultare l'intero sistema ridotto verificato:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Esempio pratico · 8 numeri · Garanzia 4",
+        "title": "Configurare e generare un sistema ridotto (esempio: 8 numeri, 5 combinazioni)",
+        "body": "I tre passaggi annotati sotto mostrano un gruppo di 8 numeri con Garanzia 4 (5 combinazioni). Questo esempio pratico è distinto dall’esempio matematico più in basso (12 numeri, Garanzia 3, 6 combinazioni)."
+      },
+      "introExample": {
+        "badge": "Esempio concreto · 12 numeri · Garanzia 3",
+        "title": "Un’estrazione fittizia su 6 combinazioni",
+        "intro": "Immaginiamo un’estrazione fittizia i cui 5 numeri principali rientrano tutti nel nostro gruppo di 12 numeri. Ecco come reagiscono le 6 combinazioni reali create da LotoExpert in Garanzia 3 (solo principali, senza Euronumeri):",
+        "drawLabel": "Estrazione fittizia (5 numeri dal gruppo di 12):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Colonna",
+        "hitLabel": "✓ Garanzia raggiunta",
+        "missLabel": "Sotto 3 esatti",
+        "summary": "Risultato di questo esempio specifico: 4 colonne su 6 centrano 3 numeri (evidenziati in verde). La Garanzia 3 non assicura sempre 4 vincenti: garantisce almeno 1 colonna con 3/5 o più, purché i 5 numeri principali estratti siano nei tuoi 12.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Capire la matematica · 12 numeri · Garanzia 3",
+        "title": "Cosa garantiscono 6 combinazioni sulle 792 possibili?",
+        "lead": "Nessuna magia: il sistema ridotto elimina la ridondanza del sistema integrale tramite la combinatoria (Lotto Design). Ecco il confronto esatto per 12 numeri all’Eurojackpot (distinto dall’esempio da 8 numeri / Garanzia 4 sopra).",
+        "sharedConditionLabel": "Condizione comune ai due sistemi",
+        "sharedCondition": "Se i 5 numeri principali estratti rientrano nei tuoi 12 numeri scelti",
+        "comparePair": [
+          {
+            "title": "Sistema integrale",
+            "grids": "792 colonne",
+            "cost": "1 584 €",
+            "guaranteeLabel": "Garanzia sui principali (senza Euronumeri)",
+            "guarantee": "Almeno una colonna con 5/5"
+          },
+          {
+            "title": "Sistema ridotto, Garanzia 3",
+            "grids": "6 colonne",
+            "cost": "12 €",
+            "guaranteeLabel": "Garanzia sui principali (senza Euronumeri)",
+            "guarantee": "Almeno una colonna con 3/5 o più"
+          }
+        ],
+        "costDiff": {
+          "label": "Differenza di costo",
+          "value": "−1 572 € (−99,2 % · budget ÷ 132)",
+          "shift": "In cambio di questa differenza di costo, la garanzia passa da 5/5 ad almeno 3/5.",
+          "unitNote": "Costi calcolati a 2,00 € per colonna (tariffa standard Eurojackpot in euro; garanzia solo sui numeri principali)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "Da dove arriva 792?",
+          "intro": "All’Eurojackpot ogni colonna ha 5 numeri principali. Giocare tutte le combinazioni di 5 su 12 corrisponde al coefficiente binomiale:",
+          "ariaLabel": "Combinazione di 5 su 12 uguale a 792 colonne, pari a 1 584 euro a 2,00 euro a colonna.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 colonne",
+          "resultSub": "1 584 € (2,00 € / colonna)",
+          "note": "Il sistema integrale garantisce almeno un 5/5 se i 5 numeri estratti sono nei tuoi 12. Per almeno 3 esatti è però molto ridondante.",
+          "poolLabel": "Gruppo di 12 numeri usato nell’esempio fittizio iniziale:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "Il segreto: 1 sola colonna copre già 246 estrazioni su 792",
+          "intro": "Se i 5 estratti sono nei tuoi 12, l’integrale (792) produce 246 colonne con 3+ esatti. Una sola colonna copre già 246 combinazioni su 792 con 3/5+ (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 esatto",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 estrazione",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 esatti",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 estrazioni",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 esatti",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 estrazioni",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Totale coperto (≥ 3/5) da 1 colonna",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "In teoria pura (senza sovrapposizioni) basterebbero ⌈792 ÷ 246⌉ = 4 colonne. Per le inevitabili sovrapposizioni, Covering Design L(12, 5, 3, 5) usa 6 colonne senza buchi.",
+          "svgTitle": "Quota delle 792 combinazioni coperta con 3+ esatti da una sola colonna",
+          "svgCaption": "Su 792 combinazioni, una colonna ne copre già 246 (31,1 %) con 3/5+: 1 da 5/5, 35 da 4/5 e 210 da 3/5.",
+          "svgLabels": {
+            "covered": "246 coperte (31,1 %)",
+            "uncovered": "546 con ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 estrazioni"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Come 6 colonne coprono il 100 % delle 792 combinazioni con 3/5+",
+          "intro": "Ogni colonna verificata aggiunge combinazioni ancora scoperte. Se i 5 numeri principali estratti sono nei tuoi 12, l’unione copre il 100 % delle 792 combinazioni (792 / 792) con almeno un 3/5:",
+          "svgTitle": "Progressione cumulativa delle 6 colonne fino al 100 % delle 792 combinazioni con 3/5+",
+          "svgCaption": "Copertura reale del modello 5_12_3 di LotoExpert: 792/792 combinazioni coperte con 3/5+ (senza Euronumeri).",
+          "gridPrefix": "Colonna",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Miglior risultato se i 5 principali estratti sono nei tuoi 12:",
+          "outcomes": [
+            {
+              "label": "Al massimo 3 / 5",
+              "value": "594 / 792 combinazioni",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "Un 4 / 5 centrato",
+              "value": "192 / 792 combinazioni",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "5 / 5 esatto",
+              "value": "6 / 792 combinazioni",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "Il compromesso reale: scegli la garanzia",
+          "intro": "Nessuna magia: una garanzia inferiore riduce nettamente il costo. Confronto per 12 numeri Eurojackpot (2,00 € a colonna):",
+          "caption": "Confronto per 12 numeri Eurojackpot a 2,00 € a colonna (solo principali, senza Euronumeri)",
+          "headers": [
+            "Sistema (12 numeri)",
+            "Colonne",
+            "Costo (2,00 € / col.)",
+            "Differenza di costo",
+            "Garanzia (se i 5 estratti sono nei tuoi 12)"
+          ],
+          "rows": [
+            {
+              "name": "Sistema integrale",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 584 €",
+              "savings": "Riferimento",
+              "guarantee": "100 % dei 792 casi coperti con 5/5 (almeno un 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Ridotto · Garanzia 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "80 €",
+              "savings": "−1 504 € (−94,9 %)",
+              "guarantee": "Garanzia 5/5 → almeno 4/5 (100 % dei 792 casi con 4/5+; ~5,1 % per 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Ridotto · Garanzia 3",
+              "badge": "Ottimale",
+              "grids": "6",
+              "cost": "12 €",
+              "savings": "−1 572 € (−99,2 %)",
+              "guarantee": "Garanzia 5/5 → almeno 3/5 (100 % dei 792 casi con 3/5+; 24,2 % per 4/5; 0,8 % per 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "Perché è meglio di 6 colonne scelte a caso?",
+          "intro": "Allo stesso budget (12 € a 2,00 € a colonna), la struttura combinatoria cambia tutta la copertura:",
+          "left": {
+            "icon": "✕",
+            "title": "6 colonne casuali (12 €)",
+            "tone": "danger",
+            "items": [
+              "Alcuni numeri appaiono 4 volte e altri solo 1.",
+              "Troppa sovrapposizione spreca combinazioni.",
+              "Restano vuoti: anche con 5 vincenti nei tuoi 12 puoi non avere nessun 3/5."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 colonne Sistema ridotto verificato (12 €)",
+            "tone": "emerald",
+            "items": [
+              "Ogni numero è distribuito in modo equilibrato.",
+              "Sovrapposizione controllata per massimizzare la copertura.",
+              "Zero vuoti: tutti i 792 / 792 casi verificati a 3/5+ se i 5 estratti sono nei tuoi 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 limiti essenziali da ricordare",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Condizione indispensabile",
+              "body": "La garanzia del 100 % delle combinazioni coperte al livello scelto vale solo se i 5 numeri principali estratti sono nei tuoi 12."
+            },
+            {
+              "icon": "⭐",
+              "title": "Solo numeri principali",
+              "body": "L’ottimizzazione riguarda solo i 5 numeri principali; non garantisce gli Euronumeri."
+            },
+            {
+              "icon": "🎲",
+              "title": "Estrazioni casuali indipendenti",
+              "body": "La probabilità di una singola colonna resta invariata. L’algoritmo non prevede nulla: organizza solo il budget."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Tabella comparativa, limiti e dettagli matematici",
+        "detailsHeaderLead": "Confronta i 3 livelli per 12 numeri, colonne casuali e verificate, i 3 limiti e la spiegazione matematica opzionale.",
+        "mathDetailsSummary": "Mostra il dettaglio matematico (sezioni 01–03)",
+        "mathDetailsHint": "Formula delle 792 combinazioni, copertura di una colonna (246/792) e grafici cumulativi"
+      },
+      "jumpNav": {
+        "ariaLabel": "Navigazione rapida in questa guida",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Estrazione fittizia e 792 vs 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Come usarlo (3 passaggi)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tabella, limiti e dettagli matematici"
+          }
+        ]
       }
     },
     "statistics": {

@@ -997,7 +997,7 @@
     "reduced-system": {
       "title": "Dominar el sistema reducido verificado",
       "summary": "Cubra un grupo de 7 a 12 números con menos combinaciones que una apuesta múltiple completa, bajo condición de garantía en los números principales (modo Pro).",
-      "intro": "El Sistema reducido verificado es una herramienta combinatoria del modo Pro (mensual o anual). Construye un conjunto reducido de combinaciones a partir de un grupo ampliado de 7 a 12 números, con una categoría mínima garantizada únicamente si los números ganadores están en su grupo elegido, sin predecir ni prometer nunca un premio.",
+      "intro": "El Sistema reducido verificado es una herramienta combinatoria del modo Pro (mensual o anual). Construye un conjunto reducido de combinaciones a partir de un grupo ampliado de 7 a 12 números. En EuroMillions, con la Garantía 3, si los 5 números principales extraídos figuran entre los 12 que elegiste, al menos una de tus 6 combinaciones tendrá 3 aciertos o más. Esta garantía se aplica solo a los números principales, sin las estrellas, sin predecir ni prometer nunca un premio.",
       "steps": {
         "choose-guarantee": {
           "title": "Activar el modelo y elegir la garantía",
@@ -1007,7 +1007,7 @@
             "Insignia «ÓPTIMO» y principio del sistema: reduce el número de combinaciones necesarias verificando matemáticamente la cobertura.",
             "Aciertos garantizados con condiciones: elija entre Garantía 4 (si hay 5 aciertos entre sus números) y Garantía 3 según su presupuesto."
           ],
-          "example": "Con un grupo de 8 números EuroMillions y Garantía 4, LotoExpert genera un sistema verificado en solo 5 combinaciones.",
+          "example": "Guía práctica siguiente con un grupo de 8 números EuroMillions y Garantía 4: LotoExpert genera un sistema verificado en 5 combinaciones (distinto del ejemplo matemático de 12 números y Garantía 3).",
           "callout": "Garantía condicional",
           "caption": "Selección de la estrategia Sistema reducido verificado y del nivel de garantía deseado."
         },
@@ -1035,6 +1035,392 @@
           "caption": "5 combinaciones reducidas EuroMillions generadas, listas para revisar y guardar en un boleto.",
           "bodyAndroid": "Inicie la generación y desplácese hacia abajo para consultar el sistema reducido verificado completo:"
         }
+      },
+      "stepsIntro": {
+        "badge": "Ejemplo práctico · 8 números · Garantía 4",
+        "title": "Configurar y generar un sistema reducido (ejemplo de 8 números, 5 combinaciones)",
+        "body": "Los tres pasos anotados siguientes ilustran un grupo de 8 números con Garantía 4 (5 combinaciones). Este ejemplo práctico es distinto de la explicación matemática inferior, que trata sobre 12 números y Garantía 3 (6 combinaciones)."
+      },
+      "introExample": {
+        "badge": "Ejemplo concreto · 12 números · Garantía 3",
+        "title": "Un sorteo ficticio sobre 6 combinaciones",
+        "intro": "Imaginemos un sorteo ficticio cuyos 5 números principales están todos en nuestro grupo de 12 números. Así reaccionan las 6 combinaciones reales creadas por LotoExpert en Garantía 3 (solo números principales, sin estrellas):",
+        "drawLabel": "Sorteo ficticio (5 números del grupo de 12):",
+        "pool": [
+          1,
+          5,
+          6,
+          8,
+          9,
+          10,
+          28,
+          29,
+          33,
+          34,
+          46,
+          49
+        ],
+        "draw": [
+          5,
+          8,
+          28,
+          34,
+          49
+        ],
+        "gridPrefix": "Comb.",
+        "hitLabel": "✓ Garantía cumplida",
+        "missLabel": "Menos de 3 aciertos",
+        "summary": "Resultado de este ejemplo concreto: 4 de 6 combinaciones logran 3 aciertos (números resaltados en verde). La Garantía 3 no asegura 4 ganadoras siempre: garantiza al menos 1 combinación con 3/5 o más, siempre que los 5 números principales extraídos estén entre tus 12 números.",
+        "grids": [
+          {
+            "idx": 1,
+            "nums": [
+              1,
+              8,
+              28,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 2,
+            "nums": [
+              5,
+              10,
+              28,
+              33,
+              46
+            ],
+            "matches": 2
+          },
+          {
+            "idx": 3,
+            "nums": [
+              1,
+              6,
+              9,
+              33,
+              46
+            ],
+            "matches": 0
+          },
+          {
+            "idx": 4,
+            "nums": [
+              8,
+              10,
+              29,
+              34,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 5,
+            "nums": [
+              1,
+              5,
+              8,
+              29,
+              49
+            ],
+            "matches": 3
+          },
+          {
+            "idx": 6,
+            "nums": [
+              5,
+              6,
+              9,
+              28,
+              34
+            ],
+            "matches": 3
+          }
+        ]
+      },
+      "explainer": {
+        "eyebrow": "Comprender las matemáticas · 12 números · Garantía 3",
+        "title": "¿Qué garantizan 6 combinaciones sobre las 792 posibles?",
+        "lead": "El sistema reducido no tiene nada de mágico: elimina la enorme redundancia del sistema completo mediante combinatoria (Lotto Design). Esta es la comparación exacta para 12 números en EuroMillions (distinta del ejemplo práctico de 8 números y Garantía 4).",
+        "sharedConditionLabel": "Condición común a ambos sistemas",
+        "sharedCondition": "Si los 5 números principales extraídos figuran entre tus 12 números elegidos",
+        "comparePair": [
+          {
+            "title": "Sistema completo",
+            "grids": "792 comb.",
+            "cost": "1 980 €",
+            "guaranteeLabel": "Garantía en números principales (sin estrellas)",
+            "guarantee": "Al menos una combinación con 5/5"
+          },
+          {
+            "title": "Sistema reducido, Garantía 3",
+            "grids": "6 comb.",
+            "cost": "15 €",
+            "guaranteeLabel": "Garantía en números principales (sin estrellas)",
+            "guarantee": "Al menos una combinación con 3/5 o más"
+          }
+        ],
+        "costDiff": {
+          "label": "Diferencia de coste",
+          "value": "−1 965 € (−99,2 % · presupuesto ÷ 132)",
+          "shift": "A cambio de esta diferencia de coste, la garantía pasa de 5/5 a al menos 3/5.",
+          "unitNote": "Costes calculados a 2,50 € por combinación (tarifa estándar EuroMillions en euros; solo números principales cubiertos por la garantía)."
+        },
+        "formulaBlock": {
+          "num": "01",
+          "title": "¿De dónde sale el número 792?",
+          "intro": "En EuroMillions cada combinación tiene 5 números principales. Jugar todas las combinaciones posibles de 5 entre 12 corresponde al coeficiente binomial:",
+          "ariaLabel": "Combinación de 5 sobre 12 igual a 12 por 11 por 10 por 9 por 8 dividido por 5 por 4 por 3 por 2 por 1 igual a 792 combinaciones, 1 980 euros a 2,50 euros por apuesta.",
+          "symbolTop": "12",
+          "symbolBot": "5",
+          "numerator": "12 × 11 × 10 × 9 × 8",
+          "denominator": "5 × 4 × 3 × 2 × 1",
+          "result": "792 comb.",
+          "resultSub": "1 980 € (a 2,50 € / comb.)",
+          "note": "El sistema completo garantiza al menos un 5/5 si los 5 números extraídos están en tus 12. Para lograr al menos 3 aciertos, resulta muy redundante.",
+          "poolLabel": "Grupo de 12 números usado en el ejemplo ficticio inicial:",
+          "pool": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            28,
+            29,
+            33,
+            34,
+            46,
+            49
+          ]
+        },
+        "redundancyBlock": {
+          "num": "02",
+          "title": "El secreto: 1 sola combinación ya cubre 246 de 792 sorteos",
+          "intro": "Si los 5 números ganadores están en tus 12, el sistema completo (792) te daría 246 ganadoras de 3+ a la vez. Por simetría, una sola combinación cubre 246 de 792 casos con 3/5 o más (31,1 %):",
+          "rows": [
+            {
+              "rank": "5 / 5 exacto",
+              "formula": "C(5,5) × C(7,0)",
+              "count": "1 sorteo",
+              "pct": "0,1 %",
+              "tone": "gold"
+            },
+            {
+              "rank": "4 / 5 aciertos",
+              "formula": "C(5,4) × C(7,1) = 5 × 7",
+              "count": "35 sorteos",
+              "pct": "4,4 %",
+              "tone": "cyan"
+            },
+            {
+              "rank": "3 / 5 aciertos",
+              "formula": "C(5,3) × C(7,2) = 10 × 21",
+              "count": "210 sorteos",
+              "pct": "26,5 %",
+              "tone": "emerald"
+            }
+          ],
+          "totalLabel": "Total cubierto (≥ 3/5) por 1 sola combinación",
+          "totalValue": "246 / 792 (31,1 %)",
+          "theoryNote": "En teoría pura (sin solapamiento), ⌈792 ÷ 246⌉ = 4 bastarían. Como dos combinaciones de los mismos 12 números se solapan, Covering Design L(12, 5, 3, 5) reúne 6 combinaciones optimizadas sin dejar huecos.",
+          "svgTitle": "Parte de los 792 sorteos cubierta con 3 o más aciertos por una sola combinación",
+          "svgCaption": "De las 792 combinaciones de 5 entre 12, una sola cubre 246 (31,1 %) con 3/5+: 1 de 5/5, 35 de 4/5 y 210 de 3/5.",
+          "svgLabels": {
+            "covered": "246 cubiertos (31,1 %)",
+            "uncovered": "546 con ≤ 2/5 (68,9 %)",
+            "legend5": "1 × 5/5 (0,1 %)",
+            "legend4": "35 × 4/5 (4,4 %)",
+            "legend3": "210 × 3/5 (26,5 %)",
+            "legendOther": "546 × ≤ 2/5 (68,9 %)",
+            "axisStart": "0",
+            "axisEnd": "792 sorteos"
+          }
+        },
+        "coverageBlock": {
+          "num": "03",
+          "title": "Cómo las 6 combinaciones cubren el 100 % de los 792 casos con 3/5+",
+          "intro": "Cada combinación verificada añade un bloque nuevo sin cubrir. Si los 5 números principales extraídos están entre tus 12 elegidos, su unión cubre el 100 % de las 792 combinaciones posibles (792 / 792) con al menos un 3/5:",
+          "svgTitle": "Progresión acumulada de las 6 combinaciones hasta el 100 % de los 792 casos cubiertos con 3/5+",
+          "svgCaption": "Cobertura acumulada real del modelo 5_12_3 de LotoExpert: 792/792 combinaciones de 5 entre 12 cubiertas con 3/5+ (sin estrellas).",
+          "gridPrefix": "Comb.",
+          "addedPrefix": "+",
+          "steps": [
+            {
+              "grid": 1,
+              "nums": "1 · 8 · 28 · 29 · 49",
+              "added": 246,
+              "cumul": 246,
+              "pct": 31.1
+            },
+            {
+              "grid": 2,
+              "nums": "5 · 10 · 28 · 33 · 46",
+              "added": 210,
+              "cumul": 456,
+              "pct": 57.6
+            },
+            {
+              "grid": 3,
+              "nums": "1 · 6 · 9 · 33 · 46",
+              "added": 141,
+              "cumul": 597,
+              "pct": 75.4
+            },
+            {
+              "grid": 4,
+              "nums": "8 · 10 · 29 · 34 · 49",
+              "added": 108,
+              "cumul": 705,
+              "pct": 89.0
+            },
+            {
+              "grid": 5,
+              "nums": "1 · 5 · 8 · 29 · 49",
+              "added": 33,
+              "cumul": 738,
+              "pct": 93.2
+            },
+            {
+              "grid": 6,
+              "nums": "5 · 6 · 9 · 28 · 34",
+              "added": 54,
+              "cumul": 792,
+              "pct": 100.0
+            }
+          ],
+          "outcomesTitle": "Si los 5 números extraídos están en tus 12, ¿cuál será tu mejor acierto?",
+          "outcomes": [
+            {
+              "label": "Máximo 3 / 5",
+              "value": "594 / 792 combinaciones",
+              "pct": "75,0 %",
+              "tone": "emerald"
+            },
+            {
+              "label": "Un 4 / 5 logrado",
+              "value": "192 / 792 combinaciones",
+              "pct": "24,2 %",
+              "tone": "cyan"
+            },
+            {
+              "label": "5 / 5 exacto",
+              "value": "6 / 792 combinaciones",
+              "pct": "0,8 %",
+              "tone": "gold"
+            }
+          ]
+        },
+        "tableBlock": {
+          "num": "04",
+          "title": "El compromiso real: elegir tu nivel de garantía",
+          "intro": "Sin magia: se cambia una garantía matemática mayor por un coste mucho menor. Compara los 3 sistemas para 12 números EuroMillions (costes a 2,50 € por combinación):",
+          "caption": "Comparación para 12 números EuroMillions a 2,50 € por combinación (solo principales, sin estrellas)",
+          "headers": [
+            "Sistema (12 números)",
+            "Comb.",
+            "Coste (2,50 € / comb.)",
+            "Diferencia de coste",
+            "Garantía si los 5 números extraídos están en tus 12"
+          ],
+          "rows": [
+            {
+              "name": "Sistema completo",
+              "badge": "",
+              "grids": "792",
+              "cost": "1 980 €",
+              "savings": "Referencia",
+              "guarantee": "100 % de los 792 casos cubiertos con 5/5 (al menos un 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Reducido · Garantía 4",
+              "badge": "Pro",
+              "grids": "40",
+              "cost": "100 €",
+              "savings": "−1 880 € (−94,9 %)",
+              "guarantee": "Garantía 5/5 → al menos 4/5 (100 % de los 792 casos con 4/5+; ~5,1 % para 5/5)",
+              "highlight": false
+            },
+            {
+              "name": "Reducido · Garantía 3",
+              "badge": "Óptimo",
+              "grids": "6",
+              "cost": "15 €",
+              "savings": "−1 965 € (−99,2 %)",
+              "guarantee": "Garantía 5/5 → al menos 3/5 (100 % de los 792 casos con 3/5+; 24,2 % para 4/5; 0,8 % para 5/5)",
+              "highlight": true
+            }
+          ]
+        },
+        "versusBlock": {
+          "num": "05",
+          "title": "¿Por qué es mejor que 6 combinaciones elegidas al azar?",
+          "intro": "Por el mismo coste (15 € a 2,50 € cada una), el reparto combinatorio transforma la cobertura real de tus 12 números:",
+          "left": {
+            "icon": "✕",
+            "title": "6 combinaciones al azar (15 €)",
+            "tone": "danger",
+            "items": [
+              "Algunos números salen 4 veces y otros solo 1.",
+              "Demasiado solapamiento desperdicia combinaciones.",
+              "Quedan huecos: incluso con los 5 ganadores en tus 12 puedes quedarte sin 3/5."
+            ]
+          },
+          "right": {
+            "icon": "✓",
+            "title": "6 comb. Sistema reducido verificado (15 €)",
+            "tone": "emerald",
+            "items": [
+              "Cada número ocupa una posición combinatoria equilibrada.",
+              "Solapamiento controlado para maximizar la cobertura.",
+              "Cero huecos: los 792 / 792 casos están verificados a 3/5+ si los 5 números extraídos están en tus 12."
+            ]
+          }
+        },
+        "limitsBlock": {
+          "title": "3 límites esenciales a tener en cuenta",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Condición indispensable",
+              "body": "La garantía del 100 % de combinaciones cubiertas en el rango elegido solo aplica si los 5 números principales extraídos están en tus 12."
+            },
+            {
+              "icon": "⭐",
+              "title": "Solo números principales",
+              "body": "La optimización afecta exclusivamente a los 5 números principales; no cubre ni garantiza las estrellas."
+            },
+            {
+              "icon": "🎲",
+              "title": "Sorteos aleatorios independientes",
+              "body": "La probabilidad individual de cada combinación no cambia. El algoritmo no predice: solo organiza tu presupuesto."
+            }
+          ]
+        },
+        "detailsHeaderTitle": "Tabla comparativa, límites y detalle matemático",
+        "detailsHeaderLead": "Consulta los 3 niveles para 12 números, la comparativa frente al azar, los 3 límites y la demostración matemática opcional.",
+        "mathDetailsSummary": "Ver el detalle matemático (secciones 01 a 03)",
+        "mathDetailsHint": "Fórmula de las 792 combinaciones, cobertura por combinación (246/792) y gráficos acumulados"
+      },
+      "jumpNav": {
+        "ariaLabel": "Navegación rápida en esta guía",
+        "items": [
+          {
+            "href": "#rs-intro-example",
+            "label": "Sorteo ficticio y 792 frente a 6"
+          },
+          {
+            "href": "#rs-steps",
+            "label": "Cómo usarlo (3 pasos)"
+          },
+          {
+            "href": "#rs-explainer",
+            "label": "Tabla, límites y detalle matemático"
+          }
+        ]
       }
     },
     "statistics": {
